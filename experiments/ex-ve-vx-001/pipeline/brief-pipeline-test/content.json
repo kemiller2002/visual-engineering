@@ -1,0 +1,86 @@
+{
+  "brief": "pipeline-test",
+  "title": "Hobnail",
+  "nav": [
+    {
+      "label": "How it works",
+      "anchor_id": "how"
+    },
+    {
+      "label": "What it won’t do",
+      "anchor_id": "wont"
+    },
+    {
+      "label": "Price",
+      "anchor_id": "price"
+    },
+    {
+      "label": "The makers",
+      "anchor_id": "makers"
+    }
+  ],
+  "cta": {
+    "label": "Download Hobnail",
+    "anchor_id": "download"
+  },
+  "texts": [
+    "Hobnail",
+    "How it works",
+    "What it won’t do",
+    "Price",
+    "The makers",
+    "Download Hobnail",
+    "Skip to content",
+    "A work timer with one button and no opinions about your morning routine.",
+    "Press the button when you start something. Type a few words about what it is. Press the button again when you stop. That is the whole product.",
+    "At the end of the day Hobnail prints a receipt: every stint in order, how long each one took, and the total. Keep it, send it to a client, or throw it away.",
+    "A Tuesday, for example",
+    "09:12 Rebind the atlas 1 h 40",
+    "11:05 Answer the email 0 h 25",
+    "13:30 Cut boards for the Dutch order 2 h 10",
+    "16:00 Invoices 0 h 45",
+    "Total 5 h 00",
+    "Three things it does",
+    "One",
+    "One thing at a time",
+    "Starting a new stint ends the last one. Hobnail cannot run two timers, and we will not be adding that.",
+    "Two",
+    "The daily receipt",
+    "A plain list you can read in ten seconds. It exports as text, because text will still open in thirty years.",
+    "Three",
+    "It stays on your machine",
+    "No account, no sync, no cloud. Your hours live in one file, in a folder you choose.",
+    "Hobnail will not score your focus, award you a streak, or send a notification that begins with the word “Hey”. It does not have a dashboard. It has never heard of your goals, and it is not going to ask.",
+    "I stopped tracking my time to feel productive and started tracking it to send invoices. Hobnail is the only timer that seemed to understand the difference.",
+    "Mara Oyelaran, bookbinder",
+    "Nineteen pounds, once. No subscription, no tiers, no “contact sales”. Updates are free until we run out of things to fix, which we expect to happen.",
+    "Try it for thirty days first. The trial is the full product; it just asks politely at the end.",
+    "Get Hobnail",
+    "For Mac, Windows and Linux. The download is four megabytes, most of which is the receipt font.",
+    "Version 2.3",
+    "Hobnail is made by Two Kettles Workshop: two people, one of whom writes the code and one of whom answers the email. We have been at it for six years and intend to stay small.",
+    "Write to us",
+    "hello@example.com",
+    "© 2026 Two Kettles Workshop. Hobnail is a fictional product made for a design study."
+  ],
+  "items": [
+    {
+      "id": "does-1",
+      "label": "One",
+      "title": "One thing at a time",
+      "teaser": "Starting a new stint ends the last one. Hobnail cannot run two timers, and we will not be adding that."
+    },
+    {
+      "id": "does-2",
+      "label": "Two",
+      "title": "The daily receipt",
+      "teaser": "A plain list you can read in ten seconds. It exports as text, because text will still open in thirty years."
+    },
+    {
+      "id": "does-3",
+      "label": "Three",
+      "title": "It stays on your machine",
+      "teaser": "No account, no sync, no cloud. Your hours live in one file, in a folder you choose."
+    }
+  ]
+}
