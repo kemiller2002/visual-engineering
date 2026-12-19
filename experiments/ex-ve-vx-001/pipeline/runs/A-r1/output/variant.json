@@ -1,0 +1,27 @@
+{
+  "brief": "pipeline-test",
+  "variant": "A-r1",
+  "level": "single-pass",
+  "concept": "The page behaves like the product: paper and ink, exactly one button (the only coloured thing on the page), and the day's receipt hanging out of a slot as the proof.",
+  "emotional_objective": ["wry relief", "trust", "quiet confidence"],
+  "traits": {
+    "composition": "Two-column opening (large serif headline and the one button left, a slightly rotated receipt right); below it an editorial label-column / text-column grid, a three-column ruled list, one full-bleed dark band, and a bordered download ticket. Everything stacks to one column on a phone.",
+    "typography": "System serif at display sizes for headline and lead statements, system monospace for the receipt, nav and small uppercase section labels, system sans for supporting body copy. 'Nineteen pounds, once.' is set as the largest type after the headline.",
+    "colour": "Warm paper beige, near-black ink, off-white receipt paper; a single iron-oxide red reserved for the call-to-action button and its small diagram echo. One inverted ink section for the refusals.",
+    "imagery": "Original inline SVG/CSS only: the receipt with a zigzag torn edge, a square nail-head mark used as logo and section marker, a three-step button/typing/button diagram, and a hobnailed boot sole in the dark section.",
+    "motion": "Receipt feeds out of the slot in stepped increments over about half a second on load; the button depresses on hover/press. Both removed under reduced motion. No JavaScript.",
+    "rhythm": "Generous, even vertical spacing with one hard tonal break (the dark refusal band) and two scale peaks (headline, price).",
+    "signature_moment": "The printed Tuesday receipt hanging from its slot beside the single red button in the opening view."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Serif falls back to a Times-like face on the Linux render machine (Charter in the stack did not resolve), so display type is less distinctive than intended.",
+    "The download section has no link of its own because the contract allows exactly one primary call to action; arriving there is a slight dead end.",
+    "The left label column leaves large empty areas on desktop in the How, Price and Makers sections.",
+    "The receipt print animation is brief and only seen on load; keyboard focus and reduced-motion behaviour were set in CSS but focus rings were not inspected in a screenshot.",
+    "The middle of the page (three things, quote) is tidy but conventional; the concept is strongest in the opening view and the dark band."
+  ],
+  "creator": "pipeline-experiment:single-pass",
+  "created": "2026-12-19"
+}

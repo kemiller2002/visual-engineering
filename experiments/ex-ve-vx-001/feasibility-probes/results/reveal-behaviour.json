@@ -1,0 +1,654 @@
+{
+  "environment": {
+    "generatedAt": "2026-12-19T20:08:00.808Z",
+    "browser": "chromium",
+    "browserVersion": "158.0.8127.88",
+    "executable": "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome",
+    "headless": true,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "platform": "linux 6.18.44-fc-v3140 x64",
+    "cpus": 4,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "loadAverageAtStart": [
+      0.71,
+      0.29,
+      0.12
+    ],
+    "node": "v22.23.5",
+    "servedFrom": "http://localhost (ephemeral port; secure context)",
+    "caveats": [
+      "single engine, headless, containerised; no physical display or GPU guarantees",
+      "frame timing in headless Chromium reflects the software compositor and scheduler of this host",
+      "other processes were running on the same host; timing noise is expected"
+    ]
+  },
+  "cases": [
+    {
+      "variant": "none",
+      "reducedMotion": "no-preference",
+      "javaScriptEnabled": true,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 3,
+        "settledMs": 2,
+        "stillDimmed": 0
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 3,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 8338,
+        "jsClass": false
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 6,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "variant": "none",
+      "reducedMotion": "reduce",
+      "javaScriptEnabled": true,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 3,
+        "settledMs": 4,
+        "stillDimmed": 0
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 3,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 8338,
+        "jsClass": false
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 2,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "variant": "none",
+      "reducedMotion": "no-preference",
+      "javaScriptEnabled": false,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 3,
+        "settledMs": 2,
+        "stillDimmed": 0
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 3,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 8338,
+        "jsClass": false
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 1,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "variant": "sda",
+      "reducedMotion": "no-preference",
+      "javaScriptEnabled": true,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 1,
+        "firstSampleMinOpacity": 0.192088,
+        "firstSampleInViewport": 3,
+        "settledMs": 1523,
+        "stillDimmed": 1
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 14,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 3,
+        "inViewport": 3,
+        "minOpacityInViewport": 0.192088,
+        "animations": 30,
+        "scrollY": 8338,
+        "jsClass": false
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 2,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "variant": "sda",
+      "reducedMotion": "reduce",
+      "javaScriptEnabled": true,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 3,
+        "settledMs": 4,
+        "stillDimmed": 0
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 3,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 8338,
+        "jsClass": false
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 1,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "variant": "sda",
+      "reducedMotion": "no-preference",
+      "javaScriptEnabled": false,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 1,
+        "firstSampleMinOpacity": 0.192088,
+        "firstSampleInViewport": 3,
+        "settledMs": 1508,
+        "stillDimmed": 1
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 14,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 3,
+        "inViewport": 3,
+        "minOpacityInViewport": 0.192088,
+        "animations": 30,
+        "scrollY": 8338,
+        "jsClass": false
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 2,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "variant": "io",
+      "reducedMotion": "no-preference",
+      "javaScriptEnabled": true,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 3,
+        "firstSampleMinOpacity": 0,
+        "firstSampleInViewport": 3,
+        "settledMs": 1517,
+        "stillDimmed": 1
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 27,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 1,
+        "inViewport": 3,
+        "minOpacityInViewport": 0,
+        "animations": 0,
+        "scrollY": 8338,
+        "jsClass": true
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 1,
+        "firstSampleMinOpacity": 0,
+        "firstSampleInViewport": 1,
+        "settledMs": 394,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 26,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "variant": "io",
+      "reducedMotion": "reduce",
+      "javaScriptEnabled": true,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 3,
+        "settledMs": 2,
+        "stillDimmed": 0
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 3,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 8338,
+        "jsClass": true
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 4,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "variant": "io",
+      "reducedMotion": "no-preference",
+      "javaScriptEnabled": false,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 3,
+        "settledMs": 2,
+        "stillDimmed": 0
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 3,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 8338,
+        "jsClass": false
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 2,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "variant": "scrolljs",
+      "reducedMotion": "no-preference",
+      "javaScriptEnabled": true,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 1,
+        "firstSampleMinOpacity": 0.120821,
+        "firstSampleInViewport": 3,
+        "settledMs": 1507,
+        "stillDimmed": 1
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 14,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 3,
+        "inViewport": 3,
+        "minOpacityInViewport": 0.120821,
+        "animations": 0,
+        "scrollY": 8338,
+        "jsClass": false
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 2,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "variant": "scrolljs",
+      "reducedMotion": "reduce",
+      "javaScriptEnabled": true,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 3,
+        "settledMs": 2,
+        "stillDimmed": 0
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 3,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 8338,
+        "jsClass": false
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 6,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "variant": "scrolljs",
+      "reducedMotion": "no-preference",
+      "javaScriptEnabled": false,
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "jumpMiddle": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 3,
+        "settledMs": 3,
+        "stillDimmed": 0
+      },
+      "afterMiddle": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 3,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 8338,
+        "jsClass": false
+      },
+      "jumpEnd": {
+        "firstSampleDimmedInViewport": 0,
+        "firstSampleMinOpacity": 1,
+        "firstSampleInViewport": 1,
+        "settledMs": 5,
+        "stillDimmed": 0
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    }
+  ]
+}

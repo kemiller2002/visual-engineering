@@ -1,0 +1,15 @@
+[
+  {
+    "replicate": "A-r1",
+    "role": "single-pass",
+    "round": 0,
+    "started_utc": "2026-12-19T20:19:57Z",
+    "ended_utc": "2026-12-19T20:23:21Z",
+    "iterations": 2,
+    "renders": 2,
+    "files_written": ["output/index.html", "output/variant.json", "work/run-log.json", "work/renders/r1/*", "work/renders/r2/*"],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": ["Charter/Bitstream Charter in the serif stack did not render in Chromium on this machine; display type falls back to a Times-like serif.", "ended_utc was taken in the same command that wrote this log, immediately before writing it."]
+  }
+]

@@ -1,0 +1,5570 @@
+{
+  "environment": {
+    "generatedAt": "2026-12-19T20:09:50.099Z",
+    "browser": "chromium",
+    "browserVersion": "158.0.8127.88",
+    "executable": "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome",
+    "headless": true,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "platform": "linux 6.18.44-fc-v3140 x64",
+    "cpus": 4,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "loadAverageAtStart": [
+      2.4,
+      0.81,
+      0.31
+    ],
+    "node": "v22.23.5",
+    "servedFrom": "http://localhost (ephemeral port; secure context)",
+    "caveats": [
+      "single engine, headless, containerised; no physical display or GPU guarantees",
+      "frame timing in headless Chromium reflects the software compositor and scheduler of this host",
+      "other processes were running on the same host; timing noise is expected"
+    ],
+    "loadAverageAtEnd": [
+      3.08,
+      2.77,
+      1.61
+    ]
+  },
+  "config": {
+    "reps": 5,
+    "rafStepPx": 48,
+    "wheelStepPx": 120,
+    "variants": [
+      "none",
+      "sda",
+      "io",
+      "scrolljs"
+    ],
+    "throttles": [
+      1,
+      4
+    ]
+  },
+  "runs": [
+    {
+      "rep": 0,
+      "variant": "none",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5816,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0346,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.2396,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "none",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5052,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 302,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0082,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.1179,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "sda",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5820,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0369,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0286,
+        "TaskDuration": 0.3903,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 348
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "sda",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5029,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 301,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0098,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0121,
+        "TaskDuration": 0.1833,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 114
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "io",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5841,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.025,
+        "LayoutDuration": 0.003,
+        "RecalcStyleDuration": 0.0259,
+        "TaskDuration": 0.2182,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 380
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "io",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5751,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 343,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0093,
+        "LayoutDuration": 0.003,
+        "RecalcStyleDuration": 0.0471,
+        "TaskDuration": 0.2424,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 329
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "scrolljs",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5819,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0686,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0129,
+        "TaskDuration": 0.2409,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 220
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "scrolljs",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5049,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 302,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0286,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0078,
+        "TaskDuration": 0.1905,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 105
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "none",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5818,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.76,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.1641,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.7849,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "none",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5081,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 304,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0454,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.4771,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "sda",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5825,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.2025,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.1109,
+        "TaskDuration": 1.3065,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 348
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "sda",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5090,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 304,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0543,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0506,
+        "TaskDuration": 0.7754,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 114
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "io",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5827,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.1514,
+        "LayoutDuration": 0.0146,
+        "RecalcStyleDuration": 0.1649,
+        "TaskDuration": 1.0257,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 379
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "io",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5845,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 343,
+        "meanMs": 16.96,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 33.3,
+        "maxMs": 33.4,
+        "over25Ms": 6,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0619,
+        "LayoutDuration": 0.011,
+        "RecalcStyleDuration": 0.1633,
+        "TaskDuration": 1.016,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 328
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "scrolljs",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5833,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.71,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 33.4,
+        "over25Ms": 1,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.4506,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0555,
+        "TaskDuration": 1.9202,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 220
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 0,
+      "variant": "scrolljs",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5086,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 303,
+        "meanMs": 16.72,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 33.2,
+        "over25Ms": 1,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.2083,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0322,
+        "TaskDuration": 1.2285,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 105
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 52,
+        "totalBlockingMs": 2,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 52,
+        "totalBlockingMs": 2,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "sda",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5820,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0247,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0217,
+        "TaskDuration": 0.1919,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 348
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "sda",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5035,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 301,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0133,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0122,
+        "TaskDuration": 0.1945,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 114
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "io",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5836,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.034,
+        "LayoutDuration": 0.003,
+        "RecalcStyleDuration": 0.0325,
+        "TaskDuration": 0.2974,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 380
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "io",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5784,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 345,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0196,
+        "LayoutDuration": 0.0031,
+        "RecalcStyleDuration": 0.0316,
+        "TaskDuration": 0.2619,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 330
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "scrolljs",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5815,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0831,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0139,
+        "TaskDuration": 0.3164,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 220
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "scrolljs",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 4986,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 298,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0251,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0065,
+        "TaskDuration": 0.1538,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 105
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "none",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5811,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0243,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.117,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "none",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5042,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 302,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0079,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.0861,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "sda",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5825,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0934,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.1056,
+        "TaskDuration": 0.7101,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 348
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "sda",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5062,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 302,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.039,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0345,
+        "TaskDuration": 0.5388,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 114
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "io",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5844,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.148,
+        "LayoutDuration": 0.0162,
+        "RecalcStyleDuration": 0.1204,
+        "TaskDuration": 1.0961,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 380
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "io",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5850,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 348,
+        "meanMs": 16.71,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 33.3,
+        "over25Ms": 1,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0449,
+        "LayoutDuration": 0.0148,
+        "RecalcStyleDuration": 0.1298,
+        "TaskDuration": 0.7788,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 334
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "scrolljs",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5809,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.2456,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0666,
+        "TaskDuration": 0.9846,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 220
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 50,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 50,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "scrolljs",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5063,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 303,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.1179,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0209,
+        "TaskDuration": 0.7576,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 105
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "none",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5813,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.1437,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 1.2986,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 73,
+        "totalBlockingMs": 23,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 73,
+        "totalBlockingMs": 23,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 1,
+      "variant": "none",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5036,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 301,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0466,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.4132,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "io",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5826,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.76,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0262,
+        "LayoutDuration": 0.0036,
+        "RecalcStyleDuration": 0.0273,
+        "TaskDuration": 0.2168,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 379
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "io",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5729,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 342,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0221,
+        "LayoutDuration": 0.0043,
+        "RecalcStyleDuration": 0.0369,
+        "TaskDuration": 0.2635,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 327
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "scrolljs",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5811,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0609,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0122,
+        "TaskDuration": 0.2158,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 220
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "scrolljs",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5027,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 301,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0261,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0081,
+        "TaskDuration": 0.1395,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 105
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "none",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5812,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.66,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0234,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.1478,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "none",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 4997,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 299,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0065,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.0915,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "sda",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5819,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0194,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0188,
+        "TaskDuration": 0.2228,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 348
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "sda",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5057,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 303,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0075,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0119,
+        "TaskDuration": 0.1648,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 114
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "io",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5824,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0886,
+        "LayoutDuration": 0.0161,
+        "RecalcStyleDuration": 0.1023,
+        "TaskDuration": 0.8133,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 379
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "io",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5826,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 344,
+        "meanMs": 16.81,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 33.4,
+        "over25Ms": 3,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0723,
+        "LayoutDuration": 0.0189,
+        "RecalcStyleDuration": 0.1071,
+        "TaskDuration": 0.9706,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 331
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "scrolljs",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5835,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.3626,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0642,
+        "TaskDuration": 1.6246,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 220
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "scrolljs",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5097,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 305,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.1119,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0261,
+        "TaskDuration": 0.6496,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 105
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 97,
+        "totalBlockingMs": 47,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 97,
+        "totalBlockingMs": 47,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "none",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5820,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0714,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.4495,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 50,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 50,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "none",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5065,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 302,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0299,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.3635,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "sda",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5810,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.121,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0992,
+        "TaskDuration": 1.0122,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 348
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 2,
+      "variant": "sda",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5047,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 301,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0218,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0215,
+        "TaskDuration": 0.3632,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 114
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "scrolljs",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5817,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0533,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0087,
+        "TaskDuration": 0.2012,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 220
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "scrolljs",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5033,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 301,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0256,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0066,
+        "TaskDuration": 0.1337,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 105
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "none",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5816,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0318,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.1639,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "none",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5023,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 300,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0071,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.1172,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "sda",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5808,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0323,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0239,
+        "TaskDuration": 0.2296,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 348
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "sda",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5043,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 302,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0097,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0112,
+        "TaskDuration": 0.1712,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 114
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "io",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5827,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0239,
+        "LayoutDuration": 0.0031,
+        "RecalcStyleDuration": 0.0322,
+        "TaskDuration": 0.2263,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 379
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "io",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5757,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 344,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0076,
+        "LayoutDuration": 0.0031,
+        "RecalcStyleDuration": 0.0278,
+        "TaskDuration": 0.2201,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 329
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "scrolljs",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5814,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.226,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0456,
+        "TaskDuration": 0.7729,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 220
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "scrolljs",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5071,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 303,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0958,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.021,
+        "TaskDuration": 0.7021,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 105
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 73,
+        "totalBlockingMs": 23,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 73,
+        "totalBlockingMs": 23,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "none",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5816,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0848,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.6646,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "none",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5004,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 299,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.71,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0234,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.2391,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "sda",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5808,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0773,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0949,
+        "TaskDuration": 0.6013,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 348
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "sda",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5053,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 302,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0313,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0381,
+        "TaskDuration": 0.4914,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 114
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "io",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5837,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.1272,
+        "LayoutDuration": 0.0168,
+        "RecalcStyleDuration": 0.1266,
+        "TaskDuration": 0.8323,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 380
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 3,
+      "variant": "io",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5804,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 343,
+        "meanMs": 16.81,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 33.4,
+        "over25Ms": 3,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.04,
+        "LayoutDuration": 0.0153,
+        "RecalcStyleDuration": 0.0923,
+        "TaskDuration": 0.6853,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 329
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "none",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5811,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0332,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.13,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "none",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5018,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 300,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0123,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.1017,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "sda",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5806,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0232,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0199,
+        "TaskDuration": 0.1859,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 348
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "sda",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5008,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 300,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0083,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0064,
+        "TaskDuration": 0.1289,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 114
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "io",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5832,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0422,
+        "LayoutDuration": 0.0035,
+        "RecalcStyleDuration": 0.0377,
+        "TaskDuration": 0.3546,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 379
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "io",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5714,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 341,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0095,
+        "LayoutDuration": 0.0051,
+        "RecalcStyleDuration": 0.0373,
+        "TaskDuration": 0.2506,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 326
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "scrolljs",
+      "cpuThrottle": 1,
+      "scrollMode": "raf",
+      "wallMs": 5806,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0717,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0091,
+        "TaskDuration": 0.2529,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 220
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "scrolljs",
+      "cpuThrottle": 1,
+      "scrollMode": "wheel",
+      "wallMs": 5043,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 302,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.03,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0068,
+        "TaskDuration": 0.1845,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 105
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "none",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5812,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0683,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.3606,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "none",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5088,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 304,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.78,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0301,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0,
+        "TaskDuration": 0.3421,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 0
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 2,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "sda",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5820,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.1204,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.1048,
+        "TaskDuration": 0.7617,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 348
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "sda",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5075,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 303,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0351,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0446,
+        "TaskDuration": 0.6459,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 114
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 69,
+        "totalBlockingMs": 19,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 69,
+        "totalBlockingMs": 19,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.384919,
+        "animations": 30,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 30,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "io",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5848,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.71,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 33.4,
+        "over25Ms": 1,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.2146,
+        "LayoutDuration": 0.0113,
+        "RecalcStyleDuration": 0.1736,
+        "TaskDuration": 1.4039,
+        "LayoutCount": 29,
+        "RecalcStyleCount": 379
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 0,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "io",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5886,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 345,
+        "meanMs": 16.96,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 33.26,
+        "maxMs": 50,
+        "over25Ms": 5,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.0762,
+        "LayoutDuration": 0.0117,
+        "RecalcStyleDuration": 0.1283,
+        "TaskDuration": 0.9559,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 332
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 30,
+        "dimmedInViewport": 2,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0,
+        "animations": 2,
+        "scrollY": 0,
+        "jsClass": true
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 0,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": true
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "scrolljs",
+      "cpuThrottle": 4,
+      "scrollMode": "raf",
+      "wallMs": 5813,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 349,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.2741,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0604,
+        "TaskDuration": 0.9424,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 220
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 0,
+        "longTaskTotalMs": 0,
+        "totalBlockingMs": 0,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    },
+    {
+      "rep": 4,
+      "variant": "scrolljs",
+      "cpuThrottle": 4,
+      "scrollMode": "wheel",
+      "wallMs": 5040,
+      "reachedEnd": true,
+      "pageHeight": 17576,
+      "frames": {
+        "frames": 301,
+        "meanMs": 16.67,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "p99Ms": 16.8,
+        "maxMs": 16.8,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "cdp": {
+        "ScriptDuration": 0.1122,
+        "LayoutDuration": 0,
+        "RecalcStyleDuration": 0.0296,
+        "TaskDuration": 0.6297,
+        "LayoutCount": 0,
+        "RecalcStyleCount": 105
+      },
+      "observersAtLoad": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 62,
+        "totalBlockingMs": 12,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "observers": {
+        "layoutShiftCount": 0,
+        "cls": 0,
+        "clsExcludingRecentInput": 0,
+        "longTaskCount": 1,
+        "longTaskTotalMs": 62,
+        "totalBlockingMs": 12,
+        "longAnimationFrameCount": 1,
+        "longAnimationFrameSupported": true
+      },
+      "atLoad": {
+        "sections": 30,
+        "dimmedTotal": 29,
+        "dimmedInViewport": 1,
+        "transformedInViewport": 2,
+        "inViewport": 2,
+        "minOpacityInViewport": 0.385055,
+        "animations": 0,
+        "scrollY": 0,
+        "jsClass": false
+      },
+      "atEnd": {
+        "sections": 30,
+        "dimmedTotal": 0,
+        "dimmedInViewport": 0,
+        "transformedInViewport": 1,
+        "inViewport": 1,
+        "minOpacityInViewport": 1,
+        "animations": 0,
+        "scrollY": 16676,
+        "jsClass": false
+      }
+    }
+  ]
+}
