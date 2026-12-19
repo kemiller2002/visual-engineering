@@ -1,0 +1,58 @@
+{
+  "schema": "praxis.inbox-claim/1",
+  "claimId": "INPUT-c823d7cd636a51e0",
+  "state": "claimed",
+  "source": {
+    "path": ".praxis/inbox/documents/design-by-construction-2026-10-15.md",
+    "fileName": "design-by-construction-2026-10-15.md",
+    "sha256": "611f9cd30904d35d48e71bd414192caf778dd6119ba30d2f6ecc2443a0d8cd41",
+    "size": 5246
+  },
+  "claimedAt": "2026-12-19T13:53:05.617Z",
+  "claimant": {
+    "kind": "agent",
+    "id": "anthropic/claude-code",
+    "provider": "anthropic",
+    "model": "unknown",
+    "runtime": "claude-code"
+  },
+  "executionId": "EXE-20261219T135304988Z-80be2261",
+  "derivations": [
+    {
+      "kind": "requirement",
+      "targetKind": "artifact",
+      "target": "RQ-VE-2026-E604",
+      "summary": "Draft requirement preserving the Design by Construction input as VE-DBC-001 to 020",
+      "locator": "research/requirements/RQ-VE-2026-E604--design-by-construction-certification.md",
+      "recordedAt": "2026-12-19T13:56:00.320Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T135304988Z-80be2261"
+    },
+    {
+      "kind": "reference",
+      "targetKind": "path",
+      "target": "content/layouts/certification/reference-layouts.json",
+      "summary": "Proposed 22-reference certification suite, all values unknown",
+      "locator": null,
+      "recordedAt": "2026-12-19T13:56:00.692Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T135304988Z-80be2261"
+    }
+  ],
+  "noDerivationReason": null,
+  "closedAt": null,
+  "releaseReason": null,
+  "rejectionReason": null
+}

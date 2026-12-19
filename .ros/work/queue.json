@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "visual-engineering",
-  "nextSeq": 25,
+  "nextSeq": 27,
   "items": [
     {
       "id": "ECHELON-UPGRADE-2026-09-21",
@@ -501,6 +501,48 @@
       "attachments": [],
       "createdAt": "2026-12-19T13:44:44.928Z",
       "updatedAt": "2026-12-19T13:52:31.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0025",
+      "title": "Persistent research backlog: curate the open Visual Engineering research and engineering work into one ranked, agent-resumable backlog and refresh the handoff",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:52:36.081Z",
+      "updatedAt": "2026-12-19T13:52:36.081Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0026",
+      "title": "Design by Construction: ingest the 2026-10-15 intake, derive requirements, and seed the reference-layout certification matrix",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:52:36.441Z",
+      "updatedAt": "2026-12-19T13:53:04.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",

@@ -2,6 +2,52 @@
   {
     "created": "2026-12-19",
     "derived_from": [
+      "INPUT-c823d7cd636a51e0"
+    ],
+    "id": "RQ-VE-2026-E604",
+    "owners": [
+      "visual-engineering"
+    ],
+    "path": "research/requirements/RQ-VE-2026-E604--design-by-construction-certification.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261219T135304988Z-80be2261": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-19T13:55:59.168Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Design by Construction intake: certification matrix and evidence methodology"
+        }
+      }
+    },
+    "related_documents": [
+      "content/layouts/certification/README.md",
+      "content/layouts/certification/reference-layouts.json",
+      "content/layouts/certification/prevention-coverage.json",
+      "scripts/layout-certification.mjs",
+      "framework/standards/UI-LAYOUT-INTERACTION.md"
+    ],
+    "status": "draft",
+    "tags": [
+      "design-by-construction",
+      "layouts",
+      "certification",
+      "evidence"
+    ],
+    "title": "Design by Construction Certification Matrix and Evidence Methodology",
+    "updated": "2026-12-19",
+    "version": "0.1.0"
+  },
+  {
+    "created": "2026-12-19",
+    "derived_from": [
       "INPUT-d8296ed525c061a0"
     ],
     "id": "RQ-VE-2026-EDC1",

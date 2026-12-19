@@ -2,6 +2,45 @@
   {
     "author_agent": "Anthropic Claude",
     "created": "2026-12-19",
+    "derived_from": [
+      "INPUT-c823d7cd636a51e0"
+    ],
+    "evidence_ids": [],
+    "hypothesis_ids": [],
+    "id": "JR-VE-2026-2B7E",
+    "path": "research/journals/JR-VE-2026-2B7E--design-by-construction-certification-seed.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261219T135304988Z-80be2261": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-19T13:55:59.610Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Design by Construction intake: certification matrix and evidence methodology"
+        }
+      }
+    },
+    "related_mission": {},
+    "related_package": {},
+    "research_area": "layout",
+    "tags": [
+      "design-by-construction",
+      "layouts",
+      "certification"
+    ],
+    "theory_ids": [],
+    "title": "Design by Construction intake and certification seed"
+  },
+  {
+    "author_agent": "Anthropic Claude",
+    "created": "2026-12-19",
     "evidence_ids": [],
     "hypothesis_ids": [],
     "id": "JR-VE-2026-7112",

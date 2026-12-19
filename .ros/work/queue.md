@@ -38,3 +38,5 @@
 | WI-0022 | Upgrade to echelon-current 1.42.0 (praxis 3.7.2->3.25.0, ordo 1.5.0->1.20.0, limen 0.9.0->0.9.1) | complete |  | medium |
 | WI-0023 | Upgrade to echelon-current 1.43.0 (Praxis 3.25.0 -> 3.26.0) | complete |  | medium |
 | WI-0024 | VE-COLOR-001: ingest GH-49 intake and publish the Product Visual Decision and Rendered Acceptance standard (decision record, evidence matrix, review-record schema, validator, adoption matrix) | complete |  | medium |
+| WI-0025 | Persistent research backlog: curate the open Visual Engineering research and engineering work into one ranked, agent-resumable backlog and refresh the handoff | captured |  | medium |
+| WI-0026 | Design by Construction: ingest the 2026-10-15 intake, derive requirements, and seed the reference-layout certification matrix | ready |  | medium |

@@ -1,0 +1,167 @@
+{
+  "format": "ve.prevention-coverage/0.1",
+  "version": "0.1.0",
+  "status": "proposed",
+  "requirement": "RQ-VE-2026-E604",
+  "mechanisms": {
+    "prevented": "A versioned contract refuses the invalid composition before output exists.",
+    "detected": "A deterministic check on source or rendered output reports the defect after it exists.",
+    "reviewed": "Only an independent reviewer can judge it.",
+    "unknown": "No mechanism has been identified or inspected."
+  },
+  "classes": [
+    {
+      "id": "PRV-01",
+      "defectClass": "Peer form fields misaligned in a standard grid",
+      "rules": [
+        "ULI-L01",
+        "FORMA-DBC-005"
+      ],
+      "mechanism": "prevented",
+      "basis": "Forma fixture misaligned-standard-fields is refused with DBC_STANDARD_ALIGNMENT (observed at forma 88a533b).",
+      "residualEvidence": "Rendered alignment still needs browser geometry evidence for hand-authored HTML that does not use the contract."
+    },
+    {
+      "id": "PRV-02",
+      "defectClass": "One-off presentation override in a standard composition",
+      "rules": [
+        "ULI-L13",
+        "FORMA-DBC-004"
+      ],
+      "mechanism": "prevented",
+      "basis": "Forma fixture unsupported-standard-override is refused with DBC_STANDARD_OVERRIDE (observed).",
+      "residualEvidence": "Extended and custom modes need their declared validation evidence."
+    },
+    {
+      "id": "PRV-03",
+      "defectClass": "Enabled action with no binding",
+      "rules": [
+        "ULI-A01",
+        "FORMA-DBC-007"
+      ],
+      "mechanism": "prevented",
+      "basis": "Forma fixture missing-action-binding is refused with DBC_ACTION_BINDING (observed).",
+      "residualEvidence": "A bound action can still do the wrong thing; outcome needs a runtime assertion (ULI-A02)."
+    },
+    {
+      "id": "PRV-04",
+      "defectClass": "Invalid parent-child composition",
+      "rules": [
+        "FORMA-DBC-004"
+      ],
+      "mechanism": "prevented",
+      "basis": "Forma fixture invalid-parent-child is refused with DBC_LAYOUT_CHILD (observed).",
+      "residualEvidence": "None for the contract path."
+    },
+    {
+      "id": "PRV-05",
+      "defectClass": "Unsupported contract version silently accepted",
+      "rules": [
+        "FORMA-DBC-001"
+      ],
+      "mechanism": "prevented",
+      "basis": "Forma fixture unsupported-version is refused with DBC_VERSION_UNSUPPORTED (observed).",
+      "residualEvidence": "None for the contract path."
+    },
+    {
+      "id": "PRV-06",
+      "defectClass": "Reference to a color token the pinned design system does not publish",
+      "rules": [
+        "PVD-D07",
+        "FORMA-COLOR-001.2"
+      ],
+      "mechanism": "detected",
+      "basis": "forma-color validate reports unknown --forma-color-* references against the pinned contract (Forma docs/COLOR.md; not run in this session).",
+      "residualEvidence": "Independent static check (dokimos#41) not yet available."
+    },
+    {
+      "id": "PRV-07",
+      "defectClass": "Text or control overflow, clipping, or horizontal page scroll at supported widths",
+      "rules": [
+        "ULI-L05",
+        "FORMA-DBC-008"
+      ],
+      "mechanism": "detected",
+      "basis": "Contract 1.0.0 declares wrap overflow, but the outcome depends on content and must be measured in a browser.",
+      "residualEvidence": "Browser evidence at 320, 390, 768, and 1280 CSS px."
+    },
+    {
+      "id": "PRV-08",
+      "defectClass": "Rendered contrast below threshold",
+      "rules": [
+        "PVD-R05"
+      ],
+      "mechanism": "detected",
+      "basis": "scripts/visual-review.mjs recomputes ratios from recorded computed colors.",
+      "residualEvidence": "Depends on captures actually being taken (PVD-V04)."
+    },
+    {
+      "id": "PRV-09",
+      "defectClass": "Meaning carried by color alone",
+      "rules": [
+        "PVD-D06"
+      ],
+      "mechanism": "detected",
+      "basis": "The decision validator refuses a critical or important state with no non-color cue.",
+      "residualEvidence": "The declared cue must also be present in the rendering; that is reviewed."
+    },
+    {
+      "id": "PRV-10",
+      "defectClass": "Action reports success without a real outcome",
+      "rules": [
+        "ULI-A02",
+        "ULI-A07"
+      ],
+      "mechanism": "detected",
+      "basis": "Needs an application-specific runtime assertion; no contract can know the outcome.",
+      "residualEvidence": "End-to-end action assertions per workflow."
+    },
+    {
+      "id": "PRV-11",
+      "defectClass": "Focus order diverges from reading order",
+      "rules": [
+        "ULI-A08",
+        "FORMA-DBC-009"
+      ],
+      "mechanism": "detected",
+      "basis": "Contract output preserves source order by construction for supported forms; other layouts need a keyboard walk.",
+      "residualEvidence": "Keyboard evidence for layouts outside the contract."
+    },
+    {
+      "id": "PRV-12",
+      "defectClass": "Emphasis does not follow task importance",
+      "rules": [
+        "PVD-V05"
+      ],
+      "mechanism": "reviewed",
+      "basis": "No measurement was found that decides this; an independent reviewer judges against the declared hierarchy.",
+      "residualEvidence": "Reviewer observation; agreement between reviewers is unmeasured."
+    },
+    {
+      "id": "PRV-13",
+      "defectClass": "Composition balance or taste",
+      "rules": [],
+      "mechanism": "reviewed",
+      "basis": "Stated by the intake to remain reviewable guidance, not a compile failure.",
+      "residualEvidence": "None."
+    },
+    {
+      "id": "PRV-14",
+      "defectClass": "Print pagination, page-edge clipping, or broken continuation",
+      "rules": [
+        "ULI-L12"
+      ],
+      "mechanism": "unknown",
+      "basis": "Folio was not inspected in this session; whether a contract prevents these is not known.",
+      "residualEvidence": "Folio print and PDF evidence."
+    },
+    {
+      "id": "PRV-15",
+      "defectClass": "Invalid composition in a non-form layout model (split, dock, canvas, overlay, page, repeater, flow)",
+      "rules": [],
+      "mechanism": "unknown",
+      "basis": "Forma contract 1.0.0 covers forms with stack or grid only; no structural contract for the other seven models was found.",
+      "residualEvidence": "Catalog conformance runs detect rendered defects for verified families."
+    }
+  ]
+}

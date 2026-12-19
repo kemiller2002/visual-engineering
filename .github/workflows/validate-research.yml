@@ -56,6 +56,12 @@ jobs:
       - name: Test visual decision and review record validator
         run: npm run visual:test
 
+      - name: Validate reference-layout certification suite
+        run: npm run certification:validate
+
+      - name: Test reference-layout certification validator
+        run: npm run certification:test
+
       - name: Test EX-VE-TCG-2026-319C pilot machinery
         run: npm run tcg319c:test
 
