@@ -74,5 +74,43 @@
     ],
     "theory_ids": [],
     "title": "Product Visual Decision standard proposal (VE-COLOR-001)"
+  },
+  {
+    "author_agent": "Anthropic Claude",
+    "created": "2026-12-19",
+    "evidence_ids": [],
+    "hypothesis_ids": [],
+    "id": "JR-VE-2026-8379",
+    "path": "research/journals/JR-VE-2026-8379--signal-pilot-product-visual-decision.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261219T144501335Z-43132964": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-19T14:45:46.126Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Journal for the Signal pilot of the Product Visual Decision standard"
+        }
+      }
+    },
+    "related_mission": {},
+    "related_package": {},
+    "research_area": "color",
+    "tags": [
+      "color",
+      "standards",
+      "visual-decision",
+      "pilot",
+      "signal"
+    ],
+    "theory_ids": [],
+    "title": "Signal pilot of the Product Visual Decision standard (WI-0027)"
   }
 ]

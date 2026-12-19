@@ -4,7 +4,7 @@
   "repository": "visual-engineering",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-09-21T14:51:43.813Z",
-  "updatedAt": "2026-12-19T14:45:00.000Z",
+  "updatedAt": "2026-12-19T14:46:55.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -1133,13 +1133,40 @@
     {
       "id": "WI-0027",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-19T14:45:00.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/journals/JR-VE-2026-8379--signal-pilot-product-visual-decision.md"
+        }
+      ],
+      "updatedAt": "2026-12-19T14:46:55.000Z",
       "telemetryExecutionIds": [
         "EXE-20261219T144501335Z-43132964"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "9fedb82fc621aac23cdf7c19",
+        "recordedAt": "2026-12-19T14:46:54.000Z",
+        "executionId": "EXE-20261219T144501335Z-43132964",
+        "repository": "visual-engineering",
+        "branch": "claude/ve-color-001-visual-decision-standard",
+        "commit": "10b605889b66b40711f56cf5794b95ab09af0ec6",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/ve-color-001-visual-decision-standard",
+        "remoteCommit": "10b605889b66b40711f56cf5794b95ab09af0ec6",
+        "summary": "Signal pilot stage 1 recorded; evidence in signal PR 151; friction in JR-VE-2026-8379",
+        "nextAction": "WI-0043: revise the standard to 0.2.0; people decide SIGNAL-VIS-001.1 and review hierarchy",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-19T14:46:55.000Z",
+      "conclusion": "Stage 1 pilot run in Signal: tokens UNKNOWN, accessibility PASS, hierarchy UNKNOWN, disposition provisional; ten friction points feed WI-0043; acceptance waits on people"
     }
   ]
 }
