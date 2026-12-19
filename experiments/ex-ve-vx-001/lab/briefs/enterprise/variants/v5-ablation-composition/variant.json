@@ -1,0 +1,33 @@
+{
+  "brief": "enterprise",
+  "variant": "v5-ablation-composition",
+  "level": "ablation",
+  "concept": "The kept record (v3-concept-a) with its margin-and-entry composition replaced by the conventional layout of v2-refined.",
+  "emotional_objective": [
+    "confidence",
+    "trust",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "v2-refined layout: sticky top bar, centred hero, four bordered cards, three-column statistics band, four-step row, insight split, centred booking band, footer. No margin column, no entry numbering in a margin, no ledger rows.",
+    "typography": "Serif text face (Charter-class stack) at regular weight for display and body, italic side-heads, with a monospaced face for all record metadata (entry numbers, navigation, labels, call to action). No bold display type.",
+    "colour": "Paper (#f3efe4), ink (#1b1a17), a muted warm grey for notes and one oxide-red accent (#9b3a16) reserved for numbering, the kept record and the diagram record line.",
+    "imagery": "Shared SVG set (brand mark, four service glyphs, decay diagram) drawn in ink hairlines with oxide accents; diagram labels set in uppercase mono; diagram framed as a plate.",
+    "motion": "None beyond short colour/underline transitions on links and the call-to-action arrow; all removed under prefers-reduced-motion.",
+    "rhythm": "v2-refined section rhythm (fluid padding, one tinted band).",
+    "signature_moment": "Kept: the same erosion set-piece, centred under the hero call to action at a slightly smaller size, with month labels in a narrow label column instead of the page margin."
+  },
+  "ablation_of": "v3-concept-a",
+  "ablated_ingredient": "composition",
+  "ablation_detail": "Markup is the v2-refined document structure (plus the erosion element). CSS is v2's layout rules byte-for-byte (the structural stylesheet shared with v2), followed by v3's token/typography/colour/diagram stylesheet byte-for-byte, the erosion stylesheet, and a small adapter skin that applies v3's rules, type sizes and colours to v2's class names (cards, stats, steps, band). Unavoidable side effects: entry numbers 01-05 and row numbers 1.1-1.4 are gone (they belonged to the margin composition; step numbers remain as 3.1-3.4); the services intro and evidence disclaimer sit under their headings instead of in the margin; section headings are larger italic h2s instead of small side-heads; the hero call-to-action arrow is absent; the header booking link is a bordered button.",
+  "known_weaknesses": [
+    "System font stacks only: the rendered face depends on the capture machine (Inter, Bitstream Charter and JetBrains Mono resolved in the creator environment); other machines will substitute.",
+    "The insight teaser has no onward link (no essay page exists in a single-file stimulus), so the \"read the essay\" task ends at the teaser.",
+    "The booking action ends at a mailto link and a telephone link; there is no form.",
+    "Composition cannot be swapped with zero side effects: heading size, numbering and note placement change with it (listed in ablation_detail).",
+    "Centred serif hero with a left-aligned monospace set-piece beneath it is an awkward join that neither parent has.",
+    "At 390 px the set-piece wraps as in v3-concept-a."
+  ],
+  "creator": "team I (lab creator, enterprise brief)",
+  "created": "2026-12-19"
+}

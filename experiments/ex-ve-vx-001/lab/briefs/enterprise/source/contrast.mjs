@@ -1,0 +1,10 @@
+const lin = (c) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4));
+const lum = (hex) => { const n = parseInt(hex.slice(1), 16); const [r, g, b] = [n >> 16, (n >> 8) & 255, n & 255].map((v) => lin(v / 255)); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+const cr = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return Math.round(((x + 0.05) / (y + 0.05)) * 100) / 100; };
+const pairs = {
+  v1: [['body', '#111827', '#ffffff'], ['muted', '#4b5563', '#ffffff'], ['muted on grey', '#4b5563', '#f3f4f6'], ['link/eyebrow', '#1d4ed8', '#ffffff'], ['stat on grey', '#1d4ed8', '#f3f4f6'], ['button', '#ffffff', '#2563eb'], ['band p', '#dbeafe', '#1e3a8a'], ['band h3', '#bfdbfe', '#1e3a8a'], ['step no', '#1e40af', '#dbeafe'], ['diagram label', '#4b5563', '#ffffff']],
+  v2: [['body', '#15212b', '#fbfaf7'], ['muted', '#4c5a66', '#fbfaf7'], ['muted on surface', '#4c5a66', '#f1f1ec'], ['accent', '#0e5a5a', '#fbfaf7'], ['button', '#ffffff', '#0e5a5a'], ['button hover', '#ffffff', '#0a4444'], ['band p', '#cfd8de', '#15212b'], ['band h3', '#a9c9c7', '#15212b'], ['muted on white card', '#4c5a66', '#ffffff']],
+  'v3 family': [['body', '#1b1a17', '#f3efe4'], ['muted', '#5a5549', '#f3efe4'], ['muted on paper-2', '#5a5549', '#ebe5d6'], ['accent', '#9b3a16', '#f3efe4'], ['accent on paper-2', '#9b3a16', '#ebe5d6'], ['button', '#f3efe4', '#1b1a17'], ['button hover', '#f3efe4', '#9b3a16'], ['book p', '#e6e0d1', '#1b1a17'], ['book no', '#e9a06f', '#1b1a17']],
+  v4: [['hero', '#1a1714', '#efe8d8'], ['services', '#1a1714', '#dbc9a2'], ['evidence', '#f6efdf', '#9a3f1a'], ['method', '#f6efdf', '#46574d'], ['method no', '#e8b45c', '#46574d'], ['insight', '#f6efdf', '#253038'], ['insight ochre', '#e8b45c', '#253038'], ['book', '#f6efdf', '#111315'], ['book ochre', '#e8b45c', '#111315'], ['footer', '#c9c2b3', '#111315'], ['button', '#f6efdf', '#1a1714'], ['button hover', '#f6efdf', '#9a3f1a'], ['skip', '#111315', '#e8b45c']],
+};
+Object.entries(pairs).forEach(([v, ps]) => console.log(v, ps.map(([n, a, b]) => `${n} ${cr(a, b)}`).join(' | ')));

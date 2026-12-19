@@ -1,0 +1,168 @@
+{
+  "brief": "enterprise",
+  "title": "Keelson Works — Engineering knowledge and research operations",
+  "nav": [
+    {
+      "label": "Services",
+      "anchor_id": "services"
+    },
+    {
+      "label": "Evidence",
+      "anchor_id": "evidence"
+    },
+    {
+      "label": "Method",
+      "anchor_id": "method"
+    },
+    {
+      "label": "Insight",
+      "anchor_id": "insight"
+    },
+    {
+      "label": "Contact",
+      "anchor_id": "contact"
+    }
+  ],
+  "cta": {
+    "label": "Book a working session",
+    "anchor_id": "book"
+  },
+  "texts": [
+    "Skip to content",
+    "Keelson Works",
+    "Engineering knowledge and research operations",
+    "Make engineering knowledge outlast the people who made it.",
+    "Keelson Works helps engineering organisations turn decisions, experiments and hard-won context into a durable record that teams can find, trust and build on.",
+    "Book a working session",
+    "Four service lines",
+    "Each engagement is scoped to a working system, not a slide deck.",
+    "Knowledge architecture",
+    "We map where engineering knowledge is created, stored and lost across your organisation. Then we design a structure for it that matches how your teams already work.",
+    "Decision records",
+    "We establish a lightweight practice for recording why significant technical decisions were made. Future teams inherit the reasoning, not only the result.",
+    "Research operations",
+    "We set up the routines, registries and review points that keep experiments reproducible and findings citable. Research stops depending on who remembers it.",
+    "Continuity audits",
+    "We test what your organisation would still know if key people moved on tomorrow. You receive a ranked list of gaps and a plan to close them.",
+    "Illustrative evidence",
+    "The figures below are fictional and illustrative. They show the kind of outcome we measure, not results from real clients.",
+    "41%",
+    "less time spent rediscovering past decisions, in an illustrative platform group of 120 engineers.",
+    "9 days",
+    "median time for a new engineer to make a first informed change, down from an illustrative 23.",
+    "3 in 4",
+    "experiments reproducible from the written record alone, in an illustrative audit.",
+    "How an engagement runs",
+    "Survey",
+    "We read what exists and interview the people who hold the context.",
+    "Structure",
+    "We agree a small set of record types, owners and review points.",
+    "Practise",
+    "We work alongside one team until the routine holds without us.",
+    "Hand over",
+    "We leave the system, the guide and the measures in your hands.",
+    "Insight",
+    "The half-life of a design decision",
+    "Most engineering decisions are well understood for about eighteen months. After that, the reasons fade faster than the code. A short essay on what to write down, and when.",
+    "Essay, 8 minute read",
+    "A working session is ninety minutes with two of our practitioners and your own material. You leave with a first map of where knowledge is at risk.",
+    "Contact",
+    "sessions@example.com",
+    "020 7946 0000",
+    "Keelson Works is a fictional firm created for a design study.",
+    "Services",
+    "Evidence",
+    "Method",
+    "Insight",
+    "Contact"
+  ],
+  "items": [
+    {
+      "kind": "service",
+      "order": 1,
+      "name": "Knowledge architecture",
+      "description": "We map where engineering knowledge is created, stored and lost across your organisation. Then we design a structure for it that matches how your teams already work."
+    },
+    {
+      "kind": "service",
+      "order": 2,
+      "name": "Decision records",
+      "description": "We establish a lightweight practice for recording why significant technical decisions were made. Future teams inherit the reasoning, not only the result."
+    },
+    {
+      "kind": "service",
+      "order": 3,
+      "name": "Research operations",
+      "description": "We set up the routines, registries and review points that keep experiments reproducible and findings citable. Research stops depending on who remembers it."
+    },
+    {
+      "kind": "service",
+      "order": 4,
+      "name": "Continuity audits",
+      "description": "We test what your organisation would still know if key people moved on tomorrow. You receive a ranked list of gaps and a plan to close them."
+    },
+    {
+      "kind": "proof_point",
+      "order": 1,
+      "figure": "41%",
+      "description": "less time spent rediscovering past decisions, in an illustrative platform group of 120 engineers.",
+      "fictional": true
+    },
+    {
+      "kind": "proof_point",
+      "order": 2,
+      "figure": "9 days",
+      "description": "median time for a new engineer to make a first informed change, down from an illustrative 23.",
+      "fictional": true
+    },
+    {
+      "kind": "proof_point",
+      "order": 3,
+      "figure": "3 in 4",
+      "description": "experiments reproducible from the written record alone, in an illustrative audit.",
+      "fictional": true
+    },
+    {
+      "kind": "method_step",
+      "order": 1,
+      "name": "Survey",
+      "description": "We read what exists and interview the people who hold the context."
+    },
+    {
+      "kind": "method_step",
+      "order": 2,
+      "name": "Structure",
+      "description": "We agree a small set of record types, owners and review points."
+    },
+    {
+      "kind": "method_step",
+      "order": 3,
+      "name": "Practise",
+      "description": "We work alongside one team until the routine holds without us."
+    },
+    {
+      "kind": "method_step",
+      "order": 4,
+      "name": "Hand over",
+      "description": "We leave the system, the guide and the measures in your hands."
+    },
+    {
+      "kind": "insight",
+      "name": "The half-life of a design decision",
+      "description": "Most engineering decisions are well understood for about eighteen months. After that, the reasons fade faster than the code. A short essay on what to write down, and when.",
+      "meta": "Essay, 8 minute read"
+    }
+  ],
+  "diagram_labels": [
+    "Written record",
+    "Held in memory",
+    "18 months",
+    "Months since decision"
+  ],
+  "shared_assets": [
+    "brand mark (svg)",
+    "four service glyphs (svg)",
+    "decay diagram (svg, labels listed in diagram_labels)"
+  ],
+  "notes": "Section ids: top, services, evidence, method, insight, book, contact (contact sits inside the book section). The primary CTA is the hero link with data-cta=\"primary\" pointing at #book. Diagram labels appear as SVG text in every variant. All firm details and figures are fictional."
+}

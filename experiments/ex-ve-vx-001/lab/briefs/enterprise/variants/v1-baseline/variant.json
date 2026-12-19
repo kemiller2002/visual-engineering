@@ -1,0 +1,31 @@
+{
+  "brief": "enterprise",
+  "variant": "v1-baseline",
+  "level": "competent baseline",
+  "concept": "No concept: the familiar consultancy landing-page pattern executed correctly in one pass.",
+  "emotional_objective": [
+    "confidence",
+    "trust",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "Top navigation, centred hero with call to action, four bordered service cards, grey statistics band with three centred figures, four numbered steps, insight split (copy left, diagram right), rounded call-to-action band, footer.",
+    "typography": "system-ui sans throughout; default-feeling scale (48/32/18/16 px), bold headings.",
+    "colour": "White and light grey surfaces, near-black text, one saturated blue accent.",
+    "imagery": "Shared SVG set in the blue accent; diagram in a white card.",
+    "motion": "Smooth anchor scrolling only (off under reduced motion).",
+    "rhythm": "Uniform 80 px section padding, alternating white and grey bands.",
+    "signature_moment": "None."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "System font stacks only: the rendered face depends on the capture machine (Inter, Bitstream Charter and JetBrains Mono resolved in the creator environment); other machines will substitute.",
+    "The insight teaser has no onward link (no essay page exists in a single-file stimulus), so the \"read the essay\" task ends at the teaser.",
+    "The booking action ends at a mailto link and a telephone link; there is no form.",
+    "Hover states exist only on links and buttons; cards have no states (intentional for the level).",
+    "Fixed pixel spacing does not scale with viewport between the 720 px and 960 px breakpoints."
+  ],
+  "creator": "team I (lab creator, enterprise brief)",
+  "created": "2026-12-19"
+}
