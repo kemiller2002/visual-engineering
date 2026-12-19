@@ -1,0 +1,34 @@
+{
+  "brief": "photography",
+  "variant": "v1-baseline",
+  "level": "competent baseline",
+  "concept": "No concept: a correct, tidy single-pass portfolio page (header, centred hero, three-column card grid, statement, about, contact panel).",
+  "emotional_objective": [
+    "stillness",
+    "patience",
+    "attentiveness",
+    "quiet gravity"
+  ],
+  "traits": {
+    "composition": "Centred 1100px column; centred hero text above a full-width 3:2 image; uniform 3-column card grid (2 at 900px, 1 at 600px).",
+    "typography": "System sans throughout, default-feeling sizes (40/28/20/16px), bold headings.",
+    "colour": "White page, #222 text, #666 meta, default-blue links, grey contact panel.",
+    "imagery": "All six images uncropped 3:2; hero repeats The Long Dusk.",
+    "motion": "None except smooth anchor scrolling (off under reduced motion).",
+    "rhythm": "Even 40px section padding, 24px grid gap.",
+    "signature_moment": "None."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Deliberately undifferentiated; hero image repeats a grid image.",
+    "Hover states limited to underline/colour change; no active states.",
+    "Photographs are generative inline SVG, not photographs; they read as illustration at large sizes (flat silhouettes, visible feTurbulence grain). Same sources in every variant.",
+    "System font stacks only; in the lab renderer the serif stack resolved to a Times-like face (Liberation Serif) and the sans stack to Inter, so typeface character is renderer-dependent.",
+    "Series have no detail view (single-file contract); 'find a series' ends at an in-page anchor."
+  ],
+  "creator": "Team I (lab creator, AI: Anthropic Claude subagent)",
+  "created": "2026-12-19",
+  "order_changes": "none",
+  "image_treatment": "uncropped"
+}
