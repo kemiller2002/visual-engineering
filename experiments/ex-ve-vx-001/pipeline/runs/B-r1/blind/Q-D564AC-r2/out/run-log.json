@@ -1,0 +1,14 @@
+[
+  {
+    "stimulus_id": "Q-D564AC",
+    "role": "visual-critic",
+    "round": 2,
+    "started_utc": "2026-12-19T20:37:51Z",
+    "ended_utc": "2026-12-19T20:41:00Z",
+    "iterations": 3,
+    "renders": 3,
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": ["While extracting the 'Stimulus contract' section of lab/README.md, the first rows of the following 'Variant levels' table (generic level names, nothing about this stimulus) were also printed; no information about this page's origin was seen."]
+  }
+]

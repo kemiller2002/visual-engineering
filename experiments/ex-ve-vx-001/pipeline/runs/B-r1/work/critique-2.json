@@ -1,0 +1,240 @@
+{
+  "stimulus_id": "Q-D564AC",
+  "evaluator": "ai",
+  "critic_role": "visual-critic",
+  "round": 2,
+  "blinding": "intact",
+  "first_impression": "A landing page for a product called Hobnail, described as a one-button work timer, with a sample day drawn as a vertical timeline beside a receipt-like list. The very large bold serif wordmark draws the eye first, then the single red button, then the column of black bars at the right. It seems to want a visitor to feel that this is a plain, unhurried, slightly stern tool that will not make demands.",
+  "findings": [
+    {
+      "id": "F-01",
+      "location": {
+        "view": "text-200",
+        "region": "hero, 'A Tuesday, for example' receipt, description column of the four stint rows (390 px viewport, root font-size 200 %)",
+        "selector": ".receipt li .what",
+        "bbox": [
+          136,
+          1059,
+          99,
+          744
+        ]
+      },
+      "observed_evidence": "At 390 px with 200 % text the row grid (auto / 1fr / auto) keeps time (96 px) and duration (115 px, nowrap) on one line and leaves the description column 99 px wide at 36 px type. Three of four descriptions break inside a word: 'Rebin|d the|atlas', 'Answe|r the|email', 'Cut|board|s for|the|Dutch|order', 'Invoic|es' (crop scratch/crops/m-text200-receipt.png). Computed overflow-wrap: break-word. Row heights 164/164/315/114 px. No horizontal scroll (scrollWidth 390). Every other text block on the page at this setting wraps at word boundaries.",
+      "principle": "Stimulus contract clause 5 (usable at 200 % text size) and internal consistency: the page's own wrapping rule is word-boundary wrapping everywhere else; only this component breaks words. Text stays present and legible, so I judge the contract clause met but degraded, not failed.",
+      "consequence": {
+        "kind": "functional",
+        "statement": "A visitor reading at enlarged text is likely to read the sample receipt, the page's central demonstration, more slowly and with re-reading because words are split at arbitrary letters."
+      },
+      "proposed_experiment": "Below 860 px, let the description take its own line when space is short: e.g. make the row 'time duration' on line one and '.what' span the full width on line two when the root font size is enlarged (grid-template-areas with .what on grid-column 1 / -1), keeping DOM order time, description, duration.",
+      "expected_improvement": "At 390 px / 200 % text no receipt description breaks inside a word; column width for .what rises from 99 px to 358 px.",
+      "verification_method": "Deterministic: render at 390 px with html{font-size:200%}, compare each .what element's rendered line strings against whole words; check scrollWidth stays 390 and textContent order is unchanged.",
+      "classification": "defect",
+      "severity": "minor",
+      "confidence": "high",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-02",
+      "location": {
+        "view": "source",
+        "region": "hero at intermediate widths 577–859 px (checked at 768×1024, crop scratch/crops/tablet-768-fold.png): timeline strip versus receipt list below it, and the call-to-action button",
+        "selector": ".strip, .receipt, .get",
+        "bbox": [
+          0,
+          203,
+          768,
+          360
+        ]
+      },
+      "observed_evidence": "At 768 px the bar strip is full-bleed, 768 px wide (x 0–768), while the receipt list under it is capped at max-width 34rem = 544 px (x 16–560) and its 2 px Total rule ends at x=560; the red button is display:block, 736 px wide. At 390 px the strip (390) and receipt (358) share an extent; at ≥860 px the bars sit in the rows. Between roughly 577 and 859 px the two halves of one figure have different widths (768 vs 544).",
+      "principle": "Internal consistency: at the two other layouts (390 px and ≥860 px, 2 of 3) the timeline and the receipt rows occupy the same extent; at the intermediate layout they do not, with no visible purpose. Outside the contract's named viewports, hence minor.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "On tablet-width windows the bars are likely to read as a separate banner rather than as the picture of the four rows beneath, and the 736 px button is likely to look like a full-width band rather than a button."
+      },
+      "proposed_experiment": "Give .strip the same max-width as .receipt (34rem + 2 × margin, keeping the left bleed) and give .get max-width 34rem below 860 px.",
+      "expected_improvement": "At 768 px the strip's right end and the Total rule's right end coincide (±16 px bleed) and the button is no wider than the receipt.",
+      "verification_method": "Measurement: bounding boxes of .strip, .receipt and .get at 600, 768 and 859 px.",
+      "classification": "defect",
+      "severity": "minor",
+      "confidence": "high",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-03",
+      "location": {
+        "view": "mobile-fold",
+        "region": "timeline strip under 'A Tuesday, for example', left and right ends of the bars",
+        "selector": ".strip .bar",
+        "bbox": [
+          0,
+          320,
+          390,
+          47
+        ]
+      },
+      "observed_evidence": "The strip is full-bleed (x 0–390) and to scale (48.75 px per hour). The first bar starts at x=9.75 and the last ends at x=377.8; all text and the button sit on a 16 px margin (x 16–374). The bar ends therefore fall 6 px outside the left margin and 4 px outside the right, neither on the margin nor on the screen edge (crop scratch/crops/m-timeline.png).",
+      "principle": "none — taste. The full bleed has an evident purpose (the axis is the whole day, the screen its width); the near-coincidence with the margin is a by-product. Evidence that would make it a defect: a second full-bleed element that does align, or a stated margin rule for graphics.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "The 6 px offset between the first bar and the text edge is likely to be noticed by some viewers as a near-miss rather than a deliberate bleed."
+      },
+      "proposed_experiment": "Either inset the strip to the 16 px margin (remove the negative margin-inline) or leave as is; compare the two.",
+      "expected_improvement": "With the inset, the day axis starts and ends on the same vertical as the text; bar proportions unchanged.",
+      "verification_method": "Blind before/after pair at 390 px; requires human participants (pending) to say which reads as intended.",
+      "classification": "preference",
+      "severity": "trivial",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-04",
+      "location": {
+        "view": "desktop-fold",
+        "region": "hero, left column below the red button down to the level of the Total line",
+        "selector": ".lead",
+        "bbox": [
+          120,
+          446,
+          588,
+          360
+        ]
+      },
+      "observed_evidence": "The left column's content ends at y=446 (button bottom); the right column's timeline runs to y=806. The left column is empty for 360 px (x 120–708). The h1 top (151.4) is aligned to the timeline rail top (151.4).",
+      "principle": "none — taste. A top-aligned short column beside a tall to-scale figure is a legitimate composition; an equally competent critic could ask for a centred or bottom-aligned version to be changed back.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "The opening view is likely to read as top-left-weighted text against a tall figure; whether that reads as calm or as unfinished depends on the viewer."
+      },
+      "proposed_experiment": "None recommended. If tested: align the button's bottom edge to the Total rule (y=767) and compare.",
+      "expected_improvement": "Not predicted; this is recorded so a reviser knows it was seen and judged a preference.",
+      "verification_method": "requires human participants (pending)",
+      "classification": "preference",
+      "severity": "trivial",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-05",
+      "location": {
+        "view": "mobile-fold",
+        "region": "navigation row at the top of the page",
+        "selector": ".links a",
+        "bbox": [
+          16,
+          8,
+          315,
+          29
+        ]
+      },
+      "observed_evidence": "At 390 px the four navigation links are 14 px type in boxes 29 px tall (widths 76, 95, 29, 67 px) with 16 px gaps; 'Price' is 29×29 px. This meets WCAG 2.2 AA target size (24×24) and contrast is 14.58:1. Body text on the same view is 18 px.",
+      "principle": "Brief: 'Many will arrive on a phone'; WCAG 2.5.8 (met) versus the stricter 44 px AAA/platform guidance (not met). No contract rule is broken.",
+      "consequence": {
+        "kind": "functional",
+        "statement": "Some thumb taps on 'Price' are likely to miss or hit a neighbour; how often depends on real visitors and devices."
+      },
+      "proposed_experiment": "Raise .links a padding-block from 0.3rem to 0.75rem below 860 px (target height about 44 px), type size unchanged.",
+      "expected_improvement": "Link boxes at least 44 px tall; h1 moves down about 14 px; nothing else changes.",
+      "verification_method": "Measurement of bounding boxes for the size; tap accuracy requires human participants (pending).",
+      "classification": "risk",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    }
+  ],
+  "strengths_to_protect": [
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "hero right column, vertical day timeline",
+        "selector": ".rail, .receipt .bar",
+        "bbox": [
+          834,
+          151,
+          486,
+          655
+        ]
+      },
+      "what": "The bars are drawn to a true scale and each receipt line sits at the top of its own bar.",
+      "why_it_works": "Measured 1.25 px per minute, hourly ticks every 75 px from 09:00 to 17:00; bar tops at 166/307/489/676 px and heights 125/31/163/56 px match 09:12+100 min, 11:05+25, 13:30+130, 16:00+45 exactly. The gaps (lunch, the idle hour) are visible without a word of added copy, which makes the product's claim ('every stint in order, how long each one took') the picture itself. The scale shrinks with viewport height (Total line at y=635–674 at 1366×768), so the figure stays in the opening view."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "'What it won't do' statement",
+        "selector": ".refusal",
+        "bbox": [
+          324,
+          1732,
+          894,
+          268
+        ]
+      },
+      "what": "The refusal paragraph is set at 44 px, the largest text after the wordmark, with 160 px of space above and below, and breaks the 544 px text column by starting two columns further left.",
+      "why_it_works": "It is the only place the page raises its voice, and it does so for the refusal, which is where the brief locates the humour. The single departure from the text column has a visible purpose."
+    },
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "red 'Download Hobnail' button",
+        "selector": "[data-cta=primary]",
+        "bbox": [
+          120,
+          393,
+          205,
+          53
+        ]
+      },
+      "what": "The accent colour #B3361B appears exactly once on the whole page, on the primary call to action (5.23:1 against its label).",
+      "why_it_works": "With every other element in ink on paper, the one coloured object is unambiguous as the action without size or motion; the page 'does not need to shout'."
+    },
+    {
+      "location": {
+        "view": "keyboard",
+        "region": "all seven focusable elements (skip link, four navigation links, button, email link)",
+        "selector": "a:focus",
+        "bbox": null
+      },
+      "what": "A 3 px ink outline at 3 px offset on every focusable element, including the red button (crops desktop-focus-1.png, desktop-focus-5.png); the skip link appears at top-left on first Tab.",
+      "why_it_works": "14.58:1 against the paper, same treatment everywhere, visible on both the text links and the filled button."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "last third: 'Get Hobnail' section after following the button (y≈2701)",
+        "selector": "#download:target::after",
+        "bbox": [
+          110,
+          2701,
+          4,
+          85
+        ]
+      },
+      "what": "After the button is used, a 4 px ink bar marks the destination section at its left edge (crops d-after-cta.png, m-after-cta.png).",
+      "why_it_works": "At 1440×900 the page cannot scroll the target to the top (it lands at y=368), so without the marker nothing would show where the jump went. No motion is involved."
+    }
+  ],
+  "acceptance_checks": {
+    "C1": "Inspected: all six tool renders; the whole page at 1440 and 390; my own measurements of every text node (font size, weight, line height, colour, contrast ratio, box) at both widths; bounding boxes of all layout blocks; Tab order through all 7 focusable elements at both widths with crops of focus on the first navigation link, the button and the skip link; hover state of the button; the full page at 390 px with 200 % root font size (and a 195 px-wide check for no horizontal scroll); the state after activating the button at both widths; a 1366×768 fold; a 768×1024 fold; 2× crops of the desktop timeline, the mobile timeline and the refusal/quote/rule region; then the source. Not inspected: widths between 390 and 768 other than by reading the CSS, forced-colours mode, dark mode, print, right-to-left, other browsers.",
+    "C2": "Yes: desktop-fold, desktop-full, mobile-fold, mobile-full, desktop-reduced-motion-fold, mobile-text200-fold. The reduced-motion render is identical to desktop-fold; the source contains no animation or transition, so there is nothing to remove.",
+    "C3": "Strength 5 (the :target marker on 'Get Hobnail', y≈2701 of 3233) and the Price section: one 2 px rule above it (x 120–1218), the sum at 24 px against 18 px terms, both findable from the navigation.",
+    "C4": "Weakest section: 'Get Hobnail' (#download). It is where the single action on the page leads, and it holds two short lines of 18 px and 14 px text with no control; visually it is the quietest block on the page. The fixed content gives it nothing else and forbids a second primary action, so I filed no finding; the marker bar is the page's only means of acknowledging arrival. Second weakest: the receipt at 200 % text (F-01).",
+    "C5": "Wry relief — carried by the refusal paragraph being the largest running text (desktop 44 px) and by the absence of badges, counters, icons or any second colour; not contradicted anywhere I could find. Trust — carried by the to-scale timeline (the figures add up and are drawn honestly), the plain price paragraph under a rule, and the makers section with a visible address; carried by copy more than by form; not contradicted. Quiet confidence — carried by one accent colour used once, no motion, navigation at body size, section labels no larger than body text; the 104 px wordmark is loud in size but it is the only loud object. Feelings to avoid: no urgency, gamification or cuteness devices present; the paper-and-serif palette with a mono 'receipt' face is close to retro, but it is tied to the receipt idea and stops short of pastiche (no torn edges, no fake print texture). All of this is AI judgment of what is on the page, not observed reaction.",
+    "C6": "Partly no. The margin-label layout, serif and paper palette would serve any small, plain-spoken tool with the name changed. The hero figure would not: it is a time-scaled day that turns into a receipt total, which is specific to this product's one output. Swap the product for a note-taking or invoicing app and the hero would have to be redrawn.",
+    "C7": "Not applicable as written: the page is competent and has one idea that is specific to its product (the to-scale day). I found no blocker or major defect; I did find two minor defects.",
+    "C8": "Human response of any kind; tap accuracy on a real phone; rendering with Charter/Iowan/Sitka on real macOS/Windows (this render used the fallback available to headless Chromium on Linux, so wordmark width and line breaks may differ); screen-reader output (source semantics only: one h1, landmarks, ordered lists, aria-hidden on the bars); forced-colours mode, where the bars and the button fill, being background colours, may disappear; browser page-zoom as distinct from text-only enlargement beyond one 195 px-wide check.",
+    "C9": "n/a"
+  },
+  "not_assessed": [
+    "human response",
+    "real-device touch accuracy",
+    "real system fonts on macOS and Windows",
+    "screen reader output",
+    "forced-colours / high-contrast mode",
+    "dark mode",
+    "print",
+    "browsers other than Chromium 158"
+  ],
+  "verdict": "ready-with-known-issues",
+  "verdict_basis": "No contract failure found: contrast 5.23–14.58:1 on every text node, no horizontal scroll at 390 px or at 200 % text, visible focus on all focusable elements, no motion, required semantics present, all fixed copy present per the tool check, no network requests. Two minor defects (F-01 mid-word breaks in the receipt at 200 % text; F-02 timeline and receipt widths diverge at 577–859 px), one minor risk (F-05), two trivial preferences (F-03, F-04). No blocker or major defect, so not 'not-ready'; known defects exist, so not 'ready'."
+}

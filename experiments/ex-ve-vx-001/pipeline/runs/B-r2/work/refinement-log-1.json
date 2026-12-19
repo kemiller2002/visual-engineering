@@ -1,0 +1,99 @@
+{
+  "replicate": "B-r2",
+  "round": 1,
+  "findings": [
+    {
+      "finding_id": "F-01",
+      "classification": "defect",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Measured at 390 px with root 200 %: blocks 240 / 134.8 / 312 / 108 px; the 25-minute block was taller than the 45-minute one. Fixed within the art direction's allowance (section 2.2: below about 20rem of block width the description may drop to its own line under the time and duration). Full proportionality was not attempted: --min is limited to 0.07-0.08rem on narrow screens and min-height/no-clipping is specified, so a 25-minute block cannot hold two lines of 28 px mono text at scale.",
+      "experiments": [
+        {
+          "id": "e1",
+          "change": "Made the receipt list an inline-size container; when the list is 15rem wide or less, time and duration share the first row and the description takes a full-width row beneath (CSS order; DOM order unchanged). No effect at 100 % text at 320, 390, 768 or 1440 px.",
+          "render_before": "work/renders/r1-before/mobile-text200-receipt.png",
+          "render_after": "work/renders/r1-e1/mobile-text200-receipt.png",
+          "verification": "390 px, root 200 %: blocks 240 / 98.4 / 312 / 108 px (was 240 / 134.8 / 312 / 108). h2 < h4 now holds. px per minute: 2.4, 3.94, 2.4, 2.4 - the second block is still 38 px over its proportional 60 px, so the critic's second criterion (constant within 2 px) is NOT met. 100 % text heights unchanged at 320/390/768/1440; desktop-fold, desktop-full, mobile-fold PNGs byte-identical to before; scrollWidth = clientWidth at all tested sizes; self-check all_pass.",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    },
+    {
+      "finding_id": "F-02",
+      "classification": "defect",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Measured at 390 px: heading-top to body-top 73 px in Price against 33 px in the other four sections, with the double rule between heading and text. The art direction says the section opens with the double rule, so putting it above the heading when narrow agrees with it.",
+      "experiments": [
+        {
+          "id": "e2",
+          "change": "Below 900 px the 4 px double rule and its 1.5rem padding moved from #price .body to the top of the Price heading; the heading's bottom margin returns to the shared 0.75rem. At 900 px and wider the rule stays on the body column as before.",
+          "render_before": "work/renders/r1-before/mobile-full.png",
+          "render_after": "work/renders/r1-e2/mobile-price.png",
+          "verification": "390 px: rule now precedes the heading; heading box top (including the rule and 24 px padding) to body top 61 px, i.e. heading text to body 33 px as in the other four sections (same at 320 and 768 px). desktop-full.png byte-identical to the previous render; desktop offsets unchanged (28 px, label level with first line). self-check all_pass.",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    },
+    {
+      "finding_id": "F-03",
+      "classification": "risk",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Reproduced: after activating the button at 1440x900 the page stops at scrollY 2681 with 'Get Hobnail' at about y=342 and nothing marking it. Mitigated with a non-textual :target state in ink (the oxide option was not used: fixed decision 3 keeps the accent on the button only). Not changed: no second control (fixed decision 3, fixed copy) and no extra page height to let the section reach the top.",
+      "experiments": [
+        {
+          "id": "e3",
+          "change": "#download:target shows a 4 px ink bar in the left page margin, the height of the section's content (absolutely positioned pseudo-element; no layout shift, no motion, no copy).",
+          "render_before": "work/renders/r1-before/desktop-after-cta.png",
+          "render_after": "work/renders/r1-e3/desktop-after-cta.png",
+          "verification": "Screenshots after clicking the button at 1440x900 and 390x844: the bar beside 'Get Hobnail' is the only difference from the resting state (desktop x about 18-22, mobile x about 4-8). Resting desktop-full and mobile-full PNGs byte-identical to e2; no horizontal scroll at 320-1440 px or at 200 % text; self-check all_pass. Whether it helps visitors connect the press with the section is untested (needs people). The bar persists until the URL fragment changes.",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    },
+    {
+      "finding_id": "F-04",
+      "classification": "preference",
+      "reproduced": true,
+      "decision": "reject",
+      "decision_reason": "Reproduced (blocks span x=16-390 below 900 px). Fixed decision 11: on mobile the stack runs to the right screen edge. Not changeable by the refiner.",
+      "experiments": []
+    },
+    {
+      "finding_id": "F-05",
+      "classification": "preference",
+      "reproduced": true,
+      "decision": "reject",
+      "decision_reason": "Reproduced (measured 227/243 px at 1440, 241/224 px at 390, 482/448 px at 390 with 200 % text; my 'above' figure at 390 is from the list's bottom edge and differs from the critic's 229). Rejected as preference: the bands are specified as the height of the receipt's long blank (120 x --min), which also doubles at 200 % text, so capping them in viewport units would break that equality and would also shrink them at default text size on short viewports. The emptiness at 200 % text remains a known issue.",
+      "experiments": []
+    }
+  ],
+  "unprompted_changes": [],
+  "drift_check": "Compared r1-before and r1-after. desktop-fold, desktop-full, mobile-fold, desktop-reduced-motion-fold and mobile-text200-fold are byte-identical; mobile-full differs only in the Price section (rule above the heading). Looked at r1-after desktop-fold: the four blocks, gaps, double rule and Total are as before (136/34/176.8/61.2 px; gaps 17.7/163.2/27.2). Still exactly one rounded, oxide element. The signature moment is unchanged and the page is no more ordinary; nothing reverted.",
+  "counts": {
+    "findings": 5,
+    "accepted": 3,
+    "rejected": 2,
+    "deferred": 0,
+    "not_reproduced": 0,
+    "experiments": 3,
+    "kept": 3,
+    "reverted": 0
+  },
+  "remaining_known_issues": [
+    "F-01 only partly resolved: at 390 px with 200 % text the 25-minute block is 98 px where 60 px is proportional; at 1440 px with 200 % text it is 103.6 px where 68 px is proportional (unchanged, not examined by eye).",
+    "F-03: the download destination still has no control and cannot reach the top of a 1440x900 view; the :target bar's effect on comprehension is untested, and it is not shown to a visitor who scrolls there without the link.",
+    "F-05: at 200 % text on a 390x844 screen the bands around the refusal statement are about half a screen each.",
+    "The narrow receipt arrangement (time, duration, then description) differs visually from the DOM order (time, description, duration) when the container is 15rem or narrower.",
+    "The container-query and :target changes were rendered in headless Chromium only; hover/active states, other browsers and fonts, and screen readers were not checked this round.",
+    "Carried over from round 0 and untouched: focused skip link overlaps the first navigation link; font-dependent cap-top offset."
+  ]
+}

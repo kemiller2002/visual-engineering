@@ -1,0 +1,14 @@
+[
+  {
+    "stimulus_id": "Q-5D5630",
+    "role": "visual-critic",
+    "round": 1,
+    "started_utc": "2026-12-19T20:31:00Z",
+    "ended_utc": "2026-12-19T20:33:43Z",
+    "iterations": 3,
+    "renders": 3,
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": []
+  }
+]

@@ -1,0 +1,216 @@
+{
+  "stimulus_id": "Q-5D5630",
+  "evaluator": "ai",
+  "critic_role": "visual-critic",
+  "round": 1,
+  "blinding": "intact",
+  "first_impression": "A landing page for a work timer called Hobnail: a very large serif wordmark, a one-sentence description and a red download button on the left, and on the right a sample day drawn as black bars on a vertical hour rail with a receipt line beside each bar and a bold total. The eye lands first on the 104 px wordmark, then the single red rectangle, then the column of black bars. It appears to want a visitor to feel that the thing is plain, calm and sure of itself: paper colour, ink, one accent, nothing moving.",
+  "findings": [
+    {
+      "id": "F-01",
+      "location": {
+        "view": "desktop-fold",
+        "region": "hero, right column, the day chart under 'A Tuesday, for example' — at 1440x900 with root font-size 200 % (also, slightly, at 1366x768)",
+        "selector": ".receipt li:nth-child(2), .receipt li:nth-child(3) .bar, .rail",
+        "bbox": [
+          834,
+          175,
+          486,
+          655
+        ]
+      },
+      "observed_evidence": "The chart is drawn to scale at default text size: bar tops sit 15 / 156.3 / 337.5 / 525 px below the rail top on a 600 px, 8-hour rail (= 09:12, 11:05, 13:30, 16:00) and bar heights 125 / 31.3 / 162.5 / 56.3 px match 100 / 25 / 130 / 45 minutes. Each row's position comes from the previous row's box height (min-height = duration). With root font-size 200 % the second row's text wraps to two lines and the row grows from 31.3 px to 100.8 px while its bar stays 31.3 px; the 13:30 bar then starts 407 px below the rail top (reads as about 14:26 on the rail) and the 16:00 bar starts at 594.5 px and ends at about 651 px, 51 px beyond the end of the 600 px rail. Crop: scratch/crops/d-text200-fold.png. At 1366x768 the same row is 26 px against a 24.4 px bar, a 1.6 px drift.",
+      "principle": "Internal consistency: the page's own rule is that bar position and length on the rail encode start time and duration (4 of 4 bars follow it at default size; 2 of 4 break it at 200 % text). Stimulus contract 5 (usable at 200 % text) is still met — all text remains readable, no horizontal scroll (scrollWidth 1440 = viewport).",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "At enlarged text on wide screens the bars are likely to stop agreeing with the hour ticks and to overrun the rail, so the one drawn idea on the page reads as slightly broken to anyone who compares bars with ticks. The receipt text itself is unaffected."
+      },
+      "proposed_experiment": "Position each row from the rail top instead of from the previous row's height: give .receipt li (not .total) position:absolute with top = minutes-since-09:00 × var(--u) inside a .receipt whose height is calc(var(--u) * 480), or equivalently keep the flow layout but set the four rows to a fixed height equal to their duration with overflow visible.",
+      "expected_improvement": "Bar tops measure 15u / 156.3u / 337.5u / 525u below the rail top at 100 % and at 200 % root font-size, and no bar ends below the rail.",
+      "verification_method": "Deterministic: Playwright at 1440x900 with html{font-size:200%}, read getBoundingClientRect of .rail and each .receipt .bar; assert bar.top - rail.top equals minutes × u within 1 px and last bar bottom <= rail bottom. Also check wrapped row text does not overlap the next row.",
+      "classification": "defect",
+      "severity": "minor",
+      "confidence": "high",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-02",
+      "location": {
+        "view": "keyboard",
+        "region": "bottom of page after activating the primary call to action: the 'Get Hobnail' block between Price and The makers (desktop viewport after click; same on mobile)",
+        "selector": "#download",
+        "bbox": [
+          120,
+          369,
+          1200,
+          85
+        ]
+      },
+      "observed_evidence": "After clicking 'Download Hobnail' at 1440x900 the page scrolls to its maximum (scrollY 2333) and the target section's top is at viewport y = 369, not at the top: the Price rule and Price text occupy y = 54–260 above it and The makers follows at y = 562. At 390x844 the target lands at y = 245. The target block is 85 px tall on desktop (148 px on mobile), set in the same 18 px bold label / 18 px text as every other section, has no :target style, and contains no control. Crops: scratch/crops/d-after-cta.png, scratch/crops/m-after-cta.png.",
+      "principle": "Brief task 4 (use the primary call to action) and the general principle that the result of an action should be identifiable where the user is looking; fixed content means no control or copy can be added, so only the marking of the destination is open.",
+      "consequence": {
+        "kind": "functional",
+        "statement": "A visitor who presses the only coloured element is likely to arrive at a view headed by the price paragraph, with the actual destination a third of the way down and visually identical to its neighbours; it is likely to take a moment to work out what the button did. Whether this matters to real visitors cannot be established without them."
+      },
+      "proposed_experiment": "Add a copy-free marker for the arrived-at section, e.g. `#download:target > h2 { box-shadow: -12px 0 0 -8px var(--accent); }` or `#download:target { outline: 2px solid var(--ink); outline-offset: 16px; }` — one rule, no text, no motion.",
+      "expected_improvement": "In a screenshot taken immediately after activating the call to action, the Get Hobnail block is distinguishable from Price and The makers without reading the headings.",
+      "verification_method": "Deterministic screenshot after click at both viewports for presence of the marker; whether it shortens orientation requires human participants (pending).",
+      "classification": "risk",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-03",
+      "location": {
+        "view": "mobile-fold",
+        "region": "receipt rows under the horizontal day strip at viewport widths between about 600 and 859 px (measured at 768x900)",
+        "selector": ".receipt li",
+        "bbox": [
+          16,
+          385,
+          736,
+          125
+        ]
+      },
+      "observed_evidence": "Below 860 px the stacked layout is used at every width. At 768 px the receipt rows are 736 px wide: 'Invoices' ends at about x = 137 and its duration '0 h 45' starts at about x = 695, a gap of roughly 560 px with no leader, rule or tint between them; rows are 32 px apart. Every prose block on the page is capped at 34rem (544 px); the receipt is the only text block that is not. Crop: scratch/crops/w768-fold.png. At 390 px the same gap is at most 141 px.",
+      "principle": "Proximity / row tracking in tabular text (related values should be close enough, or visually linked, to be read as one row); and the page's own 34rem measure cap, which 9 of 10 text blocks follow.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "On tablets and small laptop windows the eye is likely to have to track across a wide empty band to pair a task with its duration, with a higher chance of landing on the adjacent row."
+      },
+      "proposed_experiment": "Below 860 px, cap the receipt: `.receipt { max-width: 34rem; }` (the strip can stay full-bleed).",
+      "expected_improvement": "At 768 px the largest description-to-duration gap falls from about 560 px to under 370 px and the receipt's right edge aligns with the paragraph column beneath it.",
+      "verification_method": "Measure bounding boxes of .what text end and .dur start at 768 px before/after; the reading consequence itself requires human participants (pending).",
+      "classification": "risk",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-04",
+      "location": {
+        "view": "desktop-full",
+        "region": "right-hand edges down the page: hero receipt, the rule above Price, and the text column",
+        "selector": ".day, .price::before, .wont > .refusal, .text",
+        "bbox": [
+          1072,
+          64,
+          248,
+          2988
+        ]
+      },
+      "observed_evidence": "Three right edges are in use at 1440 px: x = 1320 (hero receipt and total rule only), x = 1218 (refusal paragraph, quotation figure, rule above Price) and x = 1072 (all body text columns, the three-item list). The twelfth grid column (1218–1320) is occupied only in the hero; the 2 px rule above Price stops at 1218, 102 px short of the 1320 edge that the 2 px total rule in the hero reaches.",
+      "principle": "none — taste (alignment economy; the differing edges may equally be read as deliberate).",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "The Price rule is likely to read as stopping short of the page's widest edge when the hero is remembered; many readers would not notice."
+      },
+      "proposed_experiment": "Extend .price::before to grid-column 1 / 13 so both 2 px rules end at 1320.",
+      "expected_improvement": "Right edges reduce to two functional ones (container edge for rules and the hero, measure edge for text) plus the refusal.",
+      "verification_method": "Blind before/after pair; an equally competent critic could prefer the current state.",
+      "classification": "preference",
+      "severity": "trivial",
+      "confidence": "low",
+      "confidence_basis": "judgment"
+    }
+  ],
+  "strengths_to_protect": [
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "hero right column, day chart",
+        "selector": ".track",
+        "bbox": [
+          834,
+          151,
+          486,
+          655
+        ]
+      },
+      "what": "The sample receipt is also a true-to-scale chart: bar tops and heights measure exactly to the stated start times and durations on a 9-to-17 rail (mobile strip percentages likewise: 2.5 %, 26.04 %, 56.25 %, 87.5 %), and the unlabelled gap between 11:30 and 13:30 is left empty.",
+      "why_it_works": "It shows what the product produces using only the fixed copy, in the opening view, with no added labels; the honesty of the scale carries the plain-spoken personality. Any fix for F-01 must keep the scale exact."
+    },
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "hero left column, download button",
+        "selector": "[data-cta=\"primary\"]",
+        "bbox": [
+          120,
+          393,
+          205,
+          53
+        ]
+      },
+      "what": "The call to action is the only chromatic element on the page (#B3361B on #F1EEE6; label contrast 5.23:1); everything else is ink, grey and paper.",
+      "why_it_works": "A product described as having one button has one coloured button; it is found without competition at both viewports (full-width, 53 px tall on mobile) and is not repeated or animated."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "'What it won't do' paragraph, middle of page",
+        "selector": ".refusal",
+        "bbox": [
+          324,
+          1732,
+          894,
+          268
+        ]
+      },
+      "what": "The refusal paragraph is the only body copy set large (44 px desktop, 24 px mobile) with 160 px above and below, on a wider measure than the rest.",
+      "why_it_works": "The page's single change of scale is spent on the brief's central message (what it refuses to be); the deadpan copy is left to do the work without ornament."
+    },
+    {
+      "location": {
+        "view": "keyboard",
+        "region": "all links, shown on nav link and download button",
+        "selector": "a:focus",
+        "bbox": [
+          114,
+          387,
+          217,
+          65
+        ]
+      },
+      "what": "3 px ink outline at 3 px offset on every link, including the red button (crops desktop-focus-1.png, desktop-focus-5.png); skip link is first in tab order and becomes visible on focus.",
+      "why_it_works": "Focus is unmistakable (ink on paper 14.58:1) and uses the same visual vocabulary as the rules and bars."
+    },
+    {
+      "location": {
+        "view": "mobile-full",
+        "region": "Price and The makers, last third of the page",
+        "selector": "#price, #makers",
+        "bbox": [
+          16,
+          2017,
+          358,
+          758
+        ]
+      },
+      "what": "Price is announced by the page's second 2 px ink rule (echoing the receipt total rule) and stated in a 20–24 px sentence with trial terms directly beneath; the makers block ends on a plain monospaced mail link.",
+      "why_it_works": "Brief task 3 (price and trial terms) is answerable from one block, and the total-rule echo ties 'what it costs' to the receipt idea without adding anything."
+    }
+  ],
+  "acceptance_checks": {
+    "C1": "Inspected: all six renders from render.mjs plus self-check.json; own captures at 320, 768, 1024, 1920 px wide and 1366x768; desktop with root font-size 200 %; 2x crop of the mobile day strip; tab sequence at both viewports with focus screenshots (skip link, first nav links, download button); hover state of the button; viewport state after activating the call to action at both sizes; computed colour, size and contrast of every text node at both viewports (minimum 5.23:1, button label; muted 14 px text 5.57:1); bounding boxes of every section, bar and rail; then the source. Not inspected: forced-colours mode, print, browser zoom (as opposed to text size), dark-mode preference, other browsers/fonts than Chromium with the fallback serif that this machine resolves.",
+    "C2": "Yes: desktop-fold, desktop-full, mobile-fold, mobile-full, desktop-reduced-motion-fold (pixel-identical in appearance to desktop-fold; the page has no motion), mobile-text200-fold.",
+    "C3": "F-02 (destination of the call to action, y = 2702 of 3233) and the strength on Price / The makers.",
+    "C4": "'Get Hobnail' (#download). It is the destination of the page's only button and the smallest, quietest block on the page (85 px tall on desktop), indistinguishable from its neighbours and with nothing to act on. The absence of a control is forced by the fixed content; the absence of any arrival marking is not (F-02).",
+    "C5": "Wry relief: carried by the oversized refusal paragraph, the single button, and by what is absent (no badges, icons, counters, motion); not contradicted anywhere. Trust: carried by the to-scale chart, the plain price block under a heavy rule, and the makers block; weakly evidenced visually — it rests mostly on the copy; not contradicted. Quiet confidence: carried by the two-ink palette, one accent, static page and generous but regular spacing (96 px between parts); the 104 px wordmark is the loudest element but is not shouting in context. Feelings to avoid: none of hustle, urgency, gamified cheer or cuteness is evident; the serif/paper/mono treatment is restrained enough that 'retro pastiche' is not triggered in my judgment, though that is a judgment about human reading.",
+    "C6": "Partly no. The label-left / text-right editorial sections would serve any small software product unchanged. The hero would not: the to-scale day chart and bold total exist only because this product outputs a daily receipt, and the single-accent button answers 'one button'. Swap in another timer without a receipt and the hero has to be redesigned.",
+    "C7": "Not applicable as worded: my honest summary is 'competent and specific to its brief, one minor robustness defect in the chart, otherwise nothing wrong'. Below the hero it is conventional.",
+    "C8": "Human response to any of it (relief, trust, whether F-02/F-03 matter); screen-reader output (only inferred from source: one h1, landmarks, decorative bars aria-hidden, receipt as an ordered list); real devices and touch; rendering with Charter / SF Mono or other first-choice system fonts (this machine used fallbacks); motion timing (there is no motion); browser zoom at 200 % as opposed to text size.",
+    "C9": "n/a"
+  },
+  "not_assessed": [
+    "human reactions and task success",
+    "screen reader behaviour",
+    "real mobile devices and touch targets in use (nav links measured 29 px tall with 16 px gaps at 390 px)",
+    "forced-colours / high-contrast modes",
+    "first-choice system fonts on macOS/Windows",
+    "print"
+  ],
+  "verdict": "ready-with-known-issues",
+  "verdict_basis": "No contract rule is broken: self-check passes, measured text contrast minimum 5.23:1, no horizontal scroll from 320 to 1920 px or at 200 % text, visible 3 px focus indicator, no motion, no script, no network, all copy present. One minor internal-consistency defect (F-01: the chart loses its scale when text is enlarged on wide screens), two minor risks that need people to confirm (F-02, F-03) and one trivial preference (F-04). No blocker or major defect."
+}
