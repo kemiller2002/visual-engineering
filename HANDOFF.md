@@ -247,3 +247,12 @@ pilot (WI-0027).
 - **Needs a person:** SIGNAL-VIS-001.1; a hierarchy reviewer; rulings on F1 (are brand-theme variables public roles?) and F5 (is zoom by device-pixel-ratio equivalence acceptable?).
 - **New on `main`:** a Phase II "Engineering Visual Excellence" mandate and launch prompt are in the inbox, unclaimed (WI-0044). They were not started; the prompt asks to be launched intentionally.
 - **Environment note:** Signal needs .NET SDK 10 for `npm run build:wasm`; it is not preinstalled in a cloud session (`dotnet-install.sh --channel 10.0` works).
+
+## Product Visual Decision standard 0.2.0 — 2026-12-19 (WI-0043)
+
+- **Done:** the standard, both schemas, the validator, and the tests revised together for pilot friction F1 to F8 and F10. Formats are `ve.visual-decision/0.2` and `ve.visual-review/0.2`. `npm run visual:migrate` converts a 0.1 record and lists what it cannot supply. Still **proposed**.
+- **Proven on:** Signal's real record, re-captured and rebuilt in 0.2 (signal pull request 151): tokens PASS, accessibility PASS for the measured scope, hierarchy UNKNOWN.
+- **Checks run:** `npm run visual:test` 22 of 22; `npm run research:validate`; `npm run research:ids -- --check`; `./praxis validate`. The examples validate only with `--skip-evidence` because they cite no real screenshots.
+- **Not done:** F9 (the validator is not distributed; WI-0030). Measuring icon and graphic contrast is not required by 0.2.0.
+- **Record:** `research/journals/JR-VE-2026-C2F0--product-visual-decision-0-2-0-revision.md`.
+- **Next:** WI-0028, the Summa pilot, against 0.2.0.
