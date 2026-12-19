@@ -2,7 +2,7 @@
   "generatedAt": "2026-07-22",
   "summary": {
     "publishable source": 840,
-    "ambiguous": 452,
+    "ambiguous": 453,
     "generated output": 1,
     "archived": 2,
     "intake/unprocessed": 1,
@@ -887,6 +887,10 @@
     },
     {
       "path": "experiments/ex-ve-vx-001/lab/briefs/enterprise/creation-log.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/briefs/GATE-REPAIR-LOG.md",
       "classification": "ambiguous"
     },
     {

@@ -3,7 +3,7 @@
 ## Summary
 
 - publishable source: 840
-- ambiguous: 452
+- ambiguous: 453
 - generated output: 1
 - archived: 2
 - intake/unprocessed: 1
@@ -231,6 +231,7 @@
 - ambiguous: `experiments/ex-ve-vx-001/feasibility-probes/README.md`
 - ambiguous: `experiments/ex-ve-vx-001/lab/briefs/enterprise/brief.md`
 - ambiguous: `experiments/ex-ve-vx-001/lab/briefs/enterprise/creation-log.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/briefs/GATE-REPAIR-LOG.md`
 - ambiguous: `experiments/ex-ve-vx-001/lab/briefs/occult/brief.md`
 - ambiguous: `experiments/ex-ve-vx-001/lab/briefs/occult/creation-log.md`
 - ambiguous: `experiments/ex-ve-vx-001/lab/briefs/photography/brief.md`

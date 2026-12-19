@@ -201,8 +201,10 @@ not re-derived; see each document.
 
 1. Do humans prefer the concept-led variants? (Decides everything else.)
 2. Does that preference move trust, comprehension or recall?
-3. Can concept-led pages pass gates after repair and keep the preference?
-   (Gate-repair experiment; see `GATE-REPAIR-LOG.md` if present.)
+3. Answered in part: three failing concept pages were repaired to pass all
+   ten automated gates with the first view unchanged within frame noise
+   (EV-VE-VX-2026-F105). Open: whether gates inside the creator's loop
+   prevent the failures, and what the removed continuous motion was worth.
 4. What makes independent runs produce different ideas?
 5. Why did the reflow gate pass a page an evaluator saw as clipped?
 6. Is concept-led work right for an enterprise buyer at all?

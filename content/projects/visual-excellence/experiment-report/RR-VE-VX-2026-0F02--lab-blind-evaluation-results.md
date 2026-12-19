@@ -143,6 +143,34 @@ the same iteration budget as concept variants and gate failures repaired
 first. If humans do not prefer v3 to v2 at ≥ 65 %, the excellence-gap claim
 fails at its base.
 
+## 6a. Follow-up: gate repair (run after the evaluation)
+
+The three failing concept variants were copied and repaired by a separate
+agent as new variants (`v6-gated-*`); the originals are untouched. Log:
+`experiments/ex-ve-vx-001/lab/briefs/GATE-REPAIR-LOG.md`; results:
+`lab/results/gated/`.
+
+| Repaired variant | Repair | Gates after | First-view pixels changed (desktop / mobile) |
+| --- | --- | --- | --- |
+| enterprise v6-gated-b (from v4) | footer moved out of `main`; drift animation ends at 4.5 s | 10 of 10 | under 0.001 % / 0 % |
+| occult v6-gated-a (from v3) | sky rotation ends at 4.5 s; lamp breathing removed | 10 of 10 | about 0.02 % / 0.03 % (within frame noise) |
+| photography v6-gated-b (from v4) | decorative SVG groups merged, 1,759 → 1,463 nodes | 10 of 10 | 0 % / 0 % |
+
+What this shows (grade V, automated gates only): in this lab the gate
+failures of concept-led pages were **cheap to repair without changing the
+resting first view**. The stills the evaluators judged are the same within
+frame noise, so the AI preference recorded above applies to gate-passing
+pages as far as stills can show. It was therefore not re-evaluated; a
+re-run would compare near-identical images, which section 4 of
+`RR-VE-VX-2026-0505` shows AI evaluators cannot do reliably.
+
+What it does not show: two repairs removed continuous motion, which stills
+cannot capture, so any contribution of that motion to the experience is
+lost and unmeasured. No manual accessibility review was done. F006 stays
+**contradicted** for generation as run; the narrower statement "concept-led
+pages can be brought to pass the automated gates at small cost" is
+supported for three pages (EV-VE-VX-2026-F105).
+
 ## 7. Files
 
 - `experiments/ex-ve-vx-001/lab/results/gates.json`, `capture-manifest.json`,
@@ -160,6 +188,7 @@ fails at its base.
 - EV-VE-VX-2026-F102 (V): gate results, section 3; contradicts HY-VE-VX-2026-F006.
 - EV-VE-VX-2026-F103 (V): rating agreement by dimension, section 2.
 - EV-VE-VX-2026-F104 (V): label effect, +0.11 on `overall`, section 1.
+- EV-VE-VX-2026-F105 (V): three repaired concept variants pass all ten gates with first-view change within frame noise, section 6a.
 - RQ-VE-VX-2026-F101: do humans share the AI preference for v3 over v2?
 - RQ-VE-VX-2026-F102: can concept-led generation pass the gates when the
   gates are inside the creator's loop, and does preference survive?
