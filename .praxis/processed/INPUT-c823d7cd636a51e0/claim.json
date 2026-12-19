@@ -1,7 +1,7 @@
 {
   "schema": "praxis.inbox-claim/1",
   "claimId": "INPUT-c823d7cd636a51e0",
-  "state": "claimed",
+  "state": "completed",
   "source": {
     "path": ".praxis/inbox/documents/design-by-construction-2026-10-15.md",
     "fileName": "design-by-construction-2026-10-15.md",
@@ -52,7 +52,7 @@
     }
   ],
   "noDerivationReason": null,
-  "closedAt": null,
+  "closedAt": "2026-12-19T13:56:13.412Z",
   "releaseReason": null,
   "rejectionReason": null
 }
