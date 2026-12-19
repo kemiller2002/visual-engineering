@@ -1,0 +1,51 @@
+[
+  {
+    "replicate": "C-r2",
+    "role": "single-agent-iterated",
+    "round": 0,
+    "started_utc": "2026-12-19T20:45:08Z",
+    "ended_utc": "2026-12-19T20:58:11Z",
+    "iterations": 13,
+    "renders": 17,
+    "renders_note": "17 runs of tools/render.mjs (impl-1..3, critique-1, r1-before, r1-e1 twice, r1-e2, r1-e3, r1-e4, r1-after, critique-2, r2-before, r2-e1, r2-e2, r2-e3, r2-after). In addition about 12 runs of my own Playwright scripts for crops, focus screenshots and measurements (not counted exactly). Iterations counts the times I rendered and then opened at least one image: 3 implementation, 1 critique round 1, 4 refinement round 1, 1 critique round 2, 4 refinement round 2. r1-before and r1-after were rendered but not opened separately (identical pages were opened as critique-1 and r1-e4).",
+    "rounds_completed": 2,
+    "stage_timestamps": {
+      "strategy_done": "2026-12-19T20:46:14Z",
+      "concepts_done": "2026-12-19T20:50:31Z",
+      "round_0_done": "2026-12-19T20:52:52Z",
+      "critique_1_done": "2026-12-19T20:54:26Z",
+      "round_1_done": "2026-12-19T20:55:45Z",
+      "critique_2_done": "2026-12-19T20:56:58Z",
+      "round_2_done": "2026-12-19T20:57:38Z"
+    },
+    "files_written": [
+      "output/index.html",
+      "output/variant.json",
+      "work/strategy.md",
+      "work/concepts.md",
+      "work/concepts.json",
+      "work/art-direction.md",
+      "work/implementation-notes.md",
+      "work/round-0/index.html",
+      "work/critique-1.json",
+      "work/refinement-log-1.json",
+      "work/round-1/index.html",
+      "work/critique-2.json",
+      "work/refinement-log-2.json",
+      "work/round-2/index.html",
+      "work/rejected-variants/r2-e3.html",
+      "work/renders/**",
+      "work/run-log.json"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "Container restart reported by the coordinator at about 20:49Z, during the creative-direction stage. One command (the script writing concepts.md and concepts.json) had not run and was re-issued; strategy.md was intact; no file was lost. The gap between 20:46:14Z and 20:49:01Z includes the restart, so stage durations for concepts are inflated by an unknown amount.",
+      "strategy.md is 910 words by wc including table and heading markup (limit: under 900 words); prose alone is under the limit; it was shortened twice from 1322.",
+      "Timestamps are exact date -u outputs; the clock appears to advance more slowly than the work would suggest, so elapsed times should not be read as effort.",
+      "impl-2 failed the self-check (horizontal scroll at 390 px with 200 % text) because of nowrap navigation labels; fixed in impl-3.",
+      "Round 1, experiment e1 needed two renders (first cap made the name 7 px wider than its column at 1440).",
+      "The critic's independence and blindness could not apply; both critiques are self-critiques and say so."
+    ]
+  }
+]

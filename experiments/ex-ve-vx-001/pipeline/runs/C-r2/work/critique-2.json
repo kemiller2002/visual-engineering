@@ -1,0 +1,246 @@
+{
+  "stimulus_id": "C-r2",
+  "evaluator": "ai",
+  "critic_role": "self-critique",
+  "round": 2,
+  "blinding": "not blind — self-critique",
+  "first_impression": "A dark, still page for a work timer called Hobnail, with a cream receipt of a Tuesday hanging from the top edge beside a very large serif name. The name draws the eye first, then the slip and its bold total, then the one yellow button. It seems to want a visitor to feel that the product is plain, finished and unbothered.",
+  "findings": [
+    {
+      "id": "F-01",
+      "location": {
+        "view": "desktop-full",
+        "region": "\"How it works\" row, first paragraph against the second (crop crops/d-mid.png)",
+        "selector": ".lead",
+        "bbox": [
+          408,
+          860,
+          608,
+          95
+        ]
+      },
+      "observed_evidence": "The first paragraph is 21 px, the second 19 px: a ratio of 1.11. Every other size step on the page is at least 1.3 (14 mono labels, 19 body, 30 opening sentence, 40 large statements, 180 name).",
+      "principle": "Internal consistency: the page's type scale uses clear steps (4 of 5 adjacent steps >= 1.3); this is the only step small enough to read as an error rather than a level, and it has no counterpart in any other row (0 of 4 other prose rows use it).",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "The two paragraphs are likely to be seen as unintentionally mismatched rather than as lead and body."
+      },
+      "proposed_experiment": "Set the first paragraph at body size (remove the 21 px level).",
+      "expected_improvement": "Both paragraphs measure 19 px; the row matches the Price and Makers rows.",
+      "verification_method": "Computed font-size of both paragraphs; look at the crop.",
+      "classification": "defect",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-02",
+      "location": {
+        "view": "mobile-full",
+        "region": "\"Three things it does\" rows at 390 px (crop crops/m-mid.png)",
+        "selector": ".things li",
+        "bbox": [
+          20,
+          1317,
+          350,
+          523
+        ]
+      },
+      "observed_evidence": "The label column is 72 px wide; the widest label (\"Three\") is about 42 px. Teasers therefore have a 278 px measure (about 28 characters per line) and run to four lines, while the paragraphs above use 350 px.",
+      "principle": "none — taste (measure and indentation; an equally competent critic could prefer the deeper indent as an echo of the receipt's time column).",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "Slightly choppier reading of the three teasers on a phone."
+      },
+      "proposed_experiment": "On phones narrow the label column from 4.5rem to 3.75rem.",
+      "expected_improvement": "Teaser measure grows by 12 px; at least one teaser loses a line.",
+      "verification_method": "Count lines per teaser before and after at 390 px.",
+      "classification": "preference",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-03",
+      "location": {
+        "view": "desktop-fold",
+        "region": "bottom 75 px of the 1440×900 first view",
+        "selector": ".opening / #how",
+        "bbox": [
+          168,
+          826,
+          1104,
+          74
+        ]
+      },
+      "observed_evidence": "The opening ends at y=826; the next row's rule, its label and one and a half lines of its first paragraph are inside the first view, the second line cut by the window edge at y=900.",
+      "principle": "none — taste (where a fold falls depends on window height; a cut line is also a conventional cue that the page continues).",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "The first view is the name, slip and button plus a sliver of the next row; the sliver may slightly dilute the signature picture, or may usefully signal more below."
+      },
+      "proposed_experiment": "Let the opening take the window height (minimum height of the header plus opening equal to 100vh, capped at 60rem) so the first rule falls at or just below the bottom edge at 900.",
+      "expected_improvement": "At 1440×900 the first view contains only the header line, name, sentence, button and slip.",
+      "verification_method": "Look at desktop-fold before and after; check the 1440×900 acceptance test still holds; check a 1440×700 window still shows the button.",
+      "classification": "preference",
+      "severity": "minor",
+      "confidence": "low",
+      "confidence_basis": "visible in render"
+    },
+    {
+      "id": "F-04",
+      "location": {
+        "view": "desktop-fold",
+        "region": "top left, the small circular mark before the navigation",
+        "selector": ".mark",
+        "bbox": [
+          168,
+          41,
+          28,
+          28
+        ]
+      },
+      "observed_evidence": "A 28 px circle containing a diamond with a cross. Nothing on the page says what it depicts.",
+      "principle": "Depends on people: whether it is read as a nail head, a compass or a generic emblem cannot be settled from the render.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "It may be read as a generic emblem; it does no harm to any task. It is decorative and hidden from assistive technology."
+      },
+      "proposed_experiment": "None (accept). An alternative is to remove it; that would leave the navigation starting at the left edge.",
+      "expected_improvement": "n/a",
+      "verification_method": "Requires human participants (pending).",
+      "classification": "risk",
+      "severity": "trivial",
+      "confidence": "low",
+      "confidence_basis": "judgment"
+    },
+    {
+      "id": "F-05",
+      "location": {
+        "view": "text-200",
+        "region": "first view at 390 px and 200 % text",
+        "selector": ".top",
+        "bbox": [
+          0,
+          0,
+          390,
+          400
+        ]
+      },
+      "observed_evidence": "Unchanged from the previous look: navigation occupies y=0–400; the name starts at about y=450; the button is below the first view. No overflow; everything reachable.",
+      "principle": "Contract clause 5 is met (usable). Whether the position matters depends on real users of large text.",
+      "consequence": {
+        "kind": "functional",
+        "statement": "One extra scroll to the button for visitors using large text."
+      },
+      "proposed_experiment": "Accept, or reduce link padding at narrow widths.",
+      "expected_improvement": "n/a",
+      "verification_method": "Requires human participants (pending).",
+      "classification": "risk",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "visible in render"
+    }
+  ],
+  "strengths_to_protect": [
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "paper slip from the top edge, right",
+        "selector": ".tuesday",
+        "bbox": [
+          856,
+          0,
+          416,
+          586
+        ]
+      },
+      "what": "Slip touching the top edge with the whole Tuesday and total.",
+      "why_it_works": "Evidence shown as an object; specific to the product."
+    },
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "single brass button",
+        "selector": ".press",
+        "bbox": [
+          168,
+          562,
+          222,
+          62
+        ]
+      },
+      "what": "Only coloured element.",
+      "why_it_works": "One button, asked once."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "rules, labels and slips share x=168 and x=1272",
+        "selector": ".row::before",
+        "bbox": [
+          168,
+          826,
+          1104,
+          1
+        ]
+      },
+      "what": "One left edge and one right edge for rules, text and the slip.",
+      "why_it_works": "Gives the page the exactness of a document."
+    },
+    {
+      "location": {
+        "view": "mobile-full",
+        "region": "refusal paragraph at 30 px",
+        "selector": "#wont .loud",
+        "bbox": [
+          20,
+          1975,
+          350,
+          300
+        ]
+      },
+      "what": "The refusal is clearly the loudest paragraph on a phone.",
+      "why_it_works": "Carries the relief where most visitors arrive."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "download slip and makers row, last third",
+        "selector": "#download .get",
+        "bbox": [
+          408,
+          2745,
+          416,
+          262
+        ]
+      },
+      "what": "Paper returns once; the page ends with a plain address and no second request.",
+      "why_it_works": "Resolves the opening and keeps the promise of asking once."
+    }
+  ],
+  "acceptance_checks": {
+    "C1": "Inspected: all six helper renders of the current page; scrolled 1440×900 views at y=800 and y=2650; a 390×844 view at y=850; computed sizes; the round-1 measurements at 900, 1024 and 768 px after the fixes (name on one line; navigation gaps equal). Not inspected again: focus screenshots (styles unchanged since round 1), hover, print, forced colours.",
+    "C2": "Yes, all six.",
+    "C3": "Strength: download slip and makers row (last third) close the page without a second request. No defect found there.",
+    "C4": "Weakest: still the pair \"How it works\" / \"Three things it does\": correct, legible, plain; on desktop the right quarter of the frame is empty beside them and nothing in them recalls the slip except the label-and-statement structure.",
+    "C5": "Wry relief: refusal paragraph (now also loud on phones), single button; not contradicted. Trust: specific slip, plain price line set large, makers row with address; not contradicted. Quiet confidence: stillness, one accent, empty dark area in the opening; not contradicted.",
+    "C6": "No: the slip and its content, the receipt-line structure of rows and paper reserved for receipt and download belong to this product. The palette and type pairing alone would transfer.",
+    "C7": "Not applicable in those words: one minor defect and otherwise preferences and risks. Honest summary: a clear idea, carefully made, with a quiet and somewhat plain middle.",
+    "C8": "Screen reader, real devices, other operating systems' fonts (name width and slip wrapping depend on Charter and the default monospace here), human response, whether the mark is understood.",
+    "C9": "n/a (no prior findings file supplied; as the same agent I note that round-1 F-01 to F-04 measure as fixed)."
+  },
+  "not_assessed": [
+    "screen reader",
+    "real devices",
+    "hover in render",
+    "human response",
+    "fonts on other operating systems"
+  ],
+  "verdict": "ready-with-known-issues",
+  "verdict_basis": "No blocker or major defect. One minor defect (F-01), two preferences, two risks.",
+  "times": {
+    "started_utc": "2026-12-19T20:55:56Z",
+    "ended_utc": "2026-12-19T20:56:58Z"
+  }
+}

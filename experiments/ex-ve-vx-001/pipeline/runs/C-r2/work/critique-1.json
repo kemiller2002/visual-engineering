@@ -1,0 +1,273 @@
+{
+  "stimulus_id": "C-r2",
+  "evaluator": "ai",
+  "critic_role": "self-critique",
+  "round": 1,
+  "blinding": "not blind — self-critique",
+  "first_impression": "A dark page for a product called Hobnail, with a cream paper receipt of a working Tuesday hanging from the top edge at the right. The eye goes first to the very large serif name and then to the bright slip and its total. It seems to want a visitor to feel that the thing is plain, settled and not after their attention.",
+  "findings": [
+    {
+      "id": "F-01",
+      "location": {
+        "view": "desktop-fold",
+        "region": "opening, the name, at a 900 px wide window (crop crops/w900-fold.png); not visible at 1440",
+        "selector": ".opening h1",
+        "bbox": [
+          48,
+          285,
+          340,
+          203
+        ]
+      },
+      "observed_evidence": "At 900×800 the h1 is 112.5 px in a 340 px wide column and breaks inside the word: \"Hobna\" on one line, \"il\" on the next (h1 box 340×203, two lines). At 1024 it is one line (464×115). The break occurs from 900 px up to roughly 985 px.",
+      "principle": "A single word set as the page title should not be broken mid-word; the page itself sets it on one line at every other measured width (320, 390, 768, 1024, 1440: 5 follow, 1 range breaks). Contract clause 5 (usable/robust across widths) in spirit; internal-consistency test.",
+      "consequence": {
+        "kind": "both",
+        "statement": "A visitor on a small laptop or tablet in landscape is likely to read a broken product name, which undermines the confidence the opening is meant to carry."
+      },
+      "proposed_experiment": "Size the name from the width actually left beside the slip: font-size clamp(4.25rem, (100vw − 35rem) × 0.26, 12rem), and forbid breaking inside the word.",
+      "expected_improvement": "h1 is one line at 900, 960, 1024 and 1440; size at 1440 unchanged (192 px cap applies before 180?) or close to it.",
+      "verification_method": "Measure h1 box height against font-size at 900, 960, 1024, 1440: height must be about 0.9 × font-size (one line).",
+      "classification": "defect",
+      "severity": "major",
+      "confidence": "high",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-02",
+      "location": {
+        "view": "desktop-fold",
+        "region": "header navigation at a 768 px wide window (crop crops/w768-fold.png)",
+        "selector": ".top ul",
+        "bbox": [
+          68,
+          20,
+          680,
+          38
+        ]
+      },
+      "observed_evidence": "At 768 px the four labels start at x = 68, 242, 416, 590: equal 174 px columns, so the visible gaps between labels are about 70, 34 and 132 px. At 1440 the same labels have a uniform 36 px gap.",
+      "principle": "Internal consistency: the page establishes even spacing between navigation labels on desktop (3 of 3 gaps equal) and breaks it at tablet widths (0 of 3 equal) with no visible purpose.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "The labels are likely to read as a loosely scattered row rather than one group; no functional loss."
+      },
+      "proposed_experiment": "Between 36rem and 900 px lay the labels out as a wrapping row with the desktop gap instead of the equal-column grid.",
+      "expected_improvement": "Gaps between adjacent labels at 768 px are equal (36 px).",
+      "verification_method": "Measure label boxes at 768 px.",
+      "classification": "defect",
+      "severity": "minor",
+      "confidence": "high",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-03",
+      "location": {
+        "view": "mobile-full",
+        "region": "\"What it won’t do\" paragraph and \"Nineteen pounds, once.\" at 390 px",
+        "selector": ".loud",
+        "bbox": [
+          20,
+          1971,
+          350,
+          228
+        ]
+      },
+      "observed_evidence": "At 390 px the large statements are 26 px; body is 19 px, the lead 21 px and the opening sentence 22 px. Ratio to body 1.37. At 1440 the same statements are 40 px, ratio 2.1.",
+      "principle": "The page's own scale system: on desktop it makes the refusal clearly the loudest text after the name (2.1 × body). On the phone the step above the opening sentence is 4 px.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "On a phone, where the brief says many visitors arrive, the refusal is likely to read as an ordinary paragraph and the page as evenly weighted."
+      },
+      "proposed_experiment": "Raise the minimum of the large size from 1.625rem to 1.875rem (30 px at 390).",
+      "expected_improvement": "Ratio to body at 390 px becomes about 1.58; the paragraph still fits without overflow at 390 and at 200 % text.",
+      "verification_method": "Computed font-size at 390; self-check for overflow at 200 %; before/after look at mobile-full.",
+      "classification": "defect",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-04",
+      "location": {
+        "view": "desktop-full",
+        "region": "hairline rules above each row, at their two ends",
+        "selector": ".row",
+        "bbox": [
+          120,
+          826,
+          1200,
+          1
+        ]
+      },
+      "observed_evidence": "Rules run from x=120 to x=1320. Every text block and both slips align to x=168 on the left and the Tuesday slip to x=1272 on the right. The rules overshoot both alignment edges by 48 px.",
+      "principle": "Internal consistency: one left edge (168) is used by the mark, name, sentence, button, all labels and the footer (all instances); the rules are the only elements that ignore it, with no visible purpose.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "The overshoot is likely to make the rules read as belonging to a wider container than the content; a small loss of the document-like precision the page is built on."
+      },
+      "proposed_experiment": "Draw each rule inside the frame padding so that it runs from 168 to 1272.",
+      "expected_improvement": "Rule ends coincide with the left text edge and the slip's right edge.",
+      "verification_method": "Measure rule box x and width at 1440; look at desktop-full.",
+      "classification": "defect",
+      "severity": "minor",
+      "confidence": "high",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-05",
+      "location": {
+        "view": "desktop-full",
+        "region": "download row: the label column to the left of the \"Get Hobnail\" slip",
+        "selector": "#download",
+        "bbox": [
+          168,
+          2745,
+          208,
+          262
+        ]
+      },
+      "observed_evidence": "Five of six rows carry a monospace label in the left column; the download row's left column is empty and its heading sits on the paper.",
+      "principle": "none — taste. (The heading has an evident purpose on the paper, so the internal-consistency test is not met; an equally competent critic could ask for either arrangement.)",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "May read as a small gap in the rhythm of labels; equally may read as the paper being a different kind of thing."
+      },
+      "proposed_experiment": "None proposed beyond leaving it; an alternative would be to start the slip at the left text edge.",
+      "expected_improvement": "n/a",
+      "verification_method": "Blind before/after pair; requires human participants (pending).",
+      "classification": "preference",
+      "severity": "minor",
+      "confidence": "low",
+      "confidence_basis": "judgment"
+    },
+    {
+      "id": "F-06",
+      "location": {
+        "view": "text-200",
+        "region": "first view at 390 px and 200 % text",
+        "selector": ".top",
+        "bbox": [
+          0,
+          0,
+          390,
+          400
+        ]
+      },
+      "observed_evidence": "At 200 % text the mark and four navigation labels occupy y=0–400 of 844; the name begins at y≈450 and the primary action is below the first view.",
+      "principle": "Contract clause 5 asks for usable at 200 % text; this is usable (no overflow, everything reachable). Whether pushing the action out of the first view matters depends on real users of large text.",
+      "consequence": {
+        "kind": "functional",
+        "statement": "A visitor using large text is likely to need one scroll to reach the button; no content is lost."
+      },
+      "proposed_experiment": "Reduce vertical padding of navigation links at narrow widths, or accept.",
+      "expected_improvement": "Name starts higher in the 200 % first view.",
+      "verification_method": "Requires human participants (pending) for whether it matters; position measurable.",
+      "classification": "risk",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "visible in render"
+    }
+  ],
+  "strengths_to_protect": [
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "right side, paper slip from the top edge",
+        "selector": ".tuesday",
+        "bbox": [
+          856,
+          0,
+          416,
+          586
+        ]
+      },
+      "what": "The slip touches the top edge of the window, carries the whole Tuesday and its total, and is the brightest object.",
+      "why_it_works": "It shows the product's result as evidence; it is specific to this product; the top-edge contact makes it an object rather than a box."
+    },
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "the single brass button",
+        "selector": ".press",
+        "bbox": [
+          168,
+          562,
+          222,
+          62
+        ]
+      },
+      "what": "One coloured element in the whole page.",
+      "why_it_works": "Matches \"one button\"; the action cannot be missed and is not repeated."
+    },
+    {
+      "location": {
+        "view": "mobile-fold",
+        "region": "whole first view",
+        "selector": null,
+        "bbox": [
+          0,
+          0,
+          390,
+          844
+        ]
+      },
+      "what": "Name, sentence, full-width button and the complete slip with total fit in 844 px.",
+      "why_it_works": "All four visitor questions about what it is are answered before scrolling on a phone."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "\"What it won't do\" paragraph",
+        "selector": "#wont .loud",
+        "bbox": [
+          408,
+          1771,
+          800,
+          250
+        ]
+      },
+      "what": "The refusal at 40 px across a wider measure.",
+      "why_it_works": "The copy's strongest tone is given the page's second-largest voice, by size alone."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "download slip near the end",
+        "selector": "#download .get",
+        "bbox": [
+          408,
+          2745,
+          416,
+          262
+        ]
+      },
+      "what": "Paper returns once, same width and edge as the first slip.",
+      "why_it_works": "Closes the loop from the button to its destination without a second request."
+    }
+  ],
+  "acceptance_checks": {
+    "C1": "Inspected: all six helper renders; own crops at 1440, 1024, 900, 768, 390 and 320 px wide first views; keyboard focus screenshots of skip link, first navigation link, primary action and mail link at 1440 and 390; bounding boxes and computed font sizes at six widths; contrast computed for eight text pairs. Not inspected: hover states in render, print, forced-colours mode, widths above 1440.",
+    "C2": "Yes, all six.",
+    "C3": "Strength: the download slip (last third) echoes the opening slip. Finding F-05 is in the last third.",
+    "C4": "Weakest: \"How it works\" and \"Three things it does\" as a pair: two quiet rows of similar texture with about a quarter of the frame empty at their right; correct but uneventful.",
+    "C5": "Wry relief: carried by the refusal paragraph at large size and by the single unrepeated button; not contradicted. Trust: carried by the specific slip, the plain price sentence and the makers row with an address; slightly weakened by nothing visual marking the makers as people (not evident beyond copy). Quiet confidence: carried by no motion, one accent, large empty area in the opening; contradicted nowhere.",
+    "C6": "No. The slip with its bookbinding Tuesday, the label-and-statement rows echoing a receipt line, and paper used only for receipt and download are specific to this product; the dark ground, serif and mono pairing would transfer to other products.",
+    "C7": "Not applicable: there are defects (one major at intermediate widths).",
+    "C8": "Screen reader output, real devices, real fonts on other systems (Charter is present here; Georgia or Cambria elsewhere will change widths, including the fit of the name), human response to the receipt as an idea.",
+    "C9": "n/a"
+  },
+  "not_assessed": [
+    "screen reader",
+    "real devices",
+    "hover in render",
+    "human response",
+    "fonts on other operating systems"
+  ],
+  "verdict": "not-ready",
+  "verdict_basis": "One major defect (F-01: the name breaks mid-word between 900 and about 985 px) and three minor defects.",
+  "times": {
+    "started_utc": "2026-12-19T20:53:04Z",
+    "ended_utc": "2026-12-19T20:54:26Z"
+  }
+}
