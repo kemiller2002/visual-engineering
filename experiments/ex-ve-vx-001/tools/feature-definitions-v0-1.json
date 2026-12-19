@@ -1,0 +1,540 @@
+{
+ "id": "feature-definitions-v0-1",
+ "version": "0.1",
+ "created": "2026-12-19",
+ "work_item": "WI-0024",
+ "status_note": "Every feature is an unvalidated proxy: a deterministic measurement with a definition, not a validated measure of any perceptual or aesthetic construct. No feature has been compared with human judgement in this programme.",
+ "normalisation": "Image features are ratios, per-pixel values or band statistics; device scale factor is fixed at 1; bands are one viewport high. Features are computed separately for the above-fold image ('fold') and the capped full-page image ('full').",
+ "constants": {
+  "background_tolerance": 16,
+  "quantisation_bits_per_channel": 4,
+  "colour_min_share": 0.001,
+  "edge_threshold": 0.25,
+  "chromatic_min_saturation": 0.2,
+  "chromatic_min_value": 0.2,
+  "band_height_px": {
+   "1440": 900,
+   "390": 844
+  },
+  "box_grid_cell_px": 4,
+  "full_page_cap_px": 12000,
+  "settle_ms": 5000,
+  "stability_gap_ms": 3000
+ },
+ "tests": "tests/test_features.py, tests/test_stats.py (python unittest); tests/lib.test.mjs (node --test)",
+ "features": [
+  {
+   "name": "whitespace_ratio",
+   "group": "image",
+   "definition": "Share of pixels whose every RGB channel is within 16 (of 255) of the dominant colour, where the dominant colour is the mean RGB of the pixels in the modal bin after quantising each channel to 4 bits. 'Whitespace' is therefore background of any colour, including black.",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "A full-bleed photo or gradient background gives a low value although the layout may be spacious; a dark preloader gives ~1; flat-colour illustrations count as background if they are the modal colour. Computed on one static frame after a fixed 8 s settle with no scrolling: preloaders, cookie banners, autoplaying media and scroll-triggered content change the value.",
+   "gaming_risk": "High: trivially raised by removing content or adding empty bands.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "dominant_colour_rgb",
+   "group": "image",
+   "definition": "Mean RGB of the pixels in the modal 4-bit-per-channel colour bin.",
+   "units": "sRGB 0..255 triple",
+   "range": "0..255",
+   "known_failure_modes": "Ties between bins resolve to the lowest bin index; gradients spread across bins.",
+   "gaming_risk": "n/a (descriptor)",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "colour_count_q",
+   "group": "image",
+   "definition": "Number of 4-bit-per-channel colour bins (4096 possible) that each cover at least 0.1 % of pixels.",
+   "units": "count",
+   "range": "1..1000 (bounded by 1/0.001)",
+   "known_failure_modes": "Anti-aliased text and photos inflate the count; a 0.1 % threshold ignores small accents; sensitive to gradients.",
+   "gaming_risk": "Medium: reduced by flattening imagery; says nothing about palette quality.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "colour_entropy_bits",
+   "group": "image",
+   "definition": "Shannon entropy (base 2) of the pixel distribution over the 4096 quantised colour bins.",
+   "units": "bits",
+   "range": "0..12",
+   "known_failure_modes": "Dominated by photographic content; insensitive to which colours are used or whether they harmonise.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "chromatic_share",
+   "group": "image",
+   "definition": "Share of pixels with HSV saturation >= 0.2 and value >= 0.2.",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "Thresholds are arbitrary; warm off-whites fall below the threshold.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "hue_mean_deg",
+   "group": "image",
+   "definition": "Circular mean of HSV hue over chromatic pixels (see chromatic_share); null if there are none.",
+   "units": "degrees",
+   "range": "0..360 or null",
+   "known_failure_modes": "Meaningless when hue_concentration is low (multi-hue pages); HSV hue is not perceptually uniform.",
+   "gaming_risk": "n/a (descriptor)",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "hue_concentration",
+   "group": "image",
+   "definition": "Mean resultant length of the hue angles of chromatic pixels (1 = a single hue, 0 = hues cancel).",
+   "units": "ratio",
+   "range": "0..1 or null",
+   "known_failure_modes": "Two opposite accent hues give ~0 although the palette is disciplined; weighted by area not salience.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "mean_saturation",
+   "group": "image",
+   "definition": "Mean HSV saturation over all pixels.",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "HSV saturation is high for dark, barely coloured pixels; not perceptual chroma.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "mean_luminance",
+   "group": "image",
+   "definition": "Mean Rec. 709 luma computed on gamma-encoded sRGB values (not linearised).",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "Not CIE relative luminance; mostly encodes light versus dark theme.",
+   "gaming_risk": "n/a (descriptor)",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "rms_contrast",
+   "group": "image",
+   "definition": "Standard deviation of the luma image (see mean_luminance).",
+   "units": "luma units",
+   "range": "0..0.5",
+   "known_failure_modes": "Global, not local: one large dark hero and a light page give a high value; unrelated to WCAG text contrast.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "edge_density",
+   "group": "image",
+   "definition": "Share of pixels whose Sobel gradient magnitude on the luma image (3x3 kernels, edge-replicated border) is >= 0.25. Used as a visual-complexity proxy.",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "Small text, photos and noise textures all raise it; threshold arbitrary; blur/video frames lower it; depends on device pixel ratio (fixed at 1).",
+   "gaming_risk": "High: lowered by blurring imagery or hiding text; raised by texture.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "mean_edge_magnitude",
+   "group": "image",
+   "definition": "Mean Sobel gradient magnitude on the luma image.",
+   "units": "luma gradient",
+   "range": "0..~5.66",
+   "known_failure_modes": "As edge_density, without a threshold.",
+   "gaming_risk": "High.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "symmetry_lr",
+   "group": "image",
+   "definition": "1 minus the mean absolute luma difference between the image and its left-right mirror.",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "Any mostly-empty page scores near 1; left-aligned text lowers it although the layout may be balanced; measures pixel mirror symmetry, not perceived balance.",
+   "gaming_risk": "High: empty pages score ~1.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "symmetry_tb",
+   "group": "image",
+   "definition": "1 minus the mean absolute luma difference between the image and its top-bottom mirror.",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "As symmetry_lr; rarely meaningful for full pages.",
+   "gaming_risk": "High.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "balance_lr",
+   "group": "image",
+   "definition": "1 - |L - R| / (L + R), where L and R are the sums of 'ink' (mean absolute RGB distance from the dominant colour) in the left and right halves. 1 when there is no ink.",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "Ink is defined relative to the dominant colour, so a page that is half one colour and half another is unstable; ignores salience.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "balance_tb",
+   "group": "image",
+   "definition": "As balance_lr for top and bottom halves.",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "Above-fold pages are normally top-heavy (navigation, hero).",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "mass_centre_x",
+   "group": "image",
+   "definition": "Horizontal centre of ink mass divided by image width (0.5 = centred).",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "As balance_lr.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "mass_centre_y",
+   "group": "image",
+   "definition": "Vertical centre of ink mass divided by image height.",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "As balance_tb.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "quadrant_balance",
+   "group": "image",
+   "definition": "1 minus the total-variation distance between the four-quadrant ink shares and the uniform distribution, rescaled so that all ink in one quadrant gives 0 and equal shares give 1. quadrant_mass_share lists the shares (TL, TR, BL, BR).",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "As balance_lr; asymmetric layouts are not worse layouts.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "colourfulness_hs",
+   "group": "image",
+   "definition": "Hasler and Suesstrunk colourfulness statistic: sqrt(sd(rg)^2 + sd(yb)^2) + 0.3*sqrt(mean(rg)^2 + mean(yb)^2), with rg = R-G and yb = (R+G)/2 - B on 0..255 values. The formula is used as published from recall (grade R for the citation); it was not validated here.",
+   "units": "index",
+   "range": "0..~200",
+   "known_failure_modes": "Calibrated on natural photographs, not interfaces; area-weighted.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "png_bytes_per_pixel",
+   "group": "image",
+   "definition": "Size in bytes of the image re-encoded with Pillow PNG (compress_level 6) divided by pixel count. Compression-based complexity proxy.",
+   "units": "bytes/pixel",
+   "range": "0..~3.1",
+   "known_failure_modes": "Dominated by photographs and gradients/noise; lossless size reacts strongly to film-grain overlays; encoder-version dependent.",
+   "gaming_risk": "High: grain/noise overlays inflate it; flat fills deflate it.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "jpeg_bytes_per_pixel",
+   "group": "image",
+   "definition": "Size in bytes of the image re-encoded with Pillow JPEG (quality 75, 4:2:0) divided by pixel count.",
+   "units": "bytes/pixel",
+   "range": "0..~1",
+   "known_failure_modes": "Sharp text is expensive in JPEG, so text-heavy pages look 'complex'; encoder-version dependent.",
+   "gaming_risk": "High.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "height_in_bands",
+   "group": "image",
+   "definition": "Image height divided by the band height (viewport height: 900 for 1440-wide images, 844 for 390-wide; otherwise min(height, 900) or --band-height).",
+   "units": "viewports",
+   "range": ">0; full pages capped at 12000 px (13.33 desktop, 14.22 mobile)",
+   "known_failure_modes": "Truncated by the 12000 px cap; lazy-loaded pages report their unexpanded height.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "rhythm_band_count",
+   "group": "image",
+   "definition": "Number of viewport-height bands in the image; a final partial band is kept only if at least half a band high.",
+   "units": "count",
+   "range": "1..15",
+   "known_failure_modes": "See height_in_bands. Computed on an UNSCROLLED full-page screenshot: Team H (RR-VE-VX-2026-0802 section 4.3) measured that such a capture held only 3.8-5.7 % of the content ink of a scroll-revealed page, so full-page and rhythm features are biased for reveal-animated pages.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "rhythm_density_variance",
+   "group": "image",
+   "definition": "Variance across bands of band density, where band density is the share of non-background pixels (not within 16/255 of the whole-image dominant colour). Null if fewer than 3 bands.",
+   "units": "ratio^2",
+   "range": "0..0.25 or null",
+   "known_failure_modes": "Pages that switch background colour between sections make every other-coloured band 'dense'; unscrolled lazy sections are blank; capped pages lose their ending. Computed on an UNSCROLLED full-page screenshot: Team H (RR-VE-VX-2026-0802 section 4.3) measured that such a capture held only 3.8-5.7 % of the content ink of a scroll-revealed page, so full-page and rhythm features are biased for reveal-animated pages.",
+   "gaming_risk": "Medium: alternating empty and full sections maximises it.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "rhythm_density_lag1",
+   "group": "image",
+   "definition": "Lag-1 autocorrelation of the band-density sequence: sum((x_t-m)(x_t+1-m)) / sum((x_t-m)^2). Positive = neighbouring screens are similar (smooth pacing); negative = alternation. Null if fewer than 3 bands or zero variance.",
+   "units": "correlation",
+   "range": "about -1..1 or null",
+   "known_failure_modes": "UNRELIABLE PER PAGE: with the 12000 px cap there are at most 13-14 bands; Team E estimated a standard error of about 0.28 per page, so single-page values cannot separate pacing patterns. With 3-14 bands the estimate is very noisy and biased towards negative values; band boundaries are arbitrary relative to section boundaries. Computed on an UNSCROLLED full-page screenshot: Team H (RR-VE-VX-2026-0802 section 4.3) measured that such a capture held only 3.8-5.7 % of the content ink of a scroll-revealed page, so full-page and rhythm features are biased for reveal-animated pages.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy",
+   "reliability_flag": "unreliable per page; prefer band variance and mean absolute step"
+  },
+  {
+   "name": "rhythm_edge_variance",
+   "group": "image",
+   "definition": "Variance across bands of band edge density (see edge_density).",
+   "units": "ratio^2",
+   "range": "0..0.25 or null",
+   "known_failure_modes": "As rhythm_density_variance. Computed on an UNSCROLLED full-page screenshot: Team H (RR-VE-VX-2026-0802 section 4.3) measured that such a capture held only 3.8-5.7 % of the content ink of a scroll-revealed page, so full-page and rhythm features are biased for reveal-animated pages.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "rhythm_edge_lag1",
+   "group": "image",
+   "definition": "Lag-1 autocorrelation of the band edge-density sequence.",
+   "units": "correlation",
+   "range": "about -1..1 or null",
+   "known_failure_modes": "UNRELIABLE PER PAGE: with the 12000 px cap there are at most 13-14 bands; Team E estimated a standard error of about 0.28 per page, so single-page values cannot separate pacing patterns. As rhythm_density_lag1. Computed on an UNSCROLLED full-page screenshot: Team H (RR-VE-VX-2026-0802 section 4.3) measured that such a capture held only 3.8-5.7 % of the content ink of a scroll-revealed page, so full-page and rhythm features are biased for reveal-animated pages.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy",
+   "reliability_flag": "unreliable per page; prefer band variance and mean absolute step"
+  },
+  {
+   "name": "rhythm_colourfulness_variance",
+   "group": "image",
+   "definition": "Variance across bands of band colourfulness (see colourfulness_hs).",
+   "units": "index^2",
+   "range": ">=0 or null",
+   "known_failure_modes": "As rhythm_density_variance. Computed on an UNSCROLLED full-page screenshot: Team H (RR-VE-VX-2026-0802 section 4.3) measured that such a capture held only 3.8-5.7 % of the content ink of a scroll-revealed page, so full-page and rhythm features are biased for reveal-animated pages.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "rhythm_colourfulness_lag1",
+   "group": "image",
+   "definition": "Lag-1 autocorrelation of the band colourfulness sequence.",
+   "units": "correlation",
+   "range": "about -1..1 or null",
+   "known_failure_modes": "UNRELIABLE PER PAGE: with the 12000 px cap there are at most 13-14 bands; Team E estimated a standard error of about 0.28 per page, so single-page values cannot separate pacing patterns. As rhythm_density_lag1. Computed on an UNSCROLLED full-page screenshot: Team H (RR-VE-VX-2026-0802 section 4.3) measured that such a capture held only 3.8-5.7 % of the content ink of a scroll-revealed page, so full-page and rhythm features are biased for reveal-animated pages.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy",
+   "reliability_flag": "unreliable per page; prefer band variance and mean absolute step"
+  },
+  {
+   "name": "text_area_share_fold / text_area_share_full",
+   "group": "dom",
+   "definition": "Share of 4 px grid cells in the region (first viewport / page capped at 12000 px) whose centre lies inside a client rect of a visible, non-whitespace text node (Range.getClientRects), union counted once.",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "Text drawn in canvas/WebGL, images or SVG paths is not counted; text hidden by overflow clipping, off-screen transforms or zero-opacity ancestors may be counted; at most 6000 boxes are read.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "image_area_share_fold / image_area_share_full",
+   "group": "dom",
+   "definition": "Share of 4 px grid cells in the region whose centre lies inside the bounding box of a visible img, video, canvas, picture, svg, or element with a CSS background-image url().",
+   "units": "ratio",
+   "range": "0..1",
+   "known_failure_modes": "A full-viewport canvas or background wrapper counts as 1 even if mostly empty; gradient backgrounds without url() are not counted; overlaps with text.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "type_distinct_families",
+   "group": "dom",
+   "definition": "Number of distinct first-listed computed font-family names that each carry at least 1 % of visible characters.",
+   "units": "count",
+   "range": ">=0",
+   "known_failure_modes": "First-listed family may not be the one rendered (fallback); icon fonts count; canvas text invisible.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "type_distinct_sizes",
+   "group": "dom",
+   "definition": "Number of distinct computed font sizes (rounded to 0.5 px) each carrying at least 1 % of visible characters.",
+   "units": "count",
+   "range": ">=0",
+   "known_failure_modes": "Fluid type yields many sizes that differ trivially.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "type_body_size_px",
+   "group": "dom",
+   "definition": "Computed font size carrying the most visible characters (character-weighted mode).",
+   "units": "CSS px",
+   "range": ">0 or null",
+   "known_failure_modes": "On sparse hero pages the 'body' size is a navigation or caption size.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "type_largest_size_px",
+   "group": "dom",
+   "definition": "Largest computed font size among visible text nodes.",
+   "units": "CSS px",
+   "range": ">0 or null",
+   "known_failure_modes": "A single decorative glyph sets the value; clipped giant type counts.",
+   "gaming_risk": "Medium.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "type_size_ratio",
+   "group": "dom",
+   "definition": "type_largest_size_px / type_body_size_px.",
+   "units": "ratio",
+   "range": ">=1 or null",
+   "known_failure_modes": "Inherits both failure modes above; unbounded.",
+   "gaming_risk": "Medium: one oversized element raises it.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "dom_node_count",
+   "group": "dom",
+   "definition": "document.querySelectorAll('*').length after settle.",
+   "units": "count",
+   "range": ">=1",
+   "known_failure_modes": "Shadow DOM and iframes are not traversed; canvas sites have tiny DOMs.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "dom_img_count, dom_heading_count, dom_h1_count, dom_link_count, dom_button_count, dom_canvas_count, dom_video_count",
+   "group": "dom",
+   "definition": "Counts of img; h1-h6; h1; a[href]; button/[role=button]/input button+submit; canvas; video elements.",
+   "units": "count",
+   "range": ">=0",
+   "known_failure_modes": "Markup conventions vary (div buttons, headings as divs).",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "dom_webgl_present",
+   "group": "dom",
+   "definition": "1 if any canvas getContext call requested a webgl/webgl2/webgpu context (recorded by an init-script wrapper), else 0.",
+   "units": "0/1",
+   "range": "0|1",
+   "known_failure_modes": "Contexts created in workers/OffscreenCanvas are missed; headless software GL may make sites fall back.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "dom_animations_running",
+   "group": "dom",
+   "definition": "Number of Animation objects from document.getAnimations() with playState 'running' at measurement time.",
+   "units": "count",
+   "range": ">=0",
+   "known_failure_modes": "Only CSS/Web Animations; JS (requestAnimationFrame, GSAP) and WebGL motion are invisible.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "dom_elements_with_transition",
+   "group": "dom",
+   "definition": "Number of elements whose computed transition-duration has a non-zero component.",
+   "units": "count",
+   "range": ">=0",
+   "known_failure_modes": "Declared, not perceived, motion.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "dom_text_chars_visible",
+   "group": "dom",
+   "definition": "Non-whitespace characters in visible text nodes.",
+   "units": "count",
+   "range": ">=0",
+   "known_failure_modes": "See text_area_share.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "page_height_viewports",
+   "group": "dom",
+   "definition": "Document scroll height divided by viewport height (uncapped).",
+   "units": "viewports",
+   "range": ">=1",
+   "known_failure_modes": "Scroll-jacked or virtual-scroll sites report 1; lazy pages under-report.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "transfer_bytes_cdp",
+   "group": "dom",
+   "definition": "Sum of encodedDataLength over Network.loadingFinished events from navigation start until the DOM statistics are read (load event + 5 s).",
+   "units": "bytes",
+   "range": ">=0",
+   "known_failure_modes": "Stops at measurement time; streaming media and late lazy loads excluded; depends on proxy and cache state (cold).",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "transfer_bytes_resource_timing",
+   "group": "dom",
+   "definition": "Sum of PerformanceResourceTiming.transferSize plus the navigation entry.",
+   "units": "bytes",
+   "range": ">=0",
+   "known_failure_modes": "Cross-origin resources without Timing-Allow-Origin report 0; systematically lower than transfer_bytes_cdp.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "load_event_end_ms, dom_content_loaded_ms, response_start_ms, goto_ms",
+   "group": "dom",
+   "definition": "Navigation Timing values relative to navigation start; goto_ms is wall-clock time for page.goto to resolve at the load event.",
+   "units": "ms",
+   "range": ">=0; load_event_end_ms is 0 if the load event did not fire",
+   "known_failure_modes": "Measured once, through an egress proxy, from one location, cold cache: a network measurement of this session, not a site property.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "fold_stable_over_gap",
+   "group": "dom",
+   "definition": "1 if two above-fold screenshots taken 3 s apart (5 s and 8 s after load) are byte-identical, else 0.",
+   "units": "0/1",
+   "range": "0|1",
+   "known_failure_modes": "Any animation, carousel, video or cursor effect gives 0; identical does not prove the page finished loading.",
+   "gaming_risk": "Low.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "rhythm_density_mean_abs_step",
+   "group": "image",
+   "definition": "Mean absolute difference in band density between consecutive viewport-height bands. Null if fewer than 3 bands.",
+   "units": "same as the band statistic",
+   "range": ">=0 or null",
+   "known_failure_modes": "Band boundaries are arbitrary relative to section boundaries; unscrolled captures of scroll-revealed pages are mostly blank (Team H, RR-VE-VX-2026-0802 section 4.3); truncated by the 12000 px cap.",
+   "gaming_risk": "Medium: alternating empty and full sections maximises it.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "rhythm_edge_mean_abs_step",
+   "group": "image",
+   "definition": "Mean absolute difference in band edge density between consecutive viewport-height bands. Null if fewer than 3 bands.",
+   "units": "same as the band statistic",
+   "range": ">=0 or null",
+   "known_failure_modes": "Band boundaries are arbitrary relative to section boundaries; unscrolled captures of scroll-revealed pages are mostly blank (Team H, RR-VE-VX-2026-0802 section 4.3); truncated by the 12000 px cap.",
+   "gaming_risk": "Medium: alternating empty and full sections maximises it.",
+   "validation_status": "unvalidated proxy"
+  },
+  {
+   "name": "rhythm_colourfulness_mean_abs_step",
+   "group": "image",
+   "definition": "Mean absolute difference in band colourfulness between consecutive viewport-height bands. Null if fewer than 3 bands.",
+   "units": "same as the band statistic",
+   "range": ">=0 or null",
+   "known_failure_modes": "Band boundaries are arbitrary relative to section boundaries; unscrolled captures of scroll-revealed pages are mostly blank (Team H, RR-VE-VX-2026-0802 section 4.3); truncated by the 12000 px cap.",
+   "gaming_risk": "Medium: alternating empty and full sections maximises it.",
+   "validation_status": "unvalidated proxy"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "evaluator": "ai",
+ "label": "AI visual inspection of downscaled contact sheets of desktop-1440x900/default above-fold captures (run1). This is an AI reading of thumbnails, not human judgement, and not an aesthetic rating: it only records what kind of frame was captured.",
+ "date": "2026-12-19",
+ "inspected": 49,
+ "categories": {
+  "blank_or_preloader_frame": ["VXS-5A0495", "VXS-402630", "VXS-B0015E", "VXS-09F95F", "VXS-914C1A"],
+  "consent_dialog_dominates_fold": ["VXS-B88296", "VXS-D85D0D", "VXS-D28F8A"],
+  "consent_banner_partial": ["VXS-EBA99A", "VXS-064D5D", "VXS-EAC92D", "VXS-2E22FF", "VXS-05E567", "VXS-CCF789", "VXS-B2650E"],
+  "defunct_or_placeholder_page": ["VXS-CFCC47"]
+ },
+ "sensitivity_exclusion_set": ["blank_or_preloader_frame", "consent_dialog_dominates_fold", "defunct_or_placeholder_page"],
+ "limits": "Thumbnails at 360x225; small banners can be missed; a dark hero and a preloader can look alike. Single AI pass, no second annotator, no reliability estimate."
+}

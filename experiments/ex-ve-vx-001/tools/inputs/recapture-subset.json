@@ -1,0 +1,16 @@
+{
+ "rule": "included site_ids ordered by SHA-256('vx-pilot-1:recapture:'+site_id), first 10",
+ "n_eligible": 49,
+ "selected": [
+  "VXS-E5FE9F",
+  "VXS-5A0495",
+  "VXS-728B51",
+  "VXS-A70AE1",
+  "VXS-C1BC71",
+  "VXS-2D3CF4",
+  "VXS-B1330F",
+  "VXS-EB34C5",
+  "VXS-E64B8A",
+  "VXS-914C1A"
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "source": "https://www.csswinner.com/ listings /winners, /monthlywinners, /nominees, /stars and each entry detail page",
+ "retrieved": "2026-12-19",
+ "selection_rule": "first 8 entries of /winners (SOTD), first 8 of /monthlywinners (SOTM), first 6 of /nominees, first 6 of /stars, in listing order as served",
+ "note": "scores are the awarding body's own published numbers as parsed; the Design score was not parsed (null)",
+ "entries": [
+  {
+   "listing": "winners",
+   "tier": "Site of the Day (SOTD)",
+   "detail": "https://www.csswinner.com/details/format-3/19640",
+   "label": "SOTD 19 Dec 2026",
+   "url": "https://format-3.co",
+   "title": "Format-3",
+   "category": "DesignAgency",
+   "country": "United Kingdom",
+   "credit": "Format-3",
+   "badge": "Site of the Day 19 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.7,
+    "Content": 7.6,
+    "Score": 7.6
+   }
+  },
+  {
+   "listing": "winners",
+   "tier": "Site of the Day (SOTD)",
+   "detail": "https://www.csswinner.com/details/the-hapax/19637",
+   "label": "SOTD 18 Dec 2026",
+   "url": "https://the-hapax.com/en/",
+   "title": "The Hapax",
+   "category": "Games-Entertainment",
+   "country": "Italy",
+   "credit": "Gianluca Rinaldi",
+   "badge": "Site of the Day 18 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.7,
+    "Content": 7.6,
+    "Score": 7.7
+   }
+  },
+  {
+   "listing": "winners",
+   "tier": "Site of the Day (SOTD)",
+   "detail": "https://www.csswinner.com/details/disc-archive/19636",
+   "label": "SOTD 17 Dec 2026",
+   "url": "https://discarchive.art",
+   "title": "DISC\u2122 Archive",
+   "category": "Music",
+   "country": "United States",
+   "credit": "Yi Xiang",
+   "badge": "Site of the Day 17 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.9,
+    "Content": 7.8,
+    "Score": 7.9
+   }
+  },
+  {
+   "listing": "winners",
+   "tier": "Site of the Day (SOTD)",
+   "detail": "https://www.csswinner.com/details/vivian-rosenthal/19629",
+   "label": "SOTD 16 Dec 2026",
+   "url": "https://vivianrosenthal.com",
+   "title": "Vivian Rosenthal",
+   "category": "Portfolio",
+   "country": "Serbia",
+   "credit": "Artemii Lebedev",
+   "badge": "Site of the Day 16 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.7,
+    "Content": 7.7,
+    "Score": 7.7
+   }
+  },
+  {
+   "listing": "winners",
+   "tier": "Site of the Day (SOTD)",
+   "detail": "https://www.csswinner.com/details/shah-studios/19630",
+   "label": "SOTD 15 Dec 2026",
+   "url": "https://shahstudios.xyz",
+   "title": "Shah Studios",
+   "category": "Portfolio",
+   "country": "United States",
+   "credit": "Priyam Shah",
+   "badge": "Site of the Day 15 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.8,
+    "Content": 7.8,
+    "Score": 7.8
+   }
+  },
+  {
+   "listing": "winners",
+   "tier": "Site of the Day (SOTD)",
+   "detail": "https://www.csswinner.com/details/frantz-lamothe-the-round-gallery/19627",
+   "label": "SOTD 14 Dec 2026",
+   "url": "https://frantz-lamothe.com",
+   "title": "Frantz Lamothe \u2013 The Round Gallery",
+   "category": "Art-Artistic",
+   "country": "Germany",
+   "credit": null,
+   "badge": "Site of the Day 14 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.7,
+    "Content": 7.6,
+    "Score": 7.7
+   }
+  },
+  {
+   "listing": "winners",
+   "tier": "Site of the Day (SOTD)",
+   "detail": "https://www.csswinner.com/details/meraia/19616",
+   "label": "SOTD 12 Dec 2026",
+   "url": "https://meraia.it/en/",
+   "title": "Meraia",
+   "category": "Business-Corporate",
+   "country": "Italy",
+   "credit": "Meraia",
+   "badge": "Site of the Day 12 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.6,
+    "Content": 7.6,
+    "Score": 7.6
+   }
+  },
+  {
+   "listing": "winners",
+   "tier": "Site of the Day (SOTD)",
+   "detail": "https://www.csswinner.com/details/enniszcom/19623",
+   "label": "SOTD 11 Dec 2026",
+   "url": "https://ennisz.com",
+   "title": "ENNISZ.COM",
+   "category": "Portfolio",
+   "country": "United States",
+   "credit": "Ennis Zhuang",
+   "badge": "Site of the Day 11 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.6,
+    "Content": 7.6,
+    "Score": 7.7
+   }
+  },
+  {
+   "listing": "monthlywinners",
+   "tier": "Site of the Month (SOTM)",
+   "detail": "https://www.csswinner.com/details/a-day-seasons-of-youth/19596",
+   "label": "SOTM November 2026",
+   "url": "https://aday.daikifujita.com",
+   "title": "A DAY \u2014 Seasons of Youth",
+   "category": "Art-Artistic",
+   "country": "Japan",
+   "credit": "Daiki Fujita",
+   "badge": "Site of the Month November 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.8,
+    "Content": 7.7,
+    "Score": 7.8
+   }
+  },
+  {
+   "listing": "monthlywinners",
+   "tier": "Site of the Month (SOTM)",
+   "detail": "https://www.csswinner.com/details/daiki-fujita-portfolio/19490",
+   "label": "SOTM October 2026",
+   "url": "https://daikifujita.com",
+   "title": "Daiki Fujita \u2014 Portfolio",
+   "category": "Portfolio",
+   "country": "Japan",
+   "credit": "Daiki Fujita",
+   "badge": "Site of the Month October 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 8.0,
+    "Content": 7.9,
+    "Score": 8.1
+   }
+  },
+  {
+   "listing": "monthlywinners",
+   "tier": "Site of the Month (SOTM)",
+   "detail": "https://www.csswinner.com/details/lisa/19413",
+   "label": "SOTM September 2026",
+   "url": "https://lisa.locomotive.ca/en",
+   "title": "L.I.S.A.",
+   "category": "Technology",
+   "country": "Canada",
+   "credit": "Locomotive",
+   "badge": "Site of the Month September 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 8.0,
+    "Content": 8.0,
+    "Score": 8.1
+   }
+  },
+  {
+   "listing": "monthlywinners",
+   "tier": "Site of the Month (SOTM)",
+   "detail": "https://www.csswinner.com/details/haoqidesign/19371",
+   "label": "SOTM August 2026",
+   "url": "https://haoqi.design",
+   "title": "HAOQI.DESIGN",
+   "category": "DesignAgency",
+   "country": "China",
+   "credit": null,
+   "badge": "Site of the Month August 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 8.1,
+    "Content": 7.9,
+    "Score": 8.0
+   }
+  },
+  {
+   "listing": "monthlywinners",
+   "tier": "Site of the Month (SOTM)",
+   "detail": "https://www.csswinner.com/details/studio-k95/19284",
+   "label": "SOTM July 2026",
+   "url": "https://k95.it",
+   "title": "Studio K95",
+   "category": "DesignAgency",
+   "country": "Italy",
+   "credit": null,
+   "badge": "Site of the Month July 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 8.9,
+    "Content": 7.8,
+    "Score": 8.2
+   }
+  },
+  {
+   "listing": "monthlywinners",
+   "tier": "Site of the Month (SOTM)",
+   "detail": "https://www.csswinner.com/details/lama-lama/19255",
+   "label": "SOTM June 2026",
+   "url": "https://lamalama.com",
+   "title": "Lama Lama",
+   "category": "DesignAgency",
+   "country": "Netherlands",
+   "credit": null,
+   "badge": "Site of the Month June 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 8.0,
+    "Content": 8.1,
+    "Score": 8.0
+   }
+  },
+  {
+   "listing": "monthlywinners",
+   "tier": "Site of the Month (SOTM)",
+   "detail": "https://www.csswinner.com/details/gq-ap-the-extraordinary-lab/19199",
+   "label": "SOTM May 2026",
+   "url": "https://www.gq.com/sponsored/story/the-extraordinary-lab",
+   "title": "GQ & AP The Extraordinary Lab",
+   "category": "Fashion",
+   "country": "France",
+   "credit": null,
+   "badge": "Site of the Month May 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 8.1,
+    "Content": 8.1,
+    "Score": 8.1
+   }
+  },
+  {
+   "listing": "monthlywinners",
+   "tier": "Site of the Month (SOTM)",
+   "detail": "https://www.csswinner.com/details/oryzo-ai/19168",
+   "label": "SOTM April 2026",
+   "url": "https://oryzo.ai",
+   "title": "Oryzo AI",
+   "category": "Art-Artistic",
+   "country": "United Kingdom",
+   "credit": "Lusion",
+   "badge": "Site of the Month April 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 8.0,
+    "Content": 8.2,
+    "Score": 8.1
+   }
+  },
+  {
+   "listing": "nominees",
+   "tier": "Nominee",
+   "detail": "https://www.csswinner.com/details/bad-santa/19675",
+   "label": "Nominee 19 Dec",
+   "url": "https://blacklead-bad-santa.webflow.io/",
+   "title": "Bad Santa",
+   "category": "Games-Entertainment",
+   "country": "Ukraine",
+   "credit": "Blacklead Studio",
+   "badge": "Nominee 19 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": null,
+    "Content": null,
+    "Score": null
+   }
+  },
+  {
+   "listing": "nominees",
+   "tier": "Nominee",
+   "detail": "https://www.csswinner.com/details/small-things-big-world/19674",
+   "label": "Nominee 19 Dec",
+   "url": "https://small-things-big-world.vercel.app/",
+   "title": "Small Things, Big World.",
+   "category": "Art-Artistic",
+   "country": "Japan",
+   "credit": "Hiromu Otsubo",
+   "badge": "Nominee 19 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": null,
+    "Content": null,
+    "Score": null
+   }
+  },
+  {
+   "listing": "nominees",
+   "tier": "Nominee",
+   "detail": "https://www.csswinner.com/details/waverun-media/19673",
+   "label": "Nominee 19 Dec",
+   "url": "https://waverunmedia.com",
+   "title": "WaveRun Media",
+   "category": "Business-Corporate",
+   "country": "United States",
+   "credit": "PopArt Studio doo",
+   "badge": "Nominee 19 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": null,
+    "Content": null,
+    "Score": null
+   }
+  },
+  {
+   "listing": "nominees",
+   "tier": "Nominee",
+   "detail": "https://www.csswinner.com/details/samurai-greg-rsum-adventure/19672",
+   "label": "Nominee 19 Dec",
+   "url": "https://rzeczko.com",
+   "title": "Samurai Greg - R\u00e9sum\u00e9 Adventure",
+   "category": "Portfolio",
+   "country": "United States",
+   "credit": null,
+   "badge": "Nominee 19 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": null,
+    "Content": null,
+    "Score": null
+   }
+  },
+  {
+   "listing": "nominees",
+   "tier": "Nominee",
+   "detail": "https://www.csswinner.com/details/zeus-accounting-tax/19671",
+   "label": "Nominee 19 Dec",
+   "url": "https://zeus.com.ec/",
+   "title": "ZEUS \u2014 Accounting & Tax",
+   "category": "Business-Corporate",
+   "country": "Ecuador",
+   "credit": "Gio Galarza",
+   "badge": "Nominee 19 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": null,
+    "Content": null,
+    "Score": null
+   }
+  },
+  {
+   "listing": "nominees",
+   "tier": "Nominee",
+   "detail": "https://www.csswinner.com/details/prevent-security-reimagined/19670",
+   "label": "Nominee 18 Dec",
+   "url": "https://www.prevent.es",
+   "title": "PREVENT \u2014 Security Reimagined",
+   "category": "Services",
+   "country": "Spain",
+   "credit": "Adrian Rodr\u00edguez Mart\u00edn",
+   "badge": "Nominee 18 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": null,
+    "Content": null,
+    "Score": null
+   }
+  },
+  {
+   "listing": "stars",
+   "tier": "Star",
+   "detail": "https://www.csswinner.com/details/monolith-gaming/19635",
+   "label": "Star 19 Dec",
+   "url": "https://monolithgaming.org",
+   "title": "Monolith Gaming",
+   "category": "Games-Entertainment",
+   "country": "United States",
+   "credit": null,
+   "badge": "Star 19 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.5,
+    "Content": 7.3,
+    "Score": 7.4
+   }
+  },
+  {
+   "listing": "stars",
+   "tier": "Star",
+   "detail": "https://www.csswinner.com/details/cerillas-para-la-revuelta/19615",
+   "label": "Star 17 Dec",
+   "url": "https://www.cerillasparalarevuelta.com/",
+   "title": "Cerillas para la Revuelta",
+   "category": "Events",
+   "country": "Spain",
+   "credit": "Federico Jassin & Natalia Castro ",
+   "badge": "Star 17 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.6,
+    "Content": 7.4,
+    "Score": 7.5
+   }
+  },
+  {
+   "listing": "stars",
+   "tier": "Star",
+   "detail": "https://www.csswinner.com/details/hiromu-otsubo-a-story-in-shadows/19614",
+   "label": "Star 18 Dec",
+   "url": "https://hiromuotsubo.me",
+   "title": "Hiromu Otsubo \u2014 A Story in Shadows",
+   "category": "Portfolio",
+   "country": "Japan",
+   "credit": "Hiromu Otsubo",
+   "badge": "Star 18 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.5,
+    "Content": 7.4,
+    "Score": 7.5
+   }
+  },
+  {
+   "listing": "stars",
+   "tier": "Star",
+   "detail": "https://www.csswinner.com/details/tsukioka-onsen-imai/19613",
+   "label": "Star 16 Dec",
+   "url": "https://imai-tsukioka.com/",
+   "title": "Tsukioka Onsen Imai",
+   "category": "Hotel-Restaurant",
+   "country": "Japan",
+   "credit": "SEESAW",
+   "badge": "Star 16 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.5,
+    "Content": 7.3,
+    "Score": 7.4
+   }
+  },
+  {
+   "listing": "stars",
+   "tier": "Star",
+   "detail": "https://www.csswinner.com/details/kocoro-studio/19610",
+   "label": "Star 15 Dec",
+   "url": "https://kocoro.co",
+   "title": "Kocoro Studio",
+   "category": "DesignAgency",
+   "country": "Spain",
+   "credit": "Kocoro Studio",
+   "badge": "Star 15 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.5,
+    "Content": 7.4,
+    "Score": 7.5
+   }
+  },
+  {
+   "listing": "stars",
+   "tier": "Star",
+   "detail": "https://www.csswinner.com/details/see-italy/19606",
+   "label": "Star 14 Dec",
+   "url": "https://seeitalytravel.com",
+   "title": "See Italy",
+   "category": "Tour-Travel",
+   "country": "Italy",
+   "credit": "NOOO Agency",
+   "badge": "Star 14 Dec 2026",
+   "scores": {
+    "Design": null,
+    "Usability": 7.5,
+    "Content": 7.6,
+    "Score": 7.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "retrieved": "2026-12-19",
+ "method": "curl -sL -m 25..30 -A 'Mozilla/5.0 (compatible; research)', one attempt per URL unless stated; HTTP code as returned through the session egress proxy",
+ "sources": [
+  {"source": "CSS Winner", "url": "https://www.csswinner.com/", "http": 200, "used": true, "outcome": "Listings /winners (SOTD), /monthlywinners (SOTM), /nominees, /stars and 28 entry detail pages retrieved; robots.txt does not disallow these paths. Only body used for W/N."},
+  {"source": "The FWA", "url": "https://thefwa.com/", "http": 200, "used": false, "outcome": "Home page and RSS feed /feed/winners.xml (50 items) retrieved. Winner pages are client-rendered and the project URL is only served by /api/, which robots.txt disallows. Excluded as a W source: project URLs not obtainable within robots.txt.", "protocol_deviation": "Two requests to /api/winners were made before robots.txt was read. The responses were deleted and no data from them is used anywhere."},
+  {"source": "Webby Awards winners gallery", "url": "https://winners.webbyawards.com/", "http": 200, "used": false, "outcome": "Gallery is a client-rendered application; robots.txt disallows /api/. Not mined."},
+  {"source": "Webby Awards main site", "url": "https://www.webbyawards.com/", "http": 200, "used": false, "outcome": "Reachable; no winner listing with site URLs located in the time available."},
+  {"source": "CSS Design Awards", "url": "https://www.cssdesignawards.com/", "http": 502, "used": false, "outcome": "Unreachable (502 via proxy)."},
+  {"source": "Awwwards", "url": "https://www.awwwards.com/", "http": null, "used": false, "outcome": "Unreachable (no response within 25 s)."},
+  {"source": "D&AD", "url": "https://www.dandad.org/", "http": 200, "used": false, "outcome": "Home page reachable; awards archive not mined in this pilot (time budget). Not evidence of absence."},
+  {"source": "Communication Arts", "url": "https://www.commarts.com/webpicks", "http": 200, "used": false, "outcome": "Page reachable but the Webpicks listing is not in the static HTML (loaded dynamically); /robots.txt returns the site 404 page. Not mined."},
+  {"source": "Wikidata Query Service", "url": "https://query.wikidata.org/sparql", "http": 200, "used": true, "outcome": "Used as the neutral sampling frame for controls (9 industry frames, 3167 rows)."},
+  {"source": "Wikidata API / Wikipedia API", "url": "https://www.wikidata.org/w/api.php ; https://en.wikipedia.org/w/api.php", "http": 429, "used": false, "outcome": "Rate-limited (429); not retried."}
+ ],
+ "consequence": "W and N come from one awarding body (CSS Winner). No W/N record relies on recalled award claims; zero evidence_grade R records exist in the pilot list."
+}
