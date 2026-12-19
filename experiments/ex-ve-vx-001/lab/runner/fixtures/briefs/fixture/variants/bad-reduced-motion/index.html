@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewater Field Notes</title>
+<style>
+:root{--ink:#1c2430;--paper:#fbfaf7;--accent:#0b5cad}
+*{box-sizing:border-box}
+html{font-size:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.5}
+.skip{position:absolute;left:1rem;top:-4rem;background:#fff;color:#0b3d75;padding:.75rem 1rem;border:2px solid #0b3d75}
+.skip:focus{top:1rem}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid #0b3d75;outline-offset:3px}
+header{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1rem 1.5rem;border-bottom:1px solid #c9c4b8}
+nav ul{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+nav a{display:inline-block;padding:.5rem .75rem}
+main{max-width:60rem;margin:0 auto;padding:1.5rem}
+h1{font-size:2.75rem;line-height:1.1;margin:2rem 0 1rem}
+h2{font-size:1.75rem;margin:2.5rem 0 .75rem}
+h3{font-size:1.25rem;margin:1.5rem 0 .5rem}
+.cta{display:inline-block;background:#0b3d75;color:#fff;padding:.9rem 1.4rem;text-decoration:none;border-radius:.25rem;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.card{border:1px solid #c9c4b8;padding:1rem;background:#fff}
+.mark{width:3rem;height:3rem}
+footer{padding:2rem 1.5rem;border-top:1px solid #c9c4b8}
+section{min-height:28rem}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(40px)}}.mark{animation:drift 2s ease-in-out infinite alternate}.paused .mark{animation-play-state:paused}.low{opacity:0}.low.shown{opacity:1}.pause{padding:.75rem 1rem;font:inherit}</style>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a href="#main" aria-label="Tidewater Field Notes, top of page"><svg class="mark" viewBox="0 0 10 10" role="img" aria-label="Tide gauge mark"><circle cx="5" cy="5" r="4" fill="#0b5cad"/></svg></a>
+  <nav aria-label="Primary"><ul>
+    <li><a href="#method">Method</a></li>
+    <li><a href="#entries">Entries</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main" tabindex="-1">
+  <section id="top">
+    <h1>Tidewater Field Notes</h1>
+    <p class="lede">A fixture page for the laboratory runner’s own tests.</p>
+    
+    <p><a class="cta" data-cta="primary" href="#entries">Read the notes</a></p>
+  </section>
+  <section id="method">
+    <h2>How the notes are kept</h2>
+    <p class="method-copy">Each entry records one tide, one place and one observation. Nothing here is real data.</p>
+    <p><button type="button" class="pause" id="pause">Pause motion</button></p>
+  </section>
+  <section id="entries">
+    <h2>Recent entries</h2>
+    <div class="cards">
+      <article class="card"><h3>Low water</h3><p class="low">The sandbar showed for eleven minutes.</p></article>
+      <article class="card"><h3>High water</h3><p>The harbour steps were covered to the seventh tread.</p></article>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Write to the keeper</h2>
+    <p><a href="mailto:keeper@example.com">keeper@example.com</a></p>
+  </section>
+</main>
+<footer><p>© 2026 Tidewater fixture. Invented content.</p></footer>
+<script>const show = (el) => el.classList.add("shown"); /* reveals only on a click that never comes */ document.querySelectorAll(".low").forEach((el) => el.addEventListener("click", () => show(el))); document.getElementById("pause").addEventListener("click", () => document.body.classList.toggle("paused"));</script>
+</body>
+</html>

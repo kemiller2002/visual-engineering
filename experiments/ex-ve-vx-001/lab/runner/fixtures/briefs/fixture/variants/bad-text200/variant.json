@@ -1,0 +1,15 @@
+{
+  "brief": "fixture",
+  "variant": "bad-text200",
+  "level": "fixture defect",
+  "concept": "Fixed-height boxes in px that clip and overlap enlarged text.",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Fixed-height boxes in px that clip and overlap enlarged text."
+  ],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}

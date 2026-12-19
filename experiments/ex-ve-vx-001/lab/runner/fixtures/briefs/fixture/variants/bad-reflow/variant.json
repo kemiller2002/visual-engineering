@@ -1,0 +1,15 @@
+{
+  "brief": "fixture",
+  "variant": "bad-reflow",
+  "level": "fixture defect",
+  "concept": "A fixed 900 px wide block and a nowrap line clipped by overflow:hidden.",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "A fixed 900 px wide block and a nowrap line clipped by overflow:hidden."
+  ],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}

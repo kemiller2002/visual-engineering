@@ -1,0 +1,15 @@
+{
+  "brief": "fixture",
+  "variant": "bad-motion-safety",
+  "level": "fixture defect",
+  "concept": "A large block blinking five times per second, forever, with no pause control.",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "A large block blinking five times per second, forever, with no pause control."
+  ],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}

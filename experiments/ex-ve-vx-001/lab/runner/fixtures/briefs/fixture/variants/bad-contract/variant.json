@@ -1,0 +1,15 @@
+{
+  "brief": "fixture",
+  "variant": "bad-contract",
+  "level": "fixture defect",
+  "concept": "Requests a remote stylesheet and image, and prints its variant name.",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Requests a remote stylesheet and image, and prints its variant name."
+  ],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}

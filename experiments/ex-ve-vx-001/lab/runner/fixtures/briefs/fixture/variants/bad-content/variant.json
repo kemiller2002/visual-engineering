@@ -1,0 +1,15 @@
+{
+  "brief": "fixture",
+  "variant": "bad-content",
+  "level": "fixture defect",
+  "concept": "Rewords one content string, drops the #entries anchor and relabels the call to action.",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Rewords one content string, drops the #entries anchor and relabels the call to action."
+  ],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}

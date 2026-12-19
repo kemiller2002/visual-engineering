@@ -1,0 +1,15 @@
+{
+  "brief": "fixture",
+  "variant": "bad-reduced-motion",
+  "level": "fixture defect",
+  "concept": "Infinite animation that ignores the preference, and content that stays at opacity 0 unless JavaScript reveals it.",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Infinite animation that ignores the preference, and content that stays at opacity 0 unless JavaScript reveals it."
+  ],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}

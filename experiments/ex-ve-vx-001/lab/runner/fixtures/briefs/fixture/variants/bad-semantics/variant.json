@@ -1,0 +1,15 @@
+{
+  "brief": "fixture",
+  "variant": "bad-semantics",
+  "level": "fixture defect",
+  "concept": "Two h1, skipped heading level, missing lang, unnamed image and SVG, nameless button.",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Two h1, skipped heading level, missing lang, unnamed image and SVG, nameless button."
+  ],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}
