@@ -1,8 +1,8 @@
 {
   "generatedAt": "2026-07-22",
   "summary": {
-    "publishable source": 812,
-    "ambiguous": 416,
+    "publishable source": 835,
+    "ambiguous": 452,
     "generated output": 1,
     "archived": 2,
     "intake/unprocessed": 1,
@@ -602,6 +602,98 @@
       "classification": "publishable source"
     },
     {
+      "path": "content/projects/visual-excellence/agent-specification/RR-VE-VX-2026-0501--creative-director-agent-specification.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/agent-specification/RR-VE-VX-2026-0502--visual-critic-agent-specification.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/agent-specification/RR-VE-VX-2026-0503--creative-workflow-and-design-evolution-engine.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/evidence-registry/RR-VE-VX-2026-0D01--perception-and-aesthetics-evidence-registry.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0802--chromium-feature-and-reveal-cost-probe.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0B01--corpus-pilot-capture-and-feature-analysis.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0504--pipeline-versus-single-pass-experiment-design.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0D03--human-evaluation-protocols-first-impression-and-memorability.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0F01--lab-blind-evaluation-preregistration.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/hypothesis-registry/RR-VE-VX-2026-0D02--perception-hypotheses.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/requirements/RR-VE-VX-2026-0C02--proposed-forma-and-forma-studio-requirements.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-plan/visual-excellence-protocol-v0-1.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0601--adversarial-red-team-review.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0801--interaction-motion-and-technical-feasibility.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0901--commercial-validation-and-economics-of-visual-excellence.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0A01--award-intelligence-and-judging-methodology.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0A02--award-readiness-assessment.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0C01--forma-ecosystem-capability-map-and-gap-analysis.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0C03--echelon-website-baseline-audit.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0E01--cross-disciplinary-transfer-principles-and-rhythm.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0E02--emotional-art-direction-framework.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0E03--signature-moments-and-craftsmanship.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0E04--design-genetics-trait-registry-and-original-pattern-library.md",
+      "classification": "publishable source"
+    },
+    {
       "path": "content/README.md",
       "classification": "publishable source"
     },
@@ -763,6 +855,150 @@
     },
     {
       "path": "experiments/ex-ve-typ-001/README.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/feasibility-probes/README.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/briefs/enterprise/brief.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/briefs/enterprise/creation-log.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/briefs/occult/brief.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/briefs/occult/creation-log.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/briefs/photography/brief.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/briefs/photography/creation-log.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/README.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/runner/README.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/brief-pipeline-test/brief.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/prompts/blind-evaluator.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/prompts/creative-director.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/prompts/implementer.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/prompts/refiner.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/prompts/single-pass-iterated.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/prompts/single-pass.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/prompts/strategist.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/prompts/visual-critic.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/README.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/B-r1/work/art-direction.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/B-r1/work/concepts.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/B-r1/work/implementation-notes.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/B-r1/work/strategy.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/B-r2/work/art-direction.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/B-r2/work/concepts.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/B-r2/work/implementation-notes.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/B-r2/work/strategy.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/C-r1/work/art-direction.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/C-r1/work/concepts.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/C-r1/work/implementation-notes.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/C-r1/work/strategy.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/C-r2/work/art-direction.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/C-r2/work/concepts.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/C-r2/work/implementation-notes.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/pipeline/runs/C-r2/work/strategy.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/tools/README.md",
       "classification": "ambiguous"
     },
     {
