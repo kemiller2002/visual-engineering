@@ -1,0 +1,593 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/kemiller2002/visual-engineering/blob/main/framework/contracts/visual-review.schema.json",
+  "title": "Echelon Visual Review Record v0.1.0",
+  "type": "object",
+  "required": [
+    "format",
+    "standardVersion",
+    "repository",
+    "revision",
+    "reviewKind",
+    "decision",
+    "designSystem",
+    "requirements",
+    "environment",
+    "surfaces",
+    "captures",
+    "contrast",
+    "tokenUsage",
+    "observations",
+    "verdicts",
+    "unknowns",
+    "disposition"
+  ],
+  "properties": {
+    "format": {
+      "enum": [
+        "ve.visual-review/0.1"
+      ]
+    },
+    "standardVersion": {
+      "enum": [
+        "0.1.0"
+      ]
+    },
+    "repository": {
+      "type": "string",
+      "pattern": "^[^/]+/[^/]+$"
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 7
+    },
+    "reviewKind": {
+      "enum": [
+        "initial",
+        "decision-changed",
+        "unchanged-decision"
+      ]
+    },
+    "decision": {
+      "type": "object",
+      "required": [
+        "id",
+        "status",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "approved",
+            "provisional",
+            "unknown",
+            "not-applicable"
+          ]
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "designSystem": {
+      "type": "object",
+      "required": [
+        "name",
+        "version",
+        "colorContract",
+        "brand",
+        "modes"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "colorContract": {
+          "type": "string",
+          "minLength": 1
+        },
+        "brand": {
+          "type": "string",
+          "minLength": 1
+        },
+        "modes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "light",
+              "dark"
+            ]
+          }
+        }
+      }
+    },
+    "requirements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "environment": {
+      "type": "object",
+      "required": [
+        "browser",
+        "capturedAt"
+      ],
+      "properties": {
+        "browser": {
+          "type": "string",
+          "minLength": 1
+        },
+        "capturedAt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tool": {
+          "type": "string"
+        }
+      }
+    },
+    "surfaces": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "route",
+          "critical",
+          "states",
+          "colorCarriesCategory"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "route": {
+            "type": "string",
+            "minLength": 1
+          },
+          "critical": {
+            "type": "boolean"
+          },
+          "states": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "enum": [
+                "default",
+                "success",
+                "empty",
+                "error",
+                "unknown",
+                "loading",
+                "warning",
+                "selected",
+                "disabled"
+              ]
+            }
+          },
+          "colorCarriesCategory": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "captures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "surface",
+          "state",
+          "mode",
+          "viewport",
+          "condition",
+          "screenshot"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "surface": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mode": {
+            "enum": [
+              "light",
+              "dark"
+            ]
+          },
+          "viewport": {
+            "type": "number"
+          },
+          "zoom": {
+            "type": "number"
+          },
+          "focus": {
+            "type": "boolean"
+          },
+          "condition": {
+            "enum": [
+              "none",
+              "forced-colors",
+              "grayscale",
+              "protan",
+              "deutan",
+              "tritan"
+            ]
+          },
+          "screenshot": {
+            "type": "object",
+            "required": [
+              "path",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
+        }
+      }
+    },
+    "contrast": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "capture",
+          "element",
+          "role",
+          "foreground",
+          "background",
+          "ratio",
+          "kind",
+          "result"
+        ],
+        "properties": {
+          "capture": {
+            "type": "string",
+            "minLength": 1
+          },
+          "element": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "foreground": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "background": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "ratio": {
+            "type": "number"
+          },
+          "kind": {
+            "enum": [
+              "text",
+              "large-text",
+              "non-text"
+            ]
+          },
+          "result": {
+            "enum": [
+              "PASS",
+              "FAIL"
+            ]
+          }
+        }
+      }
+    },
+    "tokenUsage": {
+      "type": "object",
+      "required": [
+        "tool",
+        "result",
+        "unsupportedReferences",
+        "unapprovedLiterals"
+      ],
+      "properties": {
+        "tool": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "UNKNOWN",
+            "NOT_APPLICABLE",
+            "EXCEPTION"
+          ]
+        },
+        "unsupportedReferences": {
+          "type": "number"
+        },
+        "unapprovedLiterals": {
+          "type": "number"
+        },
+        "evidence": {
+          "type": "string"
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "reviewer",
+          "dimension",
+          "captures",
+          "finding",
+          "result"
+        ],
+        "properties": {
+          "reviewer": {
+            "type": "object",
+            "required": [
+              "kind",
+              "id",
+              "independent"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "human",
+                  "agent"
+                ]
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "independent": {
+                "type": "boolean"
+              }
+            }
+          },
+          "dimension": {
+            "enum": [
+              "tokenValidity",
+              "accessibilitySemantics",
+              "hierarchy"
+            ]
+          },
+          "captures": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "finding": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "UNKNOWN",
+              "NOT_APPLICABLE",
+              "EXCEPTION"
+            ]
+          }
+        }
+      }
+    },
+    "verdicts": {
+      "type": "object",
+      "required": [
+        "tokenValidity",
+        "accessibilitySemantics",
+        "hierarchyCoherence"
+      ],
+      "properties": {
+        "tokenValidity": {
+          "type": "object",
+          "required": [
+            "result",
+            "basis"
+          ],
+          "properties": {
+            "result": {
+              "enum": [
+                "PASS",
+                "FAIL",
+                "UNKNOWN",
+                "NOT_APPLICABLE",
+                "EXCEPTION"
+              ]
+            },
+            "basis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "exception": {
+              "type": "string"
+            }
+          }
+        },
+        "accessibilitySemantics": {
+          "type": "object",
+          "required": [
+            "result",
+            "basis"
+          ],
+          "properties": {
+            "result": {
+              "enum": [
+                "PASS",
+                "FAIL",
+                "UNKNOWN",
+                "NOT_APPLICABLE",
+                "EXCEPTION"
+              ]
+            },
+            "basis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "exception": {
+              "type": "string"
+            }
+          }
+        },
+        "hierarchyCoherence": {
+          "type": "object",
+          "required": [
+            "result",
+            "basis"
+          ],
+          "properties": {
+            "result": {
+              "enum": [
+                "PASS",
+                "FAIL",
+                "UNKNOWN",
+                "NOT_APPLICABLE",
+                "EXCEPTION"
+              ]
+            },
+            "basis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "exception": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "rule",
+          "scope",
+          "reason",
+          "owner",
+          "reviewTrigger"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rule": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewTrigger": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "disposition": {
+      "type": "object",
+      "required": [
+        "result",
+        "by",
+        "at",
+        "rationale"
+      ],
+      "properties": {
+        "result": {
+          "enum": [
+            "accepted",
+            "rejected",
+            "provisional",
+            "unknown"
+          ]
+        },
+        "by": {
+          "type": "object",
+          "required": [
+            "kind",
+            "id"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "human",
+                "agent",
+                "automation"
+              ]
+            },
+            "id": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "at": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

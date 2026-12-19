@@ -1,0 +1,58 @@
+{
+  "schema": "praxis.inbox-claim/1",
+  "claimId": "INPUT-d8296ed525c061a0",
+  "state": "claimed",
+  "source": {
+    "path": ".praxis/inbox/documents/2026-10-14-VE-COLOR-001.md",
+    "fileName": "2026-10-14-VE-COLOR-001.md",
+    "sha256": "8a3c5e94601a84a9fd6aab4a6110911aabbb9f0f00c159f5770050c91f9d1f55",
+    "size": 6207
+  },
+  "claimedAt": "2026-12-19T13:44:48.929Z",
+  "claimant": {
+    "kind": "agent",
+    "id": "anthropic/claude-code",
+    "provider": "anthropic",
+    "model": "unknown",
+    "runtime": "claude-code"
+  },
+  "executionId": null,
+  "derivations": [
+    {
+      "kind": "requirement",
+      "targetKind": "artifact",
+      "target": "RQ-VE-2026-EDC1",
+      "summary": "Draft requirement preserving VE-COLOR-001.1 through .6 and the four acceptance criteria",
+      "locator": "research/requirements/RQ-VE-2026-EDC1--product-visual-decision-and-rendered-acceptance.md",
+      "recordedAt": "2026-12-19T13:50:51.348Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T134452184Z-671d7e9c"
+    },
+    {
+      "kind": "reference",
+      "targetKind": "path",
+      "target": "framework/standards/PRODUCT-VISUAL-DECISION.md",
+      "summary": "Proposed standard 0.1.0 implementing VE-COLOR-001.1 through .5",
+      "locator": null,
+      "recordedAt": "2026-12-19T13:50:51.756Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T134452184Z-671d7e9c"
+    }
+  ],
+  "noDerivationReason": null,
+  "closedAt": null,
+  "releaseReason": null,
+  "rejectionReason": null
+}

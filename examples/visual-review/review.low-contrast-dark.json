@@ -1,0 +1,463 @@
+{
+  "format": "ve.visual-review/0.1",
+  "standardVersion": "0.1.0",
+  "repository": "example/ledger-app",
+  "revision": "0000000000000000000000000000000000000000",
+  "reviewKind": "initial",
+  "decision": {
+    "id": "DF-EXAMPLE-2026-0001",
+    "status": "approved",
+    "sha256": "9a4d3f7f4bab30682ca9d0e8774ef6c9906bee3bb727480559d5dc57d69b36df"
+  },
+  "designSystem": {
+    "name": "@echelon-foundry/design-system",
+    "version": "1.6.0",
+    "colorContract": "forma.color-contract/1.0.0",
+    "brand": "default",
+    "modes": [
+      "light",
+      "dark"
+    ]
+  },
+  "requirements": [
+    "VE-COLOR-001.3",
+    "VE-COLOR-001.4",
+    "VE-COLOR-001.5"
+  ],
+  "environment": {
+    "browser": "synthetic fixture; no browser was run",
+    "capturedAt": "2026-12-19T00:00:00Z",
+    "tool": "scratch generator, see examples/visual-review/README.md"
+  },
+  "surfaces": [
+    {
+      "id": "invoice-list",
+      "route": "/invoices",
+      "critical": true,
+      "states": [
+        "default",
+        "empty",
+        "error",
+        "unknown",
+        "success"
+      ],
+      "colorCarriesCategory": true
+    }
+  ],
+  "captures": [
+    {
+      "id": "c01",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 390,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c01.png",
+        "sha256": "049bcc3601c24b5e3d1a778e17c784124de1e9a204bb2e56f99cca83fd8b7019"
+      }
+    },
+    {
+      "id": "c02",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c02.png",
+        "sha256": "f745124dc8b2cc65e4fb47fb9d8c7d7e9983313c0b2254413f323867ee187575"
+      }
+    },
+    {
+      "id": "c03",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "dark",
+      "viewport": 390,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c03.png",
+        "sha256": "1081c12458fa14c6d856edcd934227cb4de72393201613aad041d81e1f5961db"
+      }
+    },
+    {
+      "id": "c04",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "dark",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c04.png",
+        "sha256": "644c507f1e4be0f6d65d2d7ba75566275d53f3066904fb51ef67c87f1751af80"
+      }
+    },
+    {
+      "id": "c05",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 320,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c05.png",
+        "sha256": "8385bb997c82d4fdc2345a01a0e3243621a074d2fb4e90875a6bc14b878a9a8f"
+      }
+    },
+    {
+      "id": "c06",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 768,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c06.png",
+        "sha256": "b0c52c8ce98471d5152eebe7242012ddbe893d9a9c58991ddacd69d58be44bfa"
+      }
+    },
+    {
+      "id": "c07",
+      "surface": "invoice-list",
+      "state": "empty",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c07.png",
+        "sha256": "cb802fd3e7090c309c97fbfe61b1a5a356a4cc3d11e21628e19a5b21c211cae6"
+      }
+    },
+    {
+      "id": "c08",
+      "surface": "invoice-list",
+      "state": "error",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c08.png",
+        "sha256": "b2d81349b22caeb616385a755bf5c47bf118dbd178e6af976ab8d9f8513e05dc"
+      }
+    },
+    {
+      "id": "c09",
+      "surface": "invoice-list",
+      "state": "unknown",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c09.png",
+        "sha256": "041a708e91286cde6155f0f9934dd6f072c8e129d1f16abf66a9949291534dd7"
+      }
+    },
+    {
+      "id": "c10",
+      "surface": "invoice-list",
+      "state": "success",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c10.png",
+        "sha256": "72dce420f2e443adeac0fd46a73be39e6ab6f06f7f4e0f6a9a6a22d3a443dd61"
+      }
+    },
+    {
+      "id": "c11",
+      "surface": "invoice-list",
+      "state": "empty",
+      "mode": "dark",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c11.png",
+        "sha256": "f1b4625c23f5a3573a6becc69c77a6f4ef227a45280e08447aabf805b3ada47a"
+      }
+    },
+    {
+      "id": "c12",
+      "surface": "invoice-list",
+      "state": "error",
+      "mode": "dark",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c12.png",
+        "sha256": "ee03d85df677fd7a3e921187b23f6d12012db567c92c79f682a072d2cdb45c34"
+      }
+    },
+    {
+      "id": "c13",
+      "surface": "invoice-list",
+      "state": "unknown",
+      "mode": "dark",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c13.png",
+        "sha256": "592a8e7340721e8d79de7c598246115acad5454aaa09e0c1b74560f25437d1b6"
+      }
+    },
+    {
+      "id": "c14",
+      "surface": "invoice-list",
+      "state": "success",
+      "mode": "dark",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c14.png",
+        "sha256": "ead2e025be9465e8f286a7d2d15e63004443156c70935665cc2052ee70c62093"
+      }
+    },
+    {
+      "id": "c15",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": true,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c15.png",
+        "sha256": "cae88c6ee48decaf93fdf1c2d4cb57e433f70bb85d2cf38a564c6aec25ebeed9"
+      }
+    },
+    {
+      "id": "c16",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "dark",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": true,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c16.png",
+        "sha256": "2a8b9eb8d86cecaf916e9413fee18c05aadea063b8a8c6ff1f52c114bc6a942b"
+      }
+    },
+    {
+      "id": "c17",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 200,
+      "focus": false,
+      "condition": "none",
+      "screenshot": {
+        "path": "evidence/visual/c17.png",
+        "sha256": "399bbd63c574732412043fb1b035f4c9e163f118974eec89987c418102757654"
+      }
+    },
+    {
+      "id": "c18",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "forced-colors",
+      "screenshot": {
+        "path": "evidence/visual/c18.png",
+        "sha256": "11196285ed34a1fa06b9b94d6d238b3c01397ea796f9b5a4f199ba3d14dbc776"
+      }
+    },
+    {
+      "id": "c19",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "grayscale",
+      "screenshot": {
+        "path": "evidence/visual/c19.png",
+        "sha256": "cd4fbf8b58f589b781bd2948a914e46aafa244a35c8c32bd09212c904e9f3068"
+      }
+    },
+    {
+      "id": "c20",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "protan",
+      "screenshot": {
+        "path": "evidence/visual/c20.png",
+        "sha256": "90afec4f39e1b2aea3fc4c168f13480fda344cde4af651e94d782b92d1919c35"
+      }
+    },
+    {
+      "id": "c21",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "deutan",
+      "screenshot": {
+        "path": "evidence/visual/c21.png",
+        "sha256": "439fe1a64f9e5301f2fc6dac376a9a726474b8dd44cfcef5600ffaa2e2c6a611"
+      }
+    },
+    {
+      "id": "c22",
+      "surface": "invoice-list",
+      "state": "default",
+      "mode": "light",
+      "viewport": 1280,
+      "zoom": 100,
+      "focus": false,
+      "condition": "tritan",
+      "screenshot": {
+        "path": "evidence/visual/c22.png",
+        "sha256": "77020bf287b081c7ba679ebac797d17783ec2192f0b8450952ff4025e50b57fc"
+      }
+    }
+  ],
+  "contrast": [
+    {
+      "capture": "c02",
+      "element": "Body text",
+      "role": "text-primary on surface-primary",
+      "foreground": "#161616",
+      "background": "#fafafa",
+      "ratio": 17.34,
+      "kind": "text",
+      "result": "PASS"
+    },
+    {
+      "capture": "c02",
+      "element": "Overdue label",
+      "role": "status-danger on surface-primary",
+      "foreground": "#b0302a",
+      "background": "#fafafa",
+      "ratio": 6.09,
+      "kind": "text",
+      "result": "PASS"
+    },
+    {
+      "capture": "c02",
+      "element": "Record payment label",
+      "role": "text-inverse on surface-inverse",
+      "foreground": "#fafafa",
+      "background": "#232323",
+      "ratio": 15.06,
+      "kind": "text",
+      "result": "PASS"
+    },
+    {
+      "capture": "c02",
+      "element": "Input boundary",
+      "role": "border-functional on surface-primary",
+      "foreground": "#555555",
+      "background": "#fafafa",
+      "ratio": 7.14,
+      "kind": "non-text",
+      "result": "PASS"
+    },
+    {
+      "capture": "c04",
+      "element": "Body text",
+      "role": "text-primary on surface-primary",
+      "foreground": "#eeeeee",
+      "background": "#171a18",
+      "ratio": 15.12,
+      "kind": "text",
+      "result": "PASS"
+    },
+    {
+      "capture": "c04",
+      "element": "Link",
+      "role": "literal fallback #0b5cad on dark surface",
+      "foreground": "#0b5cad",
+      "background": "#171a18",
+      "ratio": 2.63,
+      "kind": "text",
+      "result": "FAIL"
+    },
+    {
+      "capture": "c04",
+      "element": "Error text",
+      "role": "literal fallback #b42318 on dark surface",
+      "foreground": "#b42318",
+      "background": "#171a18",
+      "ratio": 2.67,
+      "kind": "text",
+      "result": "FAIL"
+    }
+  ],
+  "tokenUsage": {
+    "tool": "forma-color validate (design system 1.6.0)",
+    "result": "FAIL",
+    "unsupportedReferences": 4,
+    "unapprovedLiterals": 4
+  },
+  "observations": [],
+  "verdicts": {
+    "tokenValidity": {
+      "result": "FAIL",
+      "basis": "Four unsupported token references resolve to literal fallbacks."
+    },
+    "accessibilitySemantics": {
+      "result": "FAIL",
+      "basis": "Link and error text are below 4.5:1 on the dark surface."
+    },
+    "hierarchyCoherence": {
+      "result": "UNKNOWN",
+      "basis": "Not reviewed: the surface fails earlier dimensions."
+    }
+  },
+  "exceptions": [],
+  "unknowns": [
+    "Hierarchy was not independently reviewed."
+  ],
+  "disposition": {
+    "result": "rejected",
+    "by": {
+      "kind": "agent",
+      "id": "example-evaluator"
+    },
+    "at": "2026-12-19T00:00:00Z",
+    "rationale": "Token validity and accessibility fail in the dark mode."
+  }
+}
