@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-22",
   "summary": {
-    "publishable source": 837,
+    "publishable source": 838,
     "ambiguous": 452,
     "generated output": 1,
     "archived": 2,
@@ -611,6 +611,10 @@
     },
     {
       "path": "content/projects/visual-excellence/agent-specification/RR-VE-VX-2026-0503--creative-workflow-and-design-evolution-engine.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/decision-record/DF-VE-VX-2026-0001--responses-to-red-team-and-experiment-results.md",
       "classification": "publishable source"
     },
     {

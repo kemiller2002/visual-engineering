@@ -17,6 +17,16 @@ audiences: [researcher, practitioner]
 
 # Award intelligence and judging methodology
 
+> **Erratum, 2026-12-19 (lead, after red-team review `RR-VE-VX-2026-0601`).**
+> (1) Finding 3 below is wrong as written: the Webby criteria name
+> disability inclusion under Visual Design, so accessibility is in at least
+> one primary rubric; HY-VE-VX-2026-A006 is untested. (2) Evidence records
+> EV-VE-VX-2026-A013 and A014 were obtained from `/api/` paths that
+> thefwa.com's robots.txt disallows. They are withdrawn from use: the
+> numbers remain visible for the record but no conclusion may rest on them.
+> See `DF-VE-VX-2026-0001`.
+
+
 Work package WP1 (team A). All retrievals were made on **2026-12-19**. This
 report records what the awarding bodies themselves publish about how they
 judge, what could not be retrieved, and what follows for the programme.

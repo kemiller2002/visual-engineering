@@ -17,6 +17,13 @@ audiences: [contributor, practitioner]
 
 # Proposed Forma and Forma Studio requirements for art-directed work
 
+> **Status note, 2026-12-19 (lead).** These requirements were re-tiered
+> after the red-team review and the experiments: 8 ready to propose, 3
+> wording or low priority, 13 "experiment first", 4 conditional. Priority
+> labels below are superseded by `DF-VE-VX-2026-0001` section D1. Nothing
+> here has been filed in any target repository.
+
+
 These 28 requirements follow from the capability map `RR-VE-VX-2026-0C01`.
 **Every one has the status "proposed — not filed in target repository".** None
 is a Forma or Forma Studio requirement until its owner accepts it through that

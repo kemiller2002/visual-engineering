@@ -2,7 +2,7 @@
 
 ## Summary
 
-- publishable source: 837
+- publishable source: 838
 - ambiguous: 452
 - generated output: 1
 - archived: 2
@@ -162,6 +162,7 @@
 - publishable source: `content/projects/visual-excellence/agent-specification/RR-VE-VX-2026-0501--creative-director-agent-specification.md`
 - publishable source: `content/projects/visual-excellence/agent-specification/RR-VE-VX-2026-0502--visual-critic-agent-specification.md`
 - publishable source: `content/projects/visual-excellence/agent-specification/RR-VE-VX-2026-0503--creative-workflow-and-design-evolution-engine.md`
+- publishable source: `content/projects/visual-excellence/decision-record/DF-VE-VX-2026-0001--responses-to-red-team-and-experiment-results.md`
 - publishable source: `content/projects/visual-excellence/evidence-registry/RR-VE-VX-2026-0D01--perception-and-aesthetics-evidence-registry.md`
 - publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0505--pipeline-versus-single-pass-results.md`
 - publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0802--chromium-feature-and-reveal-cost-probe.md`
