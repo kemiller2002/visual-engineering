@@ -1,6 +1,6 @@
 {
-  "format": "ve.visual-decision/0.1",
-  "standardVersion": "0.1.0",
+  "format": "ve.visual-decision/0.2",
+  "standardVersion": "0.2.0",
   "decisionId": "DF-EXAMPLE-2026-0001",
   "application": {
     "repository": "example/ledger-app",
@@ -33,7 +33,17 @@
       "light": "light",
       "dark": "dark"
     },
-    "userPreference": "follows-system"
+    "userPreference": "follows-system",
+    "colorSources": [
+      {
+        "id": "forma",
+        "kind": "design-system-contract",
+        "package": "@echelon-foundry/design-system",
+        "version": "1.6.0",
+        "variablePrefix": "--forma-color-",
+        "checkedBy": "forma-color validate"
+      }
+    ]
   },
   "identity": {
     "intent": "Inherit the design system default brand; the product does not claim a distinct brand color.",

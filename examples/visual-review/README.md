@@ -13,7 +13,9 @@ The colors are real:
 - `review.low-contrast-dark.json` uses the literal fallbacks and dark surface recorded in kemiller2002/summa#110 (`#0b5cad` and `#b42318` on `#171a18`, 2.63:1 and 2.67:1).
 
 ```bash
-npm run visual:review -- --decision examples/visual-review/decision.approved.json --review examples/visual-review/review.accepted.json
+npm run visual:review -- --decision examples/visual-review/decision.approved.json --review examples/visual-review/review.accepted.json --skip-evidence
 ```
+
+The examples cite screenshots that do not exist, so they validate only with `--skip-evidence`, and the validator says the digests were not verified. Without the flag they are refused under PVD-E08, which is the point of that rule.
 
 Do not copy these as evidence for a real application. A real record names a real commit, real captures, and a real reviewer.

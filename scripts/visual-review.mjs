@@ -8,7 +8,8 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { validateSchema } from "./layout-catalog.mjs";
 
-export const STANDARD_VERSION = "0.1.0";
+export const STANDARD_VERSION = "0.2.0";
+export const FORMATS = { decision: "ve.visual-decision/0.2", review: "ve.visual-review/0.2" };
 
 const finding = (rule, message) => ({ rule, message });
 
@@ -45,7 +46,9 @@ const isBlank = (value) => typeof value !== "string" || value.trim() === "";
 export const decisionErrors = (decision) => {
   const approval = decision.approval;
   const states = decision.semanticStates ?? [];
-  const ranks = (decision.taskHierarchy ?? []).map((entry) => entry.rank);
+  const ranks = (decision.taskHierarchy ?? []).map((entry) => `${entry.surface}\u0000${entry.rank}`);
+  const sources = decision.designSystem?.colorSources ?? [];
+  const sourceIds = sources.map((source) => source.id);
   const needsContent = decision.status === "approved" || decision.status === "provisional";
   return [
     ...(decision.status === "approved" && !approval
@@ -65,7 +68,22 @@ export const decisionErrors = (decision) => {
       : []),
     ...ranks
       .filter((rank, index) => ranks.indexOf(rank) !== index)
-      .map((rank) => finding("PVD-D05", `task hierarchy rank ${rank} is assigned more than once`)),
+      .map((key) => key.split("\u0000"))
+      .map(([surface, rank]) =>
+        finding("PVD-D05", `task hierarchy rank ${rank} is assigned more than once on ${surface}`)
+      ),
+    ...(needsContent && sources.length === 0
+      ? [finding("PVD-D07", "the decision must declare where its color variables come from (designSystem.colorSources)")]
+      : []),
+    ...sourceIds
+      .filter((id, index) => sourceIds.indexOf(id) !== index)
+      .map((id) => finding("PVD-D07", `color source ${id} is declared more than once`)),
+    ...sources
+      .filter((source) => source.kind !== "application")
+      .filter((source) => isBlank(source.package) || isBlank(source.version))
+      .map((source) =>
+        finding("PVD-D07", `color source ${source.id} is a package and must name it and its exact version`)
+      ),
     ...states
       .filter((state) => state.criticality !== "supporting")
       .filter((state) => (state.nonColorCues ?? []).length === 0)
@@ -117,9 +135,9 @@ export const requiredCells = (surface, modes) => {
     ...modes.map((mode) => cell(surface, { mode, focus: true, rule: "PVD-E04" })),
     cell(surface, { mode: firstMode, viewport: 1280, zoom: 200, rule: "PVD-E05" }),
     cell(surface, { condition: "forced-colors", rule: "PVD-E06" }),
-    ...(surface.colorCarriesCategory
-      ? SCREENING_CONDITIONS.map((condition) => cell(surface, { condition, rule: "PVD-E07" }))
-      : [])
+    ...(surface.colorCategoryStates ?? []).flatMap((state) =>
+      SCREENING_CONDITIONS.map((condition) => cell(surface, { state, condition, rule: "PVD-E07" }))
+    )
   ];
 };
 
@@ -169,6 +187,17 @@ const contrastFindings = (review) =>
       ...(validHex
         ? []
         : [finding("PVD-R04", `${pair.element}: computed colors must be opaque six-digit hex`)]),
+      ...((pair.part === "text") !== (pair.kind !== "non-text")
+        ? [finding("PVD-R04", `${pair.element}: part ${pair.part} cannot be measured as ${pair.kind}`)]
+        : []),
+      ...(pair.kind === "non-text" && isBlank(pair.source)
+        ? [
+            finding(
+              "PVD-R04",
+              `${pair.element}: a non-text pair must name the CSS property its color was read from`
+            )
+          ]
+        : []),
       ...(computed !== null && Math.abs(computed - pair.ratio) > RATIO_TOLERANCE
         ? [
             finding(
@@ -186,6 +215,83 @@ const contrastFindings = (review) =>
           ]
         : [])
     ];
+  });
+
+const surfaceFindings = (review) =>
+  (review.surfaces ?? []).flatMap((surface) => [
+    ...(surface.states.includes("default")
+      ? []
+      : [finding("PVD-E01", `surface ${surface.id} must declare its default state`)]),
+    ...(surface.colorCategoryStates ?? [])
+      .filter((state) => !surface.states.includes(state))
+      .map((state) =>
+        finding("PVD-E01", `surface ${surface.id} names ${state} as a color category state but does not declare it`)
+      )
+  ]);
+
+const near = (a, b) => Math.abs(a - b) < 0.5;
+
+// 200% zoom is either the browser's own zoom or its exact equivalent: the
+// layout viewport divided by the zoom factor at a device pixel ratio equal
+// to it. A narrower viewport at ratio 1 is not zoom.
+const zoomFindings = (review) =>
+  (review.captures ?? [])
+    .filter((capture) => (capture.zoom ?? 100) !== 100)
+    .flatMap((capture) => {
+      const factor = capture.zoom / 100;
+      return [
+        ...(capture.zoomMethod
+          ? []
+          : [finding("PVD-E05", `capture ${capture.id} is zoomed but does not say how`)]),
+        ...(capture.zoomMethod === "device-pixel-ratio" &&
+        !(
+          typeof capture.layoutViewport === "number" &&
+          typeof capture.devicePixelRatio === "number" &&
+          near(capture.layoutViewport * factor, capture.viewport) &&
+          Math.abs(capture.devicePixelRatio - factor) < 0.01
+        )
+          ? [
+              finding(
+                "PVD-E05",
+                `capture ${capture.id}: ${capture.zoom}% by device pixel ratio needs a ${capture.viewport / factor}px layout viewport at ratio ${factor}`
+              )
+            ]
+          : [])
+      ];
+    });
+
+const scopeFindings = (review) => {
+  const measured = review.contrastScope?.measured ?? [];
+  const declared = [...measured, ...(review.contrastScope?.notMeasured ?? []).map((entry) => entry.part)];
+  const used = [...new Set((review.contrast ?? []).map((pair) => pair.part))];
+  return [
+    ...used
+      .filter((part) => !measured.includes(part))
+      .map((part) => finding("PVD-R09", `contrast pairs measure ${part}, which the scope does not list as measured`)),
+    ...measured
+      .filter((part) => !used.includes(part))
+      .map((part) => finding("PVD-R09", `the scope lists ${part} as measured but no pair measures it`)),
+    ...declared
+      .filter((part, index) => declared.indexOf(part) !== index)
+      .map((part) => finding("PVD-R09", `${part} is listed more than once in the contrast scope`))
+  ];
+};
+
+// Evidence on disk (PVD-E08). `digests` maps each screenshot path to the
+// SHA-256 of the file found there, or to null when there is none.
+export const evidenceErrors = (review, digests) =>
+  (review.captures ?? []).flatMap((capture) => {
+    const found = digests[capture.screenshot.path];
+    return found === capture.screenshot.sha256
+      ? []
+      : [
+          finding(
+            "PVD-E08",
+            found
+              ? `capture ${capture.id}: ${capture.screenshot.path} does not match its recorded digest`
+              : `capture ${capture.id}: ${capture.screenshot.path} was not found`
+          )
+        ];
   });
 
 const captureFindings = (review) => {
@@ -215,6 +321,73 @@ const verdictOf = (review, dimension) => review.verdicts?.[dimension]?.result;
 
 const hierarchyObservations = (review) =>
   (review.observations ?? []).filter((observation) => observation.dimension === "hierarchy");
+
+const tokenSourceFindings = (review, decision) => {
+  const checked = review.tokenUsage?.sources ?? [];
+  const declared = decision?.designSystem?.colorSources ?? [];
+  return verdictOf(review, "tokenValidity") !== "PASS"
+    ? []
+    : [
+        ...(decision
+          ? declared
+              .filter((source) => !checked.some((entry) => entry.source === source.id))
+              .map((source) =>
+                finding("PVD-V02", `token validity is PASS but color source ${source.id} was not checked`)
+              )
+          : [finding("PVD-V02", "token validity is PASS but no decision was supplied to name the color sources")]),
+        ...checked
+          .filter((entry) => entry.unresolved > 0)
+          .map((entry) =>
+            finding(
+              "PVD-V02",
+              `token validity is PASS with ${entry.unresolved} unresolved reference(s) to ${entry.source}`
+            )
+          ),
+        ...(decision
+          ? checked
+              .filter((entry) => !declared.some((source) => source.id === entry.source))
+              .map((entry) =>
+                finding("PVD-V02", `token usage checks ${entry.source}, which the decision does not declare`)
+              )
+          : []),
+        ...(review.tokenUsage?.unclassifiedReferences > 0
+          ? [
+              finding(
+                "PVD-V02",
+                `token validity is PASS with ${review.tokenUsage.unclassifiedReferences} color reference(s) that belong to no declared source`
+              )
+            ]
+          : [])
+      ];
+};
+
+const accessibilityScopeFindings = (review) => {
+  const measured = review.contrastScope?.measured ?? [];
+  const focusCaptures = (review.captures ?? []).filter((capture) => capture.focus);
+  const indicated = new Set(
+    (review.contrast ?? []).filter((pair) => pair.part === "focus-indicator").map((pair) => pair.capture)
+  );
+  return verdictOf(review, "accessibilitySemantics") !== "PASS"
+    ? []
+    : [
+        ...["text", "focus-indicator"]
+          .filter((part) => !measured.includes(part))
+          .map((part) => finding("PVD-V03", `accessibility is PASS but ${part} contrast was not measured`)),
+        ...focusCaptures
+          .filter((capture) => !indicated.has(capture.id))
+          .map((capture) =>
+            finding("PVD-V03", `accessibility is PASS but focus capture ${capture.id} has no measured focus indicator`)
+          ),
+        ...((review.unmeasuredElements ?? []).length > 0
+          ? [
+              finding(
+                "PVD-V03",
+                `accessibility is PASS with ${review.unmeasuredElements.length} element(s) that could not be measured`
+              )
+            ]
+          : [])
+      ];
+};
 
 const verdictFindings = (review, matrix) => {
   const contrast = review.contrast ?? [];
@@ -337,17 +510,33 @@ export const reviewErrors = (review, decision, decisionSha256 = null) => {
     ...(decision && review.decision?.status !== decision.status
       ? [finding("PVD-R02", "review records a different decision status than the decision")]
       : []),
+    ...surfaceFindings(review),
     ...captureFindings(review),
+    ...zoomFindings(review),
     ...contrastFindings(review),
+    ...scopeFindings(review),
     ...verdictFindings(review, matrix),
+    ...tokenSourceFindings(review, decision),
+    ...accessibilityScopeFindings(review),
     ...dispositionFindings(review)
   ];
 };
 
 // --- Whole-record validation ------------------------------------------------
 
+const OLD_FORMAT = /^ve\.visual-(decision|review)\/0\.1$/;
+
+// A 0.1 record is named as such rather than reported as a list of schema
+// mismatches; scripts/visual-review-migrate.mjs converts it.
 const schemaFindings = (schema, record) =>
-  validateSchema(schema, record).map((message) => finding("PVD-SCHEMA", message));
+  OLD_FORMAT.test(record?.format ?? "")
+    ? [
+        finding(
+          "PVD-VERSION",
+          `${record.format} is a 0.1 record; migrate it with scripts/visual-review-migrate.mjs and supply what it lists`
+        )
+      ]
+    : validateSchema(schema, record).map((message) => finding("PVD-SCHEMA", message));
 
 export const validateDecision = ({ schema, decision }) => {
   const structural = schemaFindings(schema, decision);
@@ -355,14 +544,23 @@ export const validateDecision = ({ schema, decision }) => {
   return { valid: errors.length === 0, errors };
 };
 
-export const validateReview = ({ schema, review, decision, decisionSha256 }) => {
+// `digests` is the screenshot digests found on disk (see evidenceErrors), or
+// undefined when the evidence was not looked at. A record validated without
+// its evidence is reported as such: internally consistent, not verified.
+export const validateReview = ({ schema, review, decision, decisionSha256, digests }) => {
   const structural = schemaFindings(schema, review);
   const errors =
-    structural.length > 0 ? structural : reviewErrors(review, decision, decisionSha256);
+    structural.length > 0
+      ? structural
+      : [
+          ...reviewErrors(review, decision, decisionSha256),
+          ...(digests ? evidenceErrors(review, digests) : [])
+        ];
   return {
     valid: errors.length === 0,
     errors,
-    coverage: structural.length > 0 ? null : coverage(review)
+    coverage: structural.length > 0 ? null : coverage(review),
+    evidence: structural.length > 0 ? null : digests ? "verified" : "not-verified"
   };
 };
 
@@ -372,6 +570,21 @@ const readJson = async (file) => JSON.parse(await readFile(file, "utf8"));
 
 export const sha256OfFile = async (file) =>
   createHash("sha256").update(await readFile(file)).digest("hex");
+
+// The digest of every screenshot a review cites, read from under `root`.
+// A path that is missing, unreadable, or outside the root maps to null.
+export const digestsOf = async (root, review) =>
+  Object.fromEntries(
+    await Promise.all(
+      [...new Set((review.captures ?? []).map((capture) => capture.screenshot?.path).filter(Boolean))].map(
+        async (file) => {
+          const resolved = path.resolve(root, file);
+          const inside = !path.relative(path.resolve(root), resolved).startsWith("..");
+          return [file, inside ? await sha256OfFile(resolved).catch(() => null) : null];
+        }
+      )
+    )
+  );
 
 const contractPath = (root, name) => path.join(root, "framework", "contracts", name);
 
@@ -392,6 +605,7 @@ const report = (label, result) =>
     ...(result.coverage
       ? [
           `  evidence matrix: ${result.coverage.covered}/${result.coverage.required} required captures`,
+          `  screenshot digests: ${result.evidence === "verified" ? "verified against the files" : "NOT VERIFIED (--skip-evidence)"}`,
           ...result.coverage.missing.map((item) => `    missing ${item.rule} ${item.cell}`)
         ]
       : [])
@@ -402,20 +616,27 @@ const main = async (args) => {
   const decisionFile = option(args, "--decision");
   const reviewFile = option(args, "--review");
   if (!decisionFile && !reviewFile) {
-    console.error("usage: visual-review.mjs [--decision FILE] [--review FILE] [--json]");
+    console.error(
+      "usage: visual-review.mjs [--decision FILE] [--review FILE] [--evidence-root DIR | --skip-evidence] [--json]"
+    );
     return 2;
   }
   const schemas = await loadSchemas(root);
   const decision = decisionFile ? await readJson(decisionFile) : null;
+  const review = reviewFile ? await readJson(reviewFile) : null;
+  const evidenceRoot = option(args, "--evidence-root") ?? (reviewFile ? path.dirname(reviewFile) : null);
+  const digests =
+    review && !args.includes("--skip-evidence") ? await digestsOf(evidenceRoot, review) : undefined;
   const results = {
     ...(decision ? { decision: validateDecision({ schema: schemas.decision, decision }) } : {}),
     ...(reviewFile
       ? {
           review: validateReview({
             schema: schemas.review,
-            review: await readJson(reviewFile),
+            review,
             decision,
-            decisionSha256: decisionFile ? await sha256OfFile(decisionFile) : null
+            decisionSha256: decisionFile ? await sha256OfFile(decisionFile) : null,
+            digests
           })
         }
       : {})

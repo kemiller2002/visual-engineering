@@ -1,13 +1,13 @@
 {
-  "format": "ve.visual-review/0.1",
-  "standardVersion": "0.1.0",
+  "format": "ve.visual-review/0.2",
+  "standardVersion": "0.2.0",
   "repository": "example/ledger-app",
   "revision": "0000000000000000000000000000000000000000",
   "reviewKind": "initial",
   "decision": {
     "id": "DF-EXAMPLE-2026-0001",
     "status": "approved",
-    "sha256": "9a4d3f7f4bab30682ca9d0e8774ef6c9906bee3bb727480559d5dc57d69b36df"
+    "sha256": "533a9445557861bf1df958ea18898400125eb8f231cc21c435f78fb2e70ff805"
   },
   "designSystem": {
     "name": "@echelon-foundry/design-system",
@@ -41,7 +41,9 @@
         "unknown",
         "success"
       ],
-      "colorCarriesCategory": true
+      "colorCategoryStates": [
+        "default"
+      ]
     }
   ],
   "captures": [
@@ -281,7 +283,8 @@
       "screenshot": {
         "path": "evidence/visual/c17.png",
         "sha256": "399bbd63c574732412043fb1b035f4c9e163f118974eec89987c418102757654"
-      }
+      },
+      "zoomMethod": "browser-zoom"
     },
     {
       "id": "c18",
@@ -363,7 +366,8 @@
       "background": "#fafafa",
       "ratio": 17.34,
       "kind": "text",
-      "result": "PASS"
+      "result": "PASS",
+      "part": "text"
     },
     {
       "capture": "c02",
@@ -373,7 +377,8 @@
       "background": "#fafafa",
       "ratio": 7.14,
       "kind": "text",
-      "result": "PASS"
+      "result": "PASS",
+      "part": "text"
     },
     {
       "capture": "c02",
@@ -383,7 +388,8 @@
       "background": "#b0302a",
       "ratio": 6.09,
       "kind": "text",
-      "result": "PASS"
+      "result": "PASS",
+      "part": "text"
     },
     {
       "capture": "c04",
@@ -393,7 +399,8 @@
       "background": "#161616",
       "ratio": 15.6,
       "kind": "text",
-      "result": "PASS"
+      "result": "PASS",
+      "part": "text"
     },
     {
       "capture": "c04",
@@ -403,7 +410,8 @@
       "background": "#161616",
       "ratio": 12.7,
       "kind": "text",
-      "result": "PASS"
+      "result": "PASS",
+      "part": "text"
     },
     {
       "capture": "c04",
@@ -413,14 +421,48 @@
       "background": "#f5a097",
       "ratio": 8.93,
       "kind": "text",
-      "result": "PASS"
+      "result": "PASS",
+      "part": "text"
+    },
+    {
+      "capture": "c15",
+      "element": "Focus ring",
+      "role": "focus-ring on surface-primary",
+      "foreground": "#161616",
+      "background": "#fafafa",
+      "ratio": 17.34,
+      "kind": "non-text",
+      "result": "PASS",
+      "part": "focus-indicator",
+      "source": "outline-color"
+    },
+    {
+      "capture": "c16",
+      "element": "Focus ring",
+      "role": "focus-ring on surface-primary",
+      "foreground": "#eeeeee",
+      "background": "#161616",
+      "ratio": 15.6,
+      "kind": "non-text",
+      "result": "PASS",
+      "part": "focus-indicator",
+      "source": "outline-color"
     }
   ],
   "tokenUsage": {
     "tool": "forma-color validate (design system 1.6.0)",
     "result": "PASS",
     "unsupportedReferences": 0,
-    "unapprovedLiterals": 0
+    "unapprovedLiterals": 0,
+    "sources": [
+      {
+        "source": "forma",
+        "tool": "forma-color validate (design system 1.6.0)",
+        "references": 41,
+        "unresolved": 0
+      }
+    ],
+    "unclassifiedReferences": 0
   },
   "observations": [
     {
@@ -462,5 +504,18 @@
     },
     "at": "2026-12-19T00:00:00Z",
     "rationale": "Contrast passes; hierarchy and semantic coherence fail. Contrast PASS does not imply design PASS."
-  }
+  },
+  "contrastScope": {
+    "measured": [
+      "text",
+      "focus-indicator"
+    ],
+    "notMeasured": [
+      {
+        "part": "icon",
+        "reason": "Synthetic example: the status glyphs were not measured."
+      }
+    ]
+  },
+  "unmeasuredElements": []
 }

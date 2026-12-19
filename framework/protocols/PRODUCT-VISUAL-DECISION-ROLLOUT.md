@@ -42,10 +42,10 @@ A row changes only when the product's own record changes. Visual Engineering doe
 For each pilot, in a product-owned change:
 
 1. Write the decision record. If the palette has not been decided by a person, record it as `provisional` or `unknown`. Do not back-fill an approval.
-2. Declare the critical surfaces, their states, and whether color carries categorization.
+2. Declare the critical surfaces, their states, and the states in which color carries a category. In the decision, declare every color source: the design system contract, any brand or theme package at its pinned version, and application-owned variables.
 3. Capture the evidence matrix with a real browser at the product's pinned design system version.
 4. Have a reviewer independent of the implementation judge hierarchy against the decision. A first review needs a person.
-5. Write the review record and validate both records with `scripts/visual-review.mjs` at the pinned standard version.
+5. Write the review record and validate both records with `scripts/visual-review.mjs` at the pinned standard version, with the screenshots in place so that their digests are verified. State the scope of the contrast measurement and list what could not be measured. Signal's `tests/visual/pvd/` (signal pull request 151) is a working capture and measurement to adapt.
 6. Include two negative cases as regression fixtures: a palette that passes contrast but inverts the declared hierarchy, and a dark-mode pair below threshold. Both must be refused.
 7. Report missing captures as `UNKNOWN` with the reason.
 
