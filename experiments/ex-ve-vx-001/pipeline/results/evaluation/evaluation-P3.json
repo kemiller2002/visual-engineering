@@ -1,0 +1,739 @@
+{
+ "evaluator_id": "P3",
+ "evaluator": "ai",
+ "model": "claude-opus-5-5",
+ "started_utc": "2026-12-19T22:06:34Z",
+ "ended_utc": "2026-12-19T22:07:53Z",
+ "unblinding": [
+  "Four pairs of stimuli are visually near-identical (S-1D9F/S-D57C, S-4FF4/S-7F7B, S-58BD/S-7E40, S-EB6A/S-EC91), and S-70BF/S-9FD2 share one concept (roller-fed receipt, hobnail motif). This says nothing about how they were made beyond suggesting shared origins."
+ ],
+ "stimuli": [
+  {
+   "id": "S-1D9F",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "A dark workbench ground with the Tuesday receipt hanging as a cream paper slip from the top edge, echoed by a second torn slip for the download block.",
+   "defaults_tripped": [
+    "G3"
+   ],
+   "visible_defects": []
+  },
+  {
+   "id": "S-4FF4",
+   "ratings": {
+    "impact": 2,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 2,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 2,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "The Tuesday is drawn as a proportional time-bar chart beside a bookish serif masthead, making duration itself the image.",
+   "defaults_tripped": [
+    "G3",
+    "G4"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold.png",
+     "region": "hero left column below CTA",
+     "what": "Large dead area under the button while the bar chart runs to y=800; the two columns feel unbalanced."
+    },
+    {
+     "capture": "mobile-fold.png",
+     "region": "bar chart under 'A Tuesday, for example'",
+     "what": "Bars start at about x=10, outside the 16px text margin used by everything else, so the chart is misaligned with the column."
+    }
+   ]
+  },
+  {
+   "id": "S-58BD",
+   "ratings": {
+    "impact": 2,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 1,
+    "emotional_fit": 2,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 1,
+    "interaction": "NA"
+   },
+   "about": "Receipt entries rendered as black blocks whose heights are proportional to duration; otherwise a plain sans editorial layout.",
+   "defaults_tripped": [
+    "G3",
+    "G4",
+    "G5",
+    "G11"
+   ],
+   "visible_defects": [
+    {
+     "capture": "mobile-fold.png",
+     "region": "receipt blocks, right side",
+     "what": "Black duration blocks run to the viewport's right edge with no right margin (left margin 16px), durations crowd the edge and the last row is cut by the fold."
+    },
+    {
+     "capture": "mobile-fold.png",
+     "region": "below CTA",
+     "what": "Duration blocks are so tall that the whole fold after the CTA is black slabs with mostly empty space; the content is pushed far down."
+    },
+    {
+     "capture": "desktop-fold.png",
+     "region": "receipt column",
+     "what": "Text sits at the top-left of large empty black slabs; the white gap stripes and thin left rule look like rendering artefacts rather than a designed chart."
+    }
+   ]
+  },
+  {
+   "id": "S-70BF",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 4,
+    "craftsmanship": 2,
+    "emotional_fit": 3,
+    "distinctiveness": 4,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "A workshop of objects: a printed receipt feeding from a roller, a hobnailed boot sole on a dark band, and a crossed-square maker's mark as section bullet.",
+   "defaults_tripped": [
+    "G2"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold.png",
+     "region": "hero bottom, CTA at y~545-620",
+     "what": "The button's hard shadow sits directly on the hero's bottom rule with no clearance."
+    },
+    {
+     "capture": "mobile-fold.png",
+     "region": "receipt at bottom of fold, y~835",
+     "what": "The hero's bottom rule runs across the tilted receipt instead of below it."
+    }
+   ]
+  },
+  {
+   "id": "S-7E40",
+   "ratings": {
+    "impact": 2,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 1,
+    "emotional_fit": 2,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 1,
+    "interaction": "NA"
+   },
+   "about": "Receipt entries rendered as black blocks whose heights are proportional to duration; otherwise a plain sans editorial layout.",
+   "defaults_tripped": [
+    "G3",
+    "G4",
+    "G5",
+    "G11"
+   ],
+   "visible_defects": [
+    {
+     "capture": "mobile-fold.png",
+     "region": "receipt blocks, right side",
+     "what": "Black duration blocks run to the viewport's right edge with no right margin (left margin 16px), durations crowd the edge and the last row is cut by the fold."
+    },
+    {
+     "capture": "mobile-fold.png",
+     "region": "below CTA",
+     "what": "Duration blocks are so tall that the whole fold after the CTA is black slabs with mostly empty space; the content is pushed far down."
+    },
+    {
+     "capture": "desktop-fold.png",
+     "region": "receipt column",
+     "what": "Text sits at the top-left of large empty black slabs; the white gap stripes and thin left rule look like rendering artefacts rather than a designed chart."
+    }
+   ]
+  },
+  {
+   "id": "S-7F7B",
+   "ratings": {
+    "impact": 2,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 2,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 2,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "The Tuesday is drawn as a proportional time-bar chart beside a bookish serif masthead, making duration itself the image.",
+   "defaults_tripped": [
+    "G3",
+    "G4"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold.png",
+     "region": "hero left column below CTA",
+     "what": "Large dead area under the button while the bar chart runs to y=800; the two columns feel unbalanced."
+    },
+    {
+     "capture": "mobile-fold.png",
+     "region": "bar chart under 'A Tuesday, for example'",
+     "what": "Bars start at about x=10, outside the 16px text margin used by everything else, so the chart is misaligned with the column."
+    }
+   ]
+  },
+  {
+   "id": "S-9FD2",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "A heavy slab-serif headline beside a receipt printing from a black roller, with a hobnail stud pattern bleeding off the dark 'won't do' band.",
+   "defaults_tripped": [
+    "G2"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-full.jpg",
+     "region": "Price section, first body paragraph",
+     "what": "Small light-grey body text under the large price looks low in contrast against the beige ground."
+    },
+    {
+     "capture": "desktop-fold.png",
+     "region": "header rule",
+     "what": "Header rule spans x~96-1344, wider than the content grid (168-1272)."
+    }
+   ]
+  },
+  {
+   "id": "S-D57C",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 2,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "A dark workbench ground with the Tuesday receipt hanging as a cream paper slip from the top edge, echoed by a second torn slip for the download block.",
+   "defaults_tripped": [
+    "G3"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-full.jpg",
+     "region": "section divider rules throughout",
+     "what": "Horizontal section rules run wider (about x=120-1320) than the content grid (starts x=168), so rules and text edges do not align."
+    }
+   ]
+  },
+  {
+   "id": "S-EB6A",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "A huge grotesque statement headline over a horizontal day timeline where the Tuesday's stints are bars on an hour axis.",
+   "defaults_tripped": [
+    "G4"
+   ],
+   "visible_defects": []
+  },
+  {
+   "id": "S-EC91",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "A huge grotesque statement headline over a horizontal day timeline where the Tuesday's stints are bars on an hour axis.",
+   "defaults_tripped": [
+    "G4"
+   ],
+   "visible_defects": []
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-4FF4",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows a serif masthead beside a thin vertical bar chart of the day; right shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 2,
+   "left": "S-7F7B",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 3,
+   "reason": "Left shows a serif masthead beside a thin vertical bar chart of the day; right shows tall black duration slabs beside a plain sans headline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 3,
+   "left": "S-D57C",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 4,
+   "reason": "Both show a dark ground with a cream receipt slip hanging from the top and are near-identical; the choice rests on small details (tighter rule alignment)."
+  },
+  {
+   "pair": 4,
+   "left": "S-EC91",
+   "right": "S-7F7B",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows a giant grotesque headline over a horizontal timeline; right shows a serif masthead beside a thin vertical bar chart of the day; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 5,
+   "left": "S-70BF",
+   "right": "S-D57C",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; right shows a dark ground with a cream receipt slip hanging from the top; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 6,
+   "left": "S-1D9F",
+   "right": "S-EB6A",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows a giant grotesque headline over a horizontal timeline; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 7,
+   "left": "S-EB6A",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows a giant grotesque headline over a horizontal timeline; right shows tall black duration slabs beside a plain sans headline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 8,
+   "left": "S-4FF4",
+   "right": "S-EB6A",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows a serif masthead beside a thin vertical bar chart of the day; right shows a giant grotesque headline over a horizontal timeline; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 9,
+   "left": "S-58BD",
+   "right": "S-EB6A",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows tall black duration slabs beside a plain sans headline; right shows a giant grotesque headline over a horizontal timeline; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 10,
+   "left": "S-D57C",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 11,
+   "left": "S-1D9F",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 12,
+   "left": "S-1D9F",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows tall black duration slabs beside a plain sans headline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 13,
+   "left": "S-7F7B",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows a serif masthead beside a thin vertical bar chart of the day; right shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 14,
+   "left": "S-4FF4",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 3,
+   "reason": "Left shows a serif masthead beside a thin vertical bar chart of the day; right shows tall black duration slabs beside a plain sans headline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 15,
+   "left": "S-70BF",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; right shows tall black duration slabs beside a plain sans headline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 16,
+   "left": "S-EB6A",
+   "right": "S-7F7B",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows a giant grotesque headline over a horizontal timeline; right shows a serif masthead beside a thin vertical bar chart of the day; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 17,
+   "left": "S-9FD2",
+   "right": "S-EB6A",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; right shows a giant grotesque headline over a horizontal timeline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 18,
+   "left": "S-9FD2",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; right shows tall black duration slabs beside a plain sans headline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 19,
+   "left": "S-7E40",
+   "right": "S-58BD",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 4,
+   "reason": "Both show tall black duration slabs beside a plain sans headline and are near-identical; the choice rests on small details (equal quality, forced choice)."
+  },
+  {
+   "pair": 20,
+   "left": "S-EC91",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows a giant grotesque headline over a horizontal timeline; right shows tall black duration slabs beside a plain sans headline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 21,
+   "left": "S-EB6A",
+   "right": "S-EC91",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 4,
+   "reason": "Both show a giant grotesque headline over a horizontal timeline and are near-identical; the choice rests on small details (equal quality, forced choice)."
+  },
+  {
+   "pair": 22,
+   "left": "S-7E40",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows tall black duration slabs beside a plain sans headline; right shows a dark ground with a cream receipt slip hanging from the top; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 23,
+   "left": "S-1D9F",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 24,
+   "left": "S-EB6A",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows a giant grotesque headline over a horizontal timeline; right shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 25,
+   "left": "S-D57C",
+   "right": "S-7F7B",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows a serif masthead beside a thin vertical bar chart of the day; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 26,
+   "left": "S-70BF",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Both use a roller-fed receipt and a hobnail motif on a dark band; S-9FD2's heavy slab headline and tighter receipt crop outweigh S-70BF's boot-sole illustration, which is the more memorable single image."
+  },
+  {
+   "pair": 27,
+   "left": "S-D57C",
+   "right": "S-EB6A",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows a giant grotesque headline over a horizontal timeline; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 28,
+   "left": "S-1D9F",
+   "right": "S-EC91",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows a giant grotesque headline over a horizontal timeline; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 29,
+   "left": "S-D57C",
+   "right": "S-EC91",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows a giant grotesque headline over a horizontal timeline; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 30,
+   "left": "S-58BD",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows tall black duration slabs beside a plain sans headline; right shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 31,
+   "left": "S-58BD",
+   "right": "S-D57C",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows tall black duration slabs beside a plain sans headline; right shows a dark ground with a cream receipt slip hanging from the top; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 32,
+   "left": "S-9FD2",
+   "right": "S-EC91",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; right shows a giant grotesque headline over a horizontal timeline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 33,
+   "left": "S-EC91",
+   "right": "S-4FF4",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows a giant grotesque headline over a horizontal timeline; right shows a serif masthead beside a thin vertical bar chart of the day; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 34,
+   "left": "S-7F7B",
+   "right": "S-4FF4",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 4,
+   "reason": "Both show a serif masthead beside a thin vertical bar chart of the day and are near-identical; the choice rests on small details (equal quality, forced choice)."
+  },
+  {
+   "pair": 35,
+   "left": "S-70BF",
+   "right": "S-7F7B",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; right shows a serif masthead beside a thin vertical bar chart of the day; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 36,
+   "left": "S-1D9F",
+   "right": "S-4FF4",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows a serif masthead beside a thin vertical bar chart of the day; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 37,
+   "left": "S-70BF",
+   "right": "S-EC91",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; right shows a giant grotesque headline over a horizontal timeline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 38,
+   "left": "S-7E40",
+   "right": "S-7F7B",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 3,
+   "reason": "Left shows tall black duration slabs beside a plain sans headline; right shows a serif masthead beside a thin vertical bar chart of the day; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 39,
+   "left": "S-7F7B",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows a serif masthead beside a thin vertical bar chart of the day; right shows a dark ground with a cream receipt slip hanging from the top; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 40,
+   "left": "S-4FF4",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 3,
+   "reason": "Left shows a serif masthead beside a thin vertical bar chart of the day; right shows tall black duration slabs beside a plain sans headline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 41,
+   "left": "S-D57C",
+   "right": "S-4FF4",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows a serif masthead beside a thin vertical bar chart of the day; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 42,
+   "left": "S-70BF",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; right shows tall black duration slabs beside a plain sans headline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 43,
+   "left": "S-4FF4",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows a serif masthead beside a thin vertical bar chart of the day; right shows a roller-fed receipt illustration and a hobnail stud motif on a dark band; the right one carries its idea further down the page."
+  },
+  {
+   "pair": 44,
+   "left": "S-D57C",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows a dark ground with a cream receipt slip hanging from the top; right shows tall black duration slabs beside a plain sans headline; the left one carries its idea further down the page."
+  },
+  {
+   "pair": 45,
+   "left": "S-7E40",
+   "right": "S-EC91",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows tall black duration slabs beside a plain sans headline; right shows a giant grotesque headline over a horizontal timeline; the right one carries its idea further down the page."
+  }
+ ]
+}

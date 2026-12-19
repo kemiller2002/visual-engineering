@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "experiment": "EX-VE-VX-001",
+  "seed": "pipe-7741",
+  "warning": "SECRET UNTIL JUDGEMENTS ARE RECORDED. Do not place in, or share with, the evaluator directory or evaluator context.",
+  "key": [
+    {
+      "brief": "hobnail",
+      "variant": "A-r1-final",
+      "id": "S-70BF"
+    },
+    {
+      "brief": "hobnail",
+      "variant": "A-r2-final",
+      "id": "S-9FD2"
+    },
+    {
+      "brief": "hobnail",
+      "variant": "B-r1-final",
+      "id": "S-4FF4"
+    },
+    {
+      "brief": "hobnail",
+      "variant": "B-r1-round0",
+      "id": "S-7F7B"
+    },
+    {
+      "brief": "hobnail",
+      "variant": "B-r2-final",
+      "id": "S-58BD"
+    },
+    {
+      "brief": "hobnail",
+      "variant": "B-r2-round0",
+      "id": "S-7E40"
+    },
+    {
+      "brief": "hobnail",
+      "variant": "C-r1-final",
+      "id": "S-EB6A"
+    },
+    {
+      "brief": "hobnail",
+      "variant": "C-r1-round0",
+      "id": "S-EC91"
+    },
+    {
+      "brief": "hobnail",
+      "variant": "C-r2-final",
+      "id": "S-1D9F"
+    },
+    {
+      "brief": "hobnail",
+      "variant": "C-r2-round0",
+      "id": "S-D57C"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ Role specifications: `RR-VE-VX-2026-0501` (Creative Director), `-0502`
 (Visual Critic), `-0503` (workflow and Evolution Engine) under
 `content/projects/visual-excellence/agent-specification/`.
 
-Status: **designed, not run.** Nothing in this directory is a result. The
+Status: **run on 2026-12-19 (N = 2 per arm).** Results: `runs/`, `results/` and report `RR-VE-VX-2026-0505`. Original note, kept for the record — designed, not run: the
 workflow and its agents are proposed constructs.
 
 ## Contents
