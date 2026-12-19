@@ -907,10 +907,10 @@
         "traceability"
       ],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-19T14:00:54.000Z",
-      "updatedAt": "2026-12-19T14:00:54.000Z",
+      "updatedAt": "2026-12-19T14:01:09.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
