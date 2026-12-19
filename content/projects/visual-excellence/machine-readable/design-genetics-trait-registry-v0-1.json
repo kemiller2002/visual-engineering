@@ -1,0 +1,1307 @@
+{
+  "id": "design-genetics-trait-registry-v0-1",
+  "title": "Design Genetics trait registry v0.1 (experimental metaphor)",
+  "project": "visual-excellence",
+  "work_item": "WI-0024",
+  "version": "0.1",
+  "status": "draft",
+  "created": "2026-12-19",
+  "author_agent": "Anthropic Claude (subagent, team E)",
+  "described_in": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0E04--design-genetics-trait-registry-and-original-pattern-library.md",
+  "status_statement": "Design Genetics is a proposed research construct, not a proven system. \"Allele\" is a metaphor for a categorical value; no inheritance, fitness or causal effect is claimed. Every recombination is grade H.",
+  "counts": {
+    "dimensions": 13,
+    "alleles": 80,
+    "recombinations": 11
+  },
+  "dimensions": [
+    {
+      "id": "composition",
+      "question": "How is the surface organised?",
+      "alleles": [
+        {
+          "id": "composition.axial",
+          "label": "Axial",
+          "definition": "Elements hang from one dominant axis.",
+          "source_domains": [
+            "architecture",
+            "editorial"
+          ]
+        },
+        {
+          "id": "composition.field-and-figure",
+          "label": "Field and figure",
+          "definition": "One figure in a large undivided field.",
+          "source_domains": [
+            "photography",
+            "exhibition"
+          ]
+        },
+        {
+          "id": "composition.modular-grid",
+          "label": "Modular grid",
+          "definition": "Equal modules; content occupies whole modules.",
+          "source_domains": [
+            "editorial",
+            "architecture"
+          ]
+        },
+        {
+          "id": "composition.layered",
+          "label": "Layered",
+          "definition": "Overlapping planes with partial occlusion.",
+          "source_domains": [
+            "theatre",
+            "film"
+          ]
+        },
+        {
+          "id": "composition.marginal",
+          "label": "Marginal",
+          "definition": "Content pushed to the edges; centre left open.",
+          "source_domains": [
+            "editorial",
+            "exhibition"
+          ]
+        },
+        {
+          "id": "composition.processional",
+          "label": "Processional",
+          "definition": "A sequence of distinct rooms entered in order.",
+          "source_domains": [
+            "architecture",
+            "exhibition"
+          ]
+        },
+        {
+          "id": "composition.strip",
+          "label": "Continuous strip",
+          "definition": "One unbroken band read along its length.",
+          "source_domains": [
+            "film",
+            "cartography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "symmetry",
+      "question": "What balance scheme is used?",
+      "alleles": [
+        {
+          "id": "symmetry.bilateral",
+          "label": "Bilateral",
+          "definition": "Mirror balance about a vertical axis.",
+          "source_domains": [
+            "architecture"
+          ]
+        },
+        {
+          "id": "symmetry.radial",
+          "label": "Radial",
+          "definition": "Balance about a point.",
+          "source_domains": [
+            "architecture",
+            "industrial"
+          ]
+        },
+        {
+          "id": "symmetry.stable-asymmetry",
+          "label": "Stable asymmetry",
+          "definition": "Unequal parts balanced by weight and space.",
+          "source_domains": [
+            "editorial",
+            "photography"
+          ]
+        },
+        {
+          "id": "symmetry.dynamic-asymmetry",
+          "label": "Dynamic asymmetry",
+          "definition": "Deliberately unresolved imbalance implying movement.",
+          "source_domains": [
+            "film",
+            "photography"
+          ]
+        },
+        {
+          "id": "symmetry.broken",
+          "label": "Broken symmetry",
+          "definition": "A symmetric scheme with exactly one deviation.",
+          "source_domains": [
+            "music",
+            "architecture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "density",
+      "question": "How much is presented per unit area?",
+      "alleles": [
+        {
+          "id": "density.sparse",
+          "label": "Sparse",
+          "definition": "Few elements; space is the main material.",
+          "source_domains": [
+            "exhibition",
+            "photography"
+          ]
+        },
+        {
+          "id": "density.measured",
+          "label": "Measured",
+          "definition": "Moderate, even occupancy.",
+          "source_domains": [
+            "editorial"
+          ]
+        },
+        {
+          "id": "density.dense-ordered",
+          "label": "Dense, ordered",
+          "definition": "High occupancy held by strict alignment.",
+          "source_domains": [
+            "scientific",
+            "editorial"
+          ]
+        },
+        {
+          "id": "density.dense-layered",
+          "label": "Dense, layered",
+          "definition": "High occupancy with overlap.",
+          "source_domains": [
+            "theatre",
+            "game"
+          ]
+        },
+        {
+          "id": "density.alternating",
+          "label": "Alternating",
+          "definition": "Dense and sparse passages alternate.",
+          "source_domains": [
+            "music",
+            "exhibition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contrast",
+      "question": "How is tonal contrast distributed?",
+      "alleles": [
+        {
+          "id": "contrast.low-key",
+          "label": "Low key",
+          "definition": "Predominantly dark with local light.",
+          "source_domains": [
+            "photography",
+            "theatre"
+          ]
+        },
+        {
+          "id": "contrast.high-key",
+          "label": "High key",
+          "definition": "Predominantly light with restrained darks.",
+          "source_domains": [
+            "photography"
+          ]
+        },
+        {
+          "id": "contrast.full-range",
+          "label": "Full range",
+          "definition": "Deep darks and bright lights both present.",
+          "source_domains": [
+            "photography",
+            "film"
+          ]
+        },
+        {
+          "id": "contrast.local-accent",
+          "label": "Local accent",
+          "definition": "Even field with one strong local contrast.",
+          "source_domains": [
+            "exhibition",
+            "industrial"
+          ]
+        },
+        {
+          "id": "contrast.tonal-steps",
+          "label": "Tonal steps",
+          "definition": "A small number of discrete tonal levels.",
+          "source_domains": [
+            "scientific",
+            "cartography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "type",
+      "question": "What typographic voice structure is used?",
+      "alleles": [
+        {
+          "id": "type.single-voice",
+          "label": "Single voice",
+          "definition": "One family and register throughout.",
+          "source_domains": [
+            "editorial"
+          ]
+        },
+        {
+          "id": "type.dual-voice",
+          "label": "Dual voice",
+          "definition": "Two contrasting registers in dialogue.",
+          "source_domains": [
+            "editorial",
+            "theatre"
+          ]
+        },
+        {
+          "id": "type.label-register",
+          "label": "Label register",
+          "definition": "Small, calm caption-like text subordinate to objects.",
+          "source_domains": [
+            "exhibition"
+          ]
+        },
+        {
+          "id": "type.display-led",
+          "label": "Display led",
+          "definition": "Lettering itself is the main image.",
+          "source_domains": [
+            "editorial"
+          ]
+        },
+        {
+          "id": "type.data-register",
+          "label": "Data register",
+          "definition": "Tabular, numeric, annotated; built for comparison.",
+          "source_domains": [
+            "scientific"
+          ]
+        },
+        {
+          "id": "type.annotated",
+          "label": "Annotated",
+          "definition": "Main text with marginal commentary.",
+          "source_domains": [
+            "editorial",
+            "scientific"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colour",
+      "question": "What is the colour strategy?",
+      "alleles": [
+        {
+          "id": "colour.monochrome",
+          "label": "Monochrome",
+          "definition": "One hue or none.",
+          "source_domains": [
+            "photography"
+          ]
+        },
+        {
+          "id": "colour.neutral-plus-accent",
+          "label": "Neutral plus accent",
+          "definition": "Neutral field with one accent.",
+          "source_domains": [
+            "industrial",
+            "exhibition"
+          ]
+        },
+        {
+          "id": "colour.analogous",
+          "label": "Analogous",
+          "definition": "Neighbouring hues.",
+          "source_domains": [
+            "photography"
+          ]
+        },
+        {
+          "id": "colour.complementary-tension",
+          "label": "Complementary tension",
+          "definition": "Opposed hues held in imbalance.",
+          "source_domains": [
+            "film",
+            "theatre"
+          ]
+        },
+        {
+          "id": "colour.encoded",
+          "label": "Encoded",
+          "definition": "Colour carries data categories or values.",
+          "source_domains": [
+            "scientific",
+            "cartography"
+          ]
+        },
+        {
+          "id": "colour.material-derived",
+          "label": "Material derived",
+          "definition": "Palette taken from the depicted materials.",
+          "source_domains": [
+            "industrial",
+            "architecture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "materiality",
+      "question": "What does the surface behave like?",
+      "alleles": [
+        {
+          "id": "materiality.paper",
+          "label": "Paper-like",
+          "definition": "Matte, opaque, ink-on-ground.",
+          "source_domains": [
+            "editorial"
+          ]
+        },
+        {
+          "id": "materiality.flat-digital",
+          "label": "Flat digital",
+          "definition": "No material pretence; pure plane.",
+          "source_domains": [
+            "industrial"
+          ]
+        },
+        {
+          "id": "materiality.luminous",
+          "label": "Luminous",
+          "definition": "Light appears to come from the surface.",
+          "source_domains": [
+            "theatre",
+            "film"
+          ]
+        },
+        {
+          "id": "materiality.relief",
+          "label": "Relief",
+          "definition": "Shallow physical depth implied by one light source.",
+          "source_domains": [
+            "industrial",
+            "architecture"
+          ]
+        },
+        {
+          "id": "materiality.translucent",
+          "label": "Translucent layers",
+          "definition": "Layers show through one another.",
+          "source_domains": [
+            "architecture",
+            "theatre"
+          ]
+        },
+        {
+          "id": "materiality.raw-structure",
+          "label": "Raw structure",
+          "definition": "Construction lines and grid left visible.",
+          "source_domains": [
+            "architecture",
+            "industrial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imagery",
+      "question": "What kind of image carries the content?",
+      "alleles": [
+        {
+          "id": "imagery.object-isolated",
+          "label": "Isolated object",
+          "definition": "Single subject separated from ground.",
+          "source_domains": [
+            "photography",
+            "exhibition"
+          ]
+        },
+        {
+          "id": "imagery.documentary",
+          "label": "Documentary",
+          "definition": "Unstaged record of real situations.",
+          "source_domains": [
+            "photography",
+            "film"
+          ]
+        },
+        {
+          "id": "imagery.diagrammatic",
+          "label": "Diagrammatic",
+          "definition": "Explanatory drawing; sections, exploded views.",
+          "source_domains": [
+            "scientific",
+            "industrial"
+          ]
+        },
+        {
+          "id": "imagery.abstract-generated",
+          "label": "Abstract generated",
+          "definition": "Non-depictive forms made by rule.",
+          "source_domains": [
+            "music",
+            "game"
+          ]
+        },
+        {
+          "id": "imagery.close-material",
+          "label": "Material close-up",
+          "definition": "Surface and texture at near range.",
+          "source_domains": [
+            "photography",
+            "industrial"
+          ]
+        },
+        {
+          "id": "imagery.none",
+          "label": "Type only",
+          "definition": "No pictures.",
+          "source_domains": [
+            "editorial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhythm",
+      "question": "How does intensity change along the sequence?",
+      "alleles": [
+        {
+          "id": "rhythm.even",
+          "label": "Even",
+          "definition": "Near-constant level.",
+          "source_domains": [
+            "editorial"
+          ]
+        },
+        {
+          "id": "rhythm.alternating",
+          "label": "Alternating",
+          "definition": "Strong/weak alternation.",
+          "source_domains": [
+            "music"
+          ]
+        },
+        {
+          "id": "rhythm.ramp",
+          "label": "Ramp to peak",
+          "definition": "Steady build to a late maximum.",
+          "source_domains": [
+            "music",
+            "film"
+          ]
+        },
+        {
+          "id": "rhythm.arc",
+          "label": "Arc",
+          "definition": "Build, peak, release.",
+          "source_domains": [
+            "theatre",
+            "film"
+          ]
+        },
+        {
+          "id": "rhythm.compress-release",
+          "label": "Compression and release",
+          "definition": "Tight passage before an open one.",
+          "source_domains": [
+            "architecture"
+          ]
+        },
+        {
+          "id": "rhythm.episodic-rest",
+          "label": "Episodes with rest",
+          "definition": "Self-contained episodes separated by rests.",
+          "source_domains": [
+            "exhibition",
+            "music"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "question": "What role does movement play?",
+      "alleles": [
+        {
+          "id": "motion.none",
+          "label": "None",
+          "definition": "Static.",
+          "source_domains": [
+            "editorial",
+            "photography"
+          ]
+        },
+        {
+          "id": "motion.state-only",
+          "label": "State only",
+          "definition": "Movement only explains state change.",
+          "source_domains": [
+            "industrial"
+          ]
+        },
+        {
+          "id": "motion.ambient",
+          "label": "Ambient",
+          "definition": "Slow continuous background change.",
+          "source_domains": [
+            "theatre",
+            "game"
+          ]
+        },
+        {
+          "id": "motion.scroll-linked",
+          "label": "Scroll linked",
+          "definition": "Progress tied to reader movement.",
+          "source_domains": [
+            "film",
+            "architecture"
+          ]
+        },
+        {
+          "id": "motion.direct",
+          "label": "Direct manipulation",
+          "definition": "Reader moves the subject.",
+          "source_domains": [
+            "game",
+            "industrial"
+          ]
+        },
+        {
+          "id": "motion.set-piece",
+          "label": "Single set piece",
+          "definition": "One choreographed event.",
+          "source_domains": [
+            "theatre",
+            "film"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "narrative",
+      "question": "In what order is meaning disclosed?",
+      "alleles": [
+        {
+          "id": "narrative.overview-first",
+          "label": "Overview first",
+          "definition": "Whole, then parts.",
+          "source_domains": [
+            "film",
+            "scientific"
+          ]
+        },
+        {
+          "id": "narrative.withheld",
+          "label": "Withheld reveal",
+          "definition": "Key element disclosed late.",
+          "source_domains": [
+            "theatre"
+          ]
+        },
+        {
+          "id": "narrative.argument",
+          "label": "Argument",
+          "definition": "Claim, evidence, objection, conclusion.",
+          "source_domains": [
+            "scientific",
+            "editorial"
+          ]
+        },
+        {
+          "id": "narrative.catalogue",
+          "label": "Catalogue",
+          "definition": "Parallel items, no required order.",
+          "source_domains": [
+            "exhibition"
+          ]
+        },
+        {
+          "id": "narrative.journey",
+          "label": "Journey",
+          "definition": "A route with a visible destination.",
+          "source_domains": [
+            "game",
+            "architecture"
+          ]
+        },
+        {
+          "id": "narrative.demonstration",
+          "label": "Demonstration",
+          "definition": "The subject shown working.",
+          "source_domains": [
+            "industrial",
+            "scientific"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emotion",
+      "question": "What is the intended emotional objective? (see RR-VE-VX-2026-0E02; untested)",
+      "alleles": [
+        {
+          "id": "emotion.wonder",
+          "label": "wonder",
+          "definition": "Intended objective: wonder.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "emotion.curiosity",
+          "label": "curiosity",
+          "definition": "Intended objective: curiosity.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "emotion.excitement",
+          "label": "excitement",
+          "definition": "Intended objective: excitement.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "emotion.confidence",
+          "label": "confidence",
+          "definition": "Intended objective: confidence.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "emotion.trust",
+          "label": "trust",
+          "definition": "Intended objective: trust.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "emotion.calm",
+          "label": "calm",
+          "definition": "Intended objective: calm.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "emotion.luxury",
+          "label": "luxury",
+          "definition": "Intended objective: luxury.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "emotion.mystery",
+          "label": "mystery",
+          "definition": "Intended objective: mystery.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "emotion.intimacy",
+          "label": "intimacy",
+          "definition": "Intended objective: intimacy.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "emotion.anticipation",
+          "label": "anticipation",
+          "definition": "Intended objective: anticipation.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "emotion.intellectual-engagement",
+          "label": "intellectual-engagement",
+          "definition": "Intended objective: intellectual-engagement.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "convention",
+      "question": "Where does the work sit between convention and novelty?",
+      "alleles": [
+        {
+          "id": "convention.conventional",
+          "label": "Conventional",
+          "definition": "Familiar structure and controls.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "convention.one-departure",
+          "label": "One departure",
+          "definition": "Conventional with exactly one unconventional element.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "convention.hybrid",
+          "label": "Hybrid",
+          "definition": "Two familiar genres combined.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "convention.novel-structure",
+          "label": "Novel structure, conventional controls",
+          "definition": "Unfamiliar layout; controls remain standard.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        },
+        {
+          "id": "convention.experimental",
+          "label": "Experimental",
+          "definition": "Structure and controls both unfamiliar.",
+          "source_domains": [
+            "cross-domain"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "registration": [
+      {
+        "id": "GR-01",
+        "rule": "A trait is an abstract categorical value. It may not contain measurements, colour values, typeface names, asset references, brand names, site names, URLs or named works.",
+        "check": "machine (pattern scan) plus human review"
+      },
+      {
+        "id": "GR-02",
+        "rule": "k-anonymity: a trait may be registered only if it can be exemplified by at least three unrelated works or traditions; a trait diagnostic of a single identifiable work is not registrable.",
+        "check": "human (curator records the k >= 3 justification without naming it in the public registry)"
+      },
+      {
+        "id": "GR-03",
+        "rule": "Each trait lists the source domains from which it is abstracted; \"cross-domain\" is used where no domain owns it.",
+        "check": "machine"
+      },
+      {
+        "id": "GR-04",
+        "rule": "Traits record no effect claim. Effects live in the hypothesis registry with their own grades.",
+        "check": "human"
+      }
+    ],
+    "recombination": [
+      {
+        "id": "RC-01",
+        "rule": "A genotype selects at most one allele per dimension and need not fill every dimension.",
+        "check": "machine"
+      },
+      {
+        "id": "RC-02",
+        "rule": "Stylistic alleles (all dimensions except emotion and convention) must be drawn from at least two distinct lead domains.",
+        "check": "machine"
+      },
+      {
+        "id": "RC-03",
+        "rule": "No single lead domain may supply more than four stylistic alleles of a genotype.",
+        "check": "machine"
+      },
+      {
+        "id": "RC-04",
+        "rule": "A genotype must state its content brief; traits are chosen for the brief, not the brief for the traits.",
+        "check": "human"
+      },
+      {
+        "id": "RC-05",
+        "rule": "At least one stylistic dimension must be left unspecified so that it is designed from the brief rather than inherited.",
+        "check": "machine"
+      },
+      {
+        "id": "RC-06",
+        "rule": "Accessibility, function, navigation and performance gates are outside the genotype and cannot be traded for any allele.",
+        "check": "gate tooling"
+      }
+    ],
+    "anti_imitation": [
+      {
+        "id": "AI-01",
+        "rule": "No genotype may be assembled by reading traits off one identifiable work. A genotype derived from observation must merge observations from at least three unrelated works per the k-anonymity rule.",
+        "check": "process record"
+      },
+      {
+        "id": "AI-02",
+        "rule": "The registry stores no pointer from a trait or genotype to a specific third-party site, and no screenshot of one.",
+        "check": "machine (no URLs in trait or genotype records)"
+      },
+      {
+        "id": "AI-03",
+        "rule": "Rendered outputs are reviewed by a critic that did not create them for resemblance to known works; any named resemblance blocks release until changed.",
+        "check": "human or AI critic (AI labelled as AI); cannot prove absence of resemblance"
+      },
+      {
+        "id": "AI-04",
+        "rule": "Assets (images, lettering, icons, motion curves) are always original; traits never import assets.",
+        "check": "provenance record"
+      }
+    ],
+    "known_limits": [
+      "Categorical traits under-determine a design, which is what prevents reconstruction; it also means the registry cannot by itself produce quality.",
+      "Rules RC-02 and RC-03 are arbitrary thresholds (design choices) and can be satisfied by trivial relabelling of domains.",
+      "No rule can guarantee that an output does not resemble an existing work; AI-03 reduces but does not remove the risk.",
+      "Alleles within a dimension are not proven to be exhaustive, mutually exclusive or reliably annotatable."
+    ]
+  },
+  "recombinations": [
+    {
+      "id": "GX-VE-VX-E01",
+      "name": "Gallery walk",
+      "brief_kind": "collection or portfolio",
+      "lead_domain_by_trait": {
+        "type.label-register": "exhibition",
+        "composition.processional": "architecture",
+        "rhythm.compress-release": "architecture",
+        "imagery.object-isolated": "photography",
+        "contrast.local-accent": "exhibition",
+        "emotion.calm": "cross-domain",
+        "convention.one-departure": "cross-domain"
+      },
+      "traits": [
+        "type.label-register",
+        "composition.processional",
+        "rhythm.compress-release",
+        "imagery.object-isolated",
+        "contrast.local-accent",
+        "emotion.calm",
+        "convention.one-departure"
+      ],
+      "abstract_description": [
+        "Small label text versus minimum size and contrast",
+        "Room-per-viewport brittle at 200 % text"
+      ],
+      "gate_risks": "Against a uniform-grid control with the same objects: if human raters do not report more attention per object or higher rated quality, the recombination adds nothing.",
+      "evidence_grade": "H"
+    },
+    {
+      "id": "GX-VE-VX-E02",
+      "name": "Plate sequence",
+      "brief_kind": "technical product explanation",
+      "lead_domain_by_trait": {
+        "imagery.diagrammatic": "scientific",
+        "type.data-register": "scientific",
+        "narrative.overview-first": "film",
+        "rhythm.ramp": "film",
+        "symmetry.stable-asymmetry": "editorial",
+        "colour.encoded": "scientific",
+        "emotion.intellectual-engagement": "cross-domain"
+      },
+      "traits": [
+        "imagery.diagrammatic",
+        "type.data-register",
+        "narrative.overview-first",
+        "rhythm.ramp",
+        "symmetry.stable-asymmetry",
+        "colour.encoded",
+        "emotion.intellectual-engagement"
+      ],
+      "abstract_description": [
+        "Colour as sole carrier of encoding",
+        "Figure text legibility on small screens"
+      ],
+      "gate_risks": "Comprehension questions after reading versus a prose-plus-screenshot control; equal scores falsify the benefit.",
+      "evidence_grade": "H"
+    },
+    {
+      "id": "GX-VE-VX-E03",
+      "name": "Assay",
+      "brief_kind": "premium material goods",
+      "lead_domain_by_trait": {
+        "imagery.close-material": "photography",
+        "type.data-register": "scientific",
+        "density.sparse": "exhibition",
+        "contrast.low-key": "photography",
+        "colour.material-derived": "industrial",
+        "emotion.trust": "cross-domain",
+        "convention.hybrid": "cross-domain"
+      },
+      "traits": [
+        "imagery.close-material",
+        "type.data-register",
+        "density.sparse",
+        "contrast.low-key",
+        "colour.material-derived",
+        "emotion.trust",
+        "convention.hybrid"
+      ],
+      "abstract_description": [
+        "Low-key imagery behind text",
+        "Tables on narrow viewports"
+      ],
+      "gate_risks": "Trust and perceived-value ratings versus the same images with conventional lifestyle copy; no difference falsifies.",
+      "evidence_grade": "H"
+    },
+    {
+      "id": "GX-VE-VX-E04",
+      "name": "Theme and variations",
+      "brief_kind": "multi-part service overview",
+      "lead_domain_by_trait": {
+        "composition.modular-grid": "editorial",
+        "symmetry.broken": "music",
+        "rhythm.alternating": "music",
+        "imagery.abstract-generated": "music",
+        "colour.neutral-plus-accent": "industrial",
+        "motion.none": "editorial",
+        "emotion.curiosity": "cross-domain"
+      },
+      "traits": [
+        "composition.modular-grid",
+        "symmetry.broken",
+        "rhythm.alternating",
+        "imagery.abstract-generated",
+        "colour.neutral-plus-accent",
+        "motion.none",
+        "emotion.curiosity"
+      ],
+      "abstract_description": [
+        "Decorative figures need to be hidden from assistive technology",
+        "Variation must not alter control semantics"
+      ],
+      "gate_risks": "Motif identification among foils after viewing; chance-level identification falsifies that the motif registered.",
+      "evidence_grade": "H"
+    },
+    {
+      "id": "GX-VE-VX-E05",
+      "name": "Stage directions",
+      "brief_kind": "narrative fiction or case story",
+      "lead_domain_by_trait": {
+        "narrative.withheld": "theatre",
+        "type.annotated": "editorial",
+        "materiality.luminous": "theatre",
+        "contrast.low-key": "theatre",
+        "motion.set-piece": "theatre",
+        "composition.marginal": "editorial",
+        "emotion.mystery": "cross-domain"
+      },
+      "traits": [
+        "narrative.withheld",
+        "type.annotated",
+        "materiality.luminous",
+        "contrast.low-key",
+        "motion.set-piece",
+        "composition.marginal",
+        "emotion.mystery"
+      ],
+      "abstract_description": [
+        "Reveal must exist for keyboard, screen reader and reduced motion",
+        "Low-key contrast"
+      ],
+      "gate_risks": "Ablation with the scene shown immediately; equal delayed recall falsifies the reveal.",
+      "evidence_grade": "H"
+    },
+    {
+      "id": "GX-VE-VX-E06",
+      "name": "Beacon essay",
+      "brief_kind": "long-form argument",
+      "lead_domain_by_trait": {
+        "narrative.journey": "game",
+        "composition.axial": "editorial",
+        "type.single-voice": "editorial",
+        "density.measured": "editorial",
+        "contrast.high-key": "photography",
+        "motion.scroll-linked": "film",
+        "emotion.anticipation": "cross-domain"
+      },
+      "traits": [
+        "narrative.journey",
+        "composition.axial",
+        "type.single-voice",
+        "density.measured",
+        "contrast.high-key",
+        "motion.scroll-linked",
+        "emotion.anticipation"
+      ],
+      "abstract_description": [
+        "Persistent element obscuring focus on small screens",
+        "Scroll-linked change under reduced motion"
+      ],
+      "gate_risks": "Mid-page question \"what is this leading to?\"; accuracy no higher than control falsifies.",
+      "evidence_grade": "H"
+    },
+    {
+      "id": "GX-VE-VX-E07",
+      "name": "Reading room",
+      "brief_kind": "data-heavy enterprise service",
+      "lead_domain_by_trait": {
+        "density.alternating": "exhibition",
+        "type.data-register": "scientific",
+        "rhythm.episodic-rest": "exhibition",
+        "composition.modular-grid": "editorial",
+        "colour.encoded": "scientific",
+        "materiality.paper": "editorial",
+        "emotion.confidence": "cross-domain"
+      },
+      "traits": [
+        "density.alternating",
+        "type.data-register",
+        "rhythm.episodic-rest",
+        "composition.modular-grid",
+        "colour.encoded",
+        "materiality.paper",
+        "emotion.confidence"
+      ],
+      "abstract_description": [
+        "Rest bands lengthen task paths",
+        "Colour encoding redundancy"
+      ],
+      "gate_risks": "Time to answer lookup questions must not worsen versus a continuous dashboard, while recall of headline findings improves; otherwise falsified.",
+      "evidence_grade": "H"
+    },
+    {
+      "id": "GX-VE-VX-E08",
+      "name": "Workshop note",
+      "brief_kind": "small maker or studio",
+      "lead_domain_by_trait": {
+        "materiality.raw-structure": "industrial",
+        "imagery.documentary": "photography",
+        "type.dual-voice": "editorial",
+        "symmetry.dynamic-asymmetry": "photography",
+        "density.measured": "editorial",
+        "emotion.intimacy": "cross-domain",
+        "convention.one-departure": "cross-domain"
+      },
+      "traits": [
+        "materiality.raw-structure",
+        "imagery.documentary",
+        "type.dual-voice",
+        "symmetry.dynamic-asymmetry",
+        "density.measured",
+        "emotion.intimacy",
+        "convention.one-departure"
+      ],
+      "abstract_description": [
+        "Faint structural lines must stay decorative and not mimic controls",
+        "Two voices must keep minimum sizes"
+      ],
+      "gate_risks": "Emotion-label test (intimacy versus alternatives) against a polished conventional variant; chance labelling falsifies.",
+      "evidence_grade": "H"
+    },
+    {
+      "id": "GX-VE-VX-E09",
+      "name": "Night inventory",
+      "brief_kind": "catalogue of objects",
+      "lead_domain_by_trait": {
+        "contrast.low-key": "photography",
+        "imagery.object-isolated": "photography",
+        "narrative.catalogue": "exhibition",
+        "composition.field-and-figure": "exhibition",
+        "type.label-register": "exhibition",
+        "rhythm.even": "editorial",
+        "emotion.wonder": "cross-domain"
+      },
+      "traits": [
+        "contrast.low-key",
+        "imagery.object-isolated",
+        "narrative.catalogue",
+        "composition.field-and-figure",
+        "type.label-register",
+        "rhythm.even",
+        "emotion.wonder"
+      ],
+      "abstract_description": [
+        "Dark theme contrast and focus visibility",
+        "Even rhythm may reduce attention over length"
+      ],
+      "gate_risks": "Compare with a compress-release variant of the same items; if evenness lowers attention per item with no gain in rated coherence, falsified.",
+      "evidence_grade": "H"
+    },
+    {
+      "id": "GX-VE-VX-E10",
+      "name": "Survey route",
+      "brief_kind": "place-based or multi-location organisation",
+      "lead_domain_by_trait": {
+        "composition.strip": "cartography",
+        "colour.encoded": "cartography",
+        "contrast.tonal-steps": "cartography",
+        "narrative.journey": "architecture",
+        "rhythm.episodic-rest": "music",
+        "imagery.diagrammatic": "scientific",
+        "emotion.curiosity": "cross-domain"
+      },
+      "traits": [
+        "composition.strip",
+        "colour.encoded",
+        "contrast.tonal-steps",
+        "narrative.journey",
+        "rhythm.episodic-rest",
+        "imagery.diagrammatic",
+        "emotion.curiosity"
+      ],
+      "abstract_description": [
+        "Strip navigation needs a list equivalent",
+        "Encoded tones versus contrast"
+      ],
+      "gate_risks": "Participants reconstruct station order afterwards; no advantage over a sectioned list falsifies.",
+      "evidence_grade": "H"
+    },
+    {
+      "id": "GX-VE-VX-E11",
+      "name": "Continuity form",
+      "brief_kind": "multi-step application flow",
+      "lead_domain_by_trait": {
+        "motion.state-only": "industrial",
+        "narrative.demonstration": "industrial",
+        "composition.axial": "architecture",
+        "symmetry.bilateral": "architecture",
+        "density.measured": "editorial",
+        "type.single-voice": "editorial",
+        "emotion.confidence": "cross-domain",
+        "convention.conventional": "cross-domain"
+      },
+      "traits": [
+        "motion.state-only",
+        "narrative.demonstration",
+        "composition.axial",
+        "symmetry.bilateral",
+        "density.measured",
+        "type.single-voice",
+        "emotion.confidence",
+        "convention.conventional"
+      ],
+      "abstract_description": [
+        "Programmatic focus management",
+        "Reduced-motion end states"
+      ],
+      "gate_risks": "Completion time and error rate versus an instant-swap control; no improvement falsifies.",
+      "evidence_grade": "H"
+    }
+  ],
+  "validation": {
+    "method": "Pure validator implementing RC-01, RC-02, RC-03, RC-05, AI-02 and lead-domain membership, run 2026-12-19 in the authoring session",
+    "results": [
+      {
+        "id": "GX-VE-VX-E01",
+        "leads": {
+          "exhibition": 2,
+          "architecture": 2,
+          "photography": 1
+        },
+        "stylistic": 5,
+        "errors": []
+      },
+      {
+        "id": "GX-VE-VX-E02",
+        "leads": {
+          "scientific": 3,
+          "film": 2,
+          "editorial": 1
+        },
+        "stylistic": 6,
+        "errors": []
+      },
+      {
+        "id": "GX-VE-VX-E03",
+        "leads": {
+          "photography": 2,
+          "scientific": 1,
+          "exhibition": 1,
+          "industrial": 1
+        },
+        "stylistic": 5,
+        "errors": []
+      },
+      {
+        "id": "GX-VE-VX-E04",
+        "leads": {
+          "editorial": 2,
+          "music": 3,
+          "industrial": 1
+        },
+        "stylistic": 6,
+        "errors": []
+      },
+      {
+        "id": "GX-VE-VX-E05",
+        "leads": {
+          "theatre": 4,
+          "editorial": 2
+        },
+        "stylistic": 6,
+        "errors": []
+      },
+      {
+        "id": "GX-VE-VX-E06",
+        "leads": {
+          "game": 1,
+          "editorial": 3,
+          "photography": 1,
+          "film": 1
+        },
+        "stylistic": 6,
+        "errors": []
+      },
+      {
+        "id": "GX-VE-VX-E07",
+        "leads": {
+          "exhibition": 2,
+          "scientific": 2,
+          "editorial": 2
+        },
+        "stylistic": 6,
+        "errors": []
+      },
+      {
+        "id": "GX-VE-VX-E08",
+        "leads": {
+          "industrial": 1,
+          "photography": 2,
+          "editorial": 2
+        },
+        "stylistic": 5,
+        "errors": []
+      },
+      {
+        "id": "GX-VE-VX-E09",
+        "leads": {
+          "photography": 2,
+          "exhibition": 3,
+          "editorial": 1
+        },
+        "stylistic": 6,
+        "errors": []
+      },
+      {
+        "id": "GX-VE-VX-E10",
+        "leads": {
+          "cartography": 3,
+          "architecture": 1,
+          "music": 1,
+          "scientific": 1
+        },
+        "stylistic": 6,
+        "errors": []
+      },
+      {
+        "id": "GX-VE-VX-E11",
+        "leads": {
+          "industrial": 2,
+          "architecture": 2,
+          "editorial": 2
+        },
+        "stylistic": 6,
+        "errors": []
+      }
+    ]
+  }
+}
