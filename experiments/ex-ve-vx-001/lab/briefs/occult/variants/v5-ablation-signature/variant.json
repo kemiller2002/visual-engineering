@@ -1,0 +1,30 @@
+{
+  "brief": "occult",
+  "variant": "v5-ablation-signature",
+  "level": "ablation",
+  "concept": "As v3-concept-a.",
+  "emotional_objective": [
+    "mystery",
+    "anticipation",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "Thirteen-column grid used literally: section labels in columns 1-4, text from column 5; the five artefacts descend a staircase across the columns (visible hairlines) toward the last columns, where the fifth, withheld artefact is the only one lit; hero is text left, cropped wheel right.",
+    "typography": "One serif family throughout; very large roman/italic two-line title; everything structural (nav, section labels, statuses) in small letterspaced capitals so headings behave as catalogue labels and the prose carries the weight.",
+    "colour": "Near-black blue ink, bone text, a single lamp amber reserved for the gap, the withheld artefact, open statuses and calls to action.",
+    "imagery": "Shared asset set: calendar wheel (13 divisions, one open), five sigils, order mark; plus a thirteen-mark counting rule (one mark replaced by an amber dot, position changes per section) and feTurbulence grain.",
+    "motion": "As v3 for links, buttons and sigils; the wheel/beam animations no longer exist because their element was removed.",
+    "rhythm": "Tall quiet sections separated by hairlines; one idea per screen; the amber returns at the end from the right edge of the Begin section.",
+    "signature_moment": "REMOVED."
+  },
+  "ablation_of": "v3-concept-a",
+  "ablated_ingredient": "signature moment (hero calendar wheel with lamp beam through the missing segment)",
+  "known_weaknesses": [
+    "Removing the hero wheel also removes the page's only animated element and the hero's main image, so this ablation is confounded with 'hero imagery' and with motion; a wheel-without-gap-or-beam variant would isolate the idea more tightly but was not built.",
+    "The hero is left with an empty right half on wide screens by design of the ablation.",
+    "Serif stack resolves to Liberation Serif (Times-like) in the lab's Chromium/Linux render environment; Iowan/Charter/Palatino are not available there, so the intended typeface is not what evaluators see.",
+    "Signup form has no backend; submitting reloads the page at #begin (static stimulus)."
+  ],
+  "creator": "team I (lab creator, occult)",
+  "created": "2026-12-19"
+}

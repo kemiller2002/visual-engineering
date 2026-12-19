@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hollow Almanac</title>
+<meta name="description" content="A serial in five artefacts about a calendar with a missing month.">
+<style>*,*::before,*::after{box-sizing:border-box}
+.foot a{display:inline-block;padding:.25rem 0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0}
+img,svg{max-width:100%}
+h1,h2,h3,p,ol,ul,figure,blockquote{margin:0}
+h1,h2,h3,p,a,label,button,figcaption{overflow-wrap:anywhere}
+li,section,div{min-width:0}
+ol,ul{padding:0;list-style:none}
+.skip{position:absolute;left:1rem;top:-6rem;z-index:100;padding:.75rem 1rem;text-decoration:none}
+.skip:focus{top:1rem}
+#top{position:relative}
+.grain{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+[id]{scroll-margin-top:5rem}
+
+:root{--ink:#090c14;--ink2:#0f131e;--line:#262b3a;--bone:#ebe4d2;--soft:#c9c3b2;--dim:#a39d8e;--lamp:#e3a548;--lamp-hi:#f2c57c;
+--serif:"Iowan Old Style",Charter,"Bitstream Charter","Palatino Linotype",Palatino,Georgia,serif}
+body{font-family:var(--serif);font-size:1.125rem;line-height:1.6;background:var(--ink);color:var(--bone)}
+a{color:var(--bone);text-decoration-color:var(--lamp);text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{color:var(--lamp-hi)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--lamp-hi);outline-offset:4px}
+.skip{background:var(--lamp);color:var(--ink)}
+.wrap{max-width:78rem;margin:0 auto;padding:0 2.5rem;position:relative}
+.caps,.brand,nav a,h2,.label,.status,.rule figcaption,.signup label,.btn,button,.legal{font-size:.8125rem;letter-spacing:.2em;text-transform:uppercase;font-weight:400;line-height:1.5}
+.site-header{position:absolute;top:0;left:0;right:0;z-index:5}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 2rem;padding-top:1.5rem;padding-bottom:1rem}
+.brand{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--bone)}
+.mark{width:1.75rem;height:1.75rem;color:var(--lamp)}.mk-dot{fill:currentColor;stroke:none}
+nav ul{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 2.25rem}
+nav a{display:inline-block;padding:.5rem 0;color:var(--soft);text-decoration:none;border-bottom:1px solid transparent}
+nav a:hover{color:var(--bone);border-bottom-color:var(--dim)}
+nav a.nav-cta{color:var(--lamp-hi);border-bottom-color:var(--lamp)}
+nav a.nav-cta:hover{color:var(--bone)}
+.hero{position:relative;overflow:hidden;display:grid;align-items:center;min-height:min(100vh,58rem);padding:8rem 0 5rem;border-bottom:1px solid var(--line)}
+.hero-art{position:absolute;top:50%;right:-5rem;width:min(60vw,47rem);transform:translateY(-49%);color:var(--dim)}
+.wheel{display:block;width:100%;height:auto;overflow:visible}
+.wh-rings{stroke:#8f8b80}.wh-ticks{stroke:#6c6a66}.wh-ghost{stroke:var(--lamp)}.wh-glyphs{stroke:var(--bone)}
+.wh-star{fill:var(--bone);stroke:none}.wh-core{stroke:#8f8b80}.wh-fill{fill:var(--lamp-hi);stroke:none}.wh-seven{stroke:var(--lamp)}
+.hero-in{width:100%}
+.hero-text{position:relative;z-index:2;max-width:38rem}
+h1{font-weight:400;font-size:min(clamp(3.25rem,8.2vw,7.25rem),17vw);line-height:.92;letter-spacing:-.015em;margin-bottom:2rem}
+h1 span{display:block}
+h1 span+span{font-style:italic;padding-left:.9em}
+.tagline{font-size:1.375rem;line-height:1.45;max-width:24rem;color:var(--bone);margin-bottom:2.5rem}
+.btn,button{display:inline-block;font-family:var(--serif);background:var(--lamp);color:#140e04;padding:1.05rem 1.9rem;border:1px solid var(--lamp);border-radius:0;text-decoration:none;cursor:pointer}
+.btn:hover,button:hover{background:var(--bone);border-color:var(--bone);color:#140e04}
+.btn:active,button:active{transform:translateY(1px)}
+.sec{padding:8rem 0}
+.grid13{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));column-gap:1rem}
+.sec-head{grid-column:1/span 4}
+h2{color:var(--soft);margin-bottom:1rem}
+.count{display:block;width:100%;max-width:13rem;height:auto;color:#5c6071}
+.ct-gap{fill:var(--lamp);stroke:none}
+.lead{grid-column:5/span 8;font-size:clamp(1.375rem,2.25vw,1.9375rem);line-height:1.45}
+.artefacts{background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.intro{grid-column:5/span 6;color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));column-gap:1rem;row-gap:1.5rem;margin-top:5rem;
+background-image:linear-gradient(to right,#191e2c 1px,transparent 1px);background-size:calc((100% + 1rem)/13) 100%}
+.step{grid-column:var(--c)/span 6;display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:1.75rem;align-items:start;padding:1.75rem 1.5rem 1.75rem 0}
+.step-1{--c:1}.step-2{--c:3}.step-3{--c:5}.step-4{--c:7}.step-5{--c:8}
+.sigil{width:5.5rem;height:5.5rem;color:var(--soft)}
+.sg-fill,.sg-dot{fill:var(--lamp);stroke:none}.sg-frame{stroke:#6f7386}
+.step:hover .sigil{color:var(--lamp-hi)}.step:hover .sg-frame{stroke:var(--lamp)}
+.step-5 .sigil{color:var(--lamp-hi)}.step-5 .sg-frame{stroke:var(--lamp)}
+.label{color:var(--dim)}
+h3{font-weight:400;font-size:1.875rem;line-height:1.15;margin:.35rem 0 .75rem}
+.step-5 h3{font-style:italic}
+.teaser{color:var(--soft);max-width:30rem}
+.status{margin-top:1rem;color:var(--dim)}
+.status[data-status=open]{color:var(--lamp-hi)}
+.status[data-status=withheld]{color:var(--bone)}
+.status::before{content:"";display:inline-block;width:1.5rem;height:1px;background:currentColor;vertical-align:middle;margin-right:.75rem}
+.rule{grid-column:5/span 7}
+.rule blockquote{font-style:italic;font-size:clamp(1.5rem,2.5vw,2.125rem);line-height:1.42}
+.rule figcaption{margin-top:2rem;color:var(--dim)}
+.begin{border-top:1px solid var(--line);background:radial-gradient(60rem 28rem at 100% 50%,rgba(227,165,72,.2),transparent 70%),var(--ink)}
+.begin-body{grid-column:5/span 6}
+.begin-body>p{font-size:1.3125rem;line-height:1.5}
+.signup{margin-top:2.5rem}
+.signup label{display:block;color:var(--soft);margin-bottom:.25rem}
+.field{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:flex-end}
+input{font:inherit;font-size:1.125rem;color:var(--bone);background:transparent;border:0;border-bottom:1px solid var(--soft);border-radius:0;padding:.8rem 0;min-width:0;flex:1 1 14rem}
+input:hover{border-bottom-color:var(--bone)}
+input:focus{border-bottom-color:var(--lamp-hi)}
+.site-footer{border-top:1px solid var(--line);padding:5rem 0 3rem;color:var(--soft);font-size:1rem}
+.foot{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));column-gap:1rem;row-gap:3rem}
+.foot>section:first-child{grid-column:1/span 7}.foot>section+section{grid-column:9/span 5}
+.site-footer h2{margin-bottom:.75rem;color:var(--dim)}
+.legal{grid-column:1/-1;color:var(--dim);padding-top:1.5rem;border-top:1px solid var(--line)}
+@media (max-width:62rem){
+.sec{padding:5.5rem 0}
+.grid13,.foot{column-gap:.5rem}
+.sec-head{grid-column:1/-1;margin-bottom:2rem}
+.lead,.intro,.rule,.begin-body{grid-column:1/-1}
+.step{grid-column:calc(var(--c) / 2 + 1)/-1}
+.foot>section:first-child,.foot>section+section{grid-column:1/-1}
+}
+@media (max-width:46rem){
+.wrap{padding:0 1.25rem}
+.site-header{position:relative}
+.bar{padding-top:1rem}
+nav ul{gap:.1rem 1.25rem}
+.hero{display:block;min-height:0;padding:1rem 0 4rem}
+.hero-art{position:relative;top:auto;right:auto;width:min(84vw,22rem);margin:0 auto 2.5rem;transform:rotate(-90deg)}
+.wh-seven{transform:rotate(90deg);transform-box:fill-box;transform-origin:center}
+h1 span+span{padding-left:.5em}
+.tagline{font-size:1.25rem}
+.sec{padding:4.5rem 0}
+.grid13,.foot{display:block}.foot>*+*{margin-top:2.5rem}
+.steps{display:block;margin-top:3rem;background-image:linear-gradient(to right,#1b2030 1px,transparent 1px);background-size:100% 100%;background-repeat:no-repeat}
+.step+.step{margin-top:1rem}
+.step,.step-5{margin-left:calc((var(--c) - 1) * min(.45rem,1.8vw));grid-template-columns:min(3.5rem,14vw) minmax(0,1fr);gap:min(1rem,4vw);padding:1.25rem 0 1.25rem min(1rem,3vw)}
+.sigil{width:100%;height:auto}
+h3{font-size:1.5625rem}
+.field button{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+a,.btn,button,input,.sigil,.sg-frame{transition:color .25s ease,background-color .25s ease,border-color .25s ease,stroke .4s ease}
+.wh-sky{transform-box:fill-box;transform-origin:center;animation:sky 420s linear infinite}
+.wh-core{transform-box:fill-box;transform-origin:center;animation:sky 300s linear infinite reverse}
+.wh-light{animation:lamp-in 2.6s ease-out both,lamp 9s ease-in-out 2.6s infinite alternate}
+@keyframes sky{to{transform:rotate(360deg)}}
+@keyframes lamp-in{from{opacity:.15}to{opacity:1}}
+@keyframes lamp{from{opacity:1}to{opacity:.72}}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="top"><svg class="grain" aria-hidden="true" focusable="false"><filter id="gr"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="13"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.09 0 0 0 0"/></filter><rect width="100%" height="100%" filter="url(#gr)"/></svg><header class="site-header"><div class="wrap bar">
+<a class="brand" href="#top"><svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M21.11 6.26L22.74 3.16M25.05 9.75L27.93 7.76M26.92 14.67L30.39 14.25M26.29 19.9L29.56 21.14M23.29 24.23L25.62 26.85M18.63 26.68L19.47 30.08M13.37 26.68L12.53 30.08M8.71 24.23L6.38 26.85M5.71 19.9L2.44 21.14M5.08 14.67L1.61 14.25M6.95 9.75L4.07 7.76M10.89 6.26L9.26 3.16"/><path d="M18.5 10.5A6 6 0 1 0 18.5 21.5A4.8 4.8 0 1 1 18.5 10.5Z"/><circle cx="16" cy="2.2" r="1" class="mk-dot"/></svg><span>The Hollow Almanac</span></a>
+<nav aria-label="Primary"><ul><li><a href="#premise">Premise</a></li><li><a href="#artefacts">Artefacts</a></li><li><a href="#lore">Lore</a></li><li><a href="#collective">The collective</a></li><li><a class="nav-cta" href="#begin">Begin reading</a></li></ul></nav>
+</div></header>
+<main id="main">
+<section class="hero hero-plain">
+
+<div class="wrap hero-in"><div class="hero-text">
+<h1><span>The Hollow</span> <span>Almanac</span></h1>
+<p class="tagline">A serial in five artefacts about a calendar with a missing month.</p>
+<p><a class="btn" data-cta="primary" href="#begin">Begin reading</a></p>
+</div></div></section>
+<section id="premise" class="sec premise" aria-labelledby="premise-h"><div class="wrap grid13">
+<div class="sec-head"><h2 id="premise-h">The premise</h2><svg class="count" viewBox="0 0 260 16" width="260" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M10 2V14"/><path d="M30 2V14"/><path d="M50 2V14"/><path d="M70 2V14"/><path d="M90 2V14"/><path d="M110 2V14"/><path d="M130 2V14"/><path d="M150 2V14"/><path d="M170 2V14"/><path d="M190 2V14"/><path d="M210 2V14"/><path d="M230 2V14"/><circle class="ct-gap" cx="250" cy="8" r="2.2"/></svg></div>
+<p class="lead">In the tidal city of Orrery-under-Salt the year has thirteen months, and nobody can remember the last one. The Custodians of the Hollow Almanac keep what is left of it: an archive of objects that each hold a single lost night. When a junior reader named Ines Varr is handed the key to the sealed stacks, the nights begin to ask for their places back.</p></div></section>
+<section id="artefacts" class="sec artefacts" aria-labelledby="artefacts-h"><div class="wrap">
+<div class="grid13 art-head"><div class="sec-head"><h2 id="artefacts-h">Five artefacts</h2><svg class="count" viewBox="0 0 260 16" width="260" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M10 2V14"/><path d="M30 2V14"/><path d="M50 2V14"/><path d="M70 2V14"/><circle class="ct-gap" cx="90" cy="8" r="2.2"/><path d="M110 2V14"/><path d="M130 2V14"/><path d="M150 2V14"/><path d="M170 2V14"/><path d="M190 2V14"/><path d="M210 2V14"/><path d="M230 2V14"/><path d="M250 2V14"/></svg></div>
+<p class="intro">Each chapter opens one object from the archive. Read them in order, or do as the Custodians do and start with the one that worries you most.</p></div>
+<ol class="steps"><li class="step step-1" id="artefact-1"><svg class="sigil" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sg-frame" d="M41.8 3.6 A30 30 0 1 1 22.2 3.6"/><circle class="sg-dot" cx="32" cy="2" r="1.4"/><path d="M32 15 C41 26 41 37 32 42 C23 37 23 26 32 15Z"/><circle cx="32" cy="33" r="2.2" class="sg-fill"/><path d="M20 47H44M24 52H40M17 30h-4M51 30h-4"/></svg><div>
+<p class="label">Artefact I</p><h3>The Salt Lantern</h3>
+<p class="teaser">A lamp that burns only while someone near it is lying. Ines carries it into the reading room, and it will not go out.</p>
+<p class="status" data-status="open">Open for reading</p></div></li>
+<li class="step step-2" id="artefact-2"><svg class="sigil" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sg-frame" d="M41.8 3.6 A30 30 0 1 1 22.2 3.6"/><circle class="sg-dot" cx="32" cy="2" r="1.4"/><path d="M21 21Q32 14 43 21L39 47Q35.5 38 32 47Q28.5 38 25 47Z"/><path d="M27 26H37M32 26V35M32 30h4"/></svg><div>
+<p class="label">Artefact II</p><h3>The Cartographer’s Tooth</h3>
+<p class="teaser">A map engraved on bone, showing a street that exists one night a year. Somebody has been adding to it.</p>
+<p class="status" data-status="open">Open for reading</p></div></li>
+<li class="step step-3" id="artefact-3"><svg class="sigil" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sg-frame" d="M41.8 3.6 A30 30 0 1 1 22.2 3.6"/><circle class="sg-dot" cx="32" cy="2" r="1.4"/><path d="M21 40Q21 20 32 18Q43 20 43 40Z"/><path d="M17 40H47M32 18V13"/><circle cx="32" cy="47" r="3" stroke-dasharray="1.6 2"/></svg><div>
+<p class="label">Artefact III</p><h3>The Bell Without a Tongue</h3>
+<p class="teaser">It has rung twice in four hundred years. Each time, one name was gone from the register by morning.</p>
+<p class="status" data-status="soon">Unsealing soon</p></div></li>
+<li class="step step-4" id="artefact-4"><svg class="sigil" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sg-frame" d="M41.8 3.6 A30 30 0 1 1 22.2 3.6"/><circle class="sg-dot" cx="32" cy="2" r="1.4"/><path d="M16 41L24 30L33 34L40 22L48 27L45 40L36 46"/><g class="sg-fill"><circle cx="16" cy="41" r="1.9"/><circle cx="24" cy="30" r="1.9"/><circle cx="33" cy="34" r="1.9"/><circle cx="40" cy="22" r="1.9"/><circle cx="48" cy="27" r="1.9"/><circle cx="45" cy="40" r="1.9"/><circle cx="36" cy="46" r="1.9"/></g></svg><div>
+<p class="label">Artefact IV</p><h3>The Borrowed Constellation</h3>
+<p class="teaser">Seven stars on loan from a sky no one living has seen. The lender has written, politely, to ask for them back.</p>
+<p class="status" data-status="soon">Unsealing soon</p></div></li>
+<li class="step step-5" id="artefact-5"><svg class="sigil" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sg-frame" d="M41.8 3.6 A30 30 0 1 1 22.2 3.6"/><circle class="sg-dot" cx="32" cy="2" r="1.4"/><path d="M21 14H37L43 20V50H21Z"/><path d="M37 14V20H43"/><path d="M35 27A7.5 7.5 0 1 0 35 41A6 6 0 1 1 35 27Z"/></svg><div>
+<p class="label">Artefact V</p><h3>The Thirteenth Month</h3>
+<p class="teaser">The last artefact is a single page of the almanac. It is blank on both sides, and it is overdue.</p>
+<p class="status" data-status="withheld">Withheld</p></div></li></ol></div></section>
+<section id="lore" class="sec lore" aria-labelledby="lore-h"><div class="wrap grid13">
+<div class="sec-head"><h2 id="lore-h">From the Custodians’ rule</h2><svg class="count" viewBox="0 0 260 16" width="260" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M10 2V14"/><path d="M30 2V14"/><path d="M50 2V14"/><path d="M70 2V14"/><path d="M90 2V14"/><path d="M110 2V14"/><path d="M130 2V14"/><path d="M150 2V14"/><circle class="ct-gap" cx="170" cy="8" r="2.2"/><path d="M190 2V14"/><path d="M210 2V14"/><path d="M230 2V14"/><path d="M250 2V14"/></svg></div>
+<figure class="rule"><blockquote><p>We do not keep secrets. We keep places for them. A night that is lost is not destroyed; it is only unshelved, and anything unshelved may be asked for. Therefore count the months aloud, leave the thirteenth chair empty, and never lend the Almanac a name you will need again.</p></blockquote><figcaption>Rule of the Custodians, article nine</figcaption></figure></div></section>
+<section id="begin" class="sec begin" aria-labelledby="begin-h"><div class="wrap grid13">
+<div class="sec-head"><h2 id="begin-h">Begin reading</h2><svg class="count" viewBox="0 0 260 16" width="260" height="16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle class="ct-gap" cx="10" cy="8" r="2.2"/><path d="M30 2V14"/><path d="M50 2V14"/><path d="M70 2V14"/><path d="M90 2V14"/><path d="M110 2V14"/><path d="M130 2V14"/><path d="M150 2V14"/><path d="M170 2V14"/><path d="M190 2V14"/><path d="M210 2V14"/><path d="M230 2V14"/><path d="M250 2V14"/></svg></div>
+<div class="begin-body"><p>The first artefact is open now. Leave an address and each new chapter will arrive by letter on the night it is unsealed: one letter per chapter, nothing else.</p><form class="signup" action="#begin" method="get">
+<label for="email">Email address</label>
+<div class="field"><input id="email" name="email" type="email" autocomplete="email" required>
+<button type="submit">Send the first night</button></div>
+</form></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap foot">
+<section id="collective" aria-labelledby="collective-h"><h2 id="collective-h">The collective</h2><p>The Hollow Almanac is written by the Nightwatch Collective: four writers and one cartographer who have never all been in the same room. It is a work of fiction; the Custodians, the city and the missing month are invented.</p></section>
+<section aria-labelledby="contact-h"><h2 id="contact-h">Write to the collective</h2><p><a href="mailto:letters@example.com">letters@example.com</a></p></section>
+<p class="legal">© 2026 Nightwatch Collective. A work of fiction.</p>
+</div></footer></div>
+</body>
+</html>

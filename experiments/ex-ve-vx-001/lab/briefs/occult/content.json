@@ -1,0 +1,125 @@
+{
+  "brief": "occult",
+  "title": "The Hollow Almanac",
+  "nav": [
+    {
+      "label": "Premise",
+      "anchor_id": "premise"
+    },
+    {
+      "label": "Artefacts",
+      "anchor_id": "artefacts"
+    },
+    {
+      "label": "Lore",
+      "anchor_id": "lore"
+    },
+    {
+      "label": "The collective",
+      "anchor_id": "collective"
+    }
+  ],
+  "cta": {
+    "label": "Begin reading",
+    "anchor_id": "begin"
+  },
+  "texts": [
+    "The Hollow Almanac",
+    "Premise",
+    "Artefacts",
+    "Lore",
+    "The collective",
+    "Begin reading",
+    "Skip to content",
+    "A serial in five artefacts about a calendar with a missing month.",
+    "The premise",
+    "In the tidal city of Orrery-under-Salt the year has thirteen months, and nobody can remember the last one. The Custodians of the Hollow Almanac keep what is left of it: an archive of objects that each hold a single lost night. When a junior reader named Ines Varr is handed the key to the sealed stacks, the nights begin to ask for their places back.",
+    "Five artefacts",
+    "Each chapter opens one object from the archive. Read them in order, or do as the Custodians do and start with the one that worries you most.",
+    "From the Custodians’ rule",
+    "We do not keep secrets. We keep places for them. A night that is lost is not destroyed; it is only unshelved, and anything unshelved may be asked for. Therefore count the months aloud, leave the thirteenth chair empty, and never lend the Almanac a name you will need again.",
+    "Rule of the Custodians, article nine",
+    "The first artefact is open now. Leave an address and each new chapter will arrive by letter on the night it is unsealed: one letter per chapter, nothing else.",
+    "Email address",
+    "Send the first night",
+    "The Hollow Almanac is written by the Nightwatch Collective: four writers and one cartographer who have never all been in the same room. It is a work of fiction; the Custodians, the city and the missing month are invented.",
+    "Write to the collective",
+    "letters@example.com",
+    "© 2026 Nightwatch Collective. A work of fiction.",
+    "Artefact I",
+    "The Salt Lantern",
+    "A lamp that burns only while someone near it is lying. Ines carries it into the reading room, and it will not go out.",
+    "Open for reading",
+    "Artefact II",
+    "The Cartographer’s Tooth",
+    "A map engraved on bone, showing a street that exists one night a year. Somebody has been adding to it.",
+    "Artefact III",
+    "The Bell Without a Tongue",
+    "It has rung twice in four hundred years. Each time, one name was gone from the register by morning.",
+    "Unsealing soon",
+    "Artefact IV",
+    "The Borrowed Constellation",
+    "Seven stars on loan from a sky no one living has seen. The lender has written, politely, to ask for them back.",
+    "Artefact V",
+    "The Thirteenth Month",
+    "The last artefact is a single page of the almanac. It is blank on both sides, and it is overdue.",
+    "Withheld"
+  ],
+  "copy": {
+    "skip": "Skip to content",
+    "tagline": "A serial in five artefacts about a calendar with a missing month.",
+    "premise_heading": "The premise",
+    "premise": "In the tidal city of Orrery-under-Salt the year has thirteen months, and nobody can remember the last one. The Custodians of the Hollow Almanac keep what is left of it: an archive of objects that each hold a single lost night. When a junior reader named Ines Varr is handed the key to the sealed stacks, the nights begin to ask for their places back.",
+    "artefacts_heading": "Five artefacts",
+    "artefacts_intro": "Each chapter opens one object from the archive. Read them in order, or do as the Custodians do and start with the one that worries you most.",
+    "lore_heading": "From the Custodians’ rule",
+    "lore": "We do not keep secrets. We keep places for them. A night that is lost is not destroyed; it is only unshelved, and anything unshelved may be asked for. Therefore count the months aloud, leave the thirteenth chair empty, and never lend the Almanac a name you will need again.",
+    "lore_source": "Rule of the Custodians, article nine",
+    "begin_heading": "Begin reading",
+    "begin": "The first artefact is open now. Leave an address and each new chapter will arrive by letter on the night it is unsealed: one letter per chapter, nothing else.",
+    "email_label": "Email address",
+    "submit": "Send the first night",
+    "collective_heading": "The collective",
+    "collective": "The Hollow Almanac is written by the Nightwatch Collective: four writers and one cartographer who have never all been in the same room. It is a work of fiction; the Custodians, the city and the missing month are invented.",
+    "contact_heading": "Write to the collective",
+    "contact_email": "letters@example.com",
+    "footer": "© 2026 Nightwatch Collective. A work of fiction."
+  },
+  "items": [
+    {
+      "id": "artefact-1",
+      "label": "Artefact I",
+      "title": "The Salt Lantern",
+      "teaser": "A lamp that burns only while someone near it is lying. Ines carries it into the reading room, and it will not go out.",
+      "status": "Open for reading"
+    },
+    {
+      "id": "artefact-2",
+      "label": "Artefact II",
+      "title": "The Cartographer’s Tooth",
+      "teaser": "A map engraved on bone, showing a street that exists one night a year. Somebody has been adding to it.",
+      "status": "Open for reading"
+    },
+    {
+      "id": "artefact-3",
+      "label": "Artefact III",
+      "title": "The Bell Without a Tongue",
+      "teaser": "It has rung twice in four hundred years. Each time, one name was gone from the register by morning.",
+      "status": "Unsealing soon"
+    },
+    {
+      "id": "artefact-4",
+      "label": "Artefact IV",
+      "title": "The Borrowed Constellation",
+      "teaser": "Seven stars on loan from a sky no one living has seen. The lender has written, politely, to ask for them back.",
+      "status": "Unsealing soon"
+    },
+    {
+      "id": "artefact-5",
+      "label": "Artefact V",
+      "title": "The Thirteenth Month",
+      "teaser": "The last artefact is a single page of the almanac. It is blank on both sides, and it is overdue.",
+      "status": "Withheld"
+    }
+  ]
+}

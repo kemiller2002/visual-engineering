@@ -1,0 +1,29 @@
+{
+  "brief": "occult",
+  "variant": "v2-refined",
+  "level": "refined conventional",
+  "concept": null,
+  "emotional_objective": [
+    "mystery",
+    "anticipation",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "Same section order and components as v1; two-column hero, 3+2 card grid with no orphan cell, sticky header on wide screens.",
+    "typography": "Serif headings over system sans body; 1.25 modular scale; letterspaced small labels.",
+    "colour": "Blue-black, bone text, one amber accent.",
+    "imagery": "Shared wheel and sigils, amber accents on the constellation and the gap.",
+    "motion": "150 ms colour/border transitions and smooth scroll only (removed under reduced motion).",
+    "rhythm": "Spacing tokens on a 0.5rem base; 6rem section padding.",
+    "signature_moment": "None."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Shares its palette family (blue-black, bone, amber) with v3, so v2-v3 comparisons isolate concept/composition/type more than colour.",
+    "Serif stack resolves to Liberation Serif (Times-like) in the lab's Chromium/Linux render environment; Iowan/Charter/Palatino are not available there, so the intended typeface is not what evaluators see.",
+    "Signup form has no backend; submitting reloads the page at #begin (static stimulus)."
+  ],
+  "creator": "team I (lab creator, occult)",
+  "created": "2026-12-19"
+}

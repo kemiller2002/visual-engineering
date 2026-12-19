@@ -1,0 +1,37 @@
+{
+  "brief": "occult",
+  "variant": "v4-concept-b",
+  "level": "ambitious",
+  "concept": "A page from the archive's accession ledger: the story is presented as paperwork — ruled paper, typewritten entries, red rubric — and the missing month is something the reader finds in the bookkeeping, as its newest clerk.",
+  "concept_reasoning": "Takes the same emotional objective by the opposite route to v3: daylight, bureaucratic calm and evidence instead of darkness and atmosphere. The intellectual engagement is literal (a tally of 12 x 28 nights with an empty thirteenth row), and the mystery comes from an institution treating the impossible as routine filing.",
+  "emotional_objective": [
+    "mystery",
+    "anticipation",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "Ledger logic: a red double margin rule runs the full page; section labels sit in the margin column, content hangs from the rule; artefacts are full-width ruled ledger lines (number, title, entry, stamp, sigil) rather than cards; the second line of the title starts on the margin rule.",
+    "typography": "Very large tight italic serif display (title, artefact titles, the rule) against a monospace 'typewriter' voice for everything else; labels in small letterspaced mono capitals.",
+    "colour": "Light: bone paper, black-brown ink, one rubric red; no dark theme.",
+    "imagery": "Shared asset set in different treatment: wheel as a rotated red ink stamp, sigils in red as accession marks, order mark; the calendar is additionally redrawn as a tally (twelve inked rows of 28 nights, empty thirteenth row); feTurbulence paper grain.",
+    "motion": "Minimal: colour transitions and a small 'pressed stamp' overshoot on status stamps when a ledger line is hovered; removed under reduced motion.",
+    "rhythm": "Dense, document-like; ruled section breaks; less vertical air than v3.",
+    "signature_moment": "The tally under the title: twelve rows of hand-inked night marks and a thirteenth row that is empty except for five red-ringed nights numbered I-V, each a link to its artefact's ledger line."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "content_order_changes": "None. Additions required by the concept: the tally (a redrawing of the calendar asset) and five extra in-page links from its rings to #artefact-1..5; ring numerals I-V are aria-hidden, the links carry the artefact label and title as accessible names.",
+  "known_weaknesses": [
+    "At 1440x900 the tally's thirteenth row (the actual signature) is below the fold; the first screen shows title, stamp and the top of the tally only.",
+    "The inked rows can read as fencing or hatching rather than tally marks; the week-slash is long and flat.",
+    "On a 390px viewport the tally is small: ring links have roughly 24px hit areas but visually about 17px rings; month numerals are hidden at that size. Equivalent targets (the ledger lines) follow directly.",
+    "The wheel stamp overlaps the end of the title on narrow screens and at 200% text (multiply blend; title remains readable but is crossed by red lines).",
+    "Monospace body copy at 15px is less comfortable for the longer paragraphs than the serif used elsewhere; the lede and rule are set in serif to compensate.",
+    "Paper grain lowers the effective background luminance; contrast was computed against the sampled, grain-darkened background, not the declared colour.",
+    "The asset set is not strictly identical to the other variants: the tally exists only here.",
+    "Serif stack resolves to Liberation Serif (Times-like) in the lab's Chromium/Linux render environment; Iowan/Charter/Palatino are not available there, so the intended typeface is not what evaluators see.",
+    "Signup form has no backend; submitting reloads the page at #begin (static stimulus)."
+  ],
+  "creator": "team I (lab creator, occult)",
+  "created": "2026-12-19"
+}
