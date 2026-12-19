@@ -1,0 +1,25 @@
+{
+  "schema": "praxis.inbox-claim/1",
+  "claimId": "INPUT-8d5ca6b9c57fb5aa",
+  "state": "claimed",
+  "source": {
+    "path": ".praxis/inbox/documents/2026-12-19-engineering-visual-excellence.md",
+    "fileName": "2026-12-19-engineering-visual-excellence.md",
+    "sha256": "27a9f6327feedb4210cbb88cd7b3e1ddaabbc28210764147ede400461d152aa0",
+    "size": 14905
+  },
+  "claimedAt": "2026-12-19T19:55:53.570Z",
+  "claimant": {
+    "kind": "agent",
+    "id": "anthropic/claude-code",
+    "provider": "anthropic",
+    "model": "unknown",
+    "runtime": "claude-code"
+  },
+  "executionId": null,
+  "derivations": [],
+  "noDerivationReason": null,
+  "closedAt": null,
+  "releaseReason": null,
+  "rejectionReason": null
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "praxis.inbox-claim/1",
+  "claimId": "INPUT-25de0afe46ef0064",
+  "state": "claimed",
+  "source": {
+    "path": ".praxis/inbox/documents/2026-12-19-visual-excellence-deep-research-agent.md",
+    "fileName": "2026-12-19-visual-excellence-deep-research-agent.md",
+    "sha256": "c695e5a010cf898c958ba75b46a24b9a42f13e6ba9003a307ea1d861302b0015",
+    "size": 20406
+  },
+  "claimedAt": "2026-12-19T19:55:53.840Z",
+  "claimant": {
+    "kind": "agent",
+    "id": "anthropic/claude-code",
+    "provider": "anthropic",
+    "model": "unknown",
+    "runtime": "claude-code"
+  },
+  "executionId": null,
+  "derivations": [],
+  "noDerivationReason": null,
+  "closedAt": null,
+  "releaseReason": null,
+  "rejectionReason": null
+}
