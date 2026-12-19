@@ -188,3 +188,45 @@ contained-versus-reflow guidance stays hypothesis-grade. The machinery in
 Next action: none for this experiment until participants are available.
 When they are, capture a new work item and follow the specification's
 "Decision not to run" section.
+
+## Intake processing, color-decision standard, and research backlog — 2026-12-19
+
+Objective: continue the initiative from repository state alone. Process the
+two inputs waiting in the Praxis inbox, distribute what they require of other
+repositories, and leave a backlog a successor can start from.
+
+Completed on `claude/ve-color-001-visual-decision-standard`, one work item
+each:
+
+- WI-0024 (issue #49, VE-COLOR-001): `RQ-VE-2026-EDC1`;
+  `framework/standards/PRODUCT-VISUAL-DECISION.md` at 0.1.0, status proposed;
+  `framework/contracts/visual-decision.schema.json` and
+  `visual-review.schema.json`; `scripts/visual-review.mjs` with 12 tests;
+  `examples/visual-review/`; rollout protocol and a 40-row adoption matrix in
+  which every verdict is `UNKNOWN`. Journal `JR-VE-2026-7112`.
+- WI-0026 (Design by Construction input of 2026-10-15): `RQ-VE-2026-E604`;
+  `content/layouts/certification/` with 22 reference layouts, a 15-class
+  prevention coverage taxonomy, and `scripts/layout-certification.mjs` with 8
+  tests. Journal `JR-VE-2026-2B7E`.
+- WI-0025: `research/BACKLOG.md`, with every entry captured as a Praxis work
+  item (WI-0027 to WI-0041).
+
+Validation: `npm run visual:test`, `npm run certification:validate`,
+`npm run certification:test`, `npm run research:validate`,
+`npm run research:ids -- --check`, `npm run layouts:validate`,
+`./praxis registry build`, `./praxis validate`. Not run: the F# solution tests
+(`npm run tool:test`; no .NET runtime in the session) and the browser checks.
+The committed `build-reports/*` were not refreshed.
+
+Decisions and assumptions: both standards are proposed, not canonical; an
+agent does not accept policy. The example records are synthetic and say so.
+Forma facts were read and run at forma `88a533b` (design system 1.6.0).
+
+Unresolved: acceptance criterion AC-3 of VE-COLOR-001 (pilots in Summa and
+Signal) is not met. No reference layout is certified. Folio was not
+inspected. The opening sections of this file, `PROJECT-CHARTER.md`, and
+`context/CURRENT-STATE.md` still describe the September bootstrap and are
+stale (WI-0040).
+
+Next action: read `research/BACKLOG.md`. The top ready item is the Signal
+pilot (WI-0027).
