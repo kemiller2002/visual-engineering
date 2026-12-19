@@ -1,1 +1,39 @@
-[]
+[
+  {
+    "author_agent": "Anthropic Claude",
+    "created": "2026-12-19",
+    "evidence_ids": [],
+    "hypothesis_ids": [],
+    "id": "JR-VE-2026-7112",
+    "path": "research/journals/JR-VE-2026-7112--product-visual-decision-standard-proposal.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261219T134452184Z-671d7e9c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-19T13:52:03.072Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Journal for the VE-COLOR-001 standard proposal"
+        }
+      }
+    },
+    "related_mission": {},
+    "related_package": {},
+    "research_area": "color",
+    "tags": [
+      "color",
+      "standards",
+      "visual-decision",
+      "evidence"
+    ],
+    "theory_ids": [],
+    "title": "Product Visual Decision standard proposal (VE-COLOR-001)"
+  }
+]
