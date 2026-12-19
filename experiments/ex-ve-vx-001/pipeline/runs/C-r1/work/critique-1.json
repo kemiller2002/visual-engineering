@@ -1,0 +1,268 @@
+{
+ "stimulus_id": "C-r1",
+ "evaluator": "ai",
+ "critic_role": "self-critique",
+ "round": 1,
+ "blinding": "not blind — self-critique",
+ "first_impression": "A landing page for a work timer: a very large black sentence says what it is, with one orange button under it. The eye goes to the sentence first, then to the orange button, then to a row of four black bars of unequal length on a dotted line with small captions. It seems to want a visitor to feel that the thing is plain, sure of itself and slightly dry.",
+ "findings": [
+  {
+   "id": "F-01",
+   "location": {
+    "view": "desktop-full",
+    "region": "every two-column section: the small label at left against the first line of text at right",
+    "selector": ".part > .wrap > .label",
+    "bbox": [
+     120,
+     893,
+     292,
+     20
+    ]
+   },
+   "observed_evidence": "Measured top of label text minus top of first text line at right: How it works +5 px (899 vs 894), What it won’t do +8 (1703 vs 1695), Price +5 (2422 vs 2417), Get Hobnail +5 (2917 vs 2912), The makers +3 (3143 vs 3140). One fixed 0.3rem offset is applied to labels that sit beside first lines of 18, 24, 44 and 92 px type, so the label shares neither a top nor a baseline with its text in any of the five rows, and the relation differs row to row.",
+   "principle": "Internal consistency: the page sets up a label-beside-text system (5 instances); none of the 5 shares a baseline and the offsets are 3 different values. Baseline alignment of side-by-side text.",
+   "consequence": {
+    "kind": "perceptual",
+    "statement": "Is likely to make the labels look loosely placed rather than set, most visibly beside 'Nineteen pounds, once.' where a 14 px label floats near the top of 92 px type."
+   },
+   "proposed_experiment": "Align the two grid items on their first baselines (align-items: first baseline on the section grid) and remove the fixed label offset.",
+   "expected_improvement": "Label baseline equals the baseline of the first line of text in all five rows.",
+   "verification_method": "Measure the baseline (or bottom of first line box of same-baseline inline probe) of label and first text line in each section; difference should be 0–1 px.",
+   "classification": "defect",
+   "severity": "minor",
+   "confidence": "high",
+   "confidence_basis": "measured"
+  },
+  {
+   "id": "F-02",
+   "location": {
+    "view": "desktop-full",
+    "region": "'Get Hobnail' section, the destination of the one button",
+    "selector": "#download",
+    "bbox": [
+     0,
+     2889,
+     1440,
+     226
+    ]
+   },
+   "observed_evidence": "The button links to #download. Page height is 3443 px and the section starts at 2889, so at 1440×900 the furthest scroll (2543) leaves the section's top 346 px down the screen, under the tail of the price section; at 390×844 (page 3834, section at 3188) it lands 198 px down. The section is the smallest on the page (226 px), headed by a 14 px label, and nothing changes to show it is where the button led.",
+   "principle": "Feedback for the primary action (brief task 4): the destination of the only action should be identifiable on arrival. Not a contract clause.",
+   "consequence": {
+    "kind": "functional",
+    "statement": "A visitor who presses the button is likely to see the page jump to a view dominated by the trial paragraph, with the destination a small label mid-screen, and may not register that anything was delivered."
+   },
+   "proposed_experiment": "Give #download a static :target state that cannot be mistaken for another section and is not button-shaped: its 2 px top rule becomes a thick ink bar (the same ink bar as the stints). No transition.",
+   "expected_improvement": "After activating the button, a heavy bar marks the top of the Get Hobnail section in the screenshot; without :target the page is unchanged.",
+   "verification_method": "Playwright: click the button, screenshot the viewport at both sizes, confirm the bar is visible and the section identifiable; whether visitors notice requires human participants (pending).",
+   "classification": "risk",
+   "severity": "major",
+   "confidence": "medium",
+   "confidence_basis": "measured"
+  },
+  {
+   "id": "F-03",
+   "location": {
+    "view": "desktop-fold",
+    "region": "the day, bottom right: dashed rule and 'Total 5 h 00'",
+    "selector": ".total",
+    "bbox": [
+     1170,
+     744,
+     150,
+     32
+    ]
+   },
+   "observed_evidence": "On desktop the dashed rule is 150 px wide and sits 20 px under the 'Invoices 0 h 45' caption, in the same column and left edge (x = 1170) as that caption. On mobile the same rule is 298 px wide and spans all four receipt lines.",
+   "principle": "Proximity and common region: a rule under one column reads as belonging to that column. Internal consistency between the two views of the same object (1 follows 'total spans the day', 1 does not).",
+   "consequence": {
+    "kind": "both",
+    "statement": "On desktop the total is likely to be read at first as a sum belonging to Invoices, or to be missed as the day's total."
+   },
+   "proposed_experiment": "Extend the dashed rule across the whole scale on desktop, keeping 'Total' and '5 h 00' together at the right end.",
+   "expected_improvement": "The dashed rule spans x = 120 to 1320 under all four captions.",
+   "verification_method": "Measure the rule's width (should equal the scale's 1200 px); compare before/after crops.",
+   "classification": "risk",
+   "severity": "minor",
+   "confidence": "medium",
+   "confidence_basis": "visible in render"
+  },
+  {
+   "id": "F-04",
+   "location": {
+    "view": "text-200",
+    "region": "header links at 390 px with 200 % text",
+    "selector": "nav ul",
+    "bbox": [
+     48,
+     120,
+     300,
+     290
+    ]
+   },
+   "observed_evidence": "With 200 % text the four links stay in two columns and break inside their labels: 'How it / works', 'What it / won’t / do', 'The / makers' (5 text lines of 36 px type, about 290 px tall).",
+   "principle": "Contract robustness: usable at 200 % text (met — nothing is clipped or lost). Readability of link labels: a label broken over three lines is harder to scan than one line each.",
+   "consequence": {
+    "kind": "perceptual",
+    "statement": "Is likely to slow recognition of the four destinations for visitors using large text; no loss of function."
+   },
+   "proposed_experiment": "Let the links wrap as whole items instead of a fixed two-column grid (flex wrap with a minimum item width), so at large text each label takes one line.",
+   "expected_improvement": "At 200 % each link is on a single line; at 100 % the two-by-two block is unchanged.",
+   "verification_method": "Render mobile-text200-fold and count lines per label; compare mobile-fold before/after.",
+   "classification": "defect",
+   "severity": "minor",
+   "confidence": "medium",
+   "confidence_basis": "visible in render"
+  },
+  {
+   "id": "F-05",
+   "location": {
+    "view": "desktop-fold",
+    "region": "the hour rule with nine dots under the bars",
+    "selector": ".hours",
+    "bbox": [
+     120,
+     643,
+     1200,
+     8
+    ]
+   },
+   "observed_evidence": "The scale carries no numerals (a fixed decision); the only cues that it is a day are the heading 'A Tuesday, for example' and four start times in 14 px grey monospace below the rule. The nine dots are 8 px across.",
+   "principle": "none — depends on how real visitors read an unlabelled axis.",
+   "consequence": {
+    "kind": "perceptual",
+    "statement": "Some visitors are likely to read the figure as a decorative bar motif rather than a day drawn to scale; if so the gaps carry no meaning."
+   },
+   "proposed_experiment": "Replace the round dots by short vertical graduations below the rule, as on a ruler.",
+   "expected_improvement": "The line reads more plainly as a measure.",
+   "verification_method": "requires human participants (pending)",
+   "classification": "risk",
+   "severity": "minor",
+   "confidence": "low",
+   "confidence_basis": "judgment"
+  },
+  {
+   "id": "F-06",
+   "location": {
+    "view": "desktop-full",
+    "region": "How it works: right edges of the three text blocks",
+    "selector": ".lead, .body, .does",
+    "bbox": [
+     444,
+     893,
+     876,
+     620
+    ]
+   },
+   "observed_evidence": "Three right edges in one section: larger paragraph ends at x = 1188, body paragraph at 988, the three rows at 1320.",
+   "principle": "none — taste (the narrower measures are deliberate reading widths).",
+   "consequence": {
+    "kind": "perceptual",
+    "statement": "May look slightly unsettled to some eyes; reading comfort is not harmed."
+   },
+   "proposed_experiment": "Set the larger paragraph to the full column width.",
+   "expected_improvement": "Two right edges instead of three.",
+   "verification_method": "Blind before/after pair.",
+   "classification": "preference",
+   "severity": "trivial",
+   "confidence": "medium",
+   "confidence_basis": "measured"
+  }
+ ],
+ "strengths_to_protect": [
+  {
+   "location": {
+    "view": "desktop-fold",
+    "region": "the day: four bars on the hour rule with captions",
+    "selector": ".scale",
+    "bbox": [
+     120,
+     610,
+     1200,
+     165
+    ]
+   },
+   "what": "Bars measured at 250, 62, 325 and 113 px on a 1200 px scale, exactly 100 : 25 : 130 : 45, starting at the stated times; gaps left empty.",
+   "why_it_works": "It is the one thing on the page that could belong to no other product, and it shows the whole output in the first view."
+  },
+  {
+   "location": {
+    "view": "desktop-fold",
+    "region": "the single orange button",
+    "selector": ".press",
+    "bbox": [
+     120,
+     450,
+     212,
+     56
+    ]
+   },
+   "what": "The only colour and the only button shape on the page.",
+   "why_it_works": "The action cannot be missed and the page shares the product's 'one button'."
+  },
+  {
+   "location": {
+    "view": "desktop-full",
+    "region": "inverted band with the refusal paragraph",
+    "selector": ".wont",
+    "bbox": [
+     0,
+     1617,
+     1440,
+     445
+    ]
+   },
+   "what": "The one dark band, large heavy type, no decoration.",
+   "why_it_works": "Gives the page's driest copy the weight of a statement without shouting in capitals."
+  },
+  {
+   "location": {
+    "view": "mobile-fold",
+    "region": "vertical day",
+    "selector": ".scale",
+    "bbox": [
+     24,
+     525,
+     342,
+     319
+    ]
+   },
+   "what": "The day turned to run down the screen at 0.96 px per minute with each receipt line beside its bar.",
+   "why_it_works": "The idea survives at 390 px as a recomposition, not a shrink."
+  },
+  {
+   "location": {
+    "view": "desktop-full",
+    "region": "price: 'Nineteen pounds, once.'",
+    "selector": ".sum b",
+    "bbox": [
+     444,
+     2417,
+     876,
+     188
+    ]
+   },
+   "what": "The price in the same size as the opening sentence, in the last third of the page.",
+   "why_it_works": "Task 3 is answered by the largest thing in that part of the page."
+  }
+ ],
+ "acceptance_checks": {
+  "C1": "Inspected: all six renders in renders/critique-1; crops of the day, How it works, quote-to-price and the page end at 1440 and of the day and price-to-footer at 390 (renders/critique-1/crops); measured bounding boxes of bars, studs, labels, sections, links at both widths; tabbed through all seven links (each has a 3 px solid outline); contrast computed for the five text pairs (lowest 5.17:1). Not inspected: widths between 390 and 1440 in this round, hover states, print.",
+  "C2": "Yes, all six.",
+  "C3": "F-02 (the Get Hobnail section) and the strength at 'Nineteen pounds, once.' are in the last third.",
+  "C4": "Weakest: Get Hobnail. It is the destination of the only action and is the smallest, quietest block; see F-02. The makers section is also plain but nothing depends on it.",
+  "C5": "Wry relief: carried by the inverted refusal band and the uncommented gaps in the day; not contradicted. Trust: carried by the exact diagram, the plainly stated price and the makers paragraph; slightly weakened by the unmarked download destination. Quiet confidence: carried by one button, no motion, things said once; the 92 px opening sentence is loud but not urgent.",
+  "C6": "Partly. The first view would not swap (the day is this product's five lines). Everything below it — label column, ruled rows, dark band, big price — would serve another small paid tool with the copy changed.",
+  "C7": "Not 'unremarkable' in the first view; below it the honest summary is 'competent, nothing wrong, unremarkable'.",
+  "C8": "Not assessed: the pressed-state transition timing, real devices, screen readers, fonts other than those installed here, any human response.",
+  "C9": "n/a"
+ },
+ "not_assessed": [
+  "motion timing of the pressed state",
+  "real devices and other system fonts",
+  "screen reader output",
+  "human response"
+ ],
+ "verdict": "ready-with-known-issues",
+ "verdict_basis": "No contract failure found (self-check passes, contrast ≥ 5.17:1, focus visible on all links, no horizontal scroll at 390 px or 200 % text). Two minor defects (F-01, F-04), one major and two minor risks, one preference."
+}

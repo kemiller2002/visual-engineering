@@ -1,0 +1,155 @@
+{
+ "stimulus_id": "C-r1",
+ "evaluator": "ai",
+ "critic_role": "self-critique",
+ "round": 2,
+ "blinding": "not blind — self-critique",
+ "first_impression": "A page for a one-button work timer, led by a three-line black sentence and a single orange button. The eye lands on the sentence, drops to the button, then travels along a line of four black bars closed underneath by a dashed rule with a total at its right end. It seems to want a visitor to feel that this is a plain, exact, unhurried tool.",
+ "findings": [
+  {
+   "id": "G-01",
+   "location": {
+    "view": "desktop-fold",
+    "region": "the day: the word 'Total' under the dashed rule, bottom right",
+    "selector": ".total span:first-child",
+    "bbox": [
+     1187,
+     754,
+     42,
+     20
+    ]
+   },
+   "observed_evidence": "At 1440 px 'Total' begins at x = 1187; the Invoices caption above it begins at x = 1170 (the 16:00 position), as does its bar. At 900 px wide 'Total' is at 732 against a column edge of 761; at 1920 px 1428 against 1410. Its position is set by a fixed gap from the right-hand figure, so it lands on no scale position at any width.",
+   "principle": "Internal consistency: all four receipt captions (4 of 5 text groups in the figure) start at their bar's left edge, i.e. on the scale; the fifth starts 17 px off the nearest one.",
+   "consequence": {
+    "kind": "perceptual",
+    "statement": "Is likely to read as a near-miss alignment in the most carefully measured object on the page."
+   },
+   "proposed_experiment": "On the wide layout start 'Total' at the 16:00 position (87.5 % of the scale) and keep '5 h 00' at the right edge.",
+   "expected_improvement": "'Total' left edge equals the Invoices caption's left edge at every wide width; '5 h 00' right edge equals the scale's right edge.",
+   "verification_method": "Measure both left edges at 900, 1440 and 1920 px; difference ≤ 1 px.",
+   "classification": "defect",
+   "severity": "minor",
+   "confidence": "high",
+   "confidence_basis": "measured"
+  },
+  {
+   "id": "G-02",
+   "location": {
+    "view": "desktop-full",
+    "region": "vertical day between about 500 and 895 px wide (crop at 600 px)",
+    "selector": ".stints p",
+    "bbox": [
+     68,
+     468,
+     508,
+     24
+    ]
+   },
+   "observed_evidence": "At 600 px wide the day is vertical and each receipt line is 508 px wide: the description ends near x = 250 ('Rebind the atlas') and its duration sits at x = 526, roughly 270 px of empty line between them. At 390 px the same gap is about 70 px.",
+   "principle": "none — taste. Right-aligned figures are an ordinary receipt convention; the question is only how far the eye should travel.",
+   "consequence": {
+    "kind": "perceptual",
+    "statement": "On mid-width screens some visitors may find it slower to pair a duration with its line; an equally competent critic could prefer the full-width ledger."
+   },
+   "proposed_experiment": "Cap the vertical day's line length (stints and total) at about 26rem.",
+   "expected_improvement": "At 600 px the durations sit within about 420 px of the left edge; 390 px is unchanged.",
+   "verification_method": "Blind before/after pair at 600 px; measure line width.",
+   "classification": "preference",
+   "severity": "minor",
+   "confidence": "medium",
+   "confidence_basis": "measured"
+  }
+ ],
+ "strengths_to_protect": [
+  {
+   "location": {
+    "view": "desktop-fold",
+    "region": "the day with its full-width dashed rule",
+    "selector": ".scale",
+    "bbox": [
+     120,
+     610,
+     1200,
+     165
+    ]
+   },
+   "what": "Bars at 250 : 62 : 325 : 113 px on a 1200 px scale, captions beneath, one dashed rule closing the whole day.",
+   "why_it_works": "The whole output of the product, exact and specific to it, in the first view."
+  },
+  {
+   "location": {
+    "view": "desktop-fold",
+    "region": "the orange button",
+    "selector": ".press",
+    "bbox": [
+     120,
+     450,
+     212,
+     56
+    ]
+   },
+   "what": "Sole use of colour and sole button shape.",
+   "why_it_works": "Unmissable action; matches 'one button'."
+  },
+  {
+   "location": {
+    "view": "desktop-full",
+    "region": "section labels on the baseline of their first text line",
+    "selector": ".part > .wrap > .label",
+    "bbox": [
+     120,
+     899,
+     292,
+     20
+    ]
+   },
+   "what": "Label and first-line baselines equal in all five rows (measured).",
+   "why_it_works": "The label column now reads as set, including beside the 92 px price."
+  },
+  {
+   "location": {
+    "view": "desktop-full",
+    "region": "inverted refusal band",
+    "selector": ".wont",
+    "bbox": [
+     0,
+     1617,
+     1440,
+     445
+    ]
+   },
+   "what": "The one dark band.",
+   "why_it_works": "Weight without shouting."
+  },
+  {
+   "location": {
+    "view": "keyboard",
+    "region": "Get Hobnail after the button is used",
+    "selector": "#download:target",
+    "bbox": null
+   },
+   "what": "A heavy ink bar marks the section when it is the target (bbox null: position depends on scroll).",
+   "why_it_works": "The only action now has a visible arrival, with no second button and no motion."
+  }
+ ],
+ "acceptance_checks": {
+  "C1": "Inspected: the six renders in renders/critique-2; extra viewports at 320, 600, 900 and 1920 px (crops/w*.png) with measured positions of the receipt lines and total; no horizontal scroll at any of them. Re-used from round 1 and its refinement: baseline measurements, the after-press screenshots, focus outlines. Not inspected: hover states, print, widths above 1920.",
+  "C2": "Yes, all six.",
+  "C3": "Strength: the marked Get Hobnail destination and the baseline-set labels in the last third. No new defect found there.",
+  "C4": "Weakest: The makers and Get Hobnail. They are correct and plain, and carry nothing of the page's idea; reached by scrolling, Get Hobnail is the least emphatic block although it is where the product is obtained. No change is proposed because the fixed copy gives it no control and a second button is excluded.",
+  "C5": "Wry relief: carried by the refusal band and the empty gaps in the day; not contradicted. Trust: carried by the exact figure, the price and the makers paragraph; not contradicted. Quiet confidence: carried by a single action, no motion and nothing said twice.",
+  "C6": "Partly: the opening would not swap; the sections below it would, with copy changed.",
+  "C7": "For the lower two-thirds: competent, nothing wrong, unremarkable. The opening is better than that.",
+  "C8": "Not assessed: press transition timing, real devices, other system fonts (the stack resolved to the locally installed sans and Liberation Mono), screen reader output, whether visitors read the unlabelled scale as a day, any human response. At 200 % text on a 390 px screen the first view holds only the name, the four links and part of the sentence; usable, not assessed with people.",
+  "C9": "n/a (prior findings file: none). For the record, round-1 items re-observed after a fresh look: F-01 fixed (baselines equal), F-02 mitigated (target bar), F-03 fixed (rule 1200 px) with the side effect filed as G-01, F-04 fixed (one line per link at 200 %), F-05 open, F-06 unchanged by choice."
+ },
+ "not_assessed": [
+  "motion timing",
+  "real devices and fonts",
+  "screen readers",
+  "human response"
+ ],
+ "verdict": "ready-with-known-issues",
+ "verdict_basis": "No contract failure and no major defect. One minor measured defect (G-01) and one preference (G-02); the open risk from round 1 (unlabelled scale) stands."
+}
