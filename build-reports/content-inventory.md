@@ -2,7 +2,7 @@
 
 ## Summary
 
-- publishable source: 835
+- publishable source: 836
 - ambiguous: 452
 - generated output: 1
 - archived: 2
@@ -165,6 +165,7 @@
 - publishable source: `content/projects/visual-excellence/evidence-registry/RR-VE-VX-2026-0D01--perception-and-aesthetics-evidence-registry.md`
 - publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0802--chromium-feature-and-reveal-cost-probe.md`
 - publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0B01--corpus-pilot-capture-and-feature-analysis.md`
+- publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0F02--lab-blind-evaluation-results.md`
 - publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0504--pipeline-versus-single-pass-experiment-design.md`
 - publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0D03--human-evaluation-protocols-first-impression-and-memorability.md`
 - publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0F01--lab-blind-evaluation-preregistration.md`

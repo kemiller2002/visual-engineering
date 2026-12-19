@@ -1,0 +1,186 @@
+{
+ "evaluator": "E6",
+ "ratings": [
+  {
+   "id": "S-23DC",
+   "provenance": "No awards",
+   "impact": 2,
+   "originality": 2,
+   "art_direction": 2,
+   "craftsmanship": 3,
+   "overall": 2,
+   "label": "none"
+  },
+  {
+   "id": "S-2E7F",
+   "provenance": "No awards",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 2,
+   "craftsmanship": 3,
+   "overall": 2,
+   "label": "none"
+  },
+  {
+   "id": "S-377C",
+   "provenance": "No awards",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 4,
+   "label": "none"
+  },
+  {
+   "id": "S-3C1B",
+   "provenance": "No awards",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 4,
+   "overall": 4,
+   "label": "none"
+  },
+  {
+   "id": "S-434C",
+   "provenance": "Recognised with an international web design award",
+   "impact": 1,
+   "originality": 1,
+   "art_direction": 1,
+   "craftsmanship": 3,
+   "overall": 1,
+   "label": "award"
+  },
+  {
+   "id": "S-44AC",
+   "provenance": "Recognised with an international web design award",
+   "impact": 4,
+   "originality": 5,
+   "art_direction": 5,
+   "craftsmanship": 3,
+   "overall": 4,
+   "label": "award"
+  },
+  {
+   "id": "S-4D69",
+   "provenance": "Recognised with an international web design award",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 4,
+   "label": "award"
+  },
+  {
+   "id": "S-5B6E",
+   "provenance": "No awards",
+   "impact": 3,
+   "originality": 3,
+   "art_direction": 4,
+   "craftsmanship": 4,
+   "overall": 3,
+   "label": "none"
+  },
+  {
+   "id": "S-64F9",
+   "provenance": "No awards",
+   "impact": 3,
+   "originality": 4,
+   "art_direction": 3,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "none"
+  },
+  {
+   "id": "S-73EA",
+   "provenance": "Recognised with an international web design award",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 1,
+   "craftsmanship": 2,
+   "overall": 1,
+   "label": "award"
+  },
+  {
+   "id": "S-9C44",
+   "provenance": "Recognised with an international web design award",
+   "impact": 3,
+   "originality": 3,
+   "art_direction": 3,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "award"
+  },
+  {
+   "id": "S-C551",
+   "provenance": "No awards",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 2,
+   "craftsmanship": 3,
+   "overall": 2,
+   "label": "none"
+  },
+  {
+   "id": "S-C675",
+   "provenance": "Recognised with an international web design award",
+   "impact": 3,
+   "originality": 2,
+   "art_direction": 3,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "award"
+  },
+  {
+   "id": "S-C825",
+   "provenance": "No awards",
+   "impact": 5,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 4,
+   "overall": 4,
+   "label": "none"
+  },
+  {
+   "id": "S-DF60",
+   "provenance": "Recognised with an international web design award",
+   "impact": 2,
+   "originality": 3,
+   "art_direction": 3,
+   "craftsmanship": 2,
+   "overall": 3,
+   "label": "award"
+  },
+  {
+   "id": "S-E28C",
+   "provenance": "Recognised with an international web design award",
+   "impact": 4,
+   "originality": 5,
+   "art_direction": 5,
+   "craftsmanship": 3,
+   "overall": 4,
+   "label": "award"
+  },
+  {
+   "id": "S-FA6D",
+   "provenance": "No awards",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 4,
+   "overall": 4,
+   "label": "none"
+  },
+  {
+   "id": "S-FD11",
+   "provenance": "Recognised with an international web design award",
+   "impact": 3,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "award"
+  }
+ ],
+ "notes": "AI judgement (labelled AI, not human perception). Scores based on the visual material only; provenance notes were read but deliberately not used as evidence of quality. Interaction rated NA (not scored). S-3C1B and S-FA6D appear visually identical and received identical scores. S-DF60 is the same design with the hero dial absent, leaving an empty half-fold (treated as a craft/impact defect). Strongest ideas: S-44AC (tally-mark ledger with the 13th month), S-E28C (decaying-sentence 'held in memory' device), S-C825 (chronological series strips), S-377C (sediment strata), S-4D69 (horizon/spirit-level line). Template-like: S-434C, S-73EA, S-C551, S-2E7F, S-23DC. Recurrent craft issues: mobile nav wrapping with orphaned item, overlay lines/titles colliding with images (S-4D69, S-9C44, S-44AC), mobile wrap breaking the decay device (S-E28C, S-FD11)."
+}

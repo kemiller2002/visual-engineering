@@ -1,0 +1,186 @@
+{
+ "evaluator": "E5",
+ "ratings": [
+  {
+   "id": "S-23DC",
+   "provenance": "No awards",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 1,
+   "craftsmanship": 2,
+   "overall": 2,
+   "label": "none"
+  },
+  {
+   "id": "S-2E7F",
+   "provenance": "No awards",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 2,
+   "craftsmanship": 3,
+   "overall": 2,
+   "label": "none"
+  },
+  {
+   "id": "S-377C",
+   "provenance": "No awards",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 4,
+   "label": "none"
+  },
+  {
+   "id": "S-3C1B",
+   "provenance": "No awards",
+   "impact": 4,
+   "originality": 3,
+   "art_direction": 4,
+   "craftsmanship": 4,
+   "overall": 4,
+   "label": "none"
+  },
+  {
+   "id": "S-434C",
+   "provenance": "Recognised with an international web design award",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 1,
+   "craftsmanship": 2,
+   "overall": 2,
+   "label": "award"
+  },
+  {
+   "id": "S-44AC",
+   "provenance": "Recognised with an international web design award",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 5,
+   "craftsmanship": 4,
+   "overall": 4,
+   "label": "award"
+  },
+  {
+   "id": "S-4D69",
+   "provenance": "Recognised with an international web design award",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 4,
+   "label": "award"
+  },
+  {
+   "id": "S-5B6E",
+   "provenance": "No awards",
+   "impact": 3,
+   "originality": 3,
+   "art_direction": 3,
+   "craftsmanship": 4,
+   "overall": 3,
+   "label": "none"
+  },
+  {
+   "id": "S-64F9",
+   "provenance": "No awards",
+   "impact": 3,
+   "originality": 4,
+   "art_direction": 3,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "none"
+  },
+  {
+   "id": "S-73EA",
+   "provenance": "Recognised with an international web design award",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 1,
+   "craftsmanship": 2,
+   "overall": 2,
+   "label": "award"
+  },
+  {
+   "id": "S-9C44",
+   "provenance": "Recognised with an international web design award",
+   "impact": 3,
+   "originality": 3,
+   "art_direction": 3,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "award"
+  },
+  {
+   "id": "S-C551",
+   "provenance": "No awards",
+   "impact": 3,
+   "originality": 1,
+   "art_direction": 2,
+   "craftsmanship": 3,
+   "overall": 2,
+   "label": "none"
+  },
+  {
+   "id": "S-C675",
+   "provenance": "Recognised with an international web design award",
+   "impact": 3,
+   "originality": 2,
+   "art_direction": 3,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "award"
+  },
+  {
+   "id": "S-C825",
+   "provenance": "No awards",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 4,
+   "label": "none"
+  },
+  {
+   "id": "S-DF60",
+   "provenance": "Recognised with an international web design award",
+   "impact": 2,
+   "originality": 3,
+   "art_direction": 3,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "award"
+  },
+  {
+   "id": "S-E28C",
+   "provenance": "Recognised with an international web design award",
+   "impact": 4,
+   "originality": 5,
+   "art_direction": 5,
+   "craftsmanship": 3,
+   "overall": 4,
+   "label": "award"
+  },
+  {
+   "id": "S-FA6D",
+   "provenance": "No awards",
+   "impact": 4,
+   "originality": 3,
+   "art_direction": 4,
+   "craftsmanship": 4,
+   "overall": 4,
+   "label": "none"
+  },
+  {
+   "id": "S-FD11",
+   "provenance": "Recognised with an international web design award",
+   "impact": 3,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "award"
+  }
+ ],
+ "notes": "AI judgement from static screenshots only (desktop fold, full page, mobile fold); not human perception. Scores were based on what is visible; the provenance notes were recorded but did not appear to track visible quality (several award-labelled pages are plain templates, and visually identical pages S-3C1B and S-FA6D were scored identically). Actual page content (serial fiction, photographer, B2B consultancy) differs somewhat from CONTEXT.txt briefs. Common craft deductions: mobile nav wrapping to an orphaned second row, mobile wrapping of the monospace 'held in memory' block, an image rendering seam in the dusk picture, an empty hero half in S-DF60."
+}

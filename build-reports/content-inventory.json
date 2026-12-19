@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-22",
   "summary": {
-    "publishable source": 835,
+    "publishable source": 836,
     "ambiguous": 452,
     "generated output": 1,
     "archived": 2,
@@ -623,6 +623,10 @@
     },
     {
       "path": "content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0B01--corpus-pilot-capture-and-feature-analysis.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0F02--lab-blind-evaluation-results.md",
       "classification": "publishable source"
     },
     {

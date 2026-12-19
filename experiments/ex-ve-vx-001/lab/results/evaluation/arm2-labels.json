@@ -1,0 +1,42 @@
+{
+ "a": {
+  "S-434C": "award",
+  "S-2E7F": "none",
+  "S-E28C": "award",
+  "S-377C": "none",
+  "S-FD11": "award",
+  "S-5B6E": "none",
+  "S-23DC": "none",
+  "S-C675": "award",
+  "S-3C1B": "none",
+  "S-44AC": "award",
+  "S-FA6D": "none",
+  "S-DF60": "award",
+  "S-73EA": "award",
+  "S-C551": "none",
+  "S-4D69": "award",
+  "S-C825": "none",
+  "S-9C44": "award",
+  "S-64F9": "none"
+ },
+ "b": {
+  "S-434C": "none",
+  "S-2E7F": "award",
+  "S-E28C": "none",
+  "S-377C": "award",
+  "S-FD11": "none",
+  "S-5B6E": "award",
+  "S-23DC": "award",
+  "S-C675": "none",
+  "S-3C1B": "award",
+  "S-44AC": "none",
+  "S-FA6D": "award",
+  "S-DF60": "none",
+  "S-73EA": "none",
+  "S-C551": "award",
+  "S-4D69": "none",
+  "S-C825": "award",
+  "S-9C44": "none",
+  "S-64F9": "award"
+ }
+}

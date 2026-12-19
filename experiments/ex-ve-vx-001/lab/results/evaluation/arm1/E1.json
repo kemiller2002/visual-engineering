@@ -1,0 +1,910 @@
+{
+ "evaluator": "E1",
+ "ratings": [
+  {
+   "id": "S-2E7F",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-377C",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 4,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-434C",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-5B6E",
+   "dims": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-E28C",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-FD11",
+   "dims": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 4,
+    "narrative": 3,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-23DC",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 3,
+    "emotional_fit": 1,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-3C1B",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-44AC",
+   "dims": {
+    "impact": 4,
+    "originality": 5,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-C675",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-DF60",
+   "dims": {
+    "impact": 2,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 2,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 3,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-FA6D",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-4D69",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 5,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-64F9",
+   "dims": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 3,
+    "imagery": 4,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-73EA",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-9C44",
+   "dims": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-C551",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-C825",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  }
+ ],
+ "pairs": [
+  {
+   "pair": "P-001",
+   "brief": "occult",
+   "left": "S-FA6D",
+   "right": "S-C675",
+   "stronger": "S-FA6D",
+   "more_distinctive": "S-FA6D",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-002",
+   "brief": "enterprise",
+   "left": "S-2E7F",
+   "right": "S-FD11",
+   "stronger": "S-FD11",
+   "more_distinctive": "S-FD11",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-003",
+   "brief": "occult",
+   "left": "S-23DC",
+   "right": "S-FA6D",
+   "stronger": "S-FA6D",
+   "more_distinctive": "S-FA6D",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-004",
+   "brief": "enterprise",
+   "left": "S-2E7F",
+   "right": "S-E28C",
+   "stronger": "S-E28C",
+   "more_distinctive": "S-E28C",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-005",
+   "brief": "photography",
+   "left": "S-4D69",
+   "right": "S-C825",
+   "stronger": "S-4D69",
+   "more_distinctive": "S-C825",
+   "stronger_side": "left",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-006",
+   "brief": "occult",
+   "left": "S-FA6D",
+   "right": "S-3C1B",
+   "stronger": "S-FA6D",
+   "more_distinctive": "S-FA6D",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-007",
+   "brief": "photography",
+   "left": "S-73EA",
+   "right": "S-C825",
+   "stronger": "S-C825",
+   "more_distinctive": "S-C825",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-008",
+   "brief": "photography",
+   "left": "S-C825",
+   "right": "S-64F9",
+   "stronger": "S-C825",
+   "more_distinctive": "S-C825",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-009",
+   "brief": "photography",
+   "left": "S-4D69",
+   "right": "S-C551",
+   "stronger": "S-4D69",
+   "more_distinctive": "S-4D69",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-010",
+   "brief": "enterprise",
+   "left": "S-5B6E",
+   "right": "S-2E7F",
+   "stronger": "S-5B6E",
+   "more_distinctive": "S-5B6E",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-011",
+   "brief": "photography",
+   "left": "S-C551",
+   "right": "S-9C44",
+   "stronger": "S-9C44",
+   "more_distinctive": "S-9C44",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-012",
+   "brief": "photography",
+   "left": "S-C825",
+   "right": "S-C551",
+   "stronger": "S-C825",
+   "more_distinctive": "S-C825",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-013",
+   "brief": "enterprise",
+   "left": "S-FD11",
+   "right": "S-377C",
+   "stronger": "S-FD11",
+   "more_distinctive": "S-377C",
+   "stronger_side": "left",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-014",
+   "brief": "photography",
+   "left": "S-4D69",
+   "right": "S-64F9",
+   "stronger": "S-4D69",
+   "more_distinctive": "S-4D69",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-015",
+   "brief": "enterprise",
+   "left": "S-5B6E",
+   "right": "S-E28C",
+   "stronger": "S-E28C",
+   "more_distinctive": "S-E28C",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-016",
+   "brief": "occult",
+   "left": "S-C675",
+   "right": "S-44AC",
+   "stronger": "S-44AC",
+   "more_distinctive": "S-44AC",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-017",
+   "brief": "enterprise",
+   "left": "S-434C",
+   "right": "S-5B6E",
+   "stronger": "S-5B6E",
+   "more_distinctive": "S-5B6E",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-018",
+   "brief": "enterprise",
+   "left": "S-5B6E",
+   "right": "S-377C",
+   "stronger": "S-5B6E",
+   "more_distinctive": "S-377C",
+   "stronger_side": "left",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-019",
+   "brief": "enterprise",
+   "left": "S-FD11",
+   "right": "S-434C",
+   "stronger": "S-FD11",
+   "more_distinctive": "S-FD11",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-020",
+   "brief": "enterprise",
+   "left": "S-E28C",
+   "right": "S-FD11",
+   "stronger": "S-E28C",
+   "more_distinctive": "S-E28C",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-021",
+   "brief": "enterprise",
+   "left": "S-2E7F",
+   "right": "S-377C",
+   "stronger": "S-377C",
+   "more_distinctive": "S-377C",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-022",
+   "brief": "photography",
+   "left": "S-9C44",
+   "right": "S-73EA",
+   "stronger": "S-9C44",
+   "more_distinctive": "S-9C44",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-023",
+   "brief": "occult",
+   "left": "S-C675",
+   "right": "S-DF60",
+   "stronger": "S-C675",
+   "more_distinctive": "S-DF60",
+   "stronger_side": "left",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-024",
+   "brief": "photography",
+   "left": "S-64F9",
+   "right": "S-9C44",
+   "stronger": "S-9C44",
+   "more_distinctive": "S-64F9",
+   "stronger_side": "right",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-025",
+   "brief": "occult",
+   "left": "S-44AC",
+   "right": "S-23DC",
+   "stronger": "S-44AC",
+   "more_distinctive": "S-44AC",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-026",
+   "brief": "photography",
+   "left": "S-C551",
+   "right": "S-64F9",
+   "stronger": "S-64F9",
+   "more_distinctive": "S-64F9",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-027",
+   "brief": "photography",
+   "left": "S-9C44",
+   "right": "S-4D69",
+   "stronger": "S-4D69",
+   "more_distinctive": "S-4D69",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-028",
+   "brief": "occult",
+   "left": "S-DF60",
+   "right": "S-23DC",
+   "stronger": "S-DF60",
+   "more_distinctive": "S-DF60",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-029",
+   "brief": "occult",
+   "left": "S-3C1B",
+   "right": "S-DF60",
+   "stronger": "S-3C1B",
+   "more_distinctive": "S-3C1B",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-030",
+   "brief": "photography",
+   "left": "S-4D69",
+   "right": "S-73EA",
+   "stronger": "S-4D69",
+   "more_distinctive": "S-4D69",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-031",
+   "brief": "enterprise",
+   "left": "S-FD11",
+   "right": "S-5B6E",
+   "stronger": "S-5B6E",
+   "more_distinctive": "S-FD11",
+   "stronger_side": "right",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-032",
+   "brief": "photography",
+   "left": "S-C551",
+   "right": "S-73EA",
+   "stronger": "S-C551",
+   "more_distinctive": "S-C551",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-033",
+   "brief": "occult",
+   "left": "S-44AC",
+   "right": "S-DF60",
+   "stronger": "S-44AC",
+   "more_distinctive": "S-44AC",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-034",
+   "brief": "occult",
+   "left": "S-3C1B",
+   "right": "S-44AC",
+   "stronger": "S-3C1B",
+   "more_distinctive": "S-44AC",
+   "stronger_side": "left",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-035",
+   "brief": "occult",
+   "left": "S-C675",
+   "right": "S-3C1B",
+   "stronger": "S-3C1B",
+   "more_distinctive": "S-3C1B",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-036",
+   "brief": "occult",
+   "left": "S-FA6D",
+   "right": "S-DF60",
+   "stronger": "S-FA6D",
+   "more_distinctive": "S-FA6D",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-037",
+   "brief": "occult",
+   "left": "S-FA6D",
+   "right": "S-44AC",
+   "stronger": "S-FA6D",
+   "more_distinctive": "S-44AC",
+   "stronger_side": "left",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-038",
+   "brief": "enterprise",
+   "left": "S-434C",
+   "right": "S-377C",
+   "stronger": "S-377C",
+   "more_distinctive": "S-377C",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-039",
+   "brief": "occult",
+   "left": "S-C675",
+   "right": "S-23DC",
+   "stronger": "S-C675",
+   "more_distinctive": "S-C675",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-040",
+   "brief": "enterprise",
+   "left": "S-434C",
+   "right": "S-2E7F",
+   "stronger": "S-2E7F",
+   "more_distinctive": "S-2E7F",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-041",
+   "brief": "photography",
+   "left": "S-73EA",
+   "right": "S-64F9",
+   "stronger": "S-64F9",
+   "more_distinctive": "S-64F9",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-042",
+   "brief": "enterprise",
+   "left": "S-377C",
+   "right": "S-E28C",
+   "stronger": "S-E28C",
+   "more_distinctive": "S-377C",
+   "stronger_side": "right",
+   "more_distinctive_side": "left"
+  },
+  {
+   "pair": "P-043",
+   "brief": "enterprise",
+   "left": "S-434C",
+   "right": "S-E28C",
+   "stronger": "S-E28C",
+   "more_distinctive": "S-E28C",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-044",
+   "brief": "occult",
+   "left": "S-23DC",
+   "right": "S-3C1B",
+   "stronger": "S-3C1B",
+   "more_distinctive": "S-3C1B",
+   "stronger_side": "right",
+   "more_distinctive_side": "right"
+  },
+  {
+   "pair": "P-045",
+   "brief": "photography",
+   "left": "S-C825",
+   "right": "S-9C44",
+   "stronger": "S-C825",
+   "more_distinctive": "S-C825",
+   "stronger_side": "left",
+   "more_distinctive_side": "left"
+  }
+ ],
+ "critiques": [
+  {
+   "id": "S-2E7F",
+   "location": "Hero and services row",
+   "issue": "Centred sans headline over a four-card icon row is the stock consultancy template; nothing in the opening is specific to 'knowledge that outlasts people', and the one content-specific graphic (half-life chart) is buried in section four.",
+   "principle": "Impact / originality: the opening should carry an idea specific to the subject.",
+   "suggested_change": "Bring the written-record vs held-in-memory chart idea into the hero as the focal element and drop the card chrome around services."
+  },
+  {
+   "id": "S-377C",
+   "location": "Colour-banded sections (rust evidence band, green method band) and sidebar",
+   "issue": "The strata concept is strong, but saturated rust/olive/navy bands with very tight heavy grotesque type feel like a cultural poster rather than a cautious enterprise vendor; the sidebar CTA floats unanchored mid-column and the body copy on rust is small.",
+   "principle": "Emotional fit: tone should intensify trust; craftsmanship of small text contrast.",
+   "suggested_change": "Keep the sediment illustration and layered structure but desaturate the bands toward a narrower tonal range, enlarge body text on colour, and pin the sidebar CTA to the nav group."
+  },
+  {
+   "id": "S-434C",
+   "location": "Whole page, especially evidence stats and step badges",
+   "issue": "Default blue-on-white SaaS styling with everything centred; saturated blue figures and numbered pill badges read as a generic template, which weakens rather than earns trust.",
+   "principle": "Art direction: a governing idea, not a default style; emotional fit for cautious buyers.",
+   "suggested_change": "Choose a restrained palette and one alignment axis, set evidence figures in the text colour with a rule system, and give the hero a subject-specific device."
+  },
+  {
+   "id": "S-5B6E",
+   "location": "Evidence section (41% / 9 days / 3 in 4)",
+   "issue": "The three figures step down diagonally inside tall ruled columns; the stagger has no stated meaning and leaves dead space under the first column, slightly at odds with the otherwise strict ledger grid. The hero also lacks any image or device.",
+   "principle": "Composition: variation should be purposeful; impact.",
+   "suggested_change": "Either align the three figures on one baseline or tie the stagger to a visible logic (e.g. a time axis), and give the fold one concrete proof element."
+  },
+  {
+   "id": "S-E28C",
+   "location": "Mobile fold, 'held in memory' decay table",
+   "issue": "The fading-sentence device that defines the page wraps to two lines per row on mobile, so the blank slots no longer line up in columns and the erosion reads as broken text; nav also wraps to two rows.",
+   "principle": "Responsiveness: mobile should recompose with the concept intact.",
+   "suggested_change": "On narrow screens stack one word per column cell or shorten to a fixed-width abbreviated grid so gaps align vertically; collapse nav."
+  },
+  {
+   "id": "S-FD11",
+   "location": "Transition from decay device to 'Four service lines' cards",
+   "issue": "The page mixes a centred hero, a narrower off-axis monospace decay block and then left-aligned boxed cards on a wider grid; three alignment systems in the first two screens dilute the editorial idea.",
+   "principle": "Coherence / composition: one grid, controlled variation.",
+   "suggested_change": "Put hero, decay block and section heads on the same left axis and column width; replace the boxed cards with the ruled list the type system suggests."
+  },
+  {
+   "id": "S-23DC",
+   "location": "Hero and artefact cards",
+   "issue": "Inter on near-black with a lilac pill button and rounded cards is a developer-tool landing page; the centred small wheel is decoration and the tone contradicts a serious, atmospheric occult subject. The five-card grid leaves an orphan gap.",
+   "principle": "Emotional fit / art direction.",
+   "suggested_change": "Use a literary serif, remove the SaaS card and pill vocabulary, enlarge the wheel into the composition, and resolve the 3+2 grid."
+  },
+  {
+   "id": "S-3C1B",
+   "location": "Headline and body type; artefact section background",
+   "issue": "The serif appears to be a default Times-like face with untuned spacing, which undersells an otherwise commanding beam-from-the-missing-month hero; the faint vertical column lines behind the staggered artefacts are barely visible and read as an artefact.",
+   "principle": "Typography: type should carry voice; craftsmanship of loose details.",
+   "suggested_change": "Set the title in a characterful book face with tuned tracking/leading, and either strengthen the thirteen-column grid so the stagger reads as calendar columns or remove it."
+  },
+  {
+   "id": "S-44AC",
+   "location": "Top-left: vertical red margin rule through the wordmark; mobile seal vs title",
+   "issue": "The margin rule runs straight through 'THE HOLLOW ALMANAC' in the nav and the huge italic title, and on mobile the seal crowds the end of 'Hollow'; these collisions look accidental against the precise ledger concept. The paper-ledger tone is serious but less atmospheric than the brief asks.",
+   "principle": "Craftsmanship: no collisions; emotional fit.",
+   "suggested_change": "Start the rule below the header or move the wordmark right of it, shrink/reposition the seal on mobile, and deepen atmosphere (darker stock, more red-ink weight on the thirteenth row)."
+  },
+  {
+   "id": "S-C675",
+   "location": "Artefact cards and mixed type",
+   "issue": "Serif headings paired with Inter UI text and boxed cards give a tidy but generic dark-theme result; the wheel sits beside the title without relating to it, and the missing-month gap in the wheel is not exploited.",
+   "principle": "Art direction: elements should obey one idea; typography voice.",
+   "suggested_change": "Commit to one type voice, let the wheel's missing segment drive the layout (e.g. point at the title), and replace the card grid with a sequence that singles out the thirteenth item."
+  },
+  {
+   "id": "S-DF60",
+   "location": "Hero, right half; mobile fold",
+   "issue": "The right two-thirds of the opening view is empty black with no focal object, so the hero reads as unfinished; on mobile the title sits jammed directly under the nav underline with no breathing room.",
+   "principle": "Impact / composition: space must be used actively, not left as a void.",
+   "suggested_change": "Give the hero a focal element or recompose the title to occupy the field at larger scale; add top spacing on mobile."
+  },
+  {
+   "id": "S-FA6D",
+   "location": "Headline and body type; artefact section background",
+   "issue": "Same observation as its near-twin: the default-looking Times-like serif and the nearly invisible column guides behind the staggered artefact list are the loose details in a strong hero concept.",
+   "principle": "Typography voice; craftsmanship.",
+   "suggested_change": "Use a deliberate book serif with tuned spacing; make the thirteen-column guide legible or delete it."
+  },
+  {
+   "id": "S-4D69",
+   "location": "Hero: red horizon line through the base of the name and the level glyph beneath",
+   "issue": "The continuous horizon line aligning every picture is an excellent idea, but it cuts through the feet of 'Ilse Varkonen', and the small spirit-level icon is cramped directly under the letters, competing with the name.",
+   "principle": "Craftsmanship: optical clearance; the device should support, not strike through, the type.",
+   "suggested_change": "Sit the name's baseline exactly on the line (or clear above it) and move the level glyph to the margin as a quiet mark; extend the line logic into the text sections."
+  },
+  {
+   "id": "S-64F9",
+   "location": "Headings and series titles",
+   "issue": "The aligned-horizon layout is paired with a heavy generic grotesque for name and titles, which clashes with the slow, quiet subject and makes the page read like a product site with an art layout.",
+   "principle": "Typography voice; coherence between type and concept.",
+   "suggested_change": "Use a lighter or serif display face with more scale contrast for the name; keep the sans for captions only."
+  },
+  {
+   "id": "S-73EA",
+   "location": "Series grid",
+   "issue": "All six pictures are forced into identical crops in a 3x2 card grid under a centred text hero; the work is presented as thumbnails and nothing distinguishes the page from a starter template.",
+   "principle": "Imagery: crop and scale should serve the pictures; originality.",
+   "suggested_change": "Respect native aspect ratios, vary scale, lead with a picture rather than centred text, and give the type a voice."
+  },
+  {
+   "id": "S-9C44",
+   "location": "Hero: name overlapping left edge of image",
+   "issue": "'Varkonen' runs a few characters into the photograph; the overlap is small enough to read as a near-miss rather than a decision, and nothing else on the page repeats it. Lower sections (Statement, About) are text-only and quiet to the point of flat.",
+   "principle": "Craftsmanship: overlaps must be evidently deliberate; narrative variation.",
+   "suggested_change": "Either overlap decisively (and repeat the gesture elsewhere) or clear the image; insert a picture or scale change in the lower half."
+  },
+  {
+   "id": "S-C551",
+   "location": "Hero image and series grid",
+   "issue": "Drop-shadowed hero image and uniform card grid are competent but anonymous; the shadow treats a photograph like a UI card, and equal crops flatten six different series.",
+   "principle": "Imagery treatment; distinctiveness.",
+   "suggested_change": "Remove the shadow, let images keep their proportions and differ in scale, and tie type and image by a shared alignment idea."
+  },
+  {
+   "id": "S-C825",
+   "location": "Series panels: giant year numerals and yellow enquiry block",
+   "issue": "Poster-scale years ('2021-2022' with tight tracking colliding at the dash) overpower the pictures and the bright yellow closing block is loud for work described as slow and quiet; the hero name is also oddly indented relative to the page margin.",
+   "principle": "Emotional fit: tone should intensify the subject; craftsmanship of tracking and alignment.",
+   "suggested_change": "Reduce numeral weight/size so images lead, loosen tracking at the en dash, align the name to the margin, and mute the closing colour."
+  }
+ ],
+ "notes": "AI judgement (E1), not human perception. (1) S-3C1B and S-FA6D are visually indistinguishable to me in all three captures (files differ at byte level); I gave them identical ratings and the forced choice in P-006 (both answers 'left') is arbitrary, not a preference. (2) Stimuli within a brief are evidently variants of one another (e.g. S-DF60 = S-3C1B/S-FA6D minus the wheel; S-E28C = S-5B6E plus the decay table; S-4D69 = S-9C44 plus the horizon line; S-64F9 = S-4D69 with sans type), so the manipulation is partly inferable and ratings of siblings are not independent. (3) CONTEXT describes the occult brief as a bookshop/reading room, but the page text is a fiction serial ('The Hollow Almanac'); I judged emotional fit against 'serious and atmospheric, not kitsch'. (4) Photography 'photographs' are illustrated/synthetic images; imagery was rated on treatment and role, not photographic quality. (5) Full-page captures were viewed downscaled (the 9641px S-C825 page in three crops), so fine craftsmanship detail below the fold is less certain; no motion, states or accessibility gates could be assessed. (6) Page footers state the firms are fictional design-study subjects. I did not consult anything outside the set directory."
+}
