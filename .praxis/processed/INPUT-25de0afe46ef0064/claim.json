@@ -1,7 +1,7 @@
 {
   "schema": "praxis.inbox-claim/1",
   "claimId": "INPUT-25de0afe46ef0064",
-  "state": "claimed",
+  "state": "completed",
   "source": {
     "path": ".praxis/inbox/documents/2026-12-19-visual-excellence-deep-research-agent.md",
     "fileName": "2026-12-19-visual-excellence-deep-research-agent.md",
@@ -52,7 +52,7 @@
     }
   ],
   "noDerivationReason": null,
-  "closedAt": null,
+  "closedAt": "2026-12-19T22:41:03.885Z",
   "releaseReason": null,
   "rejectionReason": null
 }

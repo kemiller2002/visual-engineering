@@ -1,7 +1,7 @@
 {
   "schema": "praxis.inbox-claim/1",
   "claimId": "INPUT-8d5ca6b9c57fb5aa",
-  "state": "claimed",
+  "state": "completed",
   "source": {
     "path": ".praxis/inbox/documents/2026-12-19-engineering-visual-excellence.md",
     "fileName": "2026-12-19-engineering-visual-excellence.md",
@@ -132,7 +132,7 @@
     }
   ],
   "noDerivationReason": null,
-  "closedAt": null,
+  "closedAt": "2026-12-19T22:41:03.626Z",
   "releaseReason": null,
   "rejectionReason": null
 }

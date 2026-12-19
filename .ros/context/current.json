@@ -979,7 +979,27 @@
       "updatedAt": "2026-12-19T19:55:57.000Z",
       "telemetryExecutionIds": [
         "EXE-20261219T195557715Z-30dcaf6e"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "b226f3a7a981a0c50dd1ba17",
+        "recordedAt": "2026-12-19T22:41:02.000Z",
+        "executionId": "EXE-20261219T195557715Z-30dcaf6e",
+        "repository": "visual-engineering",
+        "branch": "claude/gallant-curie-esxesu",
+        "commit": "24824a81af89703e4e1f84ff91869e3b4cbe1c78",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/gallant-curie-esxesu",
+        "remoteCommit": "24824a81af89703e4e1f84ff91869e3b4cbe1c78",
+        "summary": "Evidence base, corpus pilot, lab and pipeline experiments, gates, red team, decisions, journal and research execution package committed and pushed. Acceptance test not met: AI-only preference, gate degradation on concept pages, pipeline lost to single pass.",
+        "nextAction": "Owner decision on human forced-choice study (protocol 0D03); meanwhile run effort-matched baselines and evaluator noise-floor experiments from the package's Recommended Next Research.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      }
     }
   ]
 }

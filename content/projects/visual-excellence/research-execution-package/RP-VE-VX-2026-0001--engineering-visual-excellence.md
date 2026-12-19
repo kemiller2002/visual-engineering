@@ -106,7 +106,7 @@ were not started. Pipeline replicates reduced to the design minimum of two.
 # Repository Context
 
 Work item WI-0024 on branch `claude/gallant-curie-esxesu`, draft pull
-request 54. Mandate documents under `.praxis/processing/INPUT-*/source/`.
+request 54. Mandate documents under `.praxis/processed/`.
 All outputs under `content/projects/visual-excellence/` and
 `experiments/ex-ve-vx-001/`. Forma 1.6.0 and twelve other public Echelon
 repositories were read, not changed.
