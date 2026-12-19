@@ -60,8 +60,8 @@ Ranked. Each can be advanced without a person.
 
 | Rank | Work item | What | Why now | First step |
 | --- | --- | --- | --- | --- |
-| 1 | WI-0027 | Signal pilot of the Product Visual Decision standard (signal#125) | Signal has no palette decision, so it exercises the `unknown` and `provisional` paths. The standard cannot reach 1.0.0 without pilot feedback | In `kemiller2002/signal`: declare critical surfaces and states, write a `provisional` decision, capture the evidence matrix with a real browser. Leave `hierarchyCoherence` `UNKNOWN` until a person reviews |
-| 2 | WI-0028 | Summa pilot: re-express the GH-110 evidence as records and close matrix gaps | Summa has owner approval and nine captures, but no 320, 390, or 768 px capture and no empty, error, or unknown state | In `kemiller2002/summa`: write the decision record citing the owner approval on summa PR #111; capture the missing cells; validate with `npm run visual:review` |
+| 1 | WI-0043 | Revise `PRODUCT-VISUAL-DECISION` to 0.2.0 from the Signal pilot | The pilot found ten points of friction (JR-VE-2026-8379). F1 (theme variables), F2 (screening pinned to the default state) and F3 (digests never checked) each let an adopter record a PASS that means little | Read the journal's friction table; change the rules, schemas, validator, and tests together; keep 0.1.0 records readable or say how to migrate. Still **proposed**; do not self-accept |
+| 2 | WI-0028 | Summa pilot: re-express the GH-110 evidence as records and close matrix gaps | Summa has owner approval and nine captures, but no 320, 390, or 768 px capture and no empty, error, or unknown state. Prefer to run it against 0.2.0 (WI-0043). Signal's `tests/visual/pvd/` (signal PR 151) is a working capture to adapt | In `kemiller2002/summa`: write the decision record citing the owner approval on summa PR #111; capture the missing cells; validate with `npm run visual:review` |
 | 3 | WI-0035 | Corpus semantic integrity gates with mutants (issue #43) | The corpus is large and its checks are structural. Stale or superseded claims can publish as current | Inventory which references (`EV-`, `HY-`, `EX-`, `DF-`) fail to resolve today; write the resolver as a pure function with mutant fixtures |
 | 4 | WI-0032 | Build reference REF-06 (kanban board) with documented Forma APIs | Every certification value is `unknown`. One built reference shows what "representable" costs and whether the taxonomy holds | Read Forma `LAY-BOARD` and its patterns; build in a Forma example or fixture; record evidence in the implementing repository |
 | 5 | WI-0033 | Inspect Folio for a paged-media contract | Five references and prevention class PRV-14 rest on no observation | Attach `kemiller2002/folio`; read its contracts and tests; update `prevention-coverage.json` |
@@ -77,7 +77,9 @@ Ranked. Each can be advanced without a person.
 | Work item | What | Exactly what is needed |
 | --- | --- | --- |
 | WI-0024 follow-up (issue #49) | Accept or amend `PRODUCT-VISUAL-DECISION` 0.1.0 | Owner review of the pull request; a named reviewer for hierarchy judgments; whether a standing policy lets products inherit the default palette |
-| WI-0029 | Propose the standard at 1.0.0 | Pilot feedback from WI-0027 and WI-0028, then owner acceptance |
+| WI-0027 follow-up (signal#125, signal PR 151) | Finish the Signal pilot | (1) The owner decides SIGNAL-VIS-001.1: inherit the Echelon brand or choose another, and whether following the system color scheme is intended. (2) A named person reviews hierarchy from the 62 captures. (3) Signal's owner decides whether the console's unreachable-store status lines are a defect. Until then Signal stays `provisional` with hierarchy `UNKNOWN` |
+| WI-0029 | Propose the standard at 1.0.0 | Signal pilot feedback is in (JR-VE-2026-8379); still needs WI-0043, the Summa pilot (WI-0028), then owner acceptance |
+| WI-0044 | Phase II "Engineering Visual Excellence" intake | Two documents arrived in `.praxis/inbox/documents/` on `main` on 2026-12-19 (`2026-12-19-engineering-visual-excellence.md` and its launch prompt). The prompt says "launch this prompt intentionally". They are unclaimed and unprocessed. The owner decides when to launch; the first step is then `./praxis inbox claim` and a protocol with a 40 to 60 site feasibility pilot. No fees, submissions, or participant recruitment without authorization |
 | WI-0031 | Agree the Design by Construction taxonomy | Decision by the Forma, Forma Studio, Folio, and Ordo contract owners; and which reading of "representable via documented APIs" applies |
 | WI-0034 | Preregister the agent-effort and escaped-defect comparison | An owner decision on the smallest effect worth detecting and on budget; coordinate with percepta#36 |
 | WI-0040 | Refresh the charter and current-state documents | The charter's intended users, first bounded outcome, owners, and decision authority are blank and are the owner's to state |
@@ -97,7 +99,7 @@ Requirements that originate here and are implemented elsewhere. Linking is not e
 | RQ-VE-2026-EDC1 | ordo#92 ORDO-VIS-001 | Fields and statuses of `ve.visual-decision` | Open |
 | RQ-VE-2026-EDC1 | dokimos#41 DOKIMOS-COLOR-001 | `tokenValidity` and the `tokenUsage` evidence shape | Open |
 | RQ-VE-2026-EDC1 | praxis#270 PRX-VIS-001 | `ve.visual-review`, commit and decision binding, verdict rules | Open |
-| RQ-VE-2026-EDC1 | signal#125 SIGNAL-VIS-001 | The whole standard (pilot) | Open |
+| RQ-VE-2026-EDC1 | signal#125 SIGNAL-VIS-001 | The whole standard (pilot) | Pilot evidence in signal PR 151 (draft, not merged): tokens UNKNOWN, accessibility PASS, hierarchy UNKNOWN |
 | RQ-VE-2026-EDC1 | percepta#36 PERCEPTA-VIS-001 | The standard as treatment-arm guidance | Open |
 | RQ-VE-2026-EDC1 | forma#159, forma#160 | Provide `forma.color-contract/1.0.0` | Closed; contract shipped in design system 1.6.0 |
 | RQ-VE-2026-EDC1 | summa#110 | Pilot | Closed before the standard existed; see WI-0028 |
@@ -121,6 +123,7 @@ These are larger than a work item. None has a package yet.
 | 2026-12-19 | WI-0024 | VE-COLOR-001 ingested; `PRODUCT-VISUAL-DECISION` 0.1.0 proposed with schemas, validator, examples, rollout protocol |
 | 2026-12-19 | WI-0026 | Design by Construction ingested; 22-reference certification suite and prevention taxonomy proposed |
 | 2026-12-19 | WI-0025 | This backlog |
+| 2026-12-19 | WI-0027 | Signal pilot stage 1 run: provisional decision, 62 captures, 326 contrast pairs, review record and negative fixtures in signal PR 151; friction F1 to F10 in JR-VE-2026-8379. Not accepted; waits on people (see above) |
 | 2026-12-19 | WI-0042 | Requirements sent to ordo, dokimos, praxis, signal, percepta, and forma, logged in `framework/rollouts/requirement-distribution.csv` |
 
 Older history is in `HANDOFF.md` and `.ros/work/queue.md`.

@@ -40,7 +40,7 @@
 | WI-0024 | VE-COLOR-001: ingest GH-49 intake and publish the Product Visual Decision and Rendered Acceptance standard (decision record, evidence matrix, review-record schema, validator, adoption matrix) | complete |  | medium |
 | WI-0025 | Persistent research backlog: curate the open Visual Engineering research and engineering work into one ranked, agent-resumable backlog and refresh the handoff | complete |  | medium |
 | WI-0026 | Design by Construction: ingest the 2026-10-15 intake, derive requirements, and seed the reference-layout certification matrix | complete |  | medium |
-| WI-0027 | PVD pilot: Signal visual decision record and evidence matrix against PRODUCT-VISUAL-DECISION 0.1.0 (cross-repository, signal#125) | ready | color,pilot | high |
+| WI-0027 | PVD pilot: Signal visual decision record and evidence matrix against PRODUCT-VISUAL-DECISION 0.1.0 (cross-repository, signal#125) | active | color,pilot | high |
 | WI-0028 | PVD pilot: re-express Summa's GH-110 color evidence as ve.visual-decision and ve.visual-review records and close the matrix gaps (cross-repository) | ready | color,pilot | high |
 | WI-0029 | PVD: resolve the four open questions in RQ-VE-2026-EDC1 from pilot feedback and propose 1.0.0 for owner acceptance | captured | color,standards | medium |
 | WI-0030 | Distribute PRODUCT-VISUAL-DECISION through the installed UI context (agent-context, .visual-engineering) and release it | ready | color,context | medium |
@@ -56,3 +56,5 @@
 | WI-0040 | Refresh the stale orientation documents: PROJECT-CHARTER.md (draft since 2026-09-21), context/CURRENT-STATE.md, and the opening section of HANDOFF.md; charter fields need owner input | captured | governance | medium |
 | WI-0041 | Decide the fate of PR #34 (Praxis CI batching, open and conflicting since 2026-09-29) and issue #33 | captured | ci | low |
 | WI-0042 | Record the distribution of VE-COLOR-001 and Design by Construction requirements to downstream repositories | complete | traceability | medium |
+| WI-0043 | Revise PRODUCT-VISUAL-DECISION to 0.2.0 from Signal pilot friction F1 to F10 (JR-VE-2026-8379) | ready | standards | high |
+| WI-0044 | Phase II Engineering Visual Excellence intake: two unclaimed inbox documents; launch is an owner decision | captured | intake | medium |

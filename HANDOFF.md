@@ -237,3 +237,13 @@ stale (WI-0040).
 
 Next action: read `research/BACKLOG.md`. The top ready item is the Signal
 pilot (WI-0027).
+
+## Signal pilot of the Product Visual Decision standard — 2026-12-19 (WI-0027)
+
+- **Done:** stage 1 of the rollout protocol in `kemiller2002/signal`, draft pull request 151 (not merged). Provisional agent-drafted decision; 62 captures of assessment, survey, and administration through the real WASM engine; 326 computed-color pairs; review record; two negative fixtures refused by `scripts/visual-review.mjs`.
+- **Verdicts for Signal:** token validity UNKNOWN, accessibility semantics PASS, hierarchy coherence UNKNOWN; disposition provisional. Recorded in `framework/rollouts/product-visual-decision/adoption.csv`.
+- **What the pilot taught:** ten friction points, F1 to F10, in `research/journals/JR-VE-2026-8379--signal-pilot-product-visual-decision.md`, reported on issue #49. Follow-up WI-0043 (revise to 0.2.0) is ready.
+- **Checks run in Signal:** capture 62 of 62; unit tests 9 of 9; verifier 6 of 6; `./praxis validate`. Not run there: `npm test`, `npm run test:browser`, `npm run ui:conformance` (left to Signal's CI).
+- **Needs a person:** SIGNAL-VIS-001.1; a hierarchy reviewer; rulings on F1 (are brand-theme variables public roles?) and F5 (is zoom by device-pixel-ratio equivalence acceptable?).
+- **New on `main`:** a Phase II "Engineering Visual Excellence" mandate and launch prompt are in the inbox, unclaimed (WI-0044). They were not started; the prompt asks to be launched intentionally.
+- **Environment note:** Signal needs .NET SDK 10 for `npm run build:wasm`; it is not preinstalled in a cloud session (`dotnet-install.sh --channel 10.0` works).

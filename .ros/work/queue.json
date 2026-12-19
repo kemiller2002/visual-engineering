@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "visual-engineering",
-  "nextSeq": 43,
+  "nextSeq": 45,
   "items": [
     {
       "id": "ECHELON-UPGRADE-2026-09-21",
@@ -911,6 +911,52 @@
       "attachments": [],
       "createdAt": "2026-12-19T14:00:54.000Z",
       "updatedAt": "2026-12-19T14:01:09.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0043",
+      "title": "Revise PRODUCT-VISUAL-DECISION to 0.2.0 from Signal pilot friction F1 to F10 (JR-VE-2026-8379)",
+      "description": null,
+      "tags": [
+        "standards"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T14:45:45.000Z",
+      "updatedAt": "2026-12-19T14:46:22.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0044",
+      "title": "Phase II Engineering Visual Excellence intake: two unclaimed inbox documents; launch is an owner decision",
+      "description": null,
+      "tags": [
+        "intake"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-19T14:45:45.000Z",
+      "updatedAt": "2026-12-19T14:45:45.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
