@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "visual-engineering",
-  "nextSeq": 42,
+  "nextSeq": 43,
   "items": [
     {
       "id": "ECHELON-UPGRADE-2026-09-21",
@@ -898,6 +898,29 @@
       },
       "source": "github",
       "sourceReference": "kemiller2002/visual-engineering#34"
+    },
+    {
+      "id": "WI-0042",
+      "title": "Record the distribution of VE-COLOR-001 and Design by Construction requirements to downstream repositories",
+      "description": null,
+      "tags": [
+        "traceability"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T14:00:54.000Z",
+      "updatedAt": "2026-12-19T14:00:54.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
     }
   ]
 }

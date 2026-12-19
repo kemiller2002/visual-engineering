@@ -55,3 +55,4 @@
 | WI-0039 | Itten EX-ITTEN-008: implement unit-tested DeltaE00, CAM16-UCS and Jzazbz metrics (the one Itten next step that needs no participants or devices) | ready | color,experiment | medium |
 | WI-0040 | Refresh the stale orientation documents: PROJECT-CHARTER.md (draft since 2026-09-21), context/CURRENT-STATE.md, and the opening section of HANDOFF.md; charter fields need owner input | captured | governance | medium |
 | WI-0041 | Decide the fate of PR #34 (Praxis CI batching, open and conflicting since 2026-09-29) and issue #33 | captured | ci | low |
+| WI-0042 | Record the distribution of VE-COLOR-001 and Design by Construction requirements to downstream repositories | ready | traceability | medium |

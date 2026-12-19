@@ -211,6 +211,13 @@ each:
 - WI-0025: `research/BACKLOG.md`, with every entry captured as a Praxis work
   item (WI-0027 to WI-0041).
 
+- WI-0042: requirements distributed with traceability. Comments on ordo#92,
+  dokimos#41, praxis#270, signal#125, percepta#36, and a status note on #49,
+  each mapping that issue's requirements to rule identifiers in the proposed
+  standard; a Praxis inbox document for Forma as draft forma PR #232. All are
+  logged in `framework/rollouts/requirement-distribution.csv`. None has a
+  reply yet.
+
 Validation: `npm run visual:test`, `npm run certification:validate`,
 `npm run certification:test`, `npm run research:validate`,
 `npm run research:ids -- --check`, `npm run layouts:validate`,

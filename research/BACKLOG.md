@@ -90,7 +90,7 @@ Ranked. Each can be advanced without a person.
 
 ## Waiting on other repositories
 
-Requirements that originate here and are implemented elsewhere. Linking is not evidence of implementation.
+Requirements that originate here and are implemented elsewhere. Linking is not evidence of implementation. Every message sent to another repository is logged in `framework/rollouts/requirement-distribution.csv` with the record and requirement it traces to; add a row whenever you send one.
 
 | Origin | Repository and issue | Consumes | State on 2026-12-19 |
 | --- | --- | --- | --- |
@@ -101,6 +101,7 @@ Requirements that originate here and are implemented elsewhere. Linking is not e
 | RQ-VE-2026-EDC1 | percepta#36 PERCEPTA-VIS-001 | The standard as treatment-arm guidance | Open |
 | RQ-VE-2026-EDC1 | forma#159, forma#160 | Provide `forma.color-contract/1.0.0` | Closed; contract shipped in design system 1.6.0 |
 | RQ-VE-2026-EDC1 | summa#110 | Pilot | Closed before the standard existed; see WI-0028 |
+| RQ-VE-2026-E604 | forma PR #232 (inbox document, VE-DBC-FORMA-1 to 5) | Taxonomy agreement, meaning of "representable", contracts beyond forms, family mappings, first reference | Draft pull request; not merged, not ingested |
 | Issue #47 | research-publisher, Forma, Folio, forma-conformance | Upstream defects listed in the 2026-11-30 update | Not re-verified |
 
 ## Open research questions worth a research execution package
@@ -120,5 +121,6 @@ These are larger than a work item. None has a package yet.
 | 2026-12-19 | WI-0024 | VE-COLOR-001 ingested; `PRODUCT-VISUAL-DECISION` 0.1.0 proposed with schemas, validator, examples, rollout protocol |
 | 2026-12-19 | WI-0026 | Design by Construction ingested; 22-reference certification suite and prevention taxonomy proposed |
 | 2026-12-19 | WI-0025 | This backlog |
+| 2026-12-19 | WI-0042 | Requirements sent to ordo, dokimos, praxis, signal, percepta, and forma, logged in `framework/rollouts/requirement-distribution.csv` |
 
 Older history is in `HANDOFF.md` and `.ros/work/queue.md`.
