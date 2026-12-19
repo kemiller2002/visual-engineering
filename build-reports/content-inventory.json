@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-22",
   "summary": {
-    "publishable source": 838,
+    "publishable source": 840,
     "ambiguous": 452,
     "generated output": 1,
     "archived": 2,
@@ -655,6 +655,14 @@
     },
     {
       "path": "content/projects/visual-excellence/requirements/RR-VE-VX-2026-0C02--proposed-forma-and-forma-studio-requirements.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-execution-package/RP-VE-VX-2026-0001--engineering-visual-excellence.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/research-journal/JR-VE-VX-2026-0001--visual-excellence-research-journal.md",
       "classification": "publishable source"
     },
     {

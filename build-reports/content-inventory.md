@@ -2,7 +2,7 @@
 
 ## Summary
 
-- publishable source: 838
+- publishable source: 840
 - ambiguous: 452
 - generated output: 1
 - archived: 2
@@ -173,6 +173,8 @@
 - publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0F01--lab-blind-evaluation-preregistration.md`
 - publishable source: `content/projects/visual-excellence/hypothesis-registry/RR-VE-VX-2026-0D02--perception-hypotheses.md`
 - publishable source: `content/projects/visual-excellence/requirements/RR-VE-VX-2026-0C02--proposed-forma-and-forma-studio-requirements.md`
+- publishable source: `content/projects/visual-excellence/research-execution-package/RP-VE-VX-2026-0001--engineering-visual-excellence.md`
+- publishable source: `content/projects/visual-excellence/research-journal/JR-VE-VX-2026-0001--visual-excellence-research-journal.md`
 - publishable source: `content/projects/visual-excellence/research-plan/visual-excellence-protocol-v0-1.md`
 - publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0601--adversarial-red-team-review.md`
 - publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0801--interaction-motion-and-technical-feasibility.md`
