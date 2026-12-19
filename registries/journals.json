@@ -112,5 +112,42 @@
     ],
     "theory_ids": [],
     "title": "Signal pilot of the Product Visual Decision standard (WI-0027)"
+  },
+  {
+    "author_agent": "Anthropic Claude",
+    "created": "2026-12-19",
+    "evidence_ids": [],
+    "hypothesis_ids": [],
+    "id": "JR-VE-2026-C2F0",
+    "path": "research/journals/JR-VE-2026-C2F0--product-visual-decision-0-2-0-revision.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261219T150625320Z-6b065d19": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-19T15:16:11.958Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Journal for the 0.2.0 revision of the Product Visual Decision standard"
+        }
+      }
+    },
+    "related_mission": {},
+    "related_package": {},
+    "research_area": "color",
+    "tags": [
+      "color",
+      "standards",
+      "visual-decision",
+      "revision"
+    ],
+    "theory_ids": [],
+    "title": "Product Visual Decision standard revised to 0.2.0 (WI-0043)"
   }
 ]

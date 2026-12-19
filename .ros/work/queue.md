@@ -56,5 +56,5 @@
 | WI-0040 | Refresh the stale orientation documents: PROJECT-CHARTER.md (draft since 2026-09-21), context/CURRENT-STATE.md, and the opening section of HANDOFF.md; charter fields need owner input | captured | governance | medium |
 | WI-0041 | Decide the fate of PR #34 (Praxis CI batching, open and conflicting since 2026-09-29) and issue #33 | captured | ci | low |
 | WI-0042 | Record the distribution of VE-COLOR-001 and Design by Construction requirements to downstream repositories | complete | traceability | medium |
-| WI-0043 | Revise PRODUCT-VISUAL-DECISION to 0.2.0 from Signal pilot friction F1 to F10 (JR-VE-2026-8379) | ready | standards | high |
+| WI-0043 | Revise PRODUCT-VISUAL-DECISION to 0.2.0 from Signal pilot friction F1 to F10 (JR-VE-2026-8379) | complete | standards | high |
 | WI-0044 | Phase II Engineering Visual Excellence intake: two unclaimed inbox documents; launch is an owner decision | captured | intake | medium |
