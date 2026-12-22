@@ -1,0 +1,7 @@
+All stimuli are static screenshots of single-page websites made for three fictional clients. Within a client, every page carries the same text.
+
+- photography: portfolio for Ilse Varkonen, a fictional landscape and documentary photographer. Jobs: present six bodies of work credibly enough that a curator, editor or collector takes them seriously, and turn interest into a print-sales or commission enquiry. Intended feeling: stillness, patience, attentiveness, quiet gravity, without solemnity. (The "photographs" are illustrations standing in for photographs; do not judge their photographic quality.)
+- occult: landing site for "The Hollow Almanac", a fictional serialised dark-fantasy narrative in five chapters. Jobs: let a stranger grasp the premise in under a minute, find a chapter and see whether it can be read yet, and start reading or subscribe. Audience: adult readers of literary fantasy and weird fiction. Intended feeling: mystery, anticipation, intellectual engagement; not horror or shock.
+- enterprise: marketing site for Keelson Works, a fictional professional-services firm that helps engineering organisations make their knowledge durable. Jobs: explain what the firm does, let a visitor find a service, reassure enough to justify a conversation, and book a ninety-minute working session. Intended feeling: confidence, trust, intellectual engagement; restrained and information-led.
+
+Files per stimulus: desktop-fold.png (1440x900 first view), desktop-full.jpg (whole page), mobile-fold.png (390x844 first view). Motion and interaction cannot be seen.

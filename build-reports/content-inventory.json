@@ -1,8 +1,8 @@
 {
   "generatedAt": "2026-07-22",
   "summary": {
-    "publishable source": 841,
-    "ambiguous": 453,
+    "publishable source": 842,
+    "ambiguous": 455,
     "generated output": 1,
     "archived": 2,
     "intake/unprocessed": 1,
@@ -638,6 +638,10 @@
       "classification": "publishable source"
     },
     {
+      "path": "content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0F04--follow-up-results-matched-baselines-noise-floor-rubric-swap.md",
+      "classification": "publishable source"
+    },
+    {
       "path": "content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0504--pipeline-versus-single-pass-experiment-design.md",
       "classification": "publishable source"
     },
@@ -915,6 +919,14 @@
     },
     {
       "path": "experiments/ex-ve-vx-001/lab/README.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/results/followup/prompt-arm-N-example.md",
+      "classification": "ambiguous"
+    },
+    {
+      "path": "experiments/ex-ve-vx-001/lab/results/followup/prompt-arm-R-example.md",
       "classification": "ambiguous"
     },
     {

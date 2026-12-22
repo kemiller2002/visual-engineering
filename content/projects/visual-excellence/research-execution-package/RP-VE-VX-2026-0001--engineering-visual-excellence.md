@@ -66,6 +66,15 @@ Confidence is low. Largest caveat: every judgment of quality is AI
 judgment from one model family, which also made the stimuli, and which was
 shown to choose unanimously between two identical images.
 
+**Update 2026-12-22 (WI-0025, `RR-VE-VX-2026-0F04`).** Two free follow-up
+experiments weakened the one positive result. A fresh agent asked only for
+the best conventional page beat the earlier refined page in 48 of 48 AI
+judgments, and without a rubric it beat the concept-led page in 18 of 24.
+The preference for concept-led work appears only under the novelty-weighted
+rubric. Items 2 and 3 of Recommended Next Research are done; item 1 (human
+study) should now compare concept-led with effort-matched conventional
+pages and ask both "stronger design" and "better serves the client".
+
 # Original Objective
 
 Determine what distinguishes award-recognised web design from competent

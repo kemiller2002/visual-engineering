@@ -95,3 +95,20 @@ to any host, in code, not by instruction.
   the results, against its advice; experiment 1's point (noise floor) was
   met by accident in the pipeline evaluation (identical captures, unanimous
   preference).
+
+## D8. After the follow-up (2026-12-22, WI-0025)
+
+`RR-VE-VX-2026-0F04`: an effort-matched conventional page beat the earlier
+refined page in 48 of 48 AI judgments, and without a rubric it beat the
+concept-led page in 18 of 24. Decisions:
+
+- The lab finding "concept-led is preferred" is downgraded to "preferred
+  under a novelty-weighted rubric". It may not be cited as support for any
+  requirement.
+- D3 is widened: gate failure followed ambition, not concept. Gates apply
+  to every generated page.
+- The noise-floor method (exact duplicates) is withdrawn; evaluators hash
+  files. Future blind sets must use re-captured copies or evaluators
+  without file tools.
+- The human study, if authorised, compares concept-led against
+  effort-matched conventional pages and asks both questions.

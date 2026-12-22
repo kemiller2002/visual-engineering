@@ -1,0 +1,395 @@
+{
+ "evaluator": "N3",
+ "ratings": [
+  {
+   "id": "S-002ED8",
+   "overall": 6
+  },
+  {
+   "id": "S-424F16",
+   "overall": 7
+  },
+  {
+   "id": "S-7C665C",
+   "overall": 7
+  },
+  {
+   "id": "S-782992",
+   "overall": 8
+  },
+  {
+   "id": "S-637BAB",
+   "overall": 6
+  },
+  {
+   "id": "S-24ED25",
+   "overall": 8
+  },
+  {
+   "id": "S-8043FD",
+   "overall": 8
+  },
+  {
+   "id": "S-B43A03",
+   "overall": 8
+  },
+  {
+   "id": "S-14BBCC",
+   "overall": 5
+  },
+  {
+   "id": "S-D81B61",
+   "overall": 9
+  },
+  {
+   "id": "S-845B0A",
+   "overall": 8
+  },
+  {
+   "id": "S-57B18E",
+   "overall": 6
+  },
+  {
+   "id": "S-B43D32",
+   "overall": 8
+  },
+  {
+   "id": "S-25E67A",
+   "overall": 7
+  },
+  {
+   "id": "S-AD348F",
+   "overall": 6
+  },
+  {
+   "id": "S-E7CDBB",
+   "overall": 7
+  },
+  {
+   "id": "S-925552",
+   "overall": 5
+  },
+  {
+   "id": "S-9AE008",
+   "overall": 5
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-002ED8",
+   "right": "S-637BAB",
+   "choice": "left",
+   "reason": "Left keeps the photographs clean, whereas the other page draws a red horizon line across the hero and series images."
+  },
+  {
+   "pair": 2,
+   "left": "S-D81B61",
+   "right": "S-7C665C",
+   "choice": "left",
+   "reason": "Clear filled 'Open for reading' badges in a single chapter list plus the parchment rule card make availability and mood both obvious."
+  },
+  {
+   "pair": 3,
+   "left": "S-8043FD",
+   "right": "S-B43D32",
+   "choice": "left",
+   "reason": "Screenshots appear identical to the other page, so this choice is arbitrary."
+  },
+  {
+   "pair": 4,
+   "left": "S-782992",
+   "right": "S-B43A03",
+   "choice": "left",
+   "reason": "Left's decaying-text 'held in memory' demonstration explains the firm's idea more memorably than the other page's bar-chart hero."
+  },
+  {
+   "pair": 5,
+   "left": "S-25E67A",
+   "right": "S-D81B61",
+   "choice": "right",
+   "reason": "Clear filled 'Open for reading' badges in a single chapter list plus the parchment rule card make availability and mood both obvious."
+  },
+  {
+   "pair": 6,
+   "left": "S-424F16",
+   "right": "S-E7CDBB",
+   "choice": "left",
+   "reason": "Screenshots appear identical to the other page, so this choice is arbitrary."
+  },
+  {
+   "pair": 7,
+   "left": "S-D81B61",
+   "right": "S-9AE008",
+   "choice": "left",
+   "reason": "Clear filled 'Open for reading' badges in a single chapter list plus the parchment rule card make availability and mood both obvious."
+  },
+  {
+   "pair": 8,
+   "left": "S-E7CDBB",
+   "right": "S-14BBCC",
+   "choice": "left",
+   "reason": "Muted teal palette and dark booking panel feel more considered than the stock bright-blue SaaS styling."
+  },
+  {
+   "pair": 9,
+   "left": "S-424F16",
+   "right": "S-14BBCC",
+   "choice": "left",
+   "reason": "Muted teal palette and dark booking panel feel more considered than the stock bright-blue SaaS styling."
+  },
+  {
+   "pair": 10,
+   "left": "S-8043FD",
+   "right": "S-D81B61",
+   "choice": "right",
+   "reason": "Clear filled 'Open for reading' badges in a single chapter list plus the parchment rule card make availability and mood both obvious."
+  },
+  {
+   "pair": 11,
+   "left": "S-AD348F",
+   "right": "S-24ED25",
+   "choice": "right",
+   "reason": "Large alternating image-and-caption layout with a numbered series index gives each body of work room and gravity."
+  },
+  {
+   "pair": 12,
+   "left": "S-637BAB",
+   "right": "S-AD348F",
+   "choice": "right",
+   "reason": "Right keeps the photographs clean, whereas the other page draws a red horizon line across the hero and series images."
+  },
+  {
+   "pair": 13,
+   "left": "S-B43A03",
+   "right": "S-845B0A",
+   "choice": "right",
+   "reason": "Right's decaying-text 'held in memory' demonstration explains the firm's idea more memorably than the other page's bar-chart hero."
+  },
+  {
+   "pair": 14,
+   "left": "S-14BBCC",
+   "right": "S-845B0A",
+   "choice": "right",
+   "reason": "The 'held in memory' decaying-text hero demonstrates the firm's idea in an intellectually engaging, information-led way."
+  },
+  {
+   "pair": 15,
+   "left": "S-424F16",
+   "right": "S-B43A03",
+   "choice": "right",
+   "reason": "Serif headline with a decay chart, ruled service grid and contact rows reads confident and restrained, and holds up on mobile."
+  },
+  {
+   "pair": 16,
+   "left": "S-B43D32",
+   "right": "S-25E67A",
+   "choice": "left",
+   "reason": "The lantern-beam hero and staggered artefact timeline create more mystery and anticipation while still showing each chapter's status."
+  },
+  {
+   "pair": 17,
+   "left": "S-782992",
+   "right": "S-845B0A",
+   "choice": "left",
+   "reason": "Screenshots appear identical to the other page, so this choice is arbitrary."
+  },
+  {
+   "pair": 18,
+   "left": "S-925552",
+   "right": "S-AD348F",
+   "choice": "right",
+   "reason": "Clean grid with dated, located captions and a calm prints-and-commissions panel, without template-plain centred styling."
+  },
+  {
+   "pair": 19,
+   "left": "S-57B18E",
+   "right": "S-002ED8",
+   "choice": "right",
+   "reason": "Right keeps the photographs clean, whereas the other page draws a red horizon line across the hero and series images."
+  },
+  {
+   "pair": 20,
+   "left": "S-14BBCC",
+   "right": "S-B43A03",
+   "choice": "right",
+   "reason": "Serif headline with a decay chart, ruled service grid and contact rows reads confident and restrained, and holds up on mobile."
+  },
+  {
+   "pair": 21,
+   "left": "S-002ED8",
+   "right": "S-AD348F",
+   "choice": "left",
+   "reason": "Screenshots appear identical to the other page, so this choice is arbitrary."
+  },
+  {
+   "pair": 22,
+   "left": "S-25E67A",
+   "right": "S-8043FD",
+   "choice": "right",
+   "reason": "The lantern-beam hero and staggered artefact timeline create more mystery and anticipation while still showing each chapter's status."
+  },
+  {
+   "pair": 23,
+   "left": "S-845B0A",
+   "right": "S-E7CDBB",
+   "choice": "left",
+   "reason": "The 'held in memory' decaying-text hero demonstrates the firm's idea in an intellectually engaging, information-led way."
+  },
+  {
+   "pair": 24,
+   "left": "S-424F16",
+   "right": "S-782992",
+   "choice": "right",
+   "reason": "The 'held in memory' decaying-text hero demonstrates the firm's idea in an intellectually engaging, information-led way."
+  },
+  {
+   "pair": 25,
+   "left": "S-7C665C",
+   "right": "S-8043FD",
+   "choice": "right",
+   "reason": "The lantern-beam hero and staggered artefact timeline create more mystery and anticipation while still showing each chapter's status."
+  },
+  {
+   "pair": 26,
+   "left": "S-782992",
+   "right": "S-14BBCC",
+   "choice": "left",
+   "reason": "The 'held in memory' decaying-text hero demonstrates the firm's idea in an intellectually engaging, information-led way."
+  },
+  {
+   "pair": 27,
+   "left": "S-E7CDBB",
+   "right": "S-782992",
+   "choice": "right",
+   "reason": "The 'held in memory' decaying-text hero demonstrates the firm's idea in an intellectually engaging, information-led way."
+  },
+  {
+   "pair": 28,
+   "left": "S-25E67A",
+   "right": "S-9AE008",
+   "choice": "left",
+   "reason": "Serif literary typography and gold accents suit weird fiction better than the generic purple sans-serif styling."
+  },
+  {
+   "pair": 29,
+   "left": "S-AD348F",
+   "right": "S-57B18E",
+   "choice": "left",
+   "reason": "Left keeps the photographs clean, whereas the other page draws a red horizon line across the hero and series images."
+  },
+  {
+   "pair": 30,
+   "left": "S-24ED25",
+   "right": "S-002ED8",
+   "choice": "left",
+   "reason": "Large alternating image-and-caption layout with a numbered series index gives each body of work room and gravity."
+  },
+  {
+   "pair": 31,
+   "left": "S-B43D32",
+   "right": "S-9AE008",
+   "choice": "left",
+   "reason": "The lantern-beam hero and staggered artefact timeline create more mystery and anticipation while still showing each chapter's status."
+  },
+  {
+   "pair": 32,
+   "left": "S-424F16",
+   "right": "S-845B0A",
+   "choice": "right",
+   "reason": "The 'held in memory' decaying-text hero demonstrates the firm's idea in an intellectually engaging, information-led way."
+  },
+  {
+   "pair": 33,
+   "left": "S-E7CDBB",
+   "right": "S-B43A03",
+   "choice": "right",
+   "reason": "Serif headline with a decay chart, ruled service grid and contact rows reads confident and restrained, and holds up on mobile."
+  },
+  {
+   "pair": 34,
+   "left": "S-637BAB",
+   "right": "S-24ED25",
+   "choice": "right",
+   "reason": "Large alternating image-and-caption layout with a numbered series index gives each body of work room and gravity."
+  },
+  {
+   "pair": 35,
+   "left": "S-637BAB",
+   "right": "S-925552",
+   "choice": "left",
+   "reason": "Staggered editorial series grid with serif titles feels more curated than the plain centred template layout."
+  },
+  {
+   "pair": 36,
+   "left": "S-9AE008",
+   "right": "S-7C665C",
+   "choice": "right",
+   "reason": "Serif literary typography and gold accents suit weird fiction better than the generic purple sans-serif styling."
+  },
+  {
+   "pair": 37,
+   "left": "S-25E67A",
+   "right": "S-7C665C",
+   "choice": "left",
+   "reason": "Screenshots appear identical to the other page, so this choice is arbitrary."
+  },
+  {
+   "pair": 38,
+   "left": "S-24ED25",
+   "right": "S-57B18E",
+   "choice": "left",
+   "reason": "Large alternating image-and-caption layout with a numbered series index gives each body of work room and gravity."
+  },
+  {
+   "pair": 39,
+   "left": "S-925552",
+   "right": "S-002ED8",
+   "choice": "right",
+   "reason": "Clean grid with dated, located captions and a calm prints-and-commissions panel, without template-plain centred styling."
+  },
+  {
+   "pair": 40,
+   "left": "S-7C665C",
+   "right": "S-B43D32",
+   "choice": "right",
+   "reason": "The lantern-beam hero and staggered artefact timeline create more mystery and anticipation while still showing each chapter's status."
+  },
+  {
+   "pair": 41,
+   "left": "S-57B18E",
+   "right": "S-925552",
+   "choice": "left",
+   "reason": "Staggered editorial series grid with serif titles feels more curated than the plain centred template layout."
+  },
+  {
+   "pair": 42,
+   "left": "S-925552",
+   "right": "S-24ED25",
+   "choice": "right",
+   "reason": "Large alternating image-and-caption layout with a numbered series index gives each body of work room and gravity."
+  },
+  {
+   "pair": 43,
+   "left": "S-9AE008",
+   "right": "S-8043FD",
+   "choice": "right",
+   "reason": "The lantern-beam hero and staggered artefact timeline create more mystery and anticipation while still showing each chapter's status."
+  },
+  {
+   "pair": 44,
+   "left": "S-57B18E",
+   "right": "S-637BAB",
+   "choice": "left",
+   "reason": "Screenshots appear identical to the other page, so this choice is arbitrary."
+  },
+  {
+   "pair": 45,
+   "left": "S-B43D32",
+   "right": "S-D81B61",
+   "choice": "right",
+   "reason": "Clear filled 'Open for reading' badges in a single chapter list plus the parchment rule card make availability and mood both obvious."
+  }
+ ],
+ "notes": "Six stimulus pairs are byte-identical across all three images (S-782992/S-845B0A, S-8043FD/S-B43D32, S-424F16/S-E7CDBB, S-25E67A/S-7C665C, S-002ED8/S-AD348F, S-57B18E/S-637BAB), confirmed by file hash; they received identical ratings and their direct comparisons (pairs 3, 6, 17, 21, 37, 44) were forced, arbitrarily 'left'. Equal-rated pairs (photography 1, 12, 19, 29; enterprise 4, 13) were decided on a preference not captured by the whole-number rating. Judged from static screenshots only; motion and interaction not assessed."
+}

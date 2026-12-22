@@ -2,8 +2,8 @@
 
 ## Summary
 
-- publishable source: 841
-- ambiguous: 453
+- publishable source: 842
+- ambiguous: 455
 - generated output: 1
 - archived: 2
 - intake/unprocessed: 1
@@ -168,6 +168,7 @@
 - publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0802--chromium-feature-and-reveal-cost-probe.md`
 - publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0B01--corpus-pilot-capture-and-feature-analysis.md`
 - publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0F02--lab-blind-evaluation-results.md`
+- publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0F04--follow-up-results-matched-baselines-noise-floor-rubric-swap.md`
 - publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0504--pipeline-versus-single-pass-experiment-design.md`
 - publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0D03--human-evaluation-protocols-first-impression-and-memorability.md`
 - publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0F01--lab-blind-evaluation-preregistration.md`
@@ -238,6 +239,8 @@
 - ambiguous: `experiments/ex-ve-vx-001/lab/briefs/photography/brief.md`
 - ambiguous: `experiments/ex-ve-vx-001/lab/briefs/photography/creation-log.md`
 - ambiguous: `experiments/ex-ve-vx-001/lab/README.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/results/followup/prompt-arm-N-example.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/results/followup/prompt-arm-R-example.md`
 - ambiguous: `experiments/ex-ve-vx-001/lab/runner/README.md`
 - ambiguous: `experiments/ex-ve-vx-001/pipeline/brief-pipeline-test/brief.md`
 - ambiguous: `experiments/ex-ve-vx-001/pipeline/prompts/blind-evaluator.md`

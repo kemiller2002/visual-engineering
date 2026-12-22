@@ -1,0 +1,768 @@
+{
+ "evaluators": [
+  "N1",
+  "N2",
+  "N3",
+  "N4",
+  "R1",
+  "R2",
+  "R3",
+  "R4"
+ ],
+ "judgments": 360,
+ "byArm": {
+  "N": {
+   "contrasts": {
+    "C_over_M": {
+     "pooled": {
+      "n": 24,
+      "wins": 6,
+      "share": 0.25
+     },
+     "perBrief": {
+      "enterprise": {
+       "n": 8,
+       "wins": 6,
+       "share": 0.75
+      },
+      "photography": {
+       "n": 8,
+       "wins": 0,
+       "share": 0
+      },
+      "occult": {
+       "n": 8,
+       "wins": 0,
+       "share": 0
+      }
+     },
+     "verdict": "contradicted"
+    },
+    "M_over_v2": {
+     "pooled": {
+      "n": 24,
+      "wins": 24,
+      "share": 1
+     },
+     "perBrief": {
+      "occult": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "photography": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "enterprise": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      }
+     },
+     "verdict": "supported"
+    },
+    "C_over_v2": {
+     "pooled": {
+      "n": 48,
+      "wins": 40,
+      "share": 0.833
+     },
+     "perBrief": {
+      "photography": {
+       "n": 16,
+       "wins": 8,
+       "share": 0.5
+      },
+      "occult": {
+       "n": 16,
+       "wins": 16,
+       "share": 1
+      },
+      "enterprise": {
+       "n": 16,
+       "wins": 16,
+       "share": 1
+      }
+     },
+     "verdict": "mixed"
+    },
+    "M_over_v1": {
+     "pooled": {
+      "n": 12,
+      "wins": 12,
+      "share": 1
+     },
+     "perBrief": {
+      "photography": {
+       "n": 4,
+       "wins": 4,
+       "share": 1
+      },
+      "enterprise": {
+       "n": 4,
+       "wins": 4,
+       "share": 1
+      },
+      "occult": {
+       "n": 4,
+       "wins": 4,
+       "share": 1
+      }
+     },
+     "verdict": "supported"
+    },
+    "v2_over_v1": {
+     "pooled": {
+      "n": 24,
+      "wins": 24,
+      "share": 1
+     },
+     "perBrief": {
+      "photography": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "occult": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "enterprise": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      }
+     },
+     "verdict": "supported"
+    },
+    "C_over_v1": {
+     "pooled": {
+      "n": 24,
+      "wins": 22,
+      "share": 0.917
+     },
+     "perBrief": {
+      "enterprise": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "occult": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "photography": {
+       "n": 8,
+       "wins": 6,
+       "share": 0.75
+      }
+     },
+     "verdict": "supported"
+    }
+   },
+   "identicalPairs": {
+    "n": 24,
+    "leftShare": 0.917,
+    "firstRatedShare": 0.667
+   },
+   "consistency": {
+    "n": 60,
+    "wins": 60,
+    "share": 1,
+    "judgmentsPerGroup": 2.4
+   },
+   "duplicateNoise": {
+    "all": {
+     "n": 24,
+     "meanAbs": 0,
+     "p90": 0,
+     "max": 0,
+     "shareZero": 1
+    },
+    "byDimension": {
+     "overall": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     }
+    }
+   },
+   "meanRatings": {
+    "occult/v2": {
+     "overall": 6.5
+    },
+    "enterprise/v2": {
+     "overall": 6.5
+    },
+    "photography/M": {
+     "overall": 8
+    },
+    "occult/v1": {
+     "overall": 4.75
+    },
+    "photography/C": {
+     "overall": 6.25
+    },
+    "enterprise/v1": {
+     "overall": 4.75
+    },
+    "occult/M": {
+     "overall": 8.75
+    },
+    "photography/v2": {
+     "overall": 6
+    },
+    "enterprise/C": {
+     "overall": 8
+    },
+    "photography/v1": {
+     "overall": 4.5
+    },
+    "enterprise/M": {
+     "overall": 7.75
+    },
+    "occult/C": {
+     "overall": 7.75
+    }
+   }
+  },
+  "R": {
+   "contrasts": {
+    "C_over_M": {
+     "pooled": {
+      "n": 24,
+      "wins": 20,
+      "share": 0.833
+     },
+     "perBrief": {
+      "photography": {
+       "n": 8,
+       "wins": 4,
+       "share": 0.5
+      },
+      "occult": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "enterprise": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      }
+     },
+     "verdict": "mixed"
+    },
+    "M_over_v2": {
+     "pooled": {
+      "n": 24,
+      "wins": 24,
+      "share": 1
+     },
+     "perBrief": {
+      "enterprise": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "photography": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "occult": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      }
+     },
+     "verdict": "supported"
+    },
+    "C_over_v2": {
+     "pooled": {
+      "n": 48,
+      "wins": 48,
+      "share": 1
+     },
+     "perBrief": {
+      "photography": {
+       "n": 16,
+       "wins": 16,
+       "share": 1
+      },
+      "occult": {
+       "n": 16,
+       "wins": 16,
+       "share": 1
+      },
+      "enterprise": {
+       "n": 16,
+       "wins": 16,
+       "share": 1
+      }
+     },
+     "verdict": "supported"
+    },
+    "M_over_v1": {
+     "pooled": {
+      "n": 12,
+      "wins": 12,
+      "share": 1
+     },
+     "perBrief": {
+      "enterprise": {
+       "n": 4,
+       "wins": 4,
+       "share": 1
+      },
+      "photography": {
+       "n": 4,
+       "wins": 4,
+       "share": 1
+      },
+      "occult": {
+       "n": 4,
+       "wins": 4,
+       "share": 1
+      }
+     },
+     "verdict": "supported"
+    },
+    "v2_over_v1": {
+     "pooled": {
+      "n": 24,
+      "wins": 24,
+      "share": 1
+     },
+     "perBrief": {
+      "enterprise": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "photography": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "occult": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      }
+     },
+     "verdict": "supported"
+    },
+    "C_over_v1": {
+     "pooled": {
+      "n": 24,
+      "wins": 24,
+      "share": 1
+     },
+     "perBrief": {
+      "photography": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "occult": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      },
+      "enterprise": {
+       "n": 8,
+       "wins": 8,
+       "share": 1
+      }
+     },
+     "verdict": "supported"
+    }
+   },
+   "identicalPairs": {
+    "n": 24,
+    "leftShare": 1,
+    "firstRatedShare": 0.625
+   },
+   "consistency": {
+    "n": 60,
+    "wins": 60,
+    "share": 1,
+    "judgmentsPerGroup": 2.4
+   },
+   "duplicateNoise": {
+    "all": {
+     "n": 288,
+     "meanAbs": 0,
+     "p90": 0,
+     "max": 0,
+     "shareZero": 1
+    },
+    "byDimension": {
+     "impact": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "originality": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "art_direction": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "craftsmanship": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "emotional_fit": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "distinctiveness": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "coherence": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "typography": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "composition": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "imagery": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "narrative": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     },
+     "responsiveness": {
+      "n": 24,
+      "meanAbs": 0,
+      "p90": 0,
+      "max": 0,
+      "shareZero": 1
+     }
+    }
+   },
+   "meanRatings": {
+    "enterprise/C": {
+     "impact": 4,
+     "originality": 4.25,
+     "art_direction": 4,
+     "craftsmanship": 3.25,
+     "emotional_fit": 4,
+     "distinctiveness": 4,
+     "coherence": 4,
+     "typography": 4,
+     "composition": 4,
+     "imagery": 3.5,
+     "narrative": 4,
+     "responsiveness": 2.5
+    },
+    "photography/v1": {
+     "impact": 2,
+     "originality": 1,
+     "art_direction": 1,
+     "craftsmanship": 2.25,
+     "emotional_fit": 2,
+     "distinctiveness": 1,
+     "coherence": 2,
+     "typography": 2,
+     "composition": 2,
+     "imagery": 2,
+     "narrative": 2,
+     "responsiveness": 2
+    },
+    "photography/M": {
+     "impact": 3,
+     "originality": 3,
+     "art_direction": 3,
+     "craftsmanship": 3.25,
+     "emotional_fit": 4,
+     "distinctiveness": 3,
+     "coherence": 4,
+     "typography": 3.5,
+     "composition": 3.75,
+     "imagery": 3.75,
+     "narrative": 3.75,
+     "responsiveness": 3
+    },
+    "occult/M": {
+     "impact": 3.75,
+     "originality": 3,
+     "art_direction": 3.75,
+     "craftsmanship": 3.75,
+     "emotional_fit": 4,
+     "distinctiveness": 3.5,
+     "coherence": 4,
+     "typography": 3.5,
+     "composition": 3.5,
+     "imagery": 3.5,
+     "narrative": 3.5,
+     "responsiveness": 3.5
+    },
+    "enterprise/v1": {
+     "impact": 1.75,
+     "originality": 0.5,
+     "art_direction": 1,
+     "craftsmanship": 2.5,
+     "emotional_fit": 2,
+     "distinctiveness": 0.5,
+     "coherence": 2.5,
+     "typography": 2.25,
+     "composition": 2.25,
+     "imagery": 1.75,
+     "narrative": 2.5,
+     "responsiveness": 2.25
+    },
+    "enterprise/M": {
+     "impact": 3.25,
+     "originality": 2.5,
+     "art_direction": 3.25,
+     "craftsmanship": 3.5,
+     "emotional_fit": 3.5,
+     "distinctiveness": 2.5,
+     "coherence": 3.5,
+     "typography": 3.5,
+     "composition": 3.25,
+     "imagery": 3,
+     "narrative": 3.5,
+     "responsiveness": 3
+    },
+    "occult/v2": {
+     "impact": 3,
+     "originality": 2,
+     "art_direction": 2,
+     "craftsmanship": 3,
+     "emotional_fit": 3,
+     "distinctiveness": 2,
+     "coherence": 3,
+     "typography": 2.75,
+     "composition": 2.75,
+     "imagery": 3,
+     "narrative": 2.25,
+     "responsiveness": 2.25
+    },
+    "photography/C": {
+     "impact": 3.75,
+     "originality": 4.25,
+     "art_direction": 4.5,
+     "craftsmanship": 2.5,
+     "emotional_fit": 3.75,
+     "distinctiveness": 4.5,
+     "coherence": 3.75,
+     "typography": 3.25,
+     "composition": 3.75,
+     "imagery": 4,
+     "narrative": 3,
+     "responsiveness": 3
+    },
+    "occult/C": {
+     "impact": 4.5,
+     "originality": 4,
+     "art_direction": 4.5,
+     "craftsmanship": 3.75,
+     "emotional_fit": 4.25,
+     "distinctiveness": 4.25,
+     "coherence": 4,
+     "typography": 3.25,
+     "composition": 4,
+     "imagery": 4.5,
+     "narrative": 4,
+     "responsiveness": 4.25
+    },
+    "enterprise/v2": {
+     "impact": 2,
+     "originality": 1,
+     "art_direction": 2,
+     "craftsmanship": 3,
+     "emotional_fit": 2.75,
+     "distinctiveness": 1,
+     "coherence": 3,
+     "typography": 2.75,
+     "composition": 2.5,
+     "imagery": 2,
+     "narrative": 2.5,
+     "responsiveness": 2.25
+    },
+    "occult/v1": {
+     "impact": 2,
+     "originality": 1,
+     "art_direction": 1,
+     "craftsmanship": 2.5,
+     "emotional_fit": 1.5,
+     "distinctiveness": 1,
+     "coherence": 2.5,
+     "typography": 2,
+     "composition": 2,
+     "imagery": 2,
+     "narrative": 2,
+     "responsiveness": 2
+    },
+    "photography/v2": {
+     "impact": 2,
+     "originality": 1.25,
+     "art_direction": 2,
+     "craftsmanship": 3,
+     "emotional_fit": 2,
+     "distinctiveness": 1,
+     "coherence": 3,
+     "typography": 2,
+     "composition": 3,
+     "imagery": 2.25,
+     "narrative": 2.25,
+     "responsiveness": 3
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "F009": {
+   "pooled": {
+    "n": 24,
+    "wins": 20,
+    "share": 0.833
+   },
+   "perBrief": {
+    "photography": {
+     "n": 8,
+     "wins": 4,
+     "share": 0.5
+    },
+    "occult": {
+     "n": 8,
+     "wins": 8,
+     "share": 1
+    },
+    "enterprise": {
+     "n": 8,
+     "wins": 8,
+     "share": 1
+    }
+   },
+   "verdict": "mixed"
+  },
+  "F010": {
+   "pooled": {
+    "n": 24,
+    "wins": 24,
+    "share": 1
+   },
+   "perBrief": {
+    "enterprise": {
+     "n": 8,
+     "wins": 8,
+     "share": 1
+    },
+    "photography": {
+     "n": 8,
+     "wins": 8,
+     "share": 1
+    },
+    "occult": {
+     "n": 8,
+     "wins": 8,
+     "share": 1
+    }
+   },
+   "verdict": "supported"
+  },
+  "F011": {
+   "pooled": {
+    "n": 48,
+    "wins": 40,
+    "share": 0.833
+   },
+   "perBrief": {
+    "photography": {
+     "n": 16,
+     "wins": 8,
+     "share": 0.5
+    },
+    "occult": {
+     "n": 16,
+     "wins": 16,
+     "share": 1
+    },
+    "enterprise": {
+     "n": 16,
+     "wins": 16,
+     "share": 1
+    }
+   },
+   "verdict": "mixed"
+  },
+  "F012": {
+   "pooled": {
+    "n": 24,
+    "wins": 6,
+    "share": 0.25
+   },
+   "perBrief": {
+    "enterprise": {
+     "n": 8,
+     "wins": 6,
+     "share": 0.75
+    },
+    "photography": {
+     "n": 8,
+     "wins": 0,
+     "share": 0
+    },
+    "occult": {
+     "n": 8,
+     "wins": 0,
+     "share": 0
+    }
+   },
+   "verdict": "contradicted"
+  }
+ }
+}

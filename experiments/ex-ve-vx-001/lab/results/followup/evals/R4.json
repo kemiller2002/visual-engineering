@@ -1,0 +1,647 @@
+{
+ "evaluator": "R4",
+ "ratings": [
+  {
+   "id": "S-26A0CE",
+   "dims": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-A5C873",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-22F2C9",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 2,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-CD335D",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-8B0C9E",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-CD3E10",
+   "dims": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 4,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-1C0804",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 2,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-444904",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-D89A23",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 3,
+    "imagery": 2,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-5372DB",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 2,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-EAE7BF",
+   "dims": {
+    "impact": 4,
+    "originality": 5,
+    "art_direction": 4,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-AE4694",
+   "dims": {
+    "impact": 2,
+    "originality": 0,
+    "art_direction": 1,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 0,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 1,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-40B66E",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 2,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-AD4577",
+   "dims": {
+    "impact": 4,
+    "originality": 5,
+    "art_direction": 4,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-4475A6",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 3,
+    "imagery": 2,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-FEC5B5",
+   "dims": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 4,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-CF7361",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-4A7BBB",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 2,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-FEC5B5",
+   "right": "S-A5C873",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 2,
+   "left": "S-8B0C9E",
+   "right": "S-CD335D",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 3,
+   "left": "S-CF7361",
+   "right": "S-8B0C9E",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 4,
+   "left": "S-1C0804",
+   "right": "S-D89A23",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 5,
+   "left": "S-FEC5B5",
+   "right": "S-8B0C9E",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 6,
+   "left": "S-26A0CE",
+   "right": "S-22F2C9",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 7,
+   "left": "S-40B66E",
+   "right": "S-EAE7BF",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 8,
+   "left": "S-4475A6",
+   "right": "S-4A7BBB",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 9,
+   "left": "S-444904",
+   "right": "S-CF7361",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 10,
+   "left": "S-CD335D",
+   "right": "S-444904",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 11,
+   "left": "S-444904",
+   "right": "S-A5C873",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 12,
+   "left": "S-22F2C9",
+   "right": "S-D89A23",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 13,
+   "left": "S-26A0CE",
+   "right": "S-1C0804",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 14,
+   "left": "S-A5C873",
+   "right": "S-CF7361",
+   "choice": "left",
+   "reason": "Near-identical pages; chose on marginal visible differences in polish."
+  },
+  {
+   "pair": 15,
+   "left": "S-4A7BBB",
+   "right": "S-22F2C9",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 16,
+   "left": "S-CD3E10",
+   "right": "S-5372DB",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 17,
+   "left": "S-CD3E10",
+   "right": "S-40B66E",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 18,
+   "left": "S-5372DB",
+   "right": "S-AD4577",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 19,
+   "left": "S-26A0CE",
+   "right": "S-4A7BBB",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 20,
+   "left": "S-4A7BBB",
+   "right": "S-1C0804",
+   "choice": "left",
+   "reason": "Near-identical pages; chose on marginal visible differences in polish."
+  },
+  {
+   "pair": 21,
+   "left": "S-22F2C9",
+   "right": "S-1C0804",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 22,
+   "left": "S-8B0C9E",
+   "right": "S-A5C873",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 23,
+   "left": "S-8B0C9E",
+   "right": "S-444904",
+   "choice": "left",
+   "reason": "Near-identical pages; chose on marginal visible differences in polish."
+  },
+  {
+   "pair": 24,
+   "left": "S-CD3E10",
+   "right": "S-AE4694",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 25,
+   "left": "S-A5C873",
+   "right": "S-CD335D",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 26,
+   "left": "S-D89A23",
+   "right": "S-4475A6",
+   "choice": "left",
+   "reason": "Near-identical pages; chose on marginal visible differences in polish."
+  },
+  {
+   "pair": 27,
+   "left": "S-40B66E",
+   "right": "S-AD4577",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 28,
+   "left": "S-FEC5B5",
+   "right": "S-444904",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 29,
+   "left": "S-CD3E10",
+   "right": "S-EAE7BF",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 30,
+   "left": "S-EAE7BF",
+   "right": "S-5372DB",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 31,
+   "left": "S-CF7361",
+   "right": "S-FEC5B5",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 32,
+   "left": "S-EAE7BF",
+   "right": "S-AE4694",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 33,
+   "left": "S-CD3E10",
+   "right": "S-AD4577",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 34,
+   "left": "S-5372DB",
+   "right": "S-AE4694",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 35,
+   "left": "S-4475A6",
+   "right": "S-22F2C9",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 36,
+   "left": "S-AE4694",
+   "right": "S-AD4577",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 37,
+   "left": "S-4475A6",
+   "right": "S-1C0804",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 38,
+   "left": "S-CD335D",
+   "right": "S-FEC5B5",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 39,
+   "left": "S-CD335D",
+   "right": "S-CF7361",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 40,
+   "left": "S-26A0CE",
+   "right": "S-D89A23",
+   "choice": "left",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 41,
+   "left": "S-AE4694",
+   "right": "S-40B66E",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 42,
+   "left": "S-EAE7BF",
+   "right": "S-AD4577",
+   "choice": "left",
+   "reason": "Near-identical pages; chose on marginal visible differences in polish."
+  },
+  {
+   "pair": 43,
+   "left": "S-40B66E",
+   "right": "S-5372DB",
+   "choice": "left",
+   "reason": "Near-identical pages; chose on marginal visible differences in polish."
+  },
+  {
+   "pair": 44,
+   "left": "S-D89A23",
+   "right": "S-4A7BBB",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  },
+  {
+   "pair": 45,
+   "left": "S-4475A6",
+   "right": "S-26A0CE",
+   "choice": "right",
+   "reason": "Stronger overall concept, hierarchy and execution for its brief at the visible hero and full page."
+  }
+ ],
+ "notes": "Several stimuli appear visually identical (A5C873/CF7361, 8B0C9E/444904, 1C0804/4A7BBB, D89A23/4475A6, 5372DB/40B66E, EAE7BF/AD4577); ties in pairs were broken arbitrarily toward the left. Pairs judged from the same viewing; all ratings are AI judgement."
+}

@@ -1,0 +1,395 @@
+{
+ "evaluator": "N1",
+ "ratings": [
+  {
+   "id": "S-C42E96",
+   "overall": 7
+  },
+  {
+   "id": "S-0641DE",
+   "overall": 7
+  },
+  {
+   "id": "S-A01B79",
+   "overall": 8
+  },
+  {
+   "id": "S-5A6F0E",
+   "overall": 7
+  },
+  {
+   "id": "S-8C38DE",
+   "overall": 5
+  },
+  {
+   "id": "S-785637",
+   "overall": 7
+  },
+  {
+   "id": "S-78EEC8",
+   "overall": 5
+  },
+  {
+   "id": "S-BCEABB",
+   "overall": 7
+  },
+  {
+   "id": "S-AACD10",
+   "overall": 9
+  },
+  {
+   "id": "S-D00455",
+   "overall": 6
+  },
+  {
+   "id": "S-53C129",
+   "overall": 9
+  },
+  {
+   "id": "S-65CAF0",
+   "overall": 4
+  },
+  {
+   "id": "S-D9DAB6",
+   "overall": 8
+  },
+  {
+   "id": "S-B6534C",
+   "overall": 8
+  },
+  {
+   "id": "S-CBD53E",
+   "overall": 7
+  },
+  {
+   "id": "S-331846",
+   "overall": 9
+  },
+  {
+   "id": "S-79DFBF",
+   "overall": 6
+  },
+  {
+   "id": "S-47BBC7",
+   "overall": 8
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-331846",
+   "right": "S-53C129",
+   "choice": "left",
+   "reason": "The two pages look identical in all three views; forced arbitrary choice."
+  },
+  {
+   "pair": 2,
+   "left": "S-53C129",
+   "right": "S-D9DAB6",
+   "choice": "left",
+   "reason": "The left page's the fading-words 'held in memory' device under the serif headline demonstrates the firm's idea immediately."
+  },
+  {
+   "pair": 3,
+   "left": "S-BCEABB",
+   "right": "S-785637",
+   "choice": "left",
+   "reason": "The two pages look identical in all three views; forced arbitrary choice."
+  },
+  {
+   "pair": 4,
+   "left": "S-78EEC8",
+   "right": "S-331846",
+   "choice": "right",
+   "reason": "The right page's the fading-words 'held in memory' device under the serif headline demonstrates the firm's idea immediately."
+  },
+  {
+   "pair": 5,
+   "left": "S-A01B79",
+   "right": "S-65CAF0",
+   "choice": "left",
+   "reason": "The left page's large serif name, one big image per series and a dark enquiry band give the work room and gravity."
+  },
+  {
+   "pair": 6,
+   "left": "S-785637",
+   "right": "S-D00455",
+   "choice": "left",
+   "reason": "The left page's serif titles and varied image crops tied by a horizon line feel more like an attentive portfolio."
+  },
+  {
+   "pair": 7,
+   "left": "S-53C129",
+   "right": "S-78EEC8",
+   "choice": "left",
+   "reason": "The left page's the fading-words 'held in memory' device under the serif headline demonstrates the firm's idea immediately."
+  },
+  {
+   "pair": 8,
+   "left": "S-C42E96",
+   "right": "S-47BBC7",
+   "choice": "right",
+   "reason": "The right page's large orrery with a light beam through the missing month makes the premise vivid in the first view."
+  },
+  {
+   "pair": 9,
+   "left": "S-CBD53E",
+   "right": "S-C42E96",
+   "choice": "left",
+   "reason": "The two pages look identical in all three views; forced arbitrary choice."
+  },
+  {
+   "pair": 10,
+   "left": "S-78EEC8",
+   "right": "S-D9DAB6",
+   "choice": "right",
+   "reason": "The right page's serif headline with the decay/record chart in the hero and structured service grid is more distinctive and reassuring."
+  },
+  {
+   "pair": 11,
+   "left": "S-BCEABB",
+   "right": "S-D00455",
+   "choice": "left",
+   "reason": "The left page's serif titles and varied image crops tied by a horizon line feel more like an attentive portfolio."
+  },
+  {
+   "pair": 12,
+   "left": "S-8C38DE",
+   "right": "S-B6534C",
+   "choice": "right",
+   "reason": "The right page's large orrery with a light beam through the missing month makes the premise vivid in the first view."
+  },
+  {
+   "pair": 13,
+   "left": "S-79DFBF",
+   "right": "S-BCEABB",
+   "choice": "right",
+   "reason": "The right page's serif titles and varied image crops tied by a horizon line feel more like an attentive portfolio."
+  },
+  {
+   "pair": 14,
+   "left": "S-AACD10",
+   "right": "S-CBD53E",
+   "choice": "left",
+   "reason": "The left page's artefact list with prominent status pills, drop-cap premise and parchment quote card is both atmospheric and scannable."
+  },
+  {
+   "pair": 15,
+   "left": "S-331846",
+   "right": "S-D9DAB6",
+   "choice": "left",
+   "reason": "The left page's the fading-words 'held in memory' device under the serif headline demonstrates the firm's idea immediately."
+  },
+  {
+   "pair": 16,
+   "left": "S-79DFBF",
+   "right": "S-A01B79",
+   "choice": "right",
+   "reason": "The right page's large serif name, one big image per series and a dark enquiry band give the work room and gravity."
+  },
+  {
+   "pair": 17,
+   "left": "S-CBD53E",
+   "right": "S-B6534C",
+   "choice": "right",
+   "reason": "The right page's large orrery with a light beam through the missing month makes the premise vivid in the first view."
+  },
+  {
+   "pair": 18,
+   "left": "S-A01B79",
+   "right": "S-785637",
+   "choice": "left",
+   "reason": "The left page's large serif name, one big image per series and a dark enquiry band give the work room and gravity."
+  },
+  {
+   "pair": 19,
+   "left": "S-65CAF0",
+   "right": "S-785637",
+   "choice": "right",
+   "reason": "The right page's serif titles and varied image crops tied by a horizon line feel more like an attentive portfolio."
+  },
+  {
+   "pair": 20,
+   "left": "S-D9DAB6",
+   "right": "S-0641DE",
+   "choice": "left",
+   "reason": "The left page's serif headline with the decay/record chart in the hero and structured service grid is more distinctive and reassuring."
+  },
+  {
+   "pair": 21,
+   "left": "S-79DFBF",
+   "right": "S-785637",
+   "choice": "right",
+   "reason": "The right page's serif titles and varied image crops tied by a horizon line feel more like an attentive portfolio."
+  },
+  {
+   "pair": 22,
+   "left": "S-0641DE",
+   "right": "S-53C129",
+   "choice": "right",
+   "reason": "The right page's the fading-words 'held in memory' device under the serif headline demonstrates the firm's idea immediately."
+  },
+  {
+   "pair": 23,
+   "left": "S-D00455",
+   "right": "S-79DFBF",
+   "choice": "left",
+   "reason": "The two pages look identical in all three views; forced arbitrary choice."
+  },
+  {
+   "pair": 24,
+   "left": "S-D00455",
+   "right": "S-65CAF0",
+   "choice": "left",
+   "reason": "The left page's warm off-white ground and side-by-side hero with larger name frame the picture better than the centred white stack."
+  },
+  {
+   "pair": 25,
+   "left": "S-A01B79",
+   "right": "S-BCEABB",
+   "choice": "left",
+   "reason": "The left page's large serif name, one big image per series and a dark enquiry band give the work room and gravity."
+  },
+  {
+   "pair": 26,
+   "left": "S-B6534C",
+   "right": "S-47BBC7",
+   "choice": "left",
+   "reason": "The two pages look identical in all three views; forced arbitrary choice."
+  },
+  {
+   "pair": 27,
+   "left": "S-AACD10",
+   "right": "S-8C38DE",
+   "choice": "left",
+   "reason": "The left page's artefact list with prominent status pills, drop-cap premise and parchment quote card is both atmospheric and scannable."
+  },
+  {
+   "pair": 28,
+   "left": "S-AACD10",
+   "right": "S-47BBC7",
+   "choice": "left",
+   "reason": "The left page's artefact list with prominent status pills, drop-cap premise and parchment quote card is both atmospheric and scannable."
+  },
+  {
+   "pair": 29,
+   "left": "S-AACD10",
+   "right": "S-C42E96",
+   "choice": "left",
+   "reason": "The left page's artefact list with prominent status pills, drop-cap premise and parchment quote card is both atmospheric and scannable."
+  },
+  {
+   "pair": 30,
+   "left": "S-65CAF0",
+   "right": "S-BCEABB",
+   "choice": "right",
+   "reason": "The right page's serif titles and varied image crops tied by a horizon line feel more like an attentive portfolio."
+  },
+  {
+   "pair": 31,
+   "left": "S-D00455",
+   "right": "S-A01B79",
+   "choice": "right",
+   "reason": "The right page's large serif name, one big image per series and a dark enquiry band give the work room and gravity."
+  },
+  {
+   "pair": 32,
+   "left": "S-CBD53E",
+   "right": "S-8C38DE",
+   "choice": "left",
+   "reason": "The left page's serif title and gold accent give more atmosphere and the cards show clear open/unsealing status."
+  },
+  {
+   "pair": 33,
+   "left": "S-78EEC8",
+   "right": "S-5A6F0E",
+   "choice": "right",
+   "reason": "The right page's restrained teal-on-cream palette with ruled evidence figures reads calmer and more trustworthy."
+  },
+  {
+   "pair": 34,
+   "left": "S-0641DE",
+   "right": "S-331846",
+   "choice": "right",
+   "reason": "The right page's the fading-words 'held in memory' device under the serif headline demonstrates the firm's idea immediately."
+  },
+  {
+   "pair": 35,
+   "left": "S-5A6F0E",
+   "right": "S-331846",
+   "choice": "right",
+   "reason": "The right page's the fading-words 'held in memory' device under the serif headline demonstrates the firm's idea immediately."
+  },
+  {
+   "pair": 36,
+   "left": "S-47BBC7",
+   "right": "S-CBD53E",
+   "choice": "left",
+   "reason": "The left page's large orrery with a light beam through the missing month makes the premise vivid in the first view."
+  },
+  {
+   "pair": 37,
+   "left": "S-47BBC7",
+   "right": "S-8C38DE",
+   "choice": "left",
+   "reason": "The left page's large orrery with a light beam through the missing month makes the premise vivid in the first view."
+  },
+  {
+   "pair": 38,
+   "left": "S-65CAF0",
+   "right": "S-79DFBF",
+   "choice": "right",
+   "reason": "The right page's warm off-white ground and side-by-side hero with larger name frame the picture better than the centred white stack."
+  },
+  {
+   "pair": 39,
+   "left": "S-0641DE",
+   "right": "S-78EEC8",
+   "choice": "left",
+   "reason": "The left page's restrained teal-on-cream palette with ruled evidence figures reads calmer and more trustworthy."
+  },
+  {
+   "pair": 40,
+   "left": "S-C42E96",
+   "right": "S-B6534C",
+   "choice": "right",
+   "reason": "The right page's large orrery with a light beam through the missing month makes the premise vivid in the first view."
+  },
+  {
+   "pair": 41,
+   "left": "S-53C129",
+   "right": "S-5A6F0E",
+   "choice": "left",
+   "reason": "The left page's the fading-words 'held in memory' device under the serif headline demonstrates the firm's idea immediately."
+  },
+  {
+   "pair": 42,
+   "left": "S-B6534C",
+   "right": "S-AACD10",
+   "choice": "right",
+   "reason": "The right page's artefact list with prominent status pills, drop-cap premise and parchment quote card is both atmospheric and scannable."
+  },
+  {
+   "pair": 43,
+   "left": "S-5A6F0E",
+   "right": "S-D9DAB6",
+   "choice": "right",
+   "reason": "The right page's serif headline with the decay/record chart in the hero and structured service grid is more distinctive and reassuring."
+  },
+  {
+   "pair": 44,
+   "left": "S-8C38DE",
+   "right": "S-C42E96",
+   "choice": "right",
+   "reason": "The right page's serif title and gold accent give more atmosphere and the cards show clear open/unsealing status."
+  },
+  {
+   "pair": 45,
+   "left": "S-5A6F0E",
+   "right": "S-0641DE",
+   "choice": "left",
+   "reason": "The two pages look identical in all three views; forced arbitrary choice."
+  }
+ ],
+ "notes": "Six stimulus pairs appeared pixel-identical across all three views (S-C42E96/S-CBD53E, S-0641DE/S-5A6F0E, S-785637/S-BCEABB, S-D00455/S-79DFBF, S-53C129/S-331846, S-B6534C/S-47BBC7); they received equal ratings, and the six direct pairs between them (1, 3, 9, 23, 26, 45) were forced arbitrary 'left' choices carrying no preference. Judged from static screenshots only; full-page images were viewed downscaled so fine text detail was not inspected at full resolution."
+}
