@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-07-22",
   "summary": {
-    "publishable source": 840,
+    "publishable source": 841,
     "ambiguous": 453,
     "generated output": 1,
     "archived": 2,
@@ -647,6 +647,10 @@
     },
     {
       "path": "content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0F01--lab-blind-evaluation-preregistration.md",
+      "classification": "publishable source"
+    },
+    {
+      "path": "content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0F03--follow-up-preregistration-matched-baselines-noise-floor-rubric-swap.md",
       "classification": "publishable source"
     },
     {

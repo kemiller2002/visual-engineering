@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "visual-engineering",
-  "nextSeq": 25,
+  "nextSeq": 26,
   "items": [
     {
       "id": "ECHELON-UPGRADE-2026-09-21",
@@ -501,6 +501,27 @@
       "attachments": [],
       "createdAt": "2026-12-19T19:55:30.638Z",
       "updatedAt": "2026-12-19T22:41:12.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0025",
+      "title": "Visual excellence follow-up: effort-matched baselines, evaluator noise floor and rubric swap (free experiments from RP-VE-VX-2026-0001)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-22T17:53:54.587Z",
+      "updatedAt": "2026-12-22T17:53:54.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",

@@ -2,7 +2,7 @@
 
 ## Summary
 
-- publishable source: 840
+- publishable source: 841
 - ambiguous: 453
 - generated output: 1
 - archived: 2
@@ -171,6 +171,7 @@
 - publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0504--pipeline-versus-single-pass-experiment-design.md`
 - publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0D03--human-evaluation-protocols-first-impression-and-memorability.md`
 - publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0F01--lab-blind-evaluation-preregistration.md`
+- publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0F03--follow-up-preregistration-matched-baselines-noise-floor-rubric-swap.md`
 - publishable source: `content/projects/visual-excellence/hypothesis-registry/RR-VE-VX-2026-0D02--perception-hypotheses.md`
 - publishable source: `content/projects/visual-excellence/requirements/RR-VE-VX-2026-0C02--proposed-forma-and-forma-studio-requirements.md`
 - publishable source: `content/projects/visual-excellence/research-execution-package/RP-VE-VX-2026-0001--engineering-visual-excellence.md`
