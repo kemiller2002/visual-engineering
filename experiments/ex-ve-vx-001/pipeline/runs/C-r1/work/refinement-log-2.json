@@ -1,0 +1,73 @@
+{
+ "replicate": "C-r1",
+ "round": 2,
+ "findings": [
+  {
+   "finding_id": "G-01",
+   "classification": "defect",
+   "reproduced": true,
+   "decision": "accept",
+   "decision_reason": "Reproduced by measurement (Total at 1187 vs column edge 1170 at 1440 px).",
+   "experiments": [
+    {
+     "id": "e1",
+     "change": "Wide layout: .total starts at 87.5 % of the scale (the 16:00 position) with 'Total' left and '5 h 00' right.",
+     "render_before": "renders/r2-before",
+     "render_after": "renders/r2-e1",
+     "verification": "Measured: Total x = 1410 = Invoices x at 1920; 761 = 761 at 900. But at 900 px '5 h 00' wrapped to two lines (45×39 px box) because the 1rem gap no longer fitted.",
+     "result": "broke something else — amended rather than reverted (see e1b)",
+     "kept": true,
+     "rejected_variant_file": null
+    },
+    {
+     "id": "e1b",
+     "change": "Same rule: gap reduced to 0.5rem and white-space: nowrap on the total.",
+     "render_before": "renders/r2-before",
+     "render_after": "renders/r2-e1b",
+     "verification": "Measured at 900 / 1440 / 1920: 'Total' left edge 761 / 1170 / 1410, equal to the Invoices caption; '5 h 00' on one line with its right edge on the scale's right edge. Looked at the crop of the day at 1440 and 900.",
+     "result": "improved",
+     "kept": true,
+     "rejected_variant_file": null
+    }
+   ]
+  },
+  {
+   "finding_id": "G-02",
+   "classification": "preference",
+   "reproduced": true,
+   "decision": "accept",
+   "decision_reason": "Tried because a bounded line length is closer to a receipt, which serves the concept; kept only because 390 px is untouched.",
+   "experiments": [
+    {
+     "id": "e2",
+     "change": "Vertical layout: receipt lines capped at 26rem (total at 23.25rem); caps removed in the wide layout.",
+     "render_before": "renders/r2-before",
+     "render_after": "renders/r2-e2",
+     "verification": "At 600 px '5 h 00' moved from x = 526 to x = 390 and the stint durations with it; 390 px and 320 px renders unchanged; wide layout unchanged (Total at 761 / 1410).",
+     "result": "improved",
+     "kept": true,
+     "rejected_variant_file": null
+    }
+   ]
+  }
+ ],
+ "unprompted_changes": [],
+ "drift_check": "Compared renders/r2-before with renders/r2-after (desktop full, mobile full, 200 % text) and the round-0 snapshot's first view. The opening picture is the same composition as at round 0 with a full-width dashed rule and a total that now sits on the scale; nothing was made more ordinary and no fixed decision was touched. Baselines re-measured after the changes: still equal in all five rows; page height unchanged at 3443 px. Self-check passes.",
+ "counts": {
+  "findings": 2,
+  "accepted": 2,
+  "rejected": 0,
+  "deferred": 0,
+  "not_reproduced": 0,
+  "experiments": 3,
+  "kept": 3,
+  "reverted": 0
+ },
+ "remaining_known_issues": [
+  "Unlabelled scale may not be read as a day (round-1 F-05, needs people)",
+  "Sections below the opening are competent but would suit another product",
+  "Get Hobnail has no control of its own; marked only when reached through the button",
+  "At 200 % text on a 390 px screen the first view holds only the name, links and part of the description",
+  "At 200 % text the vertical day's rows grow, so bars are no longer exactly to scale against their labels"
+ ]
+}

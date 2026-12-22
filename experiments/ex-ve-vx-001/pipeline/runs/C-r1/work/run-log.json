@@ -1,0 +1,48 @@
+[
+ {
+  "replicate": "C-r1",
+  "role": "single-agent-iterated",
+  "round": 0,
+  "started_utc": "2026-12-19T20:45:07Z",
+  "ended_utc": "2026-12-19T20:59:13Z",
+  "iterations": 14,
+  "renders": 17,
+  "renders_note": "17 runs of tools/render.mjs (16 into work/renders, 1 final self-check run into the scratchpad, not looked at). In addition 12 runs of my own Playwright scripts for crops, measurements, focus and after-press screenshots; these are not included in the 17. 14 render-then-look cycles: 3 implementation, 1 critique round 1, 6 refinement round 1, 1 critique round 2, 3 refinement round 2 (r2-before and r2-e1 were rendered and measured but their images were not opened).",
+  "rounds_completed": 2,
+  "stage_timestamps": {
+   "strategy_done": "2026-12-19T20:47:44Z",
+   "concepts_done": "2026-12-19T20:50:42Z",
+   "round_0_done": "2026-12-19T20:53:00Z",
+   "critique_1_done": "2026-12-19T20:55:01Z",
+   "round_1_done": "2026-12-19T20:56:31Z",
+   "round_2_done": "2026-12-19T20:58:57Z"
+  },
+  "files_written": [
+   "output/index.html",
+   "output/variant.json",
+   "work/strategy.md",
+   "work/concepts.md",
+   "work/concepts.json",
+   "work/art-direction.md",
+   "work/implementation-notes.md",
+   "work/round-0/index.html",
+   "work/critique-1.json",
+   "work/refinement-log-1.json",
+   "work/round-1/index.html",
+   "work/critique-2.json",
+   "work/refinement-log-2.json",
+   "work/round-2/index.html",
+   "work/renders/ (16 labelled render directories plus crops)",
+   "work/run-log.json"
+  ],
+  "model": "claude-fable-5-2",
+  "tokens": "unavailable — not zero",
+  "problems": [
+   "The container was restarted after strategy.md was written (about 20:48 UTC, reported by the coordinator; uptime confirmed). strategy.md and the empty renders directory survived intact; the command that would have written concepts.json had not started and was simply run again. No file was lost. The session's wall-clock timestamps are as printed by date -u and were not checked against any other clock.",
+   "strategy.md was first written at 1403 words, then cut to 881 to meet the 900-word limit (two rewrites).",
+   "Round 2 experiment e1 made '5 h 00' wrap at 900 px; amended in e1b rather than reverted, so no rejected-variants file was saved.",
+   "Critiques are self-critiques by the page's maker: not blind, not independent.",
+   "Stage boundaries in one session are not sealed: later stages were written with full memory of earlier reasoning."
+  ]
+ }
+]

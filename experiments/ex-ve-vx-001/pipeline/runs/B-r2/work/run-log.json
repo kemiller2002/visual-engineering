@@ -1,0 +1,126 @@
+[
+  {
+    "replicate": "B-r2",
+    "role": "strategist",
+    "round": 0,
+    "started_utc": "2026-12-19T20:19:58Z",
+    "ended_utc": "2026-12-19T20:22:00Z",
+    "iterations": 0,
+    "renders": 0,
+    "files_written": [
+      "runs/B-r2/work/strategy.md",
+      "runs/B-r2/work/run-log.json"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "First draft of strategy.md was 1464 words against the 900-word limit; it took four trimming passes to get under, so some 'why' notes in section 7 are terse.",
+      "ended_utc was captured in the same command that wrote this entry, not as a separate final action."
+    ]
+  },
+  {
+    "replicate": "B-r2",
+    "role": "creative-director",
+    "round": 0,
+    "started_utc": "2026-12-19T20:22:10Z",
+    "ended_utc": "2026-12-19T20:29:13Z",
+    "iterations": 0,
+    "renders": 0,
+    "files_written": [
+      "runs/B-r2/work/concepts.md",
+      "runs/B-r2/work/concepts.json",
+      "runs/B-r2/work/art-direction.md",
+      "runs/B-r2/work/run-log.json"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "Nothing was rendered: all pixel figures in art-direction.md are arithmetic, not measurements; the 390x844 first-view budget is tight.",
+      "concepts.md generic-ness table first gave C5's tripped count as 9; corrected to 10 after a recount.",
+      "ended_utc was captured in the same command that appended this entry, so the append itself followed the final date call.",
+      "concepts.json adds two fields beyond the given schema (genericness_tripped per concept; category_default.description) and includes category-default rows in the divergence array."
+    ]
+  },
+  {
+    "replicate": "B-r2",
+    "role": "implementer",
+    "round": 0,
+    "started_utc": "2026-12-19T20:29:29Z",
+    "ended_utc": "2026-12-19T20:33:18Z",
+    "iterations": 3,
+    "renders": 4,
+    "files_written": [
+      "runs/B-r2/output/index.html",
+      "runs/B-r2/output/variant.json",
+      "runs/B-r2/work/round-0/index.html",
+      "runs/B-r2/work/implementation-notes.md",
+      "runs/B-r2/work/run-log.json",
+      "runs/B-r2/work/renders/impl-1..impl-4 (render output, plus three extra screenshots in impl-4)"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "impl-2 was rendered and measured by script but its images were not opened, so it is counted as a render and not as an iteration.",
+      "A specificity error left the refusal paragraph at the body measure until impl-3.",
+      "At 200 % text and 390 px the name broke mid-word; fixed with a 22vw size cap (a recorded departure).",
+      "desktop-reduced-motion-fold.png was never opened; reduced-motion behaviour is asserted from the source only.",
+      "ended_utc was taken before this entry was appended and before a one-line correction to implementation-notes.md.",
+      "variant.json carries one field beyond the given format (order_change), because the contract asks for order changes to be recorded there.",
+      "Helper scripts were written to the session scratchpad (br2-measure.mjs, br2-extra.mjs), outside the named output paths."
+    ]
+  },
+  {
+    "replicate": "B-r2",
+    "role": "refiner",
+    "round": 1,
+    "started_utc": "2026-12-19T20:37:23Z",
+    "ended_utc": "2026-12-19T20:39:59Z",
+    "iterations": 5,
+    "renders": 5,
+    "files_written": [
+      "runs/B-r2/output/index.html",
+      "runs/B-r2/output/variant.json",
+      "runs/B-r2/work/round-1/index.html",
+      "runs/B-r2/work/refinement-log-1.json",
+      "runs/B-r2/work/run-log.json",
+      "runs/B-r2/work/renders/r1-before, r1-e1, r1-e2, r1-e3, r1-after (render output plus extra screenshots: *-after-cta.png, mobile-text200-receipt.png, mobile-price.png)"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "ended_utc was taken immediately before the log files were written, not after.",
+      "'renders' counts runs of tools/render.mjs (5); a separate measurement script was also run once per label and a crop script twice, writing extra screenshots into the render folders.",
+      "Helper scripts and intermediate HTML copies were written to the session scratchpad (br2r1/), outside the named output paths.",
+      "No variant was reverted, so work/rejected-variants/ was not created.",
+      "F-01's second criterion (constant px per minute at 200 % text) was not met."
+    ]
+  },
+  {
+    "replicate": "B-r2",
+    "role": "refiner",
+    "round": 2,
+    "started_utc": "2026-12-19T20:43:33Z",
+    "ended_utc": "2026-12-19T20:46:08Z",
+    "iterations": 4,
+    "renders": 5,
+    "files_written": [
+      "runs/B-r2/output/index.html",
+      "runs/B-r2/output/variant.json",
+      "runs/B-r2/work/round-2/index.html",
+      "runs/B-r2/work/refinement-log-2.json",
+      "runs/B-r2/work/rejected-variants/r2-e1.html",
+      "runs/B-r2/work/run-log.json",
+      "runs/B-r2/work/renders/r2-before, r2-e1, r2-e2, r2-e3, r2-after (render output plus extra screenshots: *-after-cta.png, *-after-wont.png, mobile-text200-receipt.png, mobile-text200-full.png)"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "F-01 (trivial defect) was tried and reverted, so it remains unfixed.",
+      "The r2-after render was compared with r2-before by byte comparison of the six PNGs, not opened; it is counted as a render and not as an iteration.",
+      "In each iteration only the images at the changed location were opened; the other resting renders were checked by byte comparison with r2-before.",
+      "ended_utc was taken before the log files were written.",
+      "Helper scripts and intermediate HTML copies were written to the session scratchpad (br2r2/), outside the named output paths.",
+      "'renders' counts runs of tools/render.mjs; a separate measurement script was also run once for each of r2-before, r2-e1, r2-e2 and r2-e3, and an extra viewport check once."
+    ]
+  }
+]

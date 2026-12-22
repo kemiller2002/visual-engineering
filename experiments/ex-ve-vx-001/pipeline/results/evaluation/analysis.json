@@ -1,0 +1,432 @@
+{
+ "evaluators": [
+  {
+   "id": "P1",
+   "model": "claude-fable-5-2",
+   "unblinding": []
+  },
+  {
+   "id": "P2",
+   "model": "claude-fable-5-2",
+   "unblinding": []
+  },
+  {
+   "id": "P3",
+   "model": "claude-opus-5-5",
+   "unblinding": [
+    "Four pairs of stimuli are visually near-identical (S-1D9F/S-D57C, S-4FF4/S-7F7B, S-58BD/S-7E40, S-EB6A/S-EC91), and S-70BF/S-9FD2 share one concept (roller-fed receipt, hobnail motif). This says nothing about how they were made beyond suggesting shared origins."
+   ]
+  },
+  {
+   "id": "P4",
+   "model": "claude-sonnet-5-5",
+   "unblinding": []
+  }
+ ],
+ "judgments": 180,
+ "stronger": {
+  "B_over_A": {
+   "n": 16,
+   "wins": 0,
+   "share": 0,
+   "perEvaluator": {
+    "P1": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P2": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P3": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P4": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    }
+   }
+  },
+  "C_over_A": {
+   "n": 16,
+   "wins": 5,
+   "share": 0.313,
+   "perEvaluator": {
+    "P1": {
+     "n": 4,
+     "wins": 2,
+     "share": 0.5
+    },
+    "P2": {
+     "n": 4,
+     "wins": 2,
+     "share": 0.5
+    },
+    "P3": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P4": {
+     "n": 4,
+     "wins": 1,
+     "share": 0.25
+    }
+   }
+  },
+  "B_over_C": {
+   "n": 16,
+   "wins": 0,
+   "share": 0,
+   "perEvaluator": {
+    "P1": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P2": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P3": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P4": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    }
+   }
+  }
+ },
+ "moreDistinctive": {
+  "B_over_A": {
+   "n": 16,
+   "wins": 0,
+   "share": 0,
+   "perEvaluator": {
+    "P1": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P2": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P3": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P4": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    }
+   }
+  },
+  "C_over_A": {
+   "n": 16,
+   "wins": 0,
+   "share": 0,
+   "perEvaluator": {
+    "P1": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P2": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P3": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P4": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    }
+   }
+  },
+  "B_over_C": {
+   "n": 16,
+   "wins": 0,
+   "share": 0,
+   "perEvaluator": {
+    "P1": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P2": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P3": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    },
+    "P4": {
+     "n": 4,
+     "wins": 0,
+     "share": 0
+    }
+   }
+  }
+ },
+ "refinement": {
+  "B": {
+   "n": 8,
+   "wins": 8,
+   "share": 1
+  },
+  "C": {
+   "n": 8,
+   "wins": 7,
+   "share": 0.875
+  }
+ },
+ "similarity": {
+  "A-B": {
+   "n": 16,
+   "mean": 1
+  },
+  "A-C": {
+   "n": 16,
+   "mean": 1.63
+  },
+  "B-C": {
+   "n": 16,
+   "mean": 1.63
+  },
+  "C-C": {
+   "n": 4,
+   "mean": 1
+  },
+  "A-A": {
+   "n": 4,
+   "mean": 2.75
+  },
+  "B-B": {
+   "n": 4,
+   "mean": 3
+  }
+ },
+ "ratings": {
+  "table": {
+   "C-r2-final": {
+    "impact": 3.25,
+    "originality": 3,
+    "art_direction": 3.25,
+    "craftsmanship": 3,
+    "emotional_fit": 3.75,
+    "distinctiveness": 3,
+    "coherence": 3.75,
+    "typography": 3.25,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 2.75
+   },
+   "B-r1-final": {
+    "impact": 2.75,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 2.25,
+    "emotional_fit": 3.25,
+    "distinctiveness": 2.5,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 2.25,
+    "imagery": 2.75,
+    "narrative": 2,
+    "responsiveness": 3.5
+   },
+   "B-r2-final": {
+    "impact": 2.25,
+    "originality": 2.25,
+    "art_direction": 2.25,
+    "craftsmanship": 1.25,
+    "emotional_fit": 2,
+    "distinctiveness": 2.25,
+    "coherence": 2.75,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 1.75,
+    "narrative": 2,
+    "responsiveness": 1
+   },
+   "A-r1-final": {
+    "impact": 3.25,
+    "originality": 3.25,
+    "art_direction": 3.5,
+    "craftsmanship": 2.5,
+    "emotional_fit": 2.75,
+    "distinctiveness": 3.75,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3.25,
+    "imagery": 3.5,
+    "narrative": 3.75,
+    "responsiveness": 3
+   },
+   "B-r2-round0": {
+    "impact": 2.25,
+    "originality": 2.25,
+    "art_direction": 2.25,
+    "craftsmanship": 1.25,
+    "emotional_fit": 2,
+    "distinctiveness": 2.25,
+    "coherence": 2.75,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 1.75,
+    "narrative": 2,
+    "responsiveness": 1
+   },
+   "B-r1-round0": {
+    "impact": 2.75,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 2.25,
+    "emotional_fit": 3.25,
+    "distinctiveness": 2.5,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 2.25,
+    "imagery": 2.75,
+    "narrative": 2,
+    "responsiveness": 3.5
+   },
+   "A-r2-final": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 3.75,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3.75,
+    "coherence": 3.75,
+    "typography": 4,
+    "composition": 3.25,
+    "imagery": 3.25,
+    "narrative": 3.75,
+    "responsiveness": 3
+   },
+   "C-r2-round0": {
+    "impact": 3.25,
+    "originality": 3,
+    "art_direction": 3.25,
+    "craftsmanship": 2.5,
+    "emotional_fit": 3.75,
+    "distinctiveness": 3,
+    "coherence": 3.5,
+    "typography": 3.25,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 2.75
+   },
+   "C-r1-final": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 3.25,
+    "typography": 3,
+    "composition": 3.75,
+    "imagery": 3,
+    "narrative": 3.25,
+    "responsiveness": 4
+   },
+   "C-r1-round0": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 3.25,
+    "typography": 3,
+    "composition": 3.75,
+    "imagery": 3,
+    "narrative": 3.25,
+    "responsiveness": 4
+   }
+  },
+  "alpha": {
+   "impact": 0,
+   "originality": -0.035,
+   "art_direction": 0.006,
+   "craftsmanship": 0.011,
+   "emotional_fit": -0.004,
+   "distinctiveness": -0.041,
+   "coherence": 0.125,
+   "typography": -0.05,
+   "composition": -0.077,
+   "imagery": 0.053,
+   "narrative": -0.073,
+   "responsiveness": -0.014,
+   "interaction": null
+  }
+ },
+ "defaultsAndDefects": {
+  "C-r2-final": {
+   "meanDefaultsTripped": 1.75,
+   "meanVisibleDefects": 1
+  },
+  "B-r1-final": {
+   "meanDefaultsTripped": 1.5,
+   "meanVisibleDefects": 2.5
+  },
+  "B-r2-final": {
+   "meanDefaultsTripped": 3.75,
+   "meanVisibleDefects": 3.25
+  },
+  "A-r1-final": {
+   "meanDefaultsTripped": 1.25,
+   "meanVisibleDefects": 2.5
+  },
+  "B-r2-round0": {
+   "meanDefaultsTripped": 3.75,
+   "meanVisibleDefects": 3.25
+  },
+  "B-r1-round0": {
+   "meanDefaultsTripped": 1.5,
+   "meanVisibleDefects": 2.5
+  },
+  "A-r2-final": {
+   "meanDefaultsTripped": 1.25,
+   "meanVisibleDefects": 2.25
+  },
+  "C-r2-round0": {
+   "meanDefaultsTripped": 1.75,
+   "meanVisibleDefects": 1.75
+  },
+  "C-r1-final": {
+   "meanDefaultsTripped": 1,
+   "meanVisibleDefects": 1.25
+  },
+  "C-r1-round0": {
+   "meanDefaultsTripped": 1,
+   "meanVisibleDefects": 1.25
+  }
+ }
+}

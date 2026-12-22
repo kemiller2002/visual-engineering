@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hobnail</title>
+<style>
+:root {
+  --paper: #F1EEE6;
+  --ink: #1B1D1F;
+  --ink-muted: #5A5F63;
+  --line: #8A857A;
+  --hairline: #C9C4B8;
+  --accent: #B3361B;
+  --accent-pressed: #8F2A14;
+  --serif: Charter, "Bitstream Charter", "Iowan Old Style", "Sitka Text", Cambria, Georgia, serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --margin: 16px;
+  --gutter: 24px;
+  --u: 1.25px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--paper);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.55;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, p, ol, ul, blockquote, figure { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+
+a {
+  color: var(--ink);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+a:hover { text-decoration-thickness: 2px; }
+a:focus { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+.mono {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.sheet {
+  width: min(1200px, 100% - 2 * var(--margin));
+  margin-inline: auto;
+}
+
+/* skip link */
+.skip {
+  position: absolute;
+  left: var(--margin);
+  top: 0.5rem;
+  transform: translateY(-400%);
+  padding: 0.5rem 0.75rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.4;
+  z-index: 2;
+}
+.skip:focus { transform: none; }
+
+/* navigation */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+  padding-block: 0.5rem;
+}
+.links a {
+  display: inline-block;
+  padding-block: 0.3rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+/* first view */
+.first { padding-top: 0.75rem; }
+
+h1 {
+  font-size: min(clamp(3.25rem, 7.2vw, 6.5rem), 18vw);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+.opening {
+  margin-top: 0.875rem;
+  max-width: 22em;
+  font-size: clamp(1.375rem, 2.2vw, 2rem);
+  line-height: 1.25;
+}
+
+.get {
+  display: block;
+  margin-top: 1.5rem;
+  padding: 1rem 1.75rem;
+  background: var(--accent);
+  color: var(--paper);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  text-decoration-line: none;
+}
+.get:hover, .get:active { background: var(--accent-pressed); }
+
+h2 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.day { margin-top: 2rem; }
+
+/* the day, horizontal (narrow screens) */
+.strip {
+  position: relative;
+  height: 47px;
+  margin-top: 0.75rem;
+  margin-inline: calc(-1 * var(--margin));
+}
+.strip span { position: absolute; display: block; }
+.strip .base { left: 0; right: 0; top: 40px; height: 1px; background: var(--line); }
+.strip .tick { top: 41px; width: 1px; height: 6px; background: var(--line); }
+.strip .tick:nth-of-type(2) { left: 0; }
+.strip .tick:nth-of-type(3) { left: 12.5%; }
+.strip .tick:nth-of-type(4) { left: 25%; }
+.strip .tick:nth-of-type(5) { left: 37.5%; }
+.strip .tick:nth-of-type(6) { left: 50%; }
+.strip .tick:nth-of-type(7) { left: 62.5%; }
+.strip .tick:nth-of-type(8) { left: 75%; }
+.strip .tick:nth-of-type(9) { left: 87.5%; }
+.strip .tick:nth-of-type(10) { right: 0; }
+.strip .bar { top: 0; height: 40px; background: var(--ink); }
+.strip .bar:nth-of-type(11) { left: 2.5%; width: 20.8333%; }
+.strip .bar:nth-of-type(12) { left: 26.0417%; width: 5.2083%; }
+.strip .bar:nth-of-type(13) { left: 56.25%; width: 27.0833%; }
+.strip .bar:nth-of-type(14) { left: 87.5%; width: 9.375%; }
+
+/* the receipt lines */
+.track { position: relative; margin-top: 0.75rem; }
+.rail { display: none; }
+.receipt { display: flex; flex-direction: column; }
+.receipt li {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  column-gap: 0.75rem;
+  align-items: baseline;
+  padding-block: 0.2rem;
+}
+.receipt .bar { display: none; }
+.receipt .time, .receipt .dur { font-size: 1rem; line-height: 1.5; white-space: nowrap; }
+.receipt .what { font-size: 1.125rem; line-height: 1.4; }
+.receipt .total {
+  grid-template-columns: minmax(0, 1fr) auto;
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0;
+  border-top: 2px solid var(--ink);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.receipt .total .dur { font-size: inherit; line-height: inherit; }
+
+/* sections */
+.part { margin-top: 64px; scroll-margin-top: 1rem; }
+.part > h2 { margin-bottom: 0.75rem; }
+.part:target { position: relative; }
+.part:target::after {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--ink);
+}
+.text { max-width: 34rem; }
+.text > p + p { margin-top: 1em; }
+.how p { font-size: 1.125rem; line-height: 1.5; }
+
+.things li {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  align-items: baseline;
+  padding-block: 1.125rem;
+  border-top: 1px solid var(--hairline);
+}
+.things li:last-child { border-bottom: 1px solid var(--hairline); }
+.small { font-size: 0.875rem; line-height: 1.5; color: var(--ink-muted); }
+h3 { font-size: 1.125rem; font-weight: 700; line-height: 1.25; }
+.things p { grid-column: 2; margin-top: 0.25rem; }
+
+.wont { margin-top: 96px; margin-bottom: 96px; }
+.refusal {
+  max-width: 26em;
+  font-size: clamp(1.5rem, 3.1vw, 2.75rem);
+  line-height: 1.22;
+  letter-spacing: -0.005em;
+}
+
+.said { margin-top: 64px; }
+blockquote, .sum {
+  max-width: 34rem;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+blockquote { font-style: italic; }
+.said figcaption { margin-top: 0.75rem; }
+
+.price::before {
+  content: "";
+  display: block;
+  margin-bottom: 2rem;
+  border-top: 2px solid var(--ink);
+}
+.price .sum + p { margin-top: 1rem; }
+
+.download .small { margin-top: 0.5rem; }
+
+.makers h3 { margin-top: 2rem; }
+.makers .address { margin-top: 0.25rem; font-size: 0.875rem; line-height: 1.5; }
+.makers .address a { display: inline-block; padding-block: 0.2rem; }
+
+footer { margin-top: 64px; padding-bottom: 48px; }
+footer p { max-width: 34rem; }
+
+/* wide screens */
+@media (min-width: 860px) {
+  :root {
+    --margin: clamp(32px, 8.33vw, 120px);
+    --u: clamp(0.9px, calc((100vh - 300px) / 480), 1.25px);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--gutter);
+  }
+
+  .links { min-height: 64px; align-items: center; column-gap: 2rem; padding-block: 0; }
+  .links a { font-size: 1rem; }
+
+  .first { padding-top: 48px; }
+  .lead { grid-column: 1 / 7; padding-top: calc(1.125rem * 1.3 + 16px); }
+  .opening { margin-top: 24px; }
+  .get { display: inline-block; margin-top: 40px; }
+
+  .day { grid-column: 7 / 13; margin-top: 0; }
+  .strip { display: none; }
+
+  .track { margin-top: 16px; }
+  .rail {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 9px;
+    height: calc(var(--u) * 480);
+    border-right: 1px solid var(--line);
+  }
+  .rail span { position: absolute; left: 0; width: 8px; height: 1px; background: var(--line); }
+  .rail span:nth-child(1) { top: 0; }
+  .rail span:nth-child(2) { top: calc(var(--u) * 60); }
+  .rail span:nth-child(3) { top: calc(var(--u) * 120); }
+  .rail span:nth-child(4) { top: calc(var(--u) * 180); }
+  .rail span:nth-child(5) { top: calc(var(--u) * 240); }
+  .rail span:nth-child(6) { top: calc(var(--u) * 300); }
+  .rail span:nth-child(7) { top: calc(var(--u) * 360); }
+  .rail span:nth-child(8) { top: calc(var(--u) * 420); }
+  .rail span:nth-child(9) { top: calc(var(--u) * 480 - 1px); }
+
+  .receipt li { padding-block: 0 0.5rem; padding-left: 44px; align-content: start; }
+  .receipt li > span:not(.bar) { position: relative; top: -0.4rem; }
+  .receipt .bar {
+    display: block;
+    position: absolute;
+    left: 8px;
+    top: 0;
+    width: 20px;
+    background: var(--ink);
+  }
+  .receipt li:nth-child(1) { margin-top: calc(var(--u) * 12); min-height: calc(var(--u) * 113); }
+  .receipt li:nth-child(1) .bar { height: calc(var(--u) * 100); }
+  .receipt li:nth-child(2) { min-height: calc(var(--u) * 145); }
+  .receipt li:nth-child(2) .bar { height: calc(var(--u) * 25); }
+  .receipt li:nth-child(3) { min-height: calc(var(--u) * 150); }
+  .receipt li:nth-child(3) .bar { height: calc(var(--u) * 130); }
+  .receipt li:nth-child(4) { min-height: calc(var(--u) * 60); }
+  .receipt li:nth-child(4) .bar { height: calc(var(--u) * 45); }
+  .receipt .total {
+    margin-top: 16px;
+    margin-left: 44px;
+    padding-left: 0;
+    padding-top: 0.5rem;
+    padding-bottom: 0;
+  }
+  .receipt .total > span:not(.bar) { top: 0; }
+
+  .part { margin-top: 96px; align-items: baseline; }
+  .part > h2 { grid-column: 1 / 4; margin-bottom: 0; }
+  .part > .text { grid-column: 5 / 12; }
+  .how p { font-size: 1.25rem; }
+  h3 { font-size: 1.375rem; }
+  .makers h3 { font-size: 1.125rem; }
+
+  .wont { margin-top: 160px; margin-bottom: 160px; }
+  .wont > h2 { grid-column: 1 / 3; }
+  .wont > .refusal { grid-column: 3 / 12; }
+
+  .said { margin-top: 0; }
+  .said > figure { grid-column: 5 / 12; }
+  blockquote, .sum { font-size: 1.5rem; }
+
+  .price::before { grid-column: 1 / 12; margin-bottom: 48px; }
+
+  footer { margin-top: 96px; padding-bottom: 64px; }
+}
+
+@media (min-width: 1100px) {
+  .day { grid-column: 8 / 13; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="sheet">
+    <ul class="links">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#wont">What it won’t do</a></li>
+      <li><a href="#price">Price</a></li>
+      <li><a href="#makers">The makers</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="first sheet grid">
+    <div class="lead">
+      <h1>Hobnail</h1>
+      <p class="opening">A work timer with one button and no opinions about your morning routine.</p>
+      <a class="get" href="#download" data-cta="primary">Download Hobnail</a>
+    </div>
+
+    <div class="day">
+      <h2>A Tuesday, for example</h2>
+      <div class="strip" aria-hidden="true">
+        <span class="base"></span>
+        <span class="tick"></span>
+        <span class="tick"></span>
+        <span class="tick"></span>
+        <span class="tick"></span>
+        <span class="tick"></span>
+        <span class="tick"></span>
+        <span class="tick"></span>
+        <span class="tick"></span>
+        <span class="tick"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+      <div class="track">
+        <div class="rail" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <ol class="receipt">
+          <li><span class="bar" aria-hidden="true"></span><span class="time mono">09:12</span> <span class="what">Rebind the atlas</span> <span class="dur mono">1 h 40</span></li>
+          <li><span class="bar" aria-hidden="true"></span><span class="time mono">11:05</span> <span class="what">Answer the email</span> <span class="dur mono">0 h 25</span></li>
+          <li><span class="bar" aria-hidden="true"></span><span class="time mono">13:30</span> <span class="what">Cut boards for the Dutch order</span> <span class="dur mono">2 h 10</span></li>
+          <li><span class="bar" aria-hidden="true"></span><span class="time mono">16:00</span> <span class="what">Invoices</span> <span class="dur mono">0 h 45</span></li>
+          <li class="total mono"><span>Total</span> <span class="dur">5 h 00</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="part how sheet grid" id="how">
+    <h2>How it works</h2>
+    <div class="text">
+      <p>Press the button when you start something. Type a few words about what it is. Press the button again when you stop. That is the whole product.</p>
+      <p>At the end of the day Hobnail prints a receipt: every stint in order, how long each one took, and the total. Keep it, send it to a client, or throw it away.</p>
+    </div>
+  </section>
+
+  <section class="part sheet grid">
+    <h2>Three things it does</h2>
+    <ol class="text things">
+      <li>
+        <span class="small mono">One</span>
+        <h3>One thing at a time</h3>
+        <p>Starting a new stint ends the last one. Hobnail cannot run two timers, and we will not be adding that.</p>
+      </li>
+      <li>
+        <span class="small mono">Two</span>
+        <h3>The daily receipt</h3>
+        <p>A plain list you can read in ten seconds. It exports as text, because text will still open in thirty years.</p>
+      </li>
+      <li>
+        <span class="small mono">Three</span>
+        <h3>It stays on your machine</h3>
+        <p>No account, no sync, no cloud. Your hours live in one file, in a folder you choose.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="part wont sheet grid" id="wont">
+    <h2>What it won’t do</h2>
+    <p class="refusal">Hobnail will not score your focus, award you a streak, or send a notification that begins with the word “Hey”. It does not have a dashboard. It has never heard of your goals, and it is not going to ask.</p>
+  </section>
+
+  <div class="said sheet grid">
+    <figure>
+      <blockquote>
+        <p>I stopped tracking my time to feel productive and started tracking it to send invoices. Hobnail is the only timer that seemed to understand the difference.</p>
+      </blockquote>
+      <figcaption class="small mono">Mara Oyelaran, bookbinder</figcaption>
+    </figure>
+  </div>
+
+  <section class="part price sheet grid" id="price">
+    <h2>Price</h2>
+    <div class="text">
+      <p class="sum">Nineteen pounds, once. No subscription, no tiers, no “contact sales”. Updates are free until we run out of things to fix, which we expect to happen.</p>
+      <p>Try it for thirty days first. The trial is the full product; it just asks politely at the end.</p>
+    </div>
+  </section>
+
+  <section class="part download sheet grid" id="download">
+    <h2>Get Hobnail</h2>
+    <div class="text">
+      <p>For Mac, Windows and Linux. The download is four megabytes, most of which is the receipt font.</p>
+      <p class="small mono">Version 2.3</p>
+    </div>
+  </section>
+
+  <section class="part makers sheet grid" id="makers">
+    <h2>The makers</h2>
+    <div class="text">
+      <p>Hobnail is made by Two Kettles Workshop: two people, one of whom writes the code and one of whom answers the email. We have been at it for six years and intend to stay small.</p>
+      <h3>Write to us</h3>
+      <p class="address mono"><a href="mailto:hello@example.com">hello@example.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="sheet">
+  <p class="small">© 2026 Two Kettles Workshop. Hobnail is a fictional product made for a design study.</p>
+</footer>
+</body>
+</html>

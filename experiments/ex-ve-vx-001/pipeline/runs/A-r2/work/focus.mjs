@@ -1,0 +1,13 @@
+import { createRequire } from 'node:module';
+const { chromium } = createRequire('/home/user/visual-engineering/experiments/ex-ve-vx-001/pipeline/tools/render.mjs')('playwright');
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+await p.goto('file://' + process.argv[2]);
+await p.waitForTimeout(700);
+await p.keyboard.press('Tab');
+await p.screenshot({ path: 'renders/r3/focus-skip.png', clip:{x:0,y:0,width:1440,height:450} });
+await p.keyboard.press('Tab');await p.keyboard.press('Tab');
+await p.screenshot({ path: 'renders/r3/focus-nav.png', clip:{x:0,y:0,width:1440,height:450} });
+for (let i=0;i<3;i++) await p.keyboard.press('Tab');
+await p.screenshot({ path: 'renders/r3/focus-cta.png', clip:{x:0,y:450,width:1440,height:450} });
+await b.close();

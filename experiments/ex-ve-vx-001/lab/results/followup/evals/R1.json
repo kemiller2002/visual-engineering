@@ -1,0 +1,647 @@
+{
+ "evaluator": "R1",
+ "ratings": [
+  {
+   "id": "S-0455D0",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-287CC7",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 2,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 2,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-7163EB",
+   "dims": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-9A0F35",
+   "dims": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 4,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-362AD7",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 2,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 2,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-88BD66",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-D0DE93",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-8FDFB6",
+   "dims": {
+    "impact": 4,
+    "originality": 5,
+    "art_direction": 5,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 5,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 5,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-80095A",
+   "dims": {
+    "impact": 5,
+    "originality": 4,
+    "art_direction": 5,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 5,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 5,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-C13315",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-1B3712",
+   "dims": {
+    "impact": 5,
+    "originality": 4,
+    "art_direction": 5,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 5,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 5,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-2CE385",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 2,
+    "emotional_fit": 1,
+    "distinctiveness": 1,
+    "coherence": 2,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-20D186",
+   "dims": {
+    "impact": 4,
+    "originality": 5,
+    "art_direction": 5,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 5,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 5,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-5D5EC7",
+   "dims": {
+    "impact": 2,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 3,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-06924B",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-31C148",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-28A8A9",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-CA7DF0",
+   "dims": {
+    "impact": 2,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 3,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-7163EB",
+   "right": "S-8FDFB6",
+   "choice": "right",
+   "reason": "A single red horizon line runs through the name and every series image, giving the page a surveyor's-level idea the other lacks."
+  },
+  {
+   "pair": 2,
+   "left": "S-362AD7",
+   "right": "S-88BD66",
+   "choice": "right",
+   "reason": "Serif headline beside a decay-versus-record bar diagram and a ruled two-column layout give it more character and structure."
+  },
+  {
+   "pair": 3,
+   "left": "S-28A8A9",
+   "right": "S-362AD7",
+   "choice": "left",
+   "reason": "Warmer off-white ground, ruled stat columns and left-aligned sections are more restrained than the blue centred card layout."
+  },
+  {
+   "pair": 4,
+   "left": "S-06924B",
+   "right": "S-D0DE93",
+   "choice": "left",
+   "reason": "The two captures appear visually identical; no visible difference found, choice is arbitrary (forced, no ties allowed)."
+  },
+  {
+   "pair": 5,
+   "left": "S-9A0F35",
+   "right": "S-1B3712",
+   "choice": "right",
+   "reason": "The oversized wheel spilling amber light through its missing wedge and the stepped descent of artefacts stage the missing month."
+  },
+  {
+   "pair": 6,
+   "left": "S-5D5EC7",
+   "right": "S-20D186",
+   "choice": "right",
+   "reason": "A single red horizon line runs through the name and every series image, giving the page a surveyor's-level idea the other lacks."
+  },
+  {
+   "pair": 7,
+   "left": "S-287CC7",
+   "right": "S-CA7DF0",
+   "choice": "right",
+   "reason": "Split hero and tinted enquiry panel are tidier than the centred white stack with a plain three-column grid."
+  },
+  {
+   "pair": 8,
+   "left": "S-20D186",
+   "right": "S-CA7DF0",
+   "choice": "left",
+   "reason": "A single red horizon line runs through the name and every series image, giving the page a surveyor's-level idea the other lacks."
+  },
+  {
+   "pair": 9,
+   "left": "S-1B3712",
+   "right": "S-06924B",
+   "choice": "left",
+   "reason": "The oversized wheel spilling amber light through its missing wedge and the stepped descent of artefacts stage the missing month."
+  },
+  {
+   "pair": 10,
+   "left": "S-0455D0",
+   "right": "S-28A8A9",
+   "choice": "left",
+   "reason": "The monospace 'held in memory' rows losing words against the intact red 'written record' line make the firm's argument visible."
+  },
+  {
+   "pair": 11,
+   "left": "S-C13315",
+   "right": "S-28A8A9",
+   "choice": "left",
+   "reason": "The two captures appear visually identical; no visible difference found, choice is arbitrary (forced, no ties allowed)."
+  },
+  {
+   "pair": 12,
+   "left": "S-287CC7",
+   "right": "S-20D186",
+   "choice": "right",
+   "reason": "A single red horizon line runs through the name and every series image, giving the page a surveyor's-level idea the other lacks."
+  },
+  {
+   "pair": 13,
+   "left": "S-80095A",
+   "right": "S-2CE385",
+   "choice": "left",
+   "reason": "The oversized wheel spilling amber light through its missing wedge and the stepped descent of artefacts stage the missing month."
+  },
+  {
+   "pair": 14,
+   "left": "S-C13315",
+   "right": "S-0455D0",
+   "choice": "right",
+   "reason": "The monospace 'held in memory' rows losing words against the intact red 'written record' line make the firm's argument visible."
+  },
+  {
+   "pair": 15,
+   "left": "S-D0DE93",
+   "right": "S-80095A",
+   "choice": "right",
+   "reason": "The oversized wheel spilling amber light through its missing wedge and the stepped descent of artefacts stage the missing month."
+  },
+  {
+   "pair": 16,
+   "left": "S-287CC7",
+   "right": "S-7163EB",
+   "choice": "right",
+   "reason": "Large serif name and staggered full-size series plates with dark statement band give the work more room and pacing."
+  },
+  {
+   "pair": 17,
+   "left": "S-0455D0",
+   "right": "S-31C148",
+   "choice": "left",
+   "reason": "The two captures appear visually identical; no visible difference found, choice is arbitrary (forced, no ties allowed)."
+  },
+  {
+   "pair": 18,
+   "left": "S-80095A",
+   "right": "S-9A0F35",
+   "choice": "left",
+   "reason": "The oversized wheel spilling amber light through its missing wedge and the stepped descent of artefacts stage the missing month."
+  },
+  {
+   "pair": 19,
+   "left": "S-C13315",
+   "right": "S-88BD66",
+   "choice": "right",
+   "reason": "Serif headline beside a decay-versus-record bar diagram and a ruled two-column layout give it more character and structure."
+  },
+  {
+   "pair": 20,
+   "left": "S-2CE385",
+   "right": "S-06924B",
+   "choice": "right",
+   "reason": "Serif titles and amber-on-navy palette with status dots fit the fiction better than bold sans with purple buttons."
+  },
+  {
+   "pair": 21,
+   "left": "S-CA7DF0",
+   "right": "S-8FDFB6",
+   "choice": "right",
+   "reason": "A single red horizon line runs through the name and every series image, giving the page a surveyor's-level idea the other lacks."
+  },
+  {
+   "pair": 22,
+   "left": "S-20D186",
+   "right": "S-7163EB",
+   "choice": "left",
+   "reason": "A single red horizon line runs through the name and every series image, giving the page a surveyor's-level idea the other lacks."
+  },
+  {
+   "pair": 23,
+   "left": "S-88BD66",
+   "right": "S-0455D0",
+   "choice": "right",
+   "reason": "The monospace 'held in memory' rows losing words against the intact red 'written record' line make the firm's argument visible."
+  },
+  {
+   "pair": 24,
+   "left": "S-D0DE93",
+   "right": "S-2CE385",
+   "choice": "left",
+   "reason": "Serif titles and amber-on-navy palette with status dots fit the fiction better than bold sans with purple buttons."
+  },
+  {
+   "pair": 25,
+   "left": "S-287CC7",
+   "right": "S-5D5EC7",
+   "choice": "right",
+   "reason": "Split hero and tinted enquiry panel are tidier than the centred white stack with a plain three-column grid."
+  },
+  {
+   "pair": 26,
+   "left": "S-28A8A9",
+   "right": "S-88BD66",
+   "choice": "right",
+   "reason": "Serif headline beside a decay-versus-record bar diagram and a ruled two-column layout give it more character and structure."
+  },
+  {
+   "pair": 27,
+   "left": "S-5D5EC7",
+   "right": "S-7163EB",
+   "choice": "right",
+   "reason": "Large serif name and staggered full-size series plates with dark statement band give the work more room and pacing."
+  },
+  {
+   "pair": 28,
+   "left": "S-7163EB",
+   "right": "S-CA7DF0",
+   "choice": "left",
+   "reason": "Large serif name and staggered full-size series plates with dark statement band give the work more room and pacing."
+  },
+  {
+   "pair": 29,
+   "left": "S-31C148",
+   "right": "S-362AD7",
+   "choice": "left",
+   "reason": "The monospace 'held in memory' rows losing words against the intact red 'written record' line make the firm's argument visible."
+  },
+  {
+   "pair": 30,
+   "left": "S-2CE385",
+   "right": "S-9A0F35",
+   "choice": "right",
+   "reason": "Gold italic 'Hollow', drop cap, clear status pills and a parchment rule card give more atmosphere and variation."
+  },
+  {
+   "pair": 31,
+   "left": "S-80095A",
+   "right": "S-1B3712",
+   "choice": "left",
+   "reason": "The two captures appear visually identical; no visible difference found, choice is arbitrary (forced, no ties allowed)."
+  },
+  {
+   "pair": 32,
+   "left": "S-8FDFB6",
+   "right": "S-20D186",
+   "choice": "left",
+   "reason": "The two captures appear visually identical; no visible difference found, choice is arbitrary (forced, no ties allowed)."
+  },
+  {
+   "pair": 33,
+   "left": "S-06924B",
+   "right": "S-9A0F35",
+   "choice": "right",
+   "reason": "Gold italic 'Hollow', drop cap, clear status pills and a parchment rule card give more atmosphere and variation."
+  },
+  {
+   "pair": 34,
+   "left": "S-80095A",
+   "right": "S-06924B",
+   "choice": "left",
+   "reason": "The oversized wheel spilling amber light through its missing wedge and the stepped descent of artefacts stage the missing month."
+  },
+  {
+   "pair": 35,
+   "left": "S-88BD66",
+   "right": "S-31C148",
+   "choice": "right",
+   "reason": "The monospace 'held in memory' rows losing words against the intact red 'written record' line make the firm's argument visible."
+  },
+  {
+   "pair": 36,
+   "left": "S-1B3712",
+   "right": "S-2CE385",
+   "choice": "left",
+   "reason": "The oversized wheel spilling amber light through its missing wedge and the stepped descent of artefacts stage the missing month."
+  },
+  {
+   "pair": 37,
+   "left": "S-362AD7",
+   "right": "S-C13315",
+   "choice": "right",
+   "reason": "Warmer off-white ground, ruled stat columns and left-aligned sections are more restrained than the blue centred card layout."
+  },
+  {
+   "pair": 38,
+   "left": "S-5D5EC7",
+   "right": "S-8FDFB6",
+   "choice": "right",
+   "reason": "A single red horizon line runs through the name and every series image, giving the page a surveyor's-level idea the other lacks."
+  },
+  {
+   "pair": 39,
+   "left": "S-C13315",
+   "right": "S-31C148",
+   "choice": "right",
+   "reason": "The monospace 'held in memory' rows losing words against the intact red 'written record' line make the firm's argument visible."
+  },
+  {
+   "pair": 40,
+   "left": "S-31C148",
+   "right": "S-28A8A9",
+   "choice": "left",
+   "reason": "The monospace 'held in memory' rows losing words against the intact red 'written record' line make the firm's argument visible."
+  },
+  {
+   "pair": 41,
+   "left": "S-0455D0",
+   "right": "S-362AD7",
+   "choice": "left",
+   "reason": "The monospace 'held in memory' rows losing words against the intact red 'written record' line make the firm's argument visible."
+  },
+  {
+   "pair": 42,
+   "left": "S-D0DE93",
+   "right": "S-9A0F35",
+   "choice": "right",
+   "reason": "Gold italic 'Hollow', drop cap, clear status pills and a parchment rule card give more atmosphere and variation."
+  },
+  {
+   "pair": 43,
+   "left": "S-D0DE93",
+   "right": "S-1B3712",
+   "choice": "right",
+   "reason": "The oversized wheel spilling amber light through its missing wedge and the stepped descent of artefacts stage the missing month."
+  },
+  {
+   "pair": 44,
+   "left": "S-CA7DF0",
+   "right": "S-5D5EC7",
+   "choice": "left",
+   "reason": "The two captures appear visually identical; no visible difference found, choice is arbitrary (forced, no ties allowed)."
+  },
+  {
+   "pair": 45,
+   "left": "S-287CC7",
+   "right": "S-8FDFB6",
+   "choice": "right",
+   "reason": "A single red horizon line runs through the name and every series image, giving the page a surveyor's-level idea the other lacks."
+  }
+ ],
+ "notes": "AI judgement from static screenshots only; motion/interaction not assessed. desktop-full images were viewed downscaled, so fine craftsmanship detail (small type, hairlines) was judged at reduced resolution; mobile assessed from first view only, so responsiveness is based on the fold. Six pairs of stimuli looked visually identical to me (S-0455D0/S-31C148, S-C13315/S-28A8A9, S-8FDFB6/S-20D186, S-5D5EC7/S-CA7DF0, S-80095A/S-1B3712, S-D0DE93/S-06924B); I gave each such pair identical ratings, and where they met in a forced-choice pair (pairs 17, 11, 32, 44, 31, 4) I chose 'left' arbitrarily. Because later duplicates were recognised, their ratings are not independent of the first viewing. Typography in several photography/occult pages appeared to use a generic system serif, which limited typography scores. In the mobile fold of S-0455D0/S-31C148 the monospace decay rows wrap and lose their column alignment, lowering responsiveness."
+}

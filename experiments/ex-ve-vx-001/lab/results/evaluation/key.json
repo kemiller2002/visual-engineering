@@ -1,0 +1,78 @@
+{
+ "seed": "20261219",
+ "revealedAfterJudgements": true,
+ "key": {
+  "S-434C": {
+   "brief": "enterprise",
+   "variant": "v1-baseline"
+  },
+  "S-2E7F": {
+   "brief": "enterprise",
+   "variant": "v2-refined"
+  },
+  "S-E28C": {
+   "brief": "enterprise",
+   "variant": "v3-concept-a"
+  },
+  "S-377C": {
+   "brief": "enterprise",
+   "variant": "v4-concept-b"
+  },
+  "S-FD11": {
+   "brief": "enterprise",
+   "variant": "v5-ablation-composition"
+  },
+  "S-5B6E": {
+   "brief": "enterprise",
+   "variant": "v5-ablation-signature"
+  },
+  "S-23DC": {
+   "brief": "occult",
+   "variant": "v1-baseline"
+  },
+  "S-C675": {
+   "brief": "occult",
+   "variant": "v2-refined"
+  },
+  "S-3C1B": {
+   "brief": "occult",
+   "variant": "v3-concept-a"
+  },
+  "S-44AC": {
+   "brief": "occult",
+   "variant": "v4-concept-b"
+  },
+  "S-FA6D": {
+   "brief": "occult",
+   "variant": "v5-ablation-motion-or-composition"
+  },
+  "S-DF60": {
+   "brief": "occult",
+   "variant": "v5-ablation-signature"
+  },
+  "S-73EA": {
+   "brief": "photography",
+   "variant": "v1-baseline"
+  },
+  "S-C551": {
+   "brief": "photography",
+   "variant": "v2-refined"
+  },
+  "S-4D69": {
+   "brief": "photography",
+   "variant": "v3-concept-a"
+  },
+  "S-C825": {
+   "brief": "photography",
+   "variant": "v4-concept-b"
+  },
+  "S-9C44": {
+   "brief": "photography",
+   "variant": "v5-ablation-signature"
+  },
+  "S-64F9": {
+   "brief": "photography",
+   "variant": "v5-ablation-typography"
+  }
+ }
+}

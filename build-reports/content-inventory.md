@@ -2,8 +2,8 @@
 
 ## Summary
 
-- publishable source: 812
-- ambiguous: 416
+- publishable source: 842
+- ambiguous: 455
 - generated output: 1
 - archived: 2
 - intake/unprocessed: 1
@@ -159,6 +159,36 @@
 - publishable source: `content/projects/terminal-character-grid/hypothesis-registry/terminal-character-grid-hypotheses-v1.md`
 - publishable source: `content/projects/terminal-character-grid/research-execution-package/RP-VE-TCG-2026-DD75--terminal-character-grid-family.md`
 - publishable source: `content/projects/terminal-character-grid/research-journal/JR-VE-TCG-2026-2E0E--evidence-and-abstraction-boundary.md`
+- publishable source: `content/projects/visual-excellence/agent-specification/RR-VE-VX-2026-0501--creative-director-agent-specification.md`
+- publishable source: `content/projects/visual-excellence/agent-specification/RR-VE-VX-2026-0502--visual-critic-agent-specification.md`
+- publishable source: `content/projects/visual-excellence/agent-specification/RR-VE-VX-2026-0503--creative-workflow-and-design-evolution-engine.md`
+- publishable source: `content/projects/visual-excellence/decision-record/DF-VE-VX-2026-0001--responses-to-red-team-and-experiment-results.md`
+- publishable source: `content/projects/visual-excellence/evidence-registry/RR-VE-VX-2026-0D01--perception-and-aesthetics-evidence-registry.md`
+- publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0505--pipeline-versus-single-pass-results.md`
+- publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0802--chromium-feature-and-reveal-cost-probe.md`
+- publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0B01--corpus-pilot-capture-and-feature-analysis.md`
+- publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0F02--lab-blind-evaluation-results.md`
+- publishable source: `content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0F04--follow-up-results-matched-baselines-noise-floor-rubric-swap.md`
+- publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0504--pipeline-versus-single-pass-experiment-design.md`
+- publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0D03--human-evaluation-protocols-first-impression-and-memorability.md`
+- publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0F01--lab-blind-evaluation-preregistration.md`
+- publishable source: `content/projects/visual-excellence/experiment-specification/RR-VE-VX-2026-0F03--follow-up-preregistration-matched-baselines-noise-floor-rubric-swap.md`
+- publishable source: `content/projects/visual-excellence/hypothesis-registry/RR-VE-VX-2026-0D02--perception-hypotheses.md`
+- publishable source: `content/projects/visual-excellence/requirements/RR-VE-VX-2026-0C02--proposed-forma-and-forma-studio-requirements.md`
+- publishable source: `content/projects/visual-excellence/research-execution-package/RP-VE-VX-2026-0001--engineering-visual-excellence.md`
+- publishable source: `content/projects/visual-excellence/research-journal/JR-VE-VX-2026-0001--visual-excellence-research-journal.md`
+- publishable source: `content/projects/visual-excellence/research-plan/visual-excellence-protocol-v0-1.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0601--adversarial-red-team-review.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0801--interaction-motion-and-technical-feasibility.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0901--commercial-validation-and-economics-of-visual-excellence.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0A01--award-intelligence-and-judging-methodology.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0A02--award-readiness-assessment.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0C01--forma-ecosystem-capability-map-and-gap-analysis.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0C03--echelon-website-baseline-audit.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0E01--cross-disciplinary-transfer-principles-and-rhythm.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0E02--emotional-art-direction-framework.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0E03--signature-moments-and-craftsmanship.md`
+- publishable source: `content/projects/visual-excellence/research-report/RR-VE-VX-2026-0E04--design-genetics-trait-registry-and-original-pattern-library.md`
 - publishable source: `content/README.md`
 - publishable source: `content/registries/decisions/index.md`
 - publishable source: `content/registries/evidence/index.md`
@@ -200,6 +230,45 @@
 - ambiguous: `docs/work-protocol.md`
 - ambiguous: `experiments/ex-ve-tcg-319c/README.md`
 - ambiguous: `experiments/ex-ve-typ-001/README.md`
+- ambiguous: `experiments/ex-ve-vx-001/feasibility-probes/README.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/briefs/enterprise/brief.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/briefs/enterprise/creation-log.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/briefs/GATE-REPAIR-LOG.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/briefs/occult/brief.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/briefs/occult/creation-log.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/briefs/photography/brief.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/briefs/photography/creation-log.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/README.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/results/followup/prompt-arm-N-example.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/results/followup/prompt-arm-R-example.md`
+- ambiguous: `experiments/ex-ve-vx-001/lab/runner/README.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/brief-pipeline-test/brief.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/prompts/blind-evaluator.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/prompts/creative-director.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/prompts/implementer.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/prompts/refiner.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/prompts/single-pass-iterated.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/prompts/single-pass.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/prompts/strategist.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/prompts/visual-critic.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/README.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/B-r1/work/art-direction.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/B-r1/work/concepts.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/B-r1/work/implementation-notes.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/B-r1/work/strategy.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/B-r2/work/art-direction.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/B-r2/work/concepts.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/B-r2/work/implementation-notes.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/B-r2/work/strategy.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/C-r1/work/art-direction.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/C-r1/work/concepts.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/C-r1/work/implementation-notes.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/C-r1/work/strategy.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/C-r2/work/art-direction.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/C-r2/work/concepts.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/C-r2/work/implementation-notes.md`
+- ambiguous: `experiments/ex-ve-vx-001/pipeline/runs/C-r2/work/strategy.md`
+- ambiguous: `experiments/ex-ve-vx-001/tools/README.md`
 - publishable source: `framework/decisions/DF-VE-ID-2026-5C1E--published-document-identifiers.md`
 - ambiguous: `framework/policies/EVIDENCE-POLICY.md`
 - ambiguous: `framework/policies/OUTPUT-POLICY.md`

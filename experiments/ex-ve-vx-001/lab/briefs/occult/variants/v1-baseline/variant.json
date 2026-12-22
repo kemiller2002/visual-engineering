@@ -1,0 +1,29 @@
+{
+  "brief": "occult",
+  "variant": "v1-baseline",
+  "level": "competent baseline",
+  "concept": null,
+  "emotional_objective": [
+    "mystery",
+    "anticipation",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "Centred hero, three-up card grid, narrow text sections, boxed call to action, two-column footer.",
+    "typography": "System sans, default-feeling scale (2.75rem / 1.75rem / 1.25rem / 1rem).",
+    "colour": "Dark slate with violet accent.",
+    "imagery": "Shared wheel (small, centred) and sigils in cards.",
+    "motion": "None beyond smooth scroll.",
+    "rhythm": "Uniform 64px section padding.",
+    "signature_moment": "None."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Fifth card leaves an empty cell in the three-column grid (left as a single pass would leave it).",
+    "Hover states are minimal (button colour, nav underline); cards have no hover state.",
+    "Signup form has no backend; submitting reloads the page at #begin (static stimulus)."
+  ],
+  "creator": "team I (lab creator, occult)",
+  "created": "2026-12-19"
+}

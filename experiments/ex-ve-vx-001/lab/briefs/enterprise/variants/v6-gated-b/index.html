@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keelson Works — Engineering knowledge and research operations</title>
+<meta name="description" content="Keelson Works helps engineering organisations turn decisions, experiments and hard-won context into a durable record that teams can find, trust and build on.">
+<style>
+:root{--chalk:#efe8d8;--sand:#dbc9a2;--clay:#9a3f1a;--moss:#46574d;--slate:#253038;--bed:#111315;--ink:#1a1714;--pale:#f6efdf;--ochre:#e8b45c;
+--sans:"Inter Display","Inter",system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+--mono:ui-monospace,"SF Mono","JetBrains Mono","Cascadia Mono",Menlo,Consolas,monospace;
+--rail:13.5rem;--pad:clamp(1.25rem,5vw,5rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--bed)}
+body{margin:0;overflow-wrap:break-word;background:var(--chalk);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3,[href^="mailto"],[href^="tel"]{overflow-wrap:anywhere;max-width:100%}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+[id]{scroll-margin-top:1rem}
+.skip{position:absolute;left:1rem;top:-5rem;z-index:40;padding:.625rem 1rem;background:var(--ochre);color:var(--bed);font-weight:700}
+.skip:focus{top:1rem}
+
+.rail{background:var(--bed);color:var(--pale);padding:1rem var(--pad);display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem}
+.brand{display:inline-flex;align-items:center;gap:.625rem;font-weight:800;font-size:1.0625rem;letter-spacing:-.015em;text-decoration:none;margin-right:auto}
+.mark{width:1.375rem;height:1.375rem;flex:none;color:var(--ochre)}
+.nav ul{display:flex;flex-wrap:wrap;gap:0 1.25rem;list-style:none;margin:0;padding:0}
+.nav a{display:inline-block;padding-block:.625rem;font-size:.9375rem;font-weight:600;text-decoration:none;color:var(--pale);transition:color .15s ease}
+.nav a:hover{color:var(--ochre)}
+.nav a:active{color:#fff}
+.rail-cta{display:none;font-size:.875rem;font-weight:700;line-height:1.25;color:var(--ochre);text-decoration:underline;text-decoration-thickness:2px;transition:color .15s ease}
+.rail-cta:hover{color:#fff}
+.gauge{display:none}
+
+.band{position:relative}
+.inner{padding:clamp(4.5rem,10vw,8.5rem) var(--pad) clamp(3.5rem,8vw,6.5rem);max-width:78rem}
+.seam{position:absolute;left:0;top:-1px;width:100%;height:clamp(1.75rem,5vw,3.75rem);display:block}
+.seam-line{stroke:currentColor;stroke-width:1;opacity:.3}
+.from-services .seam-fill{fill:var(--sand)}
+.from-evidence .seam-fill{fill:var(--clay)}
+.from-method .seam-fill{fill:var(--moss)}
+.from-insight .seam-fill{fill:var(--slate)}
+
+.b-hero{background:var(--chalk)}
+.b-hero .inner{padding-top:clamp(2.5rem,6vw,5rem);padding-bottom:clamp(1.5rem,3vw,2.5rem)}
+.descriptor{font-family:var(--mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:clamp(1.5rem,3vw,2.5rem)}
+h1{font-weight:800;font-size:clamp(2.75rem,7.3vw,7.25rem);line-height:.93;letter-spacing:-.045em;max-width:16ch;text-wrap:balance}
+.hero-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem 3rem;margin-top:clamp(1.75rem,3.5vw,3rem);align-items:flex-end}
+.lede{font-size:clamp(1.125rem,1.55vw,1.375rem);line-height:1.4;font-weight:500;flex:1 1 22rem;max-width:36rem;letter-spacing:-.01em}
+.btn{display:inline-block;padding:1.0625rem 1.75rem;background:var(--ink);color:var(--pale);font-weight:700;font-size:1.0625rem;letter-spacing:-.01em;text-decoration:none;border-radius:999px;transition:background-color .15s ease,transform .15s ease}
+.btn:hover{background:var(--clay)}
+.btn:active{transform:translateY(1px);background:#7d3113}
+.consolidate{display:block;width:100%;height:clamp(9rem,21vw,19rem);color:var(--ink)}
+.st{stroke:currentColor}
+.st-bed{fill:var(--sand)}
+
+.b-services{background:var(--sand)}
+.b-services .inner{padding-top:clamp(2.5rem,5vw,4rem)}
+.head{display:grid;gap:1rem;margin-bottom:clamp(2rem,5vw,4rem);max-width:60rem}
+h2{font-weight:800;font-size:clamp(2.25rem,5.2vw,4.5rem);line-height:.96;letter-spacing:-.04em;text-wrap:balance}
+.head p{font-size:1.0625rem;font-weight:500;max-width:34rem}
+.layers,.cores,.descent{list-style:none;margin:0;padding:0}
+.layers li{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem 2rem;padding-block:1.5rem 1.75rem;border-top:2px solid var(--ink)}
+.layers li:last-child{border-bottom:2px solid var(--ink)}
+.glyph{width:3.25rem;height:3.25rem;display:block}
+.glyph .gl-accent{color:var(--clay)}
+.layers h3{font-weight:750;font-size:clamp(1.5rem,2.9vw,2.375rem);line-height:1.02;letter-spacing:-.035em}
+.layers p{max-width:34rem}
+
+.b-evidence{background:var(--clay);color:var(--pale)}
+.cores li{display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem 2rem;align-items:end;border-top:2px solid var(--pale);padding-block:1.25rem 1.75rem}
+.cores strong{display:block;font-weight:800;font-size:clamp(4rem,9.2vw,8.75rem);line-height:.86;letter-spacing:-.06em;white-space:nowrap;font-variant-numeric:lining-nums}
+.cores p{max-width:22rem;font-weight:500;padding-bottom:.5rem}
+
+.b-method{background:var(--moss);color:var(--pale)}
+.descent{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12.5rem),1fr));gap:0 1.5rem;--stair:clamp(0rem,(100vw - 80rem)*999,3.25rem)}
+.descent li{border-top:2px solid var(--pale);padding:1rem 1.25rem 1.75rem 0}
+.step-no{font-family:var(--mono);font-size:.8125rem;color:var(--pale)}
+.step-no::before{content:"0"}
+.descent h3{font-weight:750;font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.05;letter-spacing:-.035em;margin-top:.25rem}
+.descent p{margin-top:.625rem;max-width:18rem}
+
+.b-insight{background:var(--slate);color:var(--pale)}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:2.5rem clamp(2rem,5vw,4.5rem);align-items:end}
+.kicker,.meta{font-family:var(--mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ochre)}
+.kicker{margin-bottom:1.25rem}
+.b-insight h2{max-width:11ch}
+.teaser{margin-top:1.5rem;max-width:32rem;font-size:1.125rem}
+.meta{margin-top:1.5rem;color:var(--pale)}
+.plate{border-top:2px solid var(--pale);padding-top:1.25rem}
+.decay{display:block;width:100%;height:auto;font-family:var(--mono)}
+.dg-axis{stroke:var(--pale);stroke-width:1;opacity:.75}
+.dg-grid{stroke:var(--pale);stroke-width:1;stroke-dasharray:1 4}
+.dg-memory{stroke:var(--pale);stroke-width:1.5;stroke-dasharray:4 4}
+.dg-record{stroke:var(--ochre);stroke-width:3}
+.dg-dot{fill:var(--ochre)}
+.dg-label{font-size:11px;letter-spacing:.03em;fill:var(--pale)}
+.dg-strong{fill:var(--ochre);font-weight:700}
+.dg-small{font-size:10px}
+
+.b-book{background:var(--bed);color:var(--pale)}
+.b-book h2{font-size:clamp(2.75rem,8.4vw,8rem);line-height:.9;letter-spacing:-.05em;color:var(--ochre);max-width:10ch}
+.book-p{margin-top:clamp(1.5rem,3vw,2.5rem);max-width:34rem;font-size:1.1875rem;font-weight:500}
+.contact{margin-top:clamp(2rem,4vw,3rem);border-top:2px solid var(--pale);padding-top:1rem;display:flex;flex-wrap:wrap;gap:.25rem 3rem;align-items:baseline}
+.contact h3{font-family:var(--mono);font-size:.75rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;flex:0 0 100%}
+.contact a{display:inline-block;padding-block:.25rem;font-weight:750;font-size:clamp(1.25rem,2.6vw,2rem);letter-spacing:-.03em;text-decoration-thickness:2px;text-decoration-color:var(--ochre);transition:color .15s ease}
+.contact a:hover{color:var(--ochre)}
+.bed{background:var(--bed);display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;align-items:center;padding:1.5rem var(--pad) 2.5rem;font-size:.875rem;color:#c9c2b3}
+.bed .brand{margin-right:0;color:var(--pale);font-size:.9375rem}
+
+@media (min-width:44rem){
+  .layers li{grid-template-columns:4.25rem minmax(0,1fr) minmax(0,1.15fr);align-items:start}
+  .layers h3{padding-top:.25rem}
+  .cores li{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+  .contact h3{flex:0 0 8rem}
+}
+@media (min-width:44rem) and (max-width:79.99rem){.descent{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:64rem){
+  body{padding-left:var(--rail);background:repeating-linear-gradient(to bottom,rgba(246,239,223,.4) 0 1px,transparent 1px .75rem) calc(var(--rail) - .875rem) 0/.875rem 100% no-repeat,linear-gradient(to right,var(--bed) var(--rail),var(--chalk) 0)}
+  [id]{scroll-margin-top:0}
+  .rail{position:fixed;inset:0 auto 0 0;width:var(--rail);flex-direction:column;flex-wrap:nowrap;align-items:flex-start;gap:0;padding:1.75rem 2.25rem 1.75rem 1.5rem;z-index:20}
+  .brand{margin-right:0;font-size:1.125rem}
+  .nav{margin-top:clamp(2rem,9vh,5rem);width:100%}
+  .nav ul{flex-direction:column;gap:0}
+  .nav li{border-top:1px solid rgba(246,239,223,.22)}
+  .nav li:last-child{border-bottom:1px solid rgba(246,239,223,.22)}
+  .nav a{display:block;padding-block:.8125rem;font-size:1rem}
+  .rail-cta{display:block;margin-top:auto;padding-block:.5rem}
+  .gauge{display:block;position:absolute;top:0;bottom:0;right:0;width:.875rem;background:repeating-linear-gradient(to bottom,rgba(246,239,223,.4) 0 1px,transparent 1px .75rem);border-left:1px solid rgba(246,239,223,.22)}
+  .plumb{display:none;position:absolute;left:-.375rem;right:0;top:0;height:3px;background:var(--ochre)}
+  .descent li:nth-child(2){margin-top:var(--stair)}
+  .descent li:nth-child(3){margin-top:calc(var(--stair)*2)}
+  .descent li:nth-child(4){margin-top:calc(var(--stair)*3)}
+}
+@media (prefers-reduced-motion:no-preference){
+  .st-loose{animation:drift 4.5s linear 1 forwards}
+  @keyframes drift{to{stroke-dashoffset:calc(-5400px/(70 + var(--i)*9))}}
+  @supports (animation-timeline:scroll()){
+    @media (min-width:44rem) and (max-width:79.99rem){.descent{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:64rem){
+      .plumb{display:block;animation:sink linear both;animation-timeline:scroll(root)}
+      @keyframes sink{from{top:0}to{top:calc(100% - 3px)}}
+    }
+  }
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="rail">
+  <a class="brand" href="#top"><svg class="mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><path d="M3 23.5h22M6 23V6M12 23V11M18 23v-7.5M24 23v-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg><span>Keelson Works</span></a>
+  <nav class="nav" aria-label="Primary"><ul><li><a href="#services">Services</a></li><li><a href="#evidence">Evidence</a></li><li><a href="#method">Method</a></li><li><a href="#insight">Insight</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <a class="rail-cta" href="#book">Book a working session</a>
+  <div class="gauge" aria-hidden="true"><span class="plumb"></span></div>
+</header>
+<main id="main">
+  <section class="band b-hero" id="top">
+    <div class="inner">
+      <p class="descriptor">Engineering knowledge and research operations</p>
+      <h1>Make engineering knowledge outlast the people who made it.</h1>
+      <div class="hero-foot">
+        <p class="lede">Keelson Works helps engineering organisations turn decisions, experiments and hard-won context into a durable record that teams can find, trust and build on.</p>
+        <p class="hero-actions"><a class="btn" data-cta="primary" href="#book">Book a working session</a></p>
+      </div>
+    </div>
+    <svg class="consolidate" viewBox="0 0 1200 320" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<path class="st st-loose" style="--i:0" d="M0 9.7C100 9.7 100 13.7 200 13.7C300 13.7 300 6.2 400 6.2C500 6.2 500 21.9 600 21.9C700 21.9 700 8.9 800 8.9C900 8.9 900 26.6 1000 26.6C1100 26.6 1100 18.5 1200 18.5" fill="none" stroke-width="0.8" stroke-dasharray="6 44 2 66 10 8" vector-effect="non-scaling-stroke"/>
+<path class="st st-loose" style="--i:1" d="M0 41.2C100 41.2 100 32.3 200 32.3C300 32.3 300 55.1 400 55.1C500 55.1 500 42.4 600 42.4C700 42.4 700 49.2 800 49.2C900 49.2 900 49 1000 49C1100 49 1100 58.1 1200 58.1" fill="none" stroke-width="1" stroke-dasharray="16 42 8 50 24 22" vector-effect="non-scaling-stroke"/>
+<path class="st st-loose" style="--i:2" d="M0 71C100 71 100 76.3 200 76.3C300 76.3 300 74.7 400 74.7C500 74.7 500 62.5 600 62.5C700 62.5 700 86.6 800 86.6C900 86.6 900 70.8 1000 70.8C1100 70.8 1100 69.6 1200 69.6" fill="none" stroke-width="1.1" stroke-dasharray="26 40 13 36 39 34" vector-effect="non-scaling-stroke"/>
+<path class="st st-loose" style="--i:3" d="M0 99.1C100 99.1 100 93.1 200 93.1C300 93.1 300 94 400 94C500 94 500 105.9 600 105.9C700 105.9 700 97.8 800 97.8C900 97.8 900 92 1000 92C1100 92 1100 105.3 1200 105.3" fill="none" stroke-width="1.3" stroke-dasharray="36 38 19 23 53 45" vector-effect="non-scaling-stroke"/>
+<path class="st st-loose" style="--i:4" d="M0 125.5C100 125.5 100 131.5 200 131.5C300 131.5 300 134.4 400 134.4C500 134.4 500 123.6 600 123.6C700 123.6 700 131.2 800 131.2C900 131.2 900 134.2 1000 134.2C1100 134.2 1100 138.2 1200 138.2" fill="none" stroke-width="1.5" stroke-dasharray="46 36 25 12 67 53" vector-effect="non-scaling-stroke"/>
+<path class="st st-loose" style="--i:5" d="M0 150.1C100 150.1 100 146.5 200 146.5C300 146.5 300 151 400 151C500 151 500 160.6 600 160.6C700 160.6 700 161.7 800 161.7C900 161.7 900 152.2 1000 152.2C1100 152.2 1100 148.3 1200 148.3" fill="none" stroke-width="1.7" stroke-dasharray="56 34 31 49 81 13" vector-effect="non-scaling-stroke"/>
+<path class="st st-loose" style="--i:6" d="M0 172.9C100 172.9 100 179.1 200 179.1C300 179.1 300 167.2 400 167.2C500 167.2 500 175.7 600 175.7C700 175.7 700 171.3 800 171.3C900 171.3 900 169.5 1000 169.5C1100 169.5 1100 177 1200 177" fill="none" stroke-width="1.8" stroke-dasharray="66 32 36 37 96 21" vector-effect="non-scaling-stroke"/>
+<path class="st st-loose" style="--i:7" d="M0 193.7C100 193.7 100 191.9 200 191.9C300 191.9 300 198.8 400 198.8C500 198.8 500 190.2 600 190.2C700 190.2 700 197.5 800 197.5C900 197.5 900 202 1000 202C1100 202 1100 202.5 1200 202.5" fill="none" stroke-width="2" stroke-dasharray="76 29 42 27 110 28" vector-effect="non-scaling-stroke"/>
+<path class="st st-set" style="--i:8" d="M0 212.6C100 212.6 100 218.6 200 218.6C300 218.6 300 211.9 400 211.9C500 211.9 500 218.3 600 218.3C700 218.3 700 220.5 800 220.5C900 220.5 900 215.7 1000 215.7C1100 215.7 1100 210.8 1200 210.8" fill="none" stroke-width="2.2" vector-effect="non-scaling-stroke"/>
+<path class="st st-set" style="--i:9" d="M0 229.4C100 229.4 100 228.9 200 228.9C300 228.9 300 236.5 400 236.5C500 236.5 500 229.7 600 229.7C700 229.7 700 227.9 800 227.9C900 227.9 900 228.5 1000 228.5C1100 228.5 1100 231.8 1200 231.8" fill="none" stroke-width="2.3" vector-effect="non-scaling-stroke"/>
+<path class="st st-set" style="--i:10" d="M0 244C100 244 100 249.1 200 249.1C300 249.1 300 246.2 400 246.2C500 246.2 500 240.3 600 240.3C700 240.3 700 246.1 800 246.1C900 246.1 900 240.1 1000 240.1C1100 240.1 1100 249.4 1200 249.4" fill="none" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+<path class="st st-set" style="--i:11" d="M0 256.3C100 256.3 100 256.5 200 256.5C300 256.5 300 255 400 255C500 255 500 258.6 600 258.6C700 258.6 700 260.8 800 260.8C900 260.8 900 259.1 1000 259.1C1100 259.1 1100 254.8 1200 254.8" fill="none" stroke-width="2.7" vector-effect="non-scaling-stroke"/>
+<path class="st st-set" style="--i:12" d="M0 266C100 266 100 269.7 200 269.7C300 269.7 300 269.2 400 269.2C500 269.2 500 265.2 600 265.2C700 265.2 700 265 800 265C900 265 900 266.2 1000 266.2C1100 266.2 1100 267 1200 267" fill="none" stroke-width="2.9" vector-effect="non-scaling-stroke"/>
+<path class="st st-set" style="--i:13" d="M0 272.7C100 272.7 100 273.2 200 273.2C300 273.2 300 273.3 400 273.3C500 273.3 500 275.3 600 275.3C700 275.3 700 273.6 800 273.6C900 273.6 900 271.5 1000 271.5C1100 271.5 1100 275.1 1200 275.1" fill="none" stroke-width="3" vector-effect="non-scaling-stroke"/>
+<path class="st st-set" style="--i:14" d="M0 275.8C100 275.8 100 274.7 200 274.7C300 274.7 300 275.1 400 275.1C500 275.1 500 276.2 600 276.2C700 276.2 700 277.3 800 277.3C900 277.3 900 277.2 1000 277.2C1100 277.2 1100 275.2 1200 275.2" fill="none" stroke-width="3.2" vector-effect="non-scaling-stroke"/>
+<path class="st-bed" d="M0 295.3C100 295.3 100 297.7 200 297.7C300 297.7 300 300.7 400 300.7C500 300.7 500 292 600 292C700 292 700 292.8 800 292.8C900 292.8 900 297.4 1000 297.4C1100 297.4 1100 297 1200 297V320H0Z"/>
+</svg>
+  </section>
+  <section class="band b-services" id="services" aria-labelledby="services-h">
+    <div class="inner">
+      <div class="head">
+        <h2 id="services-h">Four service lines</h2>
+        <p>Each engagement is scoped to a working system, not a slide deck.</p>
+      </div>
+      <ol class="layers">
+        <li><svg class="glyph" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="6" width="13" height="10"/><rect x="30" y="6" width="13" height="10"/><rect x="17.5" y="32" width="13" height="10"/><path d="M11.5 16v8h25v-8M24 24v8"/><circle class="gl-accent" cx="24" cy="24" r="2.2" fill="currentColor" stroke="none"/></svg><h3>Knowledge architecture</h3><p>We map where engineering knowledge is created, stored and lost across your organisation. Then we design a structure for it that matches how your teams already work.</p></li>
+        <li><svg class="glyph" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 24h13l9-11h14"/><path d="M18 24l9 11h14" stroke-dasharray="2.5 4"/><circle class="gl-accent" cx="41" cy="13" r="2.6" fill="currentColor" stroke="none"/><circle cx="18" cy="24" r="2.6"/><path d="M5 40h18M5 8h10" opacity=".55"/></svg><h3>Decision records</h3><p>We establish a lightweight practice for recording why significant technical decisions were made. Future teams inherit the reasoning, not only the result.</p></li>
+        <li><svg class="glyph" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M38.5 24a14.5 14.5 0 1 1-4.3-10.3"/><path d="M34.5 6.5v7.5h-7.5"/><path d="M17 24h14M17 19h9M17 29h11"/><circle class="gl-accent" cx="38.5" cy="24" r="2.2" fill="currentColor" stroke="none"/></svg><h3>Research operations</h3><p>We set up the routines, registries and review points that keep experiments reproducible and findings citable. Research stops depending on who remembers it.</p></li>
+        <li><svg class="glyph" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="26" r="4"/><circle cx="40" cy="26" r="4"/><circle cx="24" cy="26" r="4" stroke-dasharray="2 2.7"/><path d="M12 26h8M28 26h8"/><path d="M8 16v-5h32v5" opacity=".55"/><path d="M5 38h38" opacity=".55"/><circle class="gl-accent" cx="24" cy="11" r="2.4" fill="currentColor" stroke="none"/></svg><h3>Continuity audits</h3><p>We test what your organisation would still know if key people moved on tomorrow. You receive a ranked list of gaps and a plan to close them.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="band b-evidence" id="evidence" aria-labelledby="evidence-h">
+    <svg class="seam from-services" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<path class="seam-fill" d="M0 21.7C75 21.7 75 22.8 150 22.8C225 22.8 225 25.2 300 25.2C375 25.2 375 16.4 450 16.4C525 16.4 525 36.9 600 36.9C675 36.9 675 41.1 750 41.1C825 41.1 825 16.7 900 16.7C975 16.7 975 37 1050 37C1125 37 1125 17.3 1200 17.3V0H0Z"/>
+<path class="seam-line" d="M0 39.9C75 39.9 75 50.6 150 50.6C225 50.6 225 38.3 300 38.3C375 38.3 375 41.3 450 41.3C525 41.3 525 42.1 600 42.1C675 42.1 675 37.3 750 37.3C825 37.3 825 37.6 900 37.6C975 37.6 975 38.1 1050 38.1C1125 38.1 1125 46.6 1200 46.6" fill="none" vector-effect="non-scaling-stroke"/>
+<path class="seam-line" d="M0 51.5C75 51.5 75 53.6 150 53.6C225 53.6 225 51.5 300 51.5C375 51.5 375 54.6 450 54.6C525 54.6 525 52.8 600 52.8C675 52.8 675 54.7 750 54.7C825 54.7 825 55.9 900 55.9C975 55.9 975 55.3 1050 55.3C1125 55.3 1125 56.2 1200 56.2" fill="none" vector-effect="non-scaling-stroke"/>
+</svg>
+    <div class="inner">
+      <div class="head">
+        <h2 id="evidence-h">Illustrative evidence</h2>
+        <p>The figures below are fictional and illustrative. They show the kind of outcome we measure, not results from real clients.</p>
+      </div>
+      <ul class="cores">
+        <li><strong>41%</strong><p>less time spent rediscovering past decisions, in an illustrative platform group of 120 engineers.</p></li>
+        <li><strong>9 days</strong><p>median time for a new engineer to make a first informed change, down from an illustrative 23.</p></li>
+        <li><strong>3 in 4</strong><p>experiments reproducible from the written record alone, in an illustrative audit.</p></li>
+      </ul>
+    </div>
+  </section>
+  <section class="band b-method" id="method" aria-labelledby="method-h">
+    <svg class="seam from-evidence" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<path class="seam-fill" d="M0 21.8C75 21.8 75 25.7 150 25.7C225 25.7 225 32.2 300 32.2C375 32.2 375 30.6 450 30.6C525 30.6 525 36.8 600 36.8C675 36.8 675 40.2 750 40.2C825 40.2 825 22.2 900 22.2C975 22.2 975 36.8 1050 36.8C1125 36.8 1125 20.7 1200 20.7V0H0Z"/>
+<path class="seam-line" d="M0 40C75 40 75 52 150 52C225 52 225 41.8 300 41.8C375 41.8 375 48.5 450 48.5C525 48.5 525 42 600 42C675 42 675 36.9 750 36.9C825 36.9 825 40.4 900 40.4C975 40.4 975 38 1050 38C1125 38 1125 48.3 1200 48.3" fill="none" vector-effect="non-scaling-stroke"/>
+<path class="seam-line" d="M0 51.5C75 51.5 75 54.4 150 54.4C225 54.4 225 53.7 300 53.7C375 53.7 375 49 450 49C525 49 525 52.8 600 52.8C675 52.8 675 54.4 750 54.4C825 54.4 825 57.6 900 57.6C975 57.6 975 55.2 1050 55.2C1125 55.2 1125 57.2 1200 57.2" fill="none" vector-effect="non-scaling-stroke"/>
+</svg>
+    <div class="inner">
+      <div class="head">
+        <h2 id="method-h">How an engagement runs</h2>
+      </div>
+      <ol class="descent">
+        <li><span class="step-no" aria-hidden="true">1</span><h3>Survey</h3><p>We read what exists and interview the people who hold the context.</p></li>
+        <li><span class="step-no" aria-hidden="true">2</span><h3>Structure</h3><p>We agree a small set of record types, owners and review points.</p></li>
+        <li><span class="step-no" aria-hidden="true">3</span><h3>Practise</h3><p>We work alongside one team until the routine holds without us.</p></li>
+        <li><span class="step-no" aria-hidden="true">4</span><h3>Hand over</h3><p>We leave the system, the guide and the measures in your hands.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="band b-insight" id="insight" aria-labelledby="insight-h">
+    <svg class="seam from-method" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<path class="seam-fill" d="M0 22C75 22 75 34.3 150 34.3C225 34.3 225 18.9 300 18.9C375 18.9 375 15.2 450 15.2C525 15.2 525 15.4 600 15.4C675 15.4 675 23.2 750 23.2C825 23.2 825 23.3 900 23.3C975 23.3 975 31.2 1050 31.2C1125 31.2 1125 24.6 1200 24.6V0H0Z"/>
+<path class="seam-line" d="M0 40C75 40 75 40.3 150 40.3C225 40.3 225 51.1 300 51.1C375 51.1 375 40.7 450 40.7C525 40.7 525 47.3 600 47.3C675 47.3 675 44.3 750 44.3C825 44.3 825 40.9 900 40.9C975 40.9 975 51.2 1050 51.2C1125 51.2 1125 50.3 1200 50.3" fill="none" vector-effect="non-scaling-stroke"/>
+<path class="seam-line" d="M0 51.6C75 51.6 75 57.1 150 57.1C225 57.1 225 49.5 300 49.5C375 49.5 375 54.2 450 54.2C525 54.2 525 56.1 600 56.1C675 56.1 675 49.1 750 49.1C825 49.1 825 58 900 58C975 58 975 53.5 1050 53.5C1125 53.5 1125 58.4 1200 58.4" fill="none" vector-effect="non-scaling-stroke"/>
+</svg>
+    <div class="inner split">
+      <div>
+        <p class="kicker">Insight</p>
+        <h2 id="insight-h">The half-life of a design decision</h2>
+        <p class="teaser">Most engineering decisions are well understood for about eighteen months. After that, the reasons fade faster than the code. A short essay on what to write down, and when.</p>
+        <p class="meta">Essay, 8 minute read</p>
+      </div>
+      <figure class="plate"><svg class="decay" viewBox="0 0 360 240" role="img" aria-label="Illustrative diagram: context held in memory fades after about eighteen months, while the written record holds and grows.">
+<path class="dg-axis" d="M36 24V200H340" fill="none"/>
+<path class="dg-grid" d="M188 24V200" fill="none"/>
+<path class="dg-memory" d="M36 35.5L40.2 35.6L44.4 35.7L48.7 35.8L52.9 36L57.1 36.1L61.3 36.3L65.6 36.6L69.8 36.8L74 37.1L78.2 37.4L82.4 37.8L86.7 38.2L90.9 38.7L95.1 39.2L99.3 39.9L103.6 40.6L107.8 41.4L112 42.3L116.2 43.4L120.4 44.5L124.7 45.9L128.9 47.4L133.1 49.1L137.3 51L141.6 53.2L145.8 55.5L150 58.2L154.2 61.1L158.4 64.3L162.7 67.8L166.9 71.7L171.1 75.8L175.3 80.2L179.6 84.9L183.8 89.9L188 95.1L192.2 100.5L196.4 106L200.7 111.7L204.9 117.4L209.1 123.2L213.3 128.8L217.6 134.4L221.8 139.8L226 145L230.2 150L234.4 154.7L238.7 159.1L242.9 163.2L247.1 167L251.3 170.6L255.6 173.8L259.8 176.7L264 179.3L268.2 181.7L272.4 183.9L276.7 185.8L280.9 187.5L285.1 189L289.3 190.3L293.6 191.5L297.8 192.6L302 193.5L306.2 194.3L310.4 195L314.7 195.7L318.9 196.2L323.1 196.7L327.3 197.1L331.6 197.5L335.8 197.8L340 198.1" fill="none"/>
+<path class="dg-record" d="M36 52.1H95.1V45.2H162.7V38.3H255.6V33.2H340" fill="none"/>
+<circle class="dg-dot" cx="36" cy="52.1" r="3"/><circle class="dg-dot" cx="95.1" cy="45.2" r="3"/><circle class="dg-dot" cx="162.7" cy="38.3" r="3"/><circle class="dg-dot" cx="255.6" cy="33.2" r="3"/>
+<text class="dg-label dg-strong" x="340" y="52" text-anchor="end">Written record</text>
+<text class="dg-label" x="340" y="146" text-anchor="end">Held in memory</text>
+<text class="dg-label dg-small" x="188" y="16" text-anchor="middle">18 months</text>
+<text class="dg-label dg-small" x="36" y="216" text-anchor="middle">0</text>
+<text class="dg-label dg-small" x="340" y="216" text-anchor="end">36</text>
+<text class="dg-label dg-small" x="188" y="234" text-anchor="middle">Months since decision</text>
+</svg></figure>
+    </div>
+  </section>
+  <section class="band b-book" id="book" aria-labelledby="book-h">
+    <svg class="seam from-insight" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<path class="seam-fill" d="M0 22.2C75 22.2 75 42.9 150 42.9C225 42.9 225 37.7 300 37.7C375 37.7 375 31.8 450 31.8C525 31.8 525 26 600 26C675 26 675 38.2 750 38.2C825 38.2 825 24.5 900 24.5C975 24.5 975 25.6 1050 25.6C1125 25.6 1125 28.5 1200 28.5V0H0Z"/>
+<path class="seam-line" d="M0 40.1C75 40.1 75 44.6 150 44.6C225 44.6 225 44.5 300 44.5C375 44.5 375 49 450 49C525 49 525 36.6 600 36.6C675 36.6 675 51.8 750 51.8C825 51.8 825 41.5 900 41.5C975 41.5 975 48.4 1050 48.4C1125 48.4 1125 36.2 1200 36.2" fill="none" vector-effect="non-scaling-stroke"/>
+<path class="seam-line" d="M0 51.6C75 51.6 75 49.8 150 49.8C225 49.8 225 55.4 300 55.4C375 55.4 375 49.4 450 49.4C525 49.4 525 49.4 600 49.4C675 49.4 675 53.8 750 53.8C825 53.8 825 58.3 900 58.3C975 58.3 975 51.7 1050 51.7C1125 51.7 1125 49.7 1200 49.7" fill="none" vector-effect="non-scaling-stroke"/>
+</svg>
+    <div class="inner">
+      <h2 id="book-h">Book a working session</h2>
+      <p class="book-p">A working session is ninety minutes with two of our practitioners and your own material. You leave with a first map of where knowledge is at risk.</p>
+      <div class="contact" id="contact">
+        <h3>Contact</h3>
+        <p><a href="mailto:sessions@example.com">sessions@example.com</a></p>
+        <p><a href="tel:+442079460000">020 7946 0000</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+  <footer class="bed">
+    <span class="brand"><svg class="mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><path d="M3 23.5h22M6 23V6M12 23V11M18 23v-7.5M24 23v-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg><span>Keelson Works</span></span>
+    <p>Keelson Works is a fictional firm created for a design study.</p>
+  </footer>
+</body>
+</html>

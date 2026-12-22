@@ -1,0 +1,31 @@
+{
+  "brief": "enterprise",
+  "variant": "v2-refined",
+  "level": "refined conventional",
+  "concept": "No concept beyond refinement: the same conventional structure as v1 with a deliberate type scale, spacing rhythm, restrained palette and complete interaction states.",
+  "emotional_objective": [
+    "confidence",
+    "trust",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "Identical section order and patterns to v1 (centred hero, four cards, three statistics, four steps, insight split, call-to-action band); section heads left-aligned; sticky translucent header on wide viewports.",
+    "typography": "system-ui sans; fluid clamp() scale with tightened tracking on display sizes, balanced headline wrapping, tabular figures, uppercase tracked eyebrows.",
+    "colour": "Warm off-white, ink blue-black, cool grey text, one deep teal accent; hairline borders.",
+    "imagery": "Shared SVG set in teal; diagram in a bordered white panel.",
+    "motion": "Short transitions on links, buttons and card hover lift; smooth anchor scrolling; all removed under reduced motion.",
+    "rhythm": "Fluid section padding (clamp 56-104 px); hairline separators; one tinted band for evidence.",
+    "signature_moment": "None."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "System font stacks only: the rendered face depends on the capture machine (Inter, Bitstream Charter and JetBrains Mono resolved in the creator environment); other machines will substitute.",
+    "The insight teaser has no onward link (no essay page exists in a single-file stimulus), so the \"read the essay\" task ends at the teaser.",
+    "The booking action ends at a mailto link and a telephone link; there is no form.",
+    "Card hover lift is decorative: cards are not links.",
+    "Service card heading \"Knowledge architecture\" wraps to two lines at 1440 px, so card headings do not share a baseline."
+  ],
+  "creator": "team I (lab creator, enterprise brief)",
+  "created": "2026-12-19"
+}

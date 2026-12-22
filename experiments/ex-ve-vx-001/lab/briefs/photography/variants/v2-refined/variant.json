@@ -1,0 +1,35 @@
+{
+  "brief": "photography",
+  "variant": "v2-refined",
+  "level": "refined conventional",
+  "concept": "No concept: the same conventional structure as v1 (identical DOM), refined in type scale, spacing rhythm, palette and interaction states.",
+  "emotional_objective": [
+    "stillness",
+    "patience",
+    "attentiveness",
+    "quiet gravity"
+  ],
+  "traits": {
+    "composition": "76rem container; hero as 5/7 text-image split; 3-column card grid; statement/about as 4/8 label-body rows under hairlines; enquiry in a tinted panel.",
+    "typography": "System sans; scale 0.8125/0.97/1.0625/1.25/1.5/1.75/clamp(2.5-4rem); weights 500-650; negative tracking on headings; tabular numerals for years.",
+    "colour": "Warm paper #f6f4ef, ink #1b1a18, muted #5c5953, single deep green accent #27433f, panel #ebe7dd.",
+    "imagery": "Uncropped 3:2 images with 2px radius; hero image has a soft shadow.",
+    "motion": "0.2-0.6s transitions on nav underline, button, card image scale 1.03 on hover; all removed under reduced motion.",
+    "rhythm": "Section padding clamp(3rem,7vw,5.5rem); 3rem/2rem grid gaps; hairline rules open each section.",
+    "signature_moment": "None (by design)."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Hero image still repeats a grid image.",
+    "Sticky header is dropped below 38rem rather than condensed.",
+    "Card hover scale implies clickability although cards are not links.",
+    "Photographs are generative inline SVG, not photographs; they read as illustration at large sizes (flat silhouettes, visible feTurbulence grain). Same sources in every variant.",
+    "System font stacks only; in the lab renderer the serif stack resolved to a Times-like face (Liberation Serif) and the sans stack to Inter, so typeface character is renderer-dependent.",
+    "Series have no detail view (single-file contract); 'find a series' ends at an in-page anchor."
+  ],
+  "creator": "Team I (lab creator, AI: Anthropic Claude subagent)",
+  "created": "2026-12-19",
+  "order_changes": "On screens under 60rem the hero image is visually placed before the hero text (CSS order); DOM order unchanged.",
+  "image_treatment": "uncropped"
+}

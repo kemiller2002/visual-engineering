@@ -1,0 +1,395 @@
+{
+ "evaluator": "N2",
+ "ratings": [
+  {
+   "id": "S-443B18",
+   "overall": 7
+  },
+  {
+   "id": "S-3D25F2",
+   "overall": 5
+  },
+  {
+   "id": "S-3E09C8",
+   "overall": 7
+  },
+  {
+   "id": "S-74B9D7",
+   "overall": 7
+  },
+  {
+   "id": "S-44DCB6",
+   "overall": 6
+  },
+  {
+   "id": "S-B717E7",
+   "overall": 6
+  },
+  {
+   "id": "S-D23B19",
+   "overall": 6
+  },
+  {
+   "id": "S-FE05B5",
+   "overall": 7
+  },
+  {
+   "id": "S-4BD688",
+   "overall": 8
+  },
+  {
+   "id": "S-4919AF",
+   "overall": 6
+  },
+  {
+   "id": "S-49C639",
+   "overall": 8
+  },
+  {
+   "id": "S-ACCFA9",
+   "overall": 4
+  },
+  {
+   "id": "S-C3DDF4",
+   "overall": 4
+  },
+  {
+   "id": "S-06A5C6",
+   "overall": 8
+  },
+  {
+   "id": "S-A04726",
+   "overall": 7
+  },
+  {
+   "id": "S-1804DD",
+   "overall": 7
+  },
+  {
+   "id": "S-BAF00C",
+   "overall": 6
+  },
+  {
+   "id": "S-D131E5",
+   "overall": 6
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-3E09C8",
+   "right": "S-44DCB6",
+   "choice": "left",
+   "reason": "Chosen page: lantern-beam hero and stepped artefact list give more mystery."
+  },
+  {
+   "pair": 2,
+   "left": "S-D23B19",
+   "right": "S-74B9D7",
+   "choice": "right",
+   "reason": "Chosen page: serif titles and varied image proportions feel quieter than the uniform sans grid."
+  },
+  {
+   "pair": 3,
+   "left": "S-3D25F2",
+   "right": "S-D131E5",
+   "choice": "right",
+   "reason": "Chosen page: teal palette with ruled evidence figures is calmer than the bright blue template."
+  },
+  {
+   "pair": 4,
+   "left": "S-3E09C8",
+   "right": "S-443B18",
+   "choice": "left",
+   "reason": "Both stimuli are byte-identical images; choice is arbitrary."
+  },
+  {
+   "pair": 5,
+   "left": "S-443B18",
+   "right": "S-B717E7",
+   "choice": "left",
+   "reason": "Chosen page: lantern-beam hero and stepped artefact list give more mystery."
+  },
+  {
+   "pair": 6,
+   "left": "S-74B9D7",
+   "right": "S-4919AF",
+   "choice": "left",
+   "reason": "Chosen page: serif titles and varied image proportions feel quieter than the uniform sans grid."
+  },
+  {
+   "pair": 7,
+   "left": "S-4919AF",
+   "right": "S-C3DDF4",
+   "choice": "left",
+   "reason": "Chosen page: warm paper background and left-aligned hero look more considered than the centred white template."
+  },
+  {
+   "pair": 8,
+   "left": "S-1804DD",
+   "right": "S-BAF00C",
+   "choice": "left",
+   "reason": "Chosen page: the fading-sentence \"held in memory\" demonstration and numbered editorial layout show the idea."
+  },
+  {
+   "pair": 9,
+   "left": "S-06A5C6",
+   "right": "S-A04726",
+   "choice": "left",
+   "reason": "Chosen page: serif headline beside a decay chart and ruled service grid look most credible."
+  },
+  {
+   "pair": 10,
+   "left": "S-06A5C6",
+   "right": "S-D131E5",
+   "choice": "left",
+   "reason": "Chosen page: serif headline beside a decay chart and ruled service grid look most credible."
+  },
+  {
+   "pair": 11,
+   "left": "S-4BD688",
+   "right": "S-FE05B5",
+   "choice": "left",
+   "reason": "Chosen page: large full-width series images with numbered index and dark statement band."
+  },
+  {
+   "pair": 12,
+   "left": "S-4BD688",
+   "right": "S-74B9D7",
+   "choice": "left",
+   "reason": "Chosen page: large full-width series images with numbered index and dark statement band."
+  },
+  {
+   "pair": 13,
+   "left": "S-3E09C8",
+   "right": "S-ACCFA9",
+   "choice": "left",
+   "reason": "Chosen page: lantern-beam hero and stepped artefact list give more mystery."
+  },
+  {
+   "pair": 14,
+   "left": "S-3D25F2",
+   "right": "S-A04726",
+   "choice": "right",
+   "reason": "Chosen page: the fading-sentence \"held in memory\" demonstration and numbered editorial layout show the idea."
+  },
+  {
+   "pair": 15,
+   "left": "S-3D25F2",
+   "right": "S-1804DD",
+   "choice": "right",
+   "reason": "Chosen page: the fading-sentence \"held in memory\" demonstration and numbered editorial layout show the idea."
+  },
+  {
+   "pair": 16,
+   "left": "S-A04726",
+   "right": "S-1804DD",
+   "choice": "left",
+   "reason": "Both stimuli are byte-identical images; choice is arbitrary."
+  },
+  {
+   "pair": 17,
+   "left": "S-443B18",
+   "right": "S-44DCB6",
+   "choice": "left",
+   "reason": "Chosen page: lantern-beam hero and stepped artefact list give more mystery."
+  },
+  {
+   "pair": 18,
+   "left": "S-06A5C6",
+   "right": "S-3D25F2",
+   "choice": "left",
+   "reason": "Chosen page: serif headline beside a decay chart and ruled service grid look most credible."
+  },
+  {
+   "pair": 19,
+   "left": "S-D23B19",
+   "right": "S-C3DDF4",
+   "choice": "left",
+   "reason": "Chosen page: warm paper background and left-aligned hero look more considered than the centred white template."
+  },
+  {
+   "pair": 20,
+   "left": "S-1804DD",
+   "right": "S-06A5C6",
+   "choice": "right",
+   "reason": "Chosen page: serif headline beside a decay chart and ruled service grid look most credible."
+  },
+  {
+   "pair": 21,
+   "left": "S-4919AF",
+   "right": "S-4BD688",
+   "choice": "right",
+   "reason": "Chosen page: large full-width series images with numbered index and dark statement band."
+  },
+  {
+   "pair": 22,
+   "left": "S-44DCB6",
+   "right": "S-49C639",
+   "choice": "right",
+   "reason": "Chosen page: teal hero with gold italic title and clear status pills on each artefact row."
+  },
+  {
+   "pair": 23,
+   "left": "S-FE05B5",
+   "right": "S-4919AF",
+   "choice": "left",
+   "reason": "Chosen page: serif titles and varied image proportions feel quieter than the uniform sans grid."
+  },
+  {
+   "pair": 24,
+   "left": "S-B717E7",
+   "right": "S-49C639",
+   "choice": "right",
+   "reason": "Chosen page: teal hero with gold italic title and clear status pills on each artefact row."
+  },
+  {
+   "pair": 25,
+   "left": "S-3E09C8",
+   "right": "S-49C639",
+   "choice": "right",
+   "reason": "Chosen page: teal hero with gold italic title and clear status pills on each artefact row."
+  },
+  {
+   "pair": 26,
+   "left": "S-443B18",
+   "right": "S-49C639",
+   "choice": "right",
+   "reason": "Chosen page: teal hero with gold italic title and clear status pills on each artefact row."
+  },
+  {
+   "pair": 27,
+   "left": "S-74B9D7",
+   "right": "S-C3DDF4",
+   "choice": "left",
+   "reason": "Chosen page: serif titles and varied image proportions feel quieter than the uniform sans grid."
+  },
+  {
+   "pair": 28,
+   "left": "S-D23B19",
+   "right": "S-4919AF",
+   "choice": "left",
+   "reason": "Both stimuli are byte-identical images; choice is arbitrary."
+  },
+  {
+   "pair": 29,
+   "left": "S-A04726",
+   "right": "S-D131E5",
+   "choice": "left",
+   "reason": "Chosen page: the fading-sentence \"held in memory\" demonstration and numbered editorial layout show the idea."
+  },
+  {
+   "pair": 30,
+   "left": "S-74B9D7",
+   "right": "S-FE05B5",
+   "choice": "left",
+   "reason": "Both stimuli are byte-identical images; choice is arbitrary."
+  },
+  {
+   "pair": 31,
+   "left": "S-FE05B5",
+   "right": "S-C3DDF4",
+   "choice": "left",
+   "reason": "Chosen page: serif titles and varied image proportions feel quieter than the uniform sans grid."
+  },
+  {
+   "pair": 32,
+   "left": "S-ACCFA9",
+   "right": "S-49C639",
+   "choice": "right",
+   "reason": "Chosen page: teal hero with gold italic title and clear status pills on each artefact row."
+  },
+  {
+   "pair": 33,
+   "left": "S-FE05B5",
+   "right": "S-D23B19",
+   "choice": "left",
+   "reason": "Chosen page: serif titles and varied image proportions feel quieter than the uniform sans grid."
+  },
+  {
+   "pair": 34,
+   "left": "S-ACCFA9",
+   "right": "S-443B18",
+   "choice": "right",
+   "reason": "Chosen page: lantern-beam hero and stepped artefact list give more mystery."
+  },
+  {
+   "pair": 35,
+   "left": "S-C3DDF4",
+   "right": "S-4BD688",
+   "choice": "right",
+   "reason": "Chosen page: large full-width series images with numbered index and dark statement band."
+  },
+  {
+   "pair": 36,
+   "left": "S-D131E5",
+   "right": "S-1804DD",
+   "choice": "right",
+   "reason": "Chosen page: the fading-sentence \"held in memory\" demonstration and numbered editorial layout show the idea."
+  },
+  {
+   "pair": 37,
+   "left": "S-3D25F2",
+   "right": "S-BAF00C",
+   "choice": "right",
+   "reason": "Chosen page: teal palette with ruled evidence figures is calmer than the bright blue template."
+  },
+  {
+   "pair": 38,
+   "left": "S-A04726",
+   "right": "S-BAF00C",
+   "choice": "left",
+   "reason": "Chosen page: the fading-sentence \"held in memory\" demonstration and numbered editorial layout show the idea."
+  },
+  {
+   "pair": 39,
+   "left": "S-BAF00C",
+   "right": "S-06A5C6",
+   "choice": "right",
+   "reason": "Chosen page: serif headline beside a decay chart and ruled service grid look most credible."
+  },
+  {
+   "pair": 40,
+   "left": "S-B717E7",
+   "right": "S-3E09C8",
+   "choice": "right",
+   "reason": "Chosen page: lantern-beam hero and stepped artefact list give more mystery."
+  },
+  {
+   "pair": 41,
+   "left": "S-B717E7",
+   "right": "S-ACCFA9",
+   "choice": "left",
+   "reason": "Chosen page: bordered artefact cards with dot status labels scan more clearly than the generic purple sans page."
+  },
+  {
+   "pair": 42,
+   "left": "S-D131E5",
+   "right": "S-BAF00C",
+   "choice": "left",
+   "reason": "Both stimuli are byte-identical images; choice is arbitrary."
+  },
+  {
+   "pair": 43,
+   "left": "S-ACCFA9",
+   "right": "S-44DCB6",
+   "choice": "right",
+   "reason": "Chosen page: bordered artefact cards with dot status labels scan more clearly than the generic purple sans page."
+  },
+  {
+   "pair": 44,
+   "left": "S-4BD688",
+   "right": "S-D23B19",
+   "choice": "left",
+   "reason": "Chosen page: large full-width series images with numbered index and dark statement band."
+  },
+  {
+   "pair": 45,
+   "left": "S-44DCB6",
+   "right": "S-B717E7",
+   "choice": "left",
+   "reason": "Both stimuli are byte-identical images; choice is arbitrary."
+  }
+ ],
+ "notes": "The 18 stimuli contain only 9 distinct designs: six pairs of ids have byte-identical image files in all three views (S-443B18=S-3E09C8, S-44DCB6=S-B717E7, S-74B9D7=S-FE05B5, S-D23B19=S-4919AF, S-A04726=S-1804DD, S-BAF00C=S-D131E5; found by checksum after noticing they looked the same). Identical ids were given identical ratings, and the 6 pairs that compare identical ids (pairs 4, 16, 28, 30, 42, 45) were forced to 'left' arbitrarily and carry no preference. All 54 images were viewed once for rating; for the pair phase I judged from those viewings and did not reopen the files a second time. Pair choices are fully consistent with the ratings (no intransitivity). Full-page images were seen downscaled, so small text was judged for layout, not legibility. Motion/interaction not assessed."
+}

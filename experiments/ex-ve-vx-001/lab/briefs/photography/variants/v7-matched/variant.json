@@ -1,0 +1,24 @@
+{
+ "brief": "photography",
+ "variant": "v7-matched",
+ "level": "effort-matched conventional",
+ "creator": "fresh AI agent, hypothesis-blind (RR-VE-VX-2026-0F03)",
+ "cycles_allowed": 5,
+ "creator_notes": {
+  "cycles_used": 5,
+  "started_utc": "2026-12-22T17:55:16Z",
+  "ended_utc": "2026-12-22T17:59:18Z",
+  "design_summary": "A quiet gallery-wall page: warm paper ground, a large serif name set over a surveyor's-level horizon rule, and the six series shown as large 3:2 plates that alternate sides with numbered captions, preceded by a jump index. The statement and the enquiry sit on deep night-blue bands, with the e-mail address as the single amber accent. System serif/sans stacks only; the client's SVG photographs are reused unchanged.",
+  "known_weaknesses": [
+   "Typography depends on system serif fallbacks (Iowan/Palatino/Georgia), so the character of the headings varies by platform.",
+   "Desktop statement band leaves the right third empty and the second, short paragraph looks light beside the first.",
+   "On phones the six plates are a uniform single-column stack with no variation in rhythm.",
+   "The sticky header on desktop is plain; the nav wraps to its own row on phones and is not sticky there.",
+   "200% text was tested by doubling the root font size, not with real browser zoom settings; contrast was calculated by hand for the palette, not tool-audited.",
+   "The seven SVG photographs use heavy turbulence filters, which may paint slowly on low-end devices."
+  ],
+  "content_order_changes": [
+   "None to section or item order. Additions only: a series index (each series title and years repeated as jump links) above the plates, and a secondary 'Series' link beside the primary call to action."
+  ]
+ }
+}

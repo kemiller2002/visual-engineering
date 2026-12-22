@@ -1,0 +1,143 @@
+{
+  "instrument": "Visual Excellence Index (VEI) \u2014 provisional v0.1",
+  "status": "experimental research construct; unvalidated; no human reliability data",
+  "scale": {
+    "type": "ordinal",
+    "points": [
+      {
+        "score": 0,
+        "label": "poor"
+      },
+      {
+        "score": 1,
+        "label": "acceptable"
+      },
+      {
+        "score": 2,
+        "label": "competent"
+      },
+      {
+        "score": 3,
+        "label": "professional"
+      },
+      {
+        "score": 4,
+        "label": "exceptional"
+      },
+      {
+        "score": 5,
+        "label": "award-calibre"
+      }
+    ],
+    "note": "Anchors are written for 0-1 (low), 2-3 (mid) and 4-5 (high); the evaluator chooses within the band. 'NA' is required when a dimension cannot be assessed from the material shown."
+  },
+  "dimensions": [
+    {
+      "id": "impact",
+      "definition": "Immediate visual and conceptual force of the opening view.",
+      "anchor_low": "Nothing draws the eye; opening is inert or confusing.",
+      "anchor_mid": "A clear, correct opening with an identifiable focal point; unremarkable.",
+      "anchor_high": "A commanding opening whose focal idea is unmistakable and specific to this subject."
+    },
+    {
+      "id": "originality",
+      "definition": "Distance from stock patterns for this kind of site, where the difference serves the brief.",
+      "anchor_low": "Indistinguishable from a template; or different only by error.",
+      "anchor_mid": "Conventional structure with some considered particulars.",
+      "anchor_high": "A composition or idea not predictable from the category, clearly intentional and in service of the content."
+    },
+    {
+      "id": "art_direction",
+      "definition": "Presence of one governing idea that composition, type, colour and imagery all obey.",
+      "anchor_low": "No governing idea; elements chosen independently.",
+      "anchor_mid": "A consistent style, but a style rather than an idea.",
+      "anchor_high": "A stated or evident concept from which the main decisions visibly follow."
+    },
+    {
+      "id": "craftsmanship",
+      "definition": "Precision of execution: alignment, spacing, cropping, states, edge cases.",
+      "anchor_low": "Visible misalignment, collisions, clipped or orphaned elements.",
+      "anchor_mid": "Tidy; no errors visible at normal inspection.",
+      "anchor_high": "Deliberate optical decisions visible on close inspection; no loose detail found."
+    },
+    {
+      "id": "emotional_fit",
+      "definition": "Match between the feeling the page produces (as judged by this evaluator) and the brief's stated emotional objective.",
+      "anchor_low": "Tone contradicts or ignores the objective.",
+      "anchor_mid": "Tone is compatible with the objective.",
+      "anchor_high": "Tone is specific to, and intensifies, the objective."
+    },
+    {
+      "id": "distinctiveness",
+      "definition": "How easily this page would be told apart from others of its category (an evaluator judgment; NOT measured memorability).",
+      "anchor_low": "Interchangeable with many others.",
+      "anchor_mid": "Some recognisable particulars.",
+      "anchor_high": "One or more elements an evaluator could describe from memory to identify it."
+    },
+    {
+      "id": "coherence",
+      "definition": "Whether all parts read as one work across the whole page.",
+      "anchor_low": "Sections look like different sites.",
+      "anchor_mid": "Consistent tokens and components.",
+      "anchor_high": "Variation and consistency are both controlled: sections differ on purpose and still belong together."
+    },
+    {
+      "id": "typography",
+      "definition": "Typeface use, scale, measure, spacing, hierarchy and voice.",
+      "anchor_low": "Hierarchy unclear, uncomfortable measure or spacing.",
+      "anchor_mid": "Clear hierarchy, readable.",
+      "anchor_high": "Type carries voice and structure; scale, measure and spacing are evidently tuned."
+    },
+    {
+      "id": "composition",
+      "definition": "Arrangement of mass, space, alignment and scale within and across views.",
+      "anchor_low": "Crowded or arbitrary; no controlled relationships.",
+      "anchor_mid": "Orderly grid, balanced.",
+      "anchor_high": "Space and scale are used actively (tension, rest, emphasis) and survive at both viewports."
+    },
+    {
+      "id": "imagery",
+      "definition": "Quality, treatment and role of images/graphics.",
+      "anchor_low": "Imagery is filler or damaged.",
+      "anchor_mid": "Imagery is relevant and cleanly presented.",
+      "anchor_high": "Imagery is treated as part of the idea (crop, scale, light, relation to type)."
+    },
+    {
+      "id": "narrative",
+      "definition": "Sequence and pacing down the page: does it build, vary and resolve.",
+      "anchor_low": "Sections in arbitrary order; monotone.",
+      "anchor_mid": "Logical order.",
+      "anchor_high": "A felt progression with variation in scale/density and a resolved ending."
+    },
+    {
+      "id": "responsiveness",
+      "definition": "Quality of the mobile view relative to desktop as a designed adaptation.",
+      "anchor_low": "Mobile is broken or merely shrunk.",
+      "anchor_mid": "Mobile is a correct stack.",
+      "anchor_high": "Mobile is recomposed with the concept intact."
+    },
+    {
+      "id": "interaction",
+      "definition": "Quality of interactive behaviour and motion. NOT assessable from static captures.",
+      "anchor_low": null,
+      "anchor_mid": null,
+      "anchor_high": null
+    }
+  ],
+  "composite": "none by default. Dimensions are reported separately with rater disagreement. Any composite must state its weights and a weight-sensitivity analysis.",
+  "gates": {
+    "independent_of_scores": true,
+    "list": [
+      "accessibility",
+      "functional completion",
+      "usable navigation",
+      "performance"
+    ],
+    "rule": "A stimulus failing any gate has no unqualified VEI result; scores are reported with the failure."
+  },
+  "prohibitions": [
+    "never reward animation, negative space, novelty or complexity mechanically",
+    "no style is prescribed by any anchor",
+    "AI ratings are labelled AI and are not human perception"
+  ]
+}

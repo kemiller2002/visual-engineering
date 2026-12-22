@@ -1,0 +1,109 @@
+{
+  "replicate": "B-r1",
+  "round": 2,
+  "findings": [
+    {
+      "finding_id": "F-01",
+      "classification": "defect",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Reproduced by measurement at 390 px with html font-size 200 %: description column 99 px wide, 'Rebind', 'Answer', 'boards' and 'Invoices' each rendered across two lines. Whether descriptions drop to their own line on phone at enlarged text is an open decision in art-direction section 9.",
+      "experiments": [
+        {
+          "id": "e1",
+          "change": "Narrow layout only: .track becomes an inline-size query container (reset to normal at >= 860 px), and when it is narrower than 16rem each stint row becomes two lines: time at left and duration flush right on line one, the description across the full width on line two (row padding 0.3rem). DOM order unchanged. A container query in rem was used because it responds to the root font size; a media query in em would not respond to a stylesheet-set root size.",
+          "render_before": "runs/B-r1/work/renders/r2-before (m-text200-receipt.png)",
+          "render_after": "runs/B-r1/work/renders/r2-e1 (m-text200-receipt.png)",
+          "verification": "Per-word client-rect test on each .what at 390 px / 200 %: words broken across lines 4 -> 0; .what width 99 -> 358 px; row heights 164/164/315/114 -> 118/118/168/118 px; scrollWidth 390; li textContent still reads time, description, duration. The rule also applies at 390 px / 150 % (container 14.9rem), where nothing was broken before; descriptions there now take one line each instead of two or three. At 390 px and 320 px default text the three-column row is unchanged; the six standard renders are byte-identical to r2-before (the helper's 200 % render shows only the fold above the receipt). Desktop at 200 % text unchanged (bar positions identical). At 195 px / 200 % broken words 12 -> 0, though that viewport still scrolls sideways (scrollWidth 302) as it did before. Self-check all_pass.",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    },
+    {
+      "finding_id": "F-02",
+      "classification": "defect",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Reproduced: at 768 px the strip is 768 wide, the receipt 544 (x 16-560), the button 736; at 600 px 600 / 544 / 568. Accepted in part. The strip half of the proposed fix was tried and reverted because it changes a fixed decision; the button half was kept. The strip/receipt width difference at 577-859 px therefore remains: I found no fix that keeps both the edge-to-edge strip (fixed) and the receipt's 34rem cap (round 1, e4, which answered an earlier finding about 400-560 px gaps inside the rows).",
+      "experiments": [
+        {
+          "id": "e2",
+          "change": ".strip { max-width: calc(34rem + 2 * margin) } so the strip overhangs the receipt by one margin each side at every narrow width.",
+          "render_before": "runs/B-r1/work/renders/r2-e1/w768-fold.png",
+          "render_after": "runs/B-r1/work/renders/r2-e2/w768-fold.png",
+          "verification": "Boxes at 600/768/859 px: strip 0-576, last bar ends 558, receipt/Total rule end 560 (expected coincidence observed); 390 px and desktop byte-identical. But in the 768 px screenshot the strip touches the left screen edge and stops at x=576 with 192 px of paper to its right: it is no longer edge to edge, and 17:00 is no longer the right edge of the screen. Art-direction 2.5 applies the phone composition to every width under 860 px and section 9 fixes the 'horizontal edge-to-edge strip on phone'.",
+          "result": "broke something else",
+          "kept": false,
+          "rejected_variant_file": "runs/B-r1/work/rejected-variants/r2-e2.html"
+        },
+        {
+          "id": "e3",
+          "change": ".get { max-width: 34rem } (the text measure). No effect at <= 576 px or on desktop, where the button is sized to its label.",
+          "render_before": "runs/B-r1/work/renders/r2-e1/w768-fold.png",
+          "render_after": "runs/B-r1/work/renders/r2-e3/w768-fold.png",
+          "verification": "Button width 568 -> 544 at 600 px, 736 -> 544 at 768 px, 827 -> 544 at 859 px, equal to the receipt and paragraph column (x 16-560); 358 at 390 px and 205 at 1440 px unchanged. In the 768 px screenshot the button reads as a button on the text column, and the strip is now the only element that leaves the column. The six standard renders are byte-identical to e1. Self-check all_pass.",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    },
+    {
+      "finding_id": "F-03",
+      "classification": "preference",
+      "reproduced": true,
+      "decision": "reject",
+      "decision_reason": "Measured as described (first bar starts x=9.75, last ends 377.8, margins at 16/374). Insetting the strip to the margins would remove the edge-to-edge strip, a fixed decision, and the bar offsets are the true 2.5 % and 96.875 % positions of 09:12 and 16:45 on a 09:00-17:00 axis, also fixed. Not tried.",
+      "experiments": []
+    },
+    {
+      "finding_id": "F-04",
+      "classification": "preference",
+      "reproduced": true,
+      "decision": "reject",
+      "decision_reason": "Seen as described (button bottom y=446, Total row bottom y=806). The empty lower left is specified ('Leave it empty', 'Blank means left alone', a fixed consequence), and the critic recommends no experiment. Not tried.",
+      "experiments": []
+    },
+    {
+      "finding_id": "F-05",
+      "classification": "risk",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Reproduced: link boxes 29.2 px tall at 390 px, 'Price' 29 x 29.2. Mitigated in height only, since the brief says many arrive on a phone and the change is small. Width was left alone ('Price' is still 29 px wide with 16 px gaps): widening the hit areas would need horizontal padding that changes the focus outline's shape and spacing. Whether taps improve needs real devices and people.",
+      "experiments": [
+        {
+          "id": "e4",
+          "change": "Narrow layout: .links a padding-block from 0.3rem to max(0.3rem, (44px - 1.4em) / 2), so the target is 44 px tall at default text and no taller than before at enlarged text; .links padding-block 0.5rem -> 0.375rem to take back part of the added height while leaving room for the focus outline. Desktop link padding explicitly kept at 0.3rem.",
+          "render_before": "runs/B-r1/work/renders/r2-e3",
+          "render_after": "runs/B-r1/work/renders/r2-e4 (mobile-fold.png, m-focus-nav1.png)",
+          "verification": "390 px: link boxes 29.2 -> 44.0 px tall, widths and type size unchanged; nav row 45.4 -> 56 px; h1 and everything below move down 10.6 px; the first view still shows name, opening line, button, whole strip, all five receipt lines and the start of How it works. Focus outline on the first link is fully on screen (y 0-56) and clear of the name. At 200 % text link height stays 58.4 px and the nav is 8 px shorter. Desktop renders byte-identical; desktop links 32 px as before. scrollWidth 390. Self-check all_pass. The nav row is 56 px against the specification's 'about 44 px' (outside the +-25 % allowance by 1 px).",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    }
+  ],
+  "unprompted_changes": [],
+  "drift_check": "Compared r2-before with r2-after. desktop-fold, desktop-full and desktop-reduced-motion-fold are byte-identical, so the vertical track, the single accent, the refusal paragraph, the Price block and the empty lower left are untouched. On phone the only default-state difference is the navigation row, 10.6 px taller; I looked at mobile-fold and mobile-full and the strip, bars and receipt are the same, lower by that amount, with the whole signature still inside the first view. The other kept changes show only at 200 %/150 % text on phone (receipt descriptions on their own line) and at 577-859 px (button held to the text measure). The focus outline, the accent-once rule and the arrival marker are unchanged in style. The page has not become more ordinary. The one change that would have weakened the concept (capping the strip, e2) was reverted.",
+  "counts": {
+    "findings": 5,
+    "accepted": 3,
+    "rejected": 2,
+    "deferred": 0,
+    "not_reproduced": 0,
+    "experiments": 4,
+    "kept": 3,
+    "reverted": 1
+  },
+  "remaining_known_issues": [
+    "F-02 is only partly fixed: at 577-859 px the strip is still full-bleed (768 px at 768) over a receipt capped at 544 px, because the edge-to-edge strip is a fixed decision. A second critic should review this rejection of the strip half.",
+    "F-05: navigation targets are 44 px tall but 'Price' is still 29 px wide; tap accuracy is untested.",
+    "In the stacked receipt state (phone, text above about 140 %) the visual order is time, duration, description while the document order is time, description, duration.",
+    "At 195 px wide with 200 % text the page still scrolls sideways (scrollWidth 302), as before this round; outside the contract's named conditions.",
+    "The container-query rule needs a browser with size container queries; without it the receipt falls back to the previous three-column behaviour. Checked in Chromium only.",
+    "Carried over from round 1: bar drift at narrower desktop widths with 200 % text; 'Get Hobnail' has no control and lands part-way down the viewport; forced-colours mode unchecked."
+  ]
+}

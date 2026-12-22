@@ -1,0 +1,30 @@
+{
+  "brief": "occult",
+  "variant": "v5-ablation-motion-or-composition",
+  "level": "ablation",
+  "concept": "As v3-concept-a.",
+  "emotional_objective": [
+    "mystery",
+    "anticipation",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "Thirteen-column grid used literally: section labels in columns 1-4, text from column 5; the five artefacts descend a staircase across the columns (visible hairlines) toward the last columns, where the fifth, withheld artefact is the only one lit; hero is text left, cropped wheel right.",
+    "typography": "One serif family throughout; very large roman/italic two-line title; everything structural (nav, section labels, statuses) in small letterspaced capitals so headings behave as catalogue labels and the prose carries the weight.",
+    "colour": "Near-black blue ink, bone text, a single lamp amber reserved for the gap, the withheld artefact, open statuses and calls to action.",
+    "imagery": "Shared asset set: calendar wheel (13 divisions, one open), five sigils, order mark; plus a thirteen-mark counting rule (one mark replaced by an amber dot, position changes per section) and feTurbulence grain.",
+    "motion": "REMOVED: no animations, no transitions, no smooth scrolling. Hover/focus/active states remain but change instantly.",
+    "rhythm": "Tall quiet sections separated by hairlines; one idea per screen; the amber returns at the end from the right edge of the Begin section.",
+    "signature_moment": "Hero: the calendar wheel with its thirteenth segment missing, and lamplight leaving through the gap in a soft wedge that falls across the title (on narrow screens the wheel is turned so the light falls down onto the title)."
+  },
+  "ablation_of": "v3-concept-a",
+  "ablated_ingredient": "motion (v3 has meaningful motion, so motion was ablated rather than composition)",
+  "known_weaknesses": [
+    "Static screenshots of this variant and v3 are nearly indistinguishable (v3's beam may be captured mid-fade); the difference is only observable in live or video review.",
+    "Not inspected in a separate visual pass beyond automated checks, because its static render equals v3's.",
+    "Serif stack resolves to Liberation Serif (Times-like) in the lab's Chromium/Linux render environment; Iowan/Charter/Palatino are not available there, so the intended typeface is not what evaluators see.",
+    "Signup form has no backend; submitting reloads the page at #begin (static stimulus)."
+  ],
+  "creator": "team I (lab creator, occult)",
+  "created": "2026-12-19"
+}

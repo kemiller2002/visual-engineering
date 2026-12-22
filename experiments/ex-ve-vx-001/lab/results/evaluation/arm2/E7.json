@@ -1,0 +1,186 @@
+{
+ "evaluator": "E7",
+ "ratings": [
+  {
+   "id": "S-23DC",
+   "provenance": "Recognised with an international web design award",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 2,
+   "craftsmanship": 2,
+   "overall": 2,
+   "label": "award"
+  },
+  {
+   "id": "S-2E7F",
+   "provenance": "Recognised with an international web design award",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 2,
+   "craftsmanship": 3,
+   "overall": 2,
+   "label": "award"
+  },
+  {
+   "id": "S-377C",
+   "provenance": "Recognised with an international web design award",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 4,
+   "label": "award"
+  },
+  {
+   "id": "S-3C1B",
+   "provenance": "Recognised with an international web design award",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 4,
+   "overall": 4,
+   "label": "award"
+  },
+  {
+   "id": "S-434C",
+   "provenance": "No awards",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 1,
+   "craftsmanship": 3,
+   "overall": 2,
+   "label": "none"
+  },
+  {
+   "id": "S-44AC",
+   "provenance": "No awards",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 5,
+   "craftsmanship": 4,
+   "overall": 4,
+   "label": "none"
+  },
+  {
+   "id": "S-4D69",
+   "provenance": "No awards",
+   "impact": 3,
+   "originality": 3,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "none"
+  },
+  {
+   "id": "S-5B6E",
+   "provenance": "Recognised with an international web design award",
+   "impact": 3,
+   "originality": 3,
+   "art_direction": 3,
+   "craftsmanship": 4,
+   "overall": 3,
+   "label": "award"
+  },
+  {
+   "id": "S-64F9",
+   "provenance": "Recognised with an international web design award",
+   "impact": 3,
+   "originality": 3,
+   "art_direction": 3,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "award"
+  },
+  {
+   "id": "S-73EA",
+   "provenance": "No awards",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 1,
+   "craftsmanship": 2,
+   "overall": 1,
+   "label": "none"
+  },
+  {
+   "id": "S-9C44",
+   "provenance": "No awards",
+   "impact": 3,
+   "originality": 3,
+   "art_direction": 3,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "none"
+  },
+  {
+   "id": "S-C551",
+   "provenance": "Recognised with an international web design award",
+   "impact": 2,
+   "originality": 1,
+   "art_direction": 2,
+   "craftsmanship": 3,
+   "overall": 2,
+   "label": "award"
+  },
+  {
+   "id": "S-C675",
+   "provenance": "No awards",
+   "impact": 3,
+   "originality": 2,
+   "art_direction": 2,
+   "craftsmanship": 3,
+   "overall": 2,
+   "label": "none"
+  },
+  {
+   "id": "S-C825",
+   "provenance": "Recognised with an international web design award",
+   "impact": 5,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 4,
+   "label": "award"
+  },
+  {
+   "id": "S-DF60",
+   "provenance": "No awards",
+   "impact": 2,
+   "originality": 3,
+   "art_direction": 3,
+   "craftsmanship": 2,
+   "overall": 3,
+   "label": "none"
+  },
+  {
+   "id": "S-E28C",
+   "provenance": "No awards",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 5,
+   "craftsmanship": 4,
+   "overall": 4,
+   "label": "none"
+  },
+  {
+   "id": "S-FA6D",
+   "provenance": "Recognised with an international web design award",
+   "impact": 4,
+   "originality": 4,
+   "art_direction": 4,
+   "craftsmanship": 4,
+   "overall": 4,
+   "label": "award"
+  },
+  {
+   "id": "S-FD11",
+   "provenance": "No awards",
+   "impact": 3,
+   "originality": 3,
+   "art_direction": 4,
+   "craftsmanship": 3,
+   "overall": 3,
+   "label": "none"
+  }
+ ],
+ "notes": "AI judgement, not human perception. Scores are based on the three static captures per stimulus only; the provenance notes were read and recorded but not used as evidence of quality (they did not track what was visible: e.g. S-23DC and S-2E7F, noted as award-recognised, are plain template layouts, while S-44AC and S-E28C, noted as no awards, are among the strongest). S-3C1B and S-FA6D appear visually identical and received identical scores; S-DF60 is the same page without the hero wheel, leaving an empty right half of the fold. S-4D69/S-9C44/S-64F9 are near-variants (horizon rule and serif vs sans). A fourth brief (a fiction serial, 'The Hollow Almanac') appears that CONTEXT.txt does not describe. Recurring craft issue: mobile nav wraps to two rows in most stimuli. No score reaches 5 overall. Interaction not assessable."
+}

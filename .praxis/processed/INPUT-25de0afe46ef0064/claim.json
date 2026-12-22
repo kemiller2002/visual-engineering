@@ -1,0 +1,58 @@
+{
+  "schema": "praxis.inbox-claim/1",
+  "claimId": "INPUT-25de0afe46ef0064",
+  "state": "completed",
+  "source": {
+    "path": ".praxis/inbox/documents/2026-12-19-visual-excellence-deep-research-agent.md",
+    "fileName": "2026-12-19-visual-excellence-deep-research-agent.md",
+    "sha256": "c695e5a010cf898c958ba75b46a24b9a42f13e6ba9003a307ea1d861302b0015",
+    "size": 20406
+  },
+  "claimedAt": "2026-12-19T19:55:53.840Z",
+  "claimant": {
+    "kind": "agent",
+    "id": "anthropic/claude-code",
+    "provider": "anthropic",
+    "model": "unknown",
+    "runtime": "claude-code"
+  },
+  "executionId": null,
+  "derivations": [
+    {
+      "kind": "reference",
+      "targetKind": "path",
+      "target": "content/projects/visual-excellence/research-journal/JR-VE-VX-2026-0001--visual-excellence-research-journal.md",
+      "summary": "Chronological journal of the autonomous run",
+      "locator": null,
+      "recordedAt": "2026-12-19T22:13:09.017Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T195557715Z-30dcaf6e"
+    },
+    {
+      "kind": "reference",
+      "targetKind": "path",
+      "target": "content/projects/visual-excellence/research-plan/visual-excellence-protocol-v0-1.md",
+      "summary": "Research protocol v0.1",
+      "locator": null,
+      "recordedAt": "2026-12-19T22:13:09.319Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T195557715Z-30dcaf6e"
+    }
+  ],
+  "noDerivationReason": null,
+  "closedAt": "2026-12-19T22:41:03.885Z",
+  "releaseReason": null,
+  "rejectionReason": null
+}

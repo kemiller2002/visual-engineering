@@ -1,0 +1,32 @@
+{
+  "brief": "pipeline-test",
+  "variant": "C-r1",
+  "level": "single-pass-iterated",
+  "concept": "Hobnail only records what happened, so the page draws one ordinary Tuesday at its true length — four solid stints on a measured line, the gaps left blank — and prints the receipt directly beneath the day it came from.",
+  "emotional_objective": [
+    "wry relief",
+    "trust",
+    "quiet confidence"
+  ],
+  "traits": {
+    "composition": "Flush-left; very large description, one button, then the example day as a full-width horizontal scale in the first view; later sections on a narrow label column plus wide text column; at 390 px the day turns vertical down the left edge.",
+    "typography": "Heavy system sans for three loud statements (description, refusals, 'Nineteen pounds, once.'), plain sans body, system monospace for labels, times and durations. Largest/body about 5.",
+    "colour": "Warm paper, near-black ink, one orange accent used once (the button), one inverted ink band for the refusals.",
+    "imagery": "One CSS diagram: the day 09:00–17:00 to scale with four ink bars, an hour rule with nine studs and a dashed total rule. No other graphics.",
+    "motion": "None except the button's pressed state; removed under reduced motion.",
+    "rhythm": "Punctuated: loud opening, quiet explanation, loud inverted refusal, rest, loud price, quiet ending.",
+    "signature_moment": "A Tuesday drawn to scale with its gaps left empty and each receipt line hanging from its own bar."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "content_order_changes": "'A Tuesday, for example' and the receipt lines appear in the opening view ahead of 'How it works'; 'Press the button…' sits inside 'How it works'. Required by the concept (output first).",
+  "known_weaknesses": [
+    "The scale has no hour numerals; whether visitors read it as a day is untested",
+    "Sections below the opening (label column, ruled rows, dark band, large price) would serve another small paid tool with the copy changed",
+    "The download destination has no control of its own (the fixed copy supplies none); it is marked by a heavy bar only when reached through the button",
+    "At 200 % text on a 390 px screen the first view shows only the name, the links and part of the description, and the vertical day is no longer exactly to scale against its labels",
+    "Self-critiqued by its maker, not independently reviewed; not tested on real devices, other system fonts or with a screen reader"
+  ],
+  "creator": "pipeline-experiment:single-agent-iterated",
+  "created": "2026-12-19"
+}

@@ -1,0 +1,15 @@
+{
+  "brief": "fixture",
+  "variant": "bad-contrast",
+  "level": "fixture defect",
+  "concept": "Light grey body copy on white (computed) and mid-grey text over a gradient (pixel-sampled).",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Light grey body copy on white (computed) and mid-grey text over a gradient (pixel-sampled)."
+  ],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}

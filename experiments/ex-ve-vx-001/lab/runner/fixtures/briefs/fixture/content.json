@@ -1,0 +1,41 @@
+{
+  "brief": "fixture",
+  "title": "Tidewater Field Notes",
+  "nav": [
+    {
+      "label": "Method",
+      "anchor_id": "method"
+    },
+    {
+      "label": "Entries",
+      "anchor_id": "entries"
+    },
+    {
+      "label": "Contact",
+      "anchor_id": "contact"
+    }
+  ],
+  "cta": {
+    "label": "Read the notes",
+    "anchor_id": "entries"
+  },
+  "texts": [
+    "Tidewater Field Notes",
+    "Method",
+    "Entries",
+    "Contact",
+    "Read the notes",
+    "Skip to content",
+    "A fixture page for the laboratory runner’s own tests.",
+    "How the notes are kept",
+    "Each entry records one tide, one place and one observation. Nothing here is real data.",
+    "Recent entries",
+    "Low water",
+    "The sandbar showed for eleven minutes.",
+    "High water",
+    "The harbour steps were covered to the seventh tread.",
+    "Write to the keeper",
+    "keeper@example.com",
+    "© 2026 Tidewater fixture. Invented content."
+  ]
+}

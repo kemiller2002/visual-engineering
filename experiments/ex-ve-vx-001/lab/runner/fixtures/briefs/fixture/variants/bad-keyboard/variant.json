@@ -1,0 +1,15 @@
+{
+  "brief": "fixture",
+  "variant": "bad-keyboard",
+  "level": "fixture defect",
+  "concept": "Focus indicators removed, one link taken out of the tab order, skip link removed.",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Focus indicators removed, one link taken out of the tab order, skip link removed."
+  ],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}

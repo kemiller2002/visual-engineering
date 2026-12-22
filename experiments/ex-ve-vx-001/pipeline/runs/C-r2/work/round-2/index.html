@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hobnail</title>
+<style>
+:root {
+  --bench: #1c1a17;
+  --text: #ece5d8;
+  --muted: #b0a798;
+  --hair: #3d3832;
+  --paper: #f2ecdf;
+  --ink: #1c1a17;
+  --ink-muted: #5a5348;
+  --brass: #e2ab33;
+  --brass-deep: #cf9a24;
+  --serif: Charter, "Bitstream Charter", "Iowan Old Style", "Sitka Text", Cambria, Georgia, serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace;
+  --pad: 3rem;
+  --frame: 75rem;
+  --rail: 13rem;
+  --slip: 26rem;
+  --tooth: 0.8rem;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { font-size: 100%; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  position: relative;
+  background: var(--bench);
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 1.1875rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+h1, h2, h3, p, ol, ul, figure, blockquote { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+a { color: inherit; }
+a:focus-visible {
+  outline: 0.1875rem solid var(--brass);
+  outline-offset: 0.1875rem;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -6rem;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  background: var(--text);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.875rem;
+}
+.skip:focus { top: 1rem; }
+
+.frame {
+  max-width: var(--frame);
+  margin: 0 auto;
+  padding-left: var(--pad);
+  padding-right: var(--pad);
+}
+
+/* top line */
+.top {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding-top: 2.25rem;
+  padding-bottom: 1rem;
+}
+.mark { flex: none; width: 1.75rem; height: 1.75rem; display: block; }
+.mark * { fill: none; stroke: var(--text); stroke-width: 1.5; }
+.top ul { display: flex; flex-wrap: wrap; gap: 0.25rem 2.25rem; }
+.top a {
+  display: inline-block;
+  padding: 0.5rem 0;
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  color: var(--text);
+}
+.top a:hover { text-decoration: underline; text-underline-offset: 0.3em; }
+
+/* opening */
+.opening { padding-top: 2rem; padding-bottom: 3rem; }
+.opening h1 {
+  font-size: min(5.25rem, 21vw);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  overflow-wrap: normal;
+}
+.says {
+  margin-top: 1.5rem;
+  font-size: clamp(1.375rem, 2.1vw, 1.875rem);
+  line-height: 1.3;
+  max-width: 21em;
+}
+.press {
+  display: block;
+  margin-top: 2rem;
+  padding: 1.1rem 1.75rem;
+  background: var(--brass);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  text-decoration: none;
+}
+.press:hover { background: var(--brass-deep); }
+.press:active { transform: translateY(1px); }
+
+/* paper */
+.paper {
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: calc(var(--tooth) / 2);
+}
+.paper::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: calc(var(--tooth) / 2);
+  background: conic-gradient(from -45deg at 50% 100%, var(--paper) 90deg, transparent 0) 0 0 / var(--tooth) 100% repeat-x;
+}
+.tuesday { margin-top: 2.5rem; padding: 1.75rem 1.5rem 1.75rem; }
+.tuesday h2 {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--ink);
+}
+.tuesday li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 1.25ch;
+  padding: 0.85rem 0;
+  border-bottom: 1px dotted #8a8174;
+}
+.tuesday .at { flex: none; color: var(--ink-muted); }
+.tuesday .what { flex: 1 1 10ch; }
+.tuesday .took { flex: none; margin-left: auto; white-space: nowrap; }
+.tuesday li.sum {
+  margin-top: 0.1875rem;
+  border-top: 1px solid var(--ink);
+  border-bottom: 0;
+  padding-top: 1rem;
+  padding-bottom: 0;
+  font-weight: 700;
+  box-shadow: 0 -0.25rem 0 var(--paper), 0 calc(-0.25rem - 1px) 0 var(--ink);
+}
+
+/* rows: label and statement */
+.row, .foot { position: relative; }
+.row::before, .foot::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: var(--pad);
+  right: var(--pad);
+  border-top: 1px solid var(--hair);
+}
+.row {
+  padding-top: 1.5rem;
+  padding-bottom: 4rem;
+}
+.row > h2, .label {
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.row > h2 { margin-bottom: 1.25rem; }
+.state > p + p { margin-top: 1.1em; }
+.state p { max-width: 38rem; text-wrap: pretty; }
+.loud {
+  display: block;
+  font-size: clamp(1.875rem, 3vw, 2.5rem);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.state p.loud { max-width: 50rem; }
+span.loud { margin-bottom: 0.6em; }
+
+.things li {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  padding: 1.4rem 0;
+  border-top: 1px solid var(--hair);
+  max-width: 38rem;
+}
+.things li:first-child { border-top: 0; padding-top: 0; }
+.things .label { padding-top: 0.35rem; }
+.things h3 { font-size: 1.375rem; line-height: 1.3; font-weight: 700; }
+.things p { margin-top: 0.4rem; }
+
+.said { margin-top: 3.5rem; max-width: 38rem; }
+.said blockquote p { font-style: italic; }
+.said figcaption { margin-top: 0.9rem; }
+
+.get { padding: 1.75rem 1.5rem 2rem; max-width: var(--slip); }
+.get h2 { font-family: var(--serif); font-size: 1.75rem; line-height: 1.2; font-weight: 700; }
+.get p { margin-top: 0.75rem; font-family: var(--serif); font-size: 1.125rem; line-height: 1.5; }
+.get p.ver {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 0.9375rem;
+  color: var(--ink-muted);
+}
+
+.write { margin-top: 2rem; }
+.write a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
+.write a:hover { text-decoration-thickness: 2px; }
+
+.foot { padding-top: 1.5rem; padding-bottom: 3rem; }
+.foot p { font-family: var(--mono); font-size: 0.8125rem; line-height: 1.6; color: var(--muted); max-width: 44rem; }
+
+@media (max-width: 899.98px) {
+  :root { --pad: 1.25rem; }
+  .top { align-items: flex-start; gap: 1.25rem; padding-top: 1.25rem; padding-bottom: 0.5rem; }
+  .mark { margin-top: 0.55rem; }
+  .top nav { flex: 1 1 auto; min-width: 0; }
+  .top ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.75rem), 1fr)); gap: 0 1rem; }
+  .opening { padding-top: 1.25rem; }
+  .things li { grid-template-columns: 3.75rem minmax(0, 1fr); }
+}
+@media (min-width: 36rem) and (max-width: 899.98px) {
+  .press { display: inline-block; }
+  .tuesday { max-width: var(--slip); }
+  .top ul { display: flex; gap: 0.25rem 2.25rem; }
+}
+
+@media (min-width: 900px) {
+  .top { padding-right: calc(var(--slip) + var(--pad) + 2rem); }
+  .opening {
+    min-height: 46rem;
+    padding-top: 9.5rem;
+    padding-right: calc(var(--slip) + var(--pad) + 3rem);
+    padding-bottom: 6rem;
+  }
+  .opening h1 { font-size: clamp(4.25rem, calc((100vw - 35rem) * 0.26), 11.25rem); }
+  .says { margin-top: 2.25rem; }
+  .press { display: inline-block; margin-top: 2.75rem; }
+  .tuesday {
+    position: absolute;
+    top: 0;
+    right: max(var(--pad), calc((100% - var(--frame)) / 2 + var(--pad)));
+    width: var(--slip);
+    margin-top: 0;
+    padding: 7.5rem 2rem 2.75rem;
+    font-size: 1.1875rem;
+    box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.35);
+  }
+  .tuesday li { padding: 1.4rem 0; }
+  .tuesday li.sum { padding-top: 1.5rem; }
+  .row {
+    display: grid;
+    grid-template-columns: var(--rail) minmax(0, 1fr);
+    column-gap: 2rem;
+    padding-top: 1.75rem;
+    padding-bottom: 7rem;
+  }
+  .row > h2 { margin-bottom: 0; padding-top: 0.3rem; }
+  .row.wont { padding-top: 2.25rem; padding-bottom: 10rem; margin-top: 3rem; }
+  .said { margin-top: 5rem; }
+  .get { padding: 2.25rem 2rem 2.5rem; }
+  .row.paper-row > .state { grid-column: 2; }
+  .foot { padding-bottom: 4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .press:active { transform: none; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="frame top">
+  <svg class="mark" viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+    <circle cx="14" cy="14" r="12.5"/>
+    <path d="M14 5 23 14 14 23 5 14Z"/>
+    <path d="M14 5V23M5 14H23"/>
+  </svg>
+  <nav aria-label="Sections">
+    <ul>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#wont">What it won’t do</a></li>
+      <li><a href="#price">Price</a></li>
+      <li><a href="#makers">The makers</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="content">
+
+  <section class="frame opening" aria-labelledby="name">
+    <h1 id="name">Hobnail</h1>
+    <p class="says">A work timer with one button and no opinions about your morning routine.</p>
+    <a class="press" data-cta="primary" href="#download">Download Hobnail</a>
+
+    <div class="paper tuesday">
+      <h2 id="tuesday">A Tuesday, for example</h2>
+      <ol aria-labelledby="tuesday">
+        <li><span class="at">09:12</span> <span class="what">Rebind the atlas</span> <span class="took">1 h 40</span></li>
+        <li><span class="at">11:05</span> <span class="what">Answer the email</span> <span class="took">0 h 25</span></li>
+        <li><span class="at">13:30</span> <span class="what">Cut boards for the Dutch order</span> <span class="took">2 h 10</span></li>
+        <li><span class="at">16:00</span> <span class="what">Invoices</span> <span class="took">0 h 45</span></li>
+        <li class="sum"><span class="what">Total</span> <span class="took">5 h 00</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="frame row" id="how" aria-labelledby="how-h">
+    <h2 id="how-h">How it works</h2>
+    <div class="state">
+      <p>Press the button when you start something. Type a few words about what it is. Press the button again when you stop. That is the whole product.</p>
+      <p>At the end of the day Hobnail prints a receipt: every stint in order, how long each one took, and the total. Keep it, send it to a client, or throw it away.</p>
+    </div>
+  </section>
+
+  <section class="frame row" aria-labelledby="things-h">
+    <h2 id="things-h">Three things it does</h2>
+    <div class="state">
+      <ol class="things">
+        <li id="does-1">
+          <span class="label">One</span>
+          <div>
+            <h3>One thing at a time</h3>
+            <p>Starting a new stint ends the last one. Hobnail cannot run two timers, and we will not be adding that.</p>
+          </div>
+        </li>
+        <li id="does-2">
+          <span class="label">Two</span>
+          <div>
+            <h3>The daily receipt</h3>
+            <p>A plain list you can read in ten seconds. It exports as text, because text will still open in thirty years.</p>
+          </div>
+        </li>
+        <li id="does-3">
+          <span class="label">Three</span>
+          <div>
+            <h3>It stays on your machine</h3>
+            <p>No account, no sync, no cloud. Your hours live in one file, in a folder you choose.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="frame row wont" id="wont" aria-labelledby="wont-h">
+    <h2 id="wont-h">What it won’t do</h2>
+    <div class="state">
+      <p class="loud">Hobnail will not score your focus, award you a streak, or send a notification that begins with the word “Hey”. It does not have a dashboard. It has never heard of your goals, and it is not going to ask.</p>
+      <figure class="said">
+        <blockquote>
+          <p>I stopped tracking my time to feel productive and started tracking it to send invoices. Hobnail is the only timer that seemed to understand the difference.</p>
+        </blockquote>
+        <figcaption class="label">Mara Oyelaran, bookbinder</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="frame row" id="price" aria-labelledby="price-h">
+    <h2 id="price-h">Price</h2>
+    <div class="state">
+      <p><span class="loud">Nineteen pounds, once.</span> No subscription, no tiers, no “contact sales”. Updates are free until we run out of things to fix, which we expect to happen.</p>
+      <p>Try it for thirty days first. The trial is the full product; it just asks politely at the end.</p>
+    </div>
+  </section>
+
+  <section class="frame row paper-row" id="download" aria-labelledby="get-h">
+    <div class="state">
+      <div class="paper get">
+        <h2 id="get-h">Get Hobnail</h2>
+        <p>For Mac, Windows and Linux. The download is four megabytes, most of which is the receipt font.</p>
+        <p class="ver">Version 2.3</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame row" id="makers" aria-labelledby="makers-h">
+    <h2 id="makers-h">The makers</h2>
+    <div class="state">
+      <p>Hobnail is made by Two Kettles Workshop: two people, one of whom writes the code and one of whom answers the email. We have been at it for six years and intend to stay small.</p>
+      <p class="write"><span class="label">Write to us</span> <br><a href="mailto:hello@example.com">hello@example.com</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="frame foot">
+  <p>© 2026 Two Kettles Workshop. Hobnail is a fictional product made for a design study.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "brief": "fixture",
+  "variant": "good",
+  "level": "competent baseline",
+  "concept": "Satisfies every gate.",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}

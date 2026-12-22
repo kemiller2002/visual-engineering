@@ -1,0 +1,29 @@
+{
+  "brief": "pipeline-test",
+  "variant": "A-r2",
+  "level": "single-pass",
+  "concept": "The page behaves like the product: one red button on an otherwise ink-and-paper ledger, with the day's receipt feeding out of a slot beside the headline as the proof.",
+  "emotional_objective": ["wry relief", "trust", "quiet confidence"],
+  "traits": {
+    "composition": "Two-column opening (large headline and the single button left, receipt hanging from a slot under the masthead rule right); below it a ledger rhythm of ruled rows with a narrow label column and a wide content column; one full-bleed dark band for the refusals; a boxed download panel.",
+    "typography": "Charter-led system serif stack for headline and body (bold, tight, large), system monospace for the receipt, navigation, labels and the button. No web fonts.",
+    "colour": "Warm paper (#ece6d8) and near-black ink (#1b1917), off-white receipt stock, and exactly one accent, an iron-oxide red (#a8321a), used only on the primary call to action (plus the skip-link focus ring).",
+    "imagery": "CSS receipt with dashed rules, a torn sawtooth edge and decorative bar stripes; an inline-SVG field of boot-sole stud dots, half out of frame, in the dark band; a small stud dot beside the wordmark and labels. No illustration or photography.",
+    "motion": "Minimal: the receipt feeds half a second out of the slot in stepped increments on load; the button depresses on hover/press; smooth anchor scrolling. All removed under prefers-reduced-motion.",
+    "rhythm": "Loud headline, quiet ruled instructions, three even columns, a dark slow passage in large type, an italic quotation, then the price set very large, the download box and the makers.",
+    "signature_moment": "The receipt for a Tuesday hanging slightly crooked out of a dark slot at the top of the page, next to the only red thing on it."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "The stud-dot sole graphic in the dark band is cropped and low-contrast; it reads as a dot texture more than as a boot sole.",
+    "The #download section has no control of its own (the contract allows one primary call to action, which sits in the opening view), so the box is informational only.",
+    "The lower half (quotation, price, makers) is orderly but conventional; the receipt idea is not carried through beyond the opening and the download box.",
+    "Typeface depends on what the system has: Charter/Bitstream Charter where present, otherwise Georgia or a generic serif, which changes the headline's weight and character.",
+    "At 200% text on a 390 px screen the page is usable and does not scroll sideways, but it becomes very long and the receipt rows stack into three lines each.",
+    "The receipt feed animation is brief and plays once on load; a visitor may not notice it.",
+    "Contrast and focus visibility were checked by eye and by rough calculation, not with an automated audit tool."
+  ],
+  "creator": "pipeline-experiment:single-pass",
+  "created": "2026-12-19"
+}

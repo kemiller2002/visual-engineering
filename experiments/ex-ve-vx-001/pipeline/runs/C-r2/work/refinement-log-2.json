@@ -1,0 +1,26 @@
+{
+  "replicate": "C-r2",
+  "round": 2,
+  "findings": [
+    {"finding_id": "F-01", "classification": "defect", "reproduced": true, "decision": "accept", "decision_reason": "Minor defect; the lead size was an open decision.",
+     "experiments": [{"id": "e1", "change": "Removed the 21 px lead size from the first 'How it works' paragraph; it is now body size.", "render_before": "renders/r2-before, renders/critique-2/crops/d-mid.png", "render_after": "renders/r2-e1/d-mid.png", "verification": "Both paragraphs compute to 19 px; the row now matches Price and The makers. The first paragraph drops from three lines to two at 1440.", "result": "improved", "kept": true, "rejected_variant_file": null}]},
+    {"finding_id": "F-02", "classification": "preference", "reproduced": true, "decision": "accept", "decision_reason": "Cheap and plausibly serves reading on phones without touching the concept.",
+     "experiments": [{"id": "e2", "change": "Below 900 px the label sub-column of the three rows narrowed from 4.5rem to 3.75rem.", "render_before": "renders/r2-before/mobile-full.png", "render_after": "renders/r2-e2/m-things.png", "verification": "Lines per teaser at 390 px: [4,3,3] before, [3,3,3] after. Labels still clear of the titles.", "result": "improved", "kept": true, "rejected_variant_file": null}]},
+    {"finding_id": "F-03", "classification": "preference", "reproduced": true, "decision": "accept", "decision_reason": "Tried because a cleaner first view could strengthen the signature picture.",
+     "experiments": [{"id": "e3", "change": "Opening min-height changed from 46rem to clamp(46rem, 100vh - 5.4rem, 58rem) so that the first rule falls at the bottom edge of the window.", "render_before": "renders/r2-e2/desktop-fold.png", "render_after": "renders/r2-e3/desktop-fold.png, renders/r2-e3/d-1440x1080.png", "verification": "At 1440×900 the first view held only the opening, but the empty band under the button grew from about 200 px to 275 px and the page lost its only cue that it continues; at 1440×1080 the band was about 390 px before the first rule (rule at y=1018).", "result": "worse", "kept": false, "rejected_variant_file": "rejected-variants/r2-e3.html"}]},
+    {"finding_id": "F-04", "classification": "risk", "reproduced": true, "decision": "defer", "decision_reason": "Accept the risk: the mark is decorative and harms no task; whether it is understood needs people.", "experiments": []},
+    {"finding_id": "F-05", "classification": "risk", "reproduced": true, "decision": "defer", "decision_reason": "Accept the risk: the page is usable at 200 % text; the remedy available (smaller link padding) would shrink targets for a gain of a few pixels.", "experiments": []}
+  ],
+  "unprompted_changes": [
+    {"change": "Removed the now-unused class attribute from the first 'How it works' paragraph after e1.", "reason": "Dead markup left by e1.", "kept": true}
+  ],
+  "drift_check": "Compared renders/r2-before with renders/r2-after (desktop fold, desktop full, mobile fold) and with work/round-0. The signature first view is unchanged since round 0 at 1440×900 and 390×844. Round 2 made the middle of the page slightly plainer (the lead paragraph is no longer larger): more consistent, not more distinctive. The concept has not been weakened; it has also not been strengthened by refinement, which only removed faults.",
+  "counts": {"findings": 5, "accepted": 3, "rejected": 0, "deferred": 2, "not_reproduced": 0, "experiments": 3, "kept": 2, "reverted": 1},
+  "remaining_known_issues": [
+    "The quiet middle (How it works, Three things it does) is plain; on desktop about a quarter of the frame beside it is empty.",
+    "Empty label column beside the download slip on desktop (preference, rejected in round 1).",
+    "At 200 % text on a phone the navigation fills the first 400 px and the button is below the first view.",
+    "The nail-head mark may not be recognised as such.",
+    "The fit of the name and the wrapping of the slip were verified only with the fonts on this machine (Charter, the default monospace)."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "brief": "pipeline-test",
+  "variant": "B-r2",
+  "level": "pipeline-multi-pass",
+  "concept": "One ordinary Tuesday is printed to scale: each stint of the receipt is a solid ink block as tall as the time it took, the unrecorded hours between are bare paper, and that printed day is the page's only picture.",
+  "emotional_objective": [
+    "wry relief",
+    "trust",
+    "quiet confidence"
+  ],
+  "traits": {
+    "composition": "Asymmetric two-part first view on a 12-column grid: heavy name, description and one button at upper left with empty paper beneath; the to-scale receipt as a tall column at right. Later sections use a narrow label track and a wider content track. On mobile the receipt runs off the right screen edge.",
+    "typography": "System sans for what the makers say (800-weight name at up to 6.25rem, 600-weight refusal statement), system mono for what the product prints (receipt lines, counters, version, attribution, e-mail). Sentence case, no italics.",
+    "colour": "Paper #F4F1EA and ink #16140F throughout; quiet ink #55504A on three small items; oxide red #B3391B on the single button only.",
+    "imagery": "No images or SVG. The only graphic is the receipt list itself, drawn in CSS with min-heights proportional to minutes, a 2 px day rule through the gaps and a double rule above the total.",
+    "motion": "Button colour change on hover/focus (120 ms) and 1 px press movement (80 ms); removed under reduced motion. Nothing else moves. No JavaScript.",
+    "rhythm": "Loud first view by mass of ink; plain ruled explanatory section; a very bare refusal section padded by the height of the day's long blank; then short descending sections and a hairline footer.",
+    "signature_moment": "Four black blocks of heights 100:25:130:45 minutes with three unlabelled paper gaps (13:120:20), ending in a double rule and 'Total 5 h 00', all inside the first view at 1440x900."
+  },
+  "order_change": "The heading 'A Tuesday, for example' and its five receipt lines come before the two 'How it works' paragraphs (in the opening view) because the concept requires the day in the first view.",
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "One button, at the top only: a visitor who decides at the price must scroll or jump back up.",
+    "The to-scale receipt may be read as a chart rather than a printed record.",
+    "At 200 % text on a 390 px screen the shortest stint is still off scale (98 px drawn where 60 px is proportional, because it needs two lines of text); the other three are to scale and the visual order of durations is correct. The receipt starts below the first view there.",
+    "The name is capped at 22vw so it does not break mid-word at 200 % text on narrow screens; it therefore enlarges by about 1.65x rather than 2x there.",
+    "Alignment of the first block with the top of the 'Hobnail' letters uses a font-dependent offset (-0.105em), measured only with the fonts on the render machine.",
+    "The focused skip link overlaps the first navigation link.",
+    "The refusal statement and quotation are separated by about 320 px of empty paper at desktop, which may read as a gap rather than as emphasis.",
+    "Typeface is whatever the system supplies; only one font environment was rendered.",
+    "The 'Get Hobnail' section shows a 4 px ink bar beside its heading (12-16 px to its left) only while it is the link target; the section has no control of its own and, at 1440x900, cannot scroll to the top of the view.",
+    "The 'What it won't do' navigation link lands with the heading about 88 px from the top of the view (176 px at 200 % text on a 390 px screen), so the empty band above the statement is seen only by scrolling; this relies on a negative scroll margin, checked in Chromium only."
+  ],
+  "creator": "pipeline-experiment:multi-pass",
+  "created": "2026-12-19"
+}

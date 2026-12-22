@@ -1,0 +1,1700 @@
+[
+ {
+  "site_id": "VXS-10787D",
+  "url": "https://format-3.co",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Day (SOTD)",
+    "category": "DesignAgency",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/format-3/19640",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Day 19 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.7,
+     "Content": 7.6,
+     "Score": 7.6
+    }
+   }
+  ],
+  "industry": "DesignAgency",
+  "purpose": "DesignAgency",
+  "agency": "Format-3",
+  "family": "format-3",
+  "region": "United Kingdom",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /winners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "format-3.co",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-ADB928",
+  "url": "https://the-hapax.com/en/",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Day (SOTD)",
+    "category": "Games-Entertainment",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/the-hapax/19637",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Day 18 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.7,
+     "Content": 7.6,
+     "Score": 7.7
+    }
+   }
+  ],
+  "industry": "Games-Entertainment",
+  "purpose": "Games-Entertainment",
+  "agency": "Gianluca Rinaldi",
+  "family": "gianluca rinaldi",
+  "region": "Italy",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /winners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "the-hapax.com/en",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-728B51",
+  "url": "https://discarchive.art",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Day (SOTD)",
+    "category": "Music",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/disc-archive/19636",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Day 17 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.9,
+     "Content": 7.8,
+     "Score": 7.9
+    }
+   }
+  ],
+  "industry": "Music",
+  "purpose": "Music",
+  "agency": "Yi Xiang",
+  "family": "yi xiang",
+  "region": "United States",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /winners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "discarchive.art",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-330A87",
+  "url": "https://vivianrosenthal.com",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Day (SOTD)",
+    "category": "Portfolio",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/vivian-rosenthal/19629",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Day 16 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.7,
+     "Content": 7.7,
+     "Score": 7.7
+    }
+   }
+  ],
+  "industry": "Portfolio",
+  "purpose": "Portfolio",
+  "agency": "Artemii Lebedev",
+  "family": "artemii lebedev",
+  "region": "Serbia",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /winners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "vivianrosenthal.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-FA3528",
+  "url": "https://shahstudios.xyz",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Day (SOTD)",
+    "category": "Portfolio",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/shah-studios/19630",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Day 15 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.8,
+     "Content": 7.8,
+     "Score": 7.8
+    }
+   }
+  ],
+  "industry": "Portfolio",
+  "purpose": "Portfolio",
+  "agency": "Priyam Shah",
+  "family": "priyam shah",
+  "region": "United States",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /winners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "shahstudios.xyz",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-E64B8A",
+  "url": "https://frantz-lamothe.com",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Day (SOTD)",
+    "category": "Art-Artistic",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/frantz-lamothe-the-round-gallery/19627",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Day 14 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.7,
+     "Content": 7.6,
+     "Score": 7.7
+    }
+   }
+  ],
+  "industry": "Art-Artistic",
+  "purpose": "Art-Artistic",
+  "agency": null,
+  "family": "frantz-lamothe.com",
+  "region": "Germany",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /winners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "frantz-lamothe.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-064D5D",
+  "url": "https://meraia.it/en/",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Day (SOTD)",
+    "category": "Business-Corporate",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/meraia/19616",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Day 12 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.6,
+     "Content": 7.6,
+     "Score": 7.6
+    }
+   }
+  ],
+  "industry": "Business-Corporate",
+  "purpose": "Business-Corporate",
+  "agency": "Meraia",
+  "family": "meraia",
+  "region": "Italy",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /winners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "meraia.it/en",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-C604A0",
+  "url": "https://ennisz.com",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Day (SOTD)",
+    "category": "Portfolio",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/enniszcom/19623",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Day 11 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.6,
+     "Content": 7.6,
+     "Score": 7.7
+    }
+   }
+  ],
+  "industry": "Portfolio",
+  "purpose": "Portfolio",
+  "agency": "Ennis Zhuang",
+  "family": "ennis zhuang",
+  "region": "United States",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /winners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "ennisz.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-5A0495",
+  "url": "https://aday.daikifujita.com",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Month (SOTM)",
+    "category": "Art-Artistic",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/a-day-seasons-of-youth/19596",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Month November 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.8,
+     "Content": 7.7,
+     "Score": 7.8
+    }
+   }
+  ],
+  "industry": "Art-Artistic",
+  "purpose": "Art-Artistic",
+  "agency": "Daiki Fujita",
+  "family": "daiki fujita",
+  "region": "Japan",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /monthlywinners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "aday.daikifujita.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-402630",
+  "url": "https://daikifujita.com",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Month (SOTM)",
+    "category": "Portfolio",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/daiki-fujita-portfolio/19490",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Month October 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 8,
+     "Content": 7.9,
+     "Score": 8.1
+    }
+   }
+  ],
+  "industry": "Portfolio",
+  "purpose": "Portfolio",
+  "agency": "Daiki Fujita",
+  "family": "daiki fujita",
+  "region": "Japan",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /monthlywinners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "daikifujita.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-59F15E",
+  "url": "https://lisa.locomotive.ca/en",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Month (SOTM)",
+    "category": "Technology",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/lisa/19413",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Month September 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 8,
+     "Content": 8,
+     "Score": 8.1
+    }
+   }
+  ],
+  "industry": "Technology",
+  "purpose": "Technology",
+  "agency": "Locomotive",
+  "family": "locomotive",
+  "region": "Canada",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /monthlywinners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "lisa.locomotive.ca/en",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-E3BA4A",
+  "url": "https://haoqi.design",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Month (SOTM)",
+    "category": "DesignAgency",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/haoqidesign/19371",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Month August 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 8.1,
+     "Content": 7.9,
+     "Score": 8
+    }
+   }
+  ],
+  "industry": "DesignAgency",
+  "purpose": "DesignAgency",
+  "agency": null,
+  "family": "haoqi.design",
+  "region": "China",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /monthlywinners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "haoqi.design",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-4F011C",
+  "url": "https://k95.it",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Month (SOTM)",
+    "category": "DesignAgency",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/studio-k95/19284",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Month July 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 8.9,
+     "Content": 7.8,
+     "Score": 8.2
+    }
+   }
+  ],
+  "industry": "DesignAgency",
+  "purpose": "DesignAgency",
+  "agency": null,
+  "family": "k95.it",
+  "region": "Italy",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /monthlywinners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "k95.it",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-B0015E",
+  "url": "https://lamalama.com",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Month (SOTM)",
+    "category": "DesignAgency",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/lama-lama/19255",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Month June 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 8,
+     "Content": 8.1,
+     "Score": 8
+    }
+   }
+  ],
+  "industry": "DesignAgency",
+  "purpose": "DesignAgency",
+  "agency": null,
+  "family": "lamalama.com",
+  "region": "Netherlands",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /monthlywinners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "lamalama.com",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-09F95F",
+  "url": "https://www.gq.com/sponsored/story/the-extraordinary-lab",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Month (SOTM)",
+    "category": "Fashion",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/gq-ap-the-extraordinary-lab/19199",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Month May 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 8.1,
+     "Content": 8.1,
+     "Score": 8.1
+    }
+   }
+  ],
+  "industry": "Fashion",
+  "purpose": "Fashion",
+  "agency": null,
+  "family": "gq.com",
+  "region": "France",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /monthlywinners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "gq.com/sponsored/story/the-extraordinary-lab",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-1E193F",
+  "url": "https://oryzo.ai",
+  "cohort": "W",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Site of the Month (SOTM)",
+    "category": "Art-Artistic",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/oryzo-ai/19168",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Site of the Month April 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 8,
+     "Content": 8.2,
+     "Score": 8.1
+    }
+   }
+  ],
+  "industry": "Art-Artistic",
+  "purpose": "Art-Artistic",
+  "agency": "Lusion",
+  "family": "lusion",
+  "region": "United Kingdom",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /monthlywinners",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "oryzo.ai",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-930586",
+  "url": "https://blacklead-bad-santa.webflow.io/",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Nominee",
+    "category": "Games-Entertainment",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/bad-santa/19675",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Nominee 19 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": null,
+     "Content": null,
+     "Score": null
+    }
+   }
+  ],
+  "industry": "Games-Entertainment",
+  "purpose": "Games-Entertainment",
+  "agency": "Blacklead Studio",
+  "family": "blacklead studio",
+  "region": "Ukraine",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /nominees",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "blacklead-bad-santa.webflow.io",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-909CB4",
+  "url": "https://small-things-big-world.vercel.app/",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Nominee",
+    "category": "Art-Artistic",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/small-things-big-world/19674",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Nominee 19 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": null,
+     "Content": null,
+     "Score": null
+    }
+   }
+  ],
+  "industry": "Art-Artistic",
+  "purpose": "Art-Artistic",
+  "agency": "Hiromu Otsubo",
+  "family": "hiromu otsubo",
+  "region": "Japan",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /nominees",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "small-things-big-world.vercel.app",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-A70AE1",
+  "url": "https://waverunmedia.com",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Nominee",
+    "category": "Business-Corporate",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/waverun-media/19673",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Nominee 19 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": null,
+     "Content": null,
+     "Score": null
+    }
+   }
+  ],
+  "industry": "Business-Corporate",
+  "purpose": "Business-Corporate",
+  "agency": "PopArt Studio doo",
+  "family": "popart studio doo",
+  "region": "United States",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /nominees",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "waverunmedia.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-C1BC71",
+  "url": "https://rzeczko.com",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Nominee",
+    "category": "Portfolio",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/samurai-greg-rsum-adventure/19672",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Nominee 19 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": null,
+     "Content": null,
+     "Score": null
+    }
+   }
+  ],
+  "industry": "Portfolio",
+  "purpose": "Portfolio",
+  "agency": null,
+  "family": "rzeczko.com",
+  "region": "United States",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /nominees",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "rzeczko.com",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-EAC92D",
+  "url": "https://zeus.com.ec/",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Nominee",
+    "category": "Business-Corporate",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/zeus-accounting-tax/19671",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Nominee 19 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": null,
+     "Content": null,
+     "Score": null
+    }
+   }
+  ],
+  "industry": "Business-Corporate",
+  "purpose": "Business-Corporate",
+  "agency": "Gio Galarza",
+  "family": "gio galarza",
+  "region": "Ecuador",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /nominees",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "zeus.com.ec",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-2E22FF",
+  "url": "https://www.prevent.es",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Nominee",
+    "category": "Services",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/prevent-security-reimagined/19670",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Nominee 18 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": null,
+     "Content": null,
+     "Score": null
+    }
+   }
+  ],
+  "industry": "Services",
+  "purpose": "Services",
+  "agency": "Adrian Rodríguez Martín",
+  "family": "adrian rodríguez martín",
+  "region": "Spain",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /nominees",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "prevent.es",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-E5FE9F",
+  "url": "https://monolithgaming.org",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Star",
+    "category": "Games-Entertainment",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/monolith-gaming/19635",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Star 19 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.5,
+     "Content": 7.3,
+     "Score": 7.4
+    }
+   }
+  ],
+  "industry": "Games-Entertainment",
+  "purpose": "Games-Entertainment",
+  "agency": null,
+  "family": "monolithgaming.org",
+  "region": "United States",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /stars",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "monolithgaming.org",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-DF4E12",
+  "url": "https://www.cerillasparalarevuelta.com/",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Star",
+    "category": "Events",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/cerillas-para-la-revuelta/19615",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Star 17 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.6,
+     "Content": 7.4,
+     "Score": 7.5
+    }
+   }
+  ],
+  "industry": "Events",
+  "purpose": "Events",
+  "agency": "Federico Jassin & Natalia Castro ",
+  "family": "federico jassin & natalia castro",
+  "region": "Spain",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /stars",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "cerillasparalarevuelta.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-DCB4BE",
+  "url": "https://hiromuotsubo.me",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Star",
+    "category": "Portfolio",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/hiromu-otsubo-a-story-in-shadows/19614",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Star 18 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.5,
+     "Content": 7.4,
+     "Score": 7.5
+    }
+   }
+  ],
+  "industry": "Portfolio",
+  "purpose": "Portfolio",
+  "agency": "Hiromu Otsubo",
+  "family": "hiromu otsubo",
+  "region": "Japan",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /stars",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "hiromuotsubo.me",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-2D3CF4",
+  "url": "https://imai-tsukioka.com/",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Star",
+    "category": "Hotel-Restaurant",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/tsukioka-onsen-imai/19613",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Star 16 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.5,
+     "Content": 7.3,
+     "Score": 7.4
+    }
+   }
+  ],
+  "industry": "Hotel-Restaurant",
+  "purpose": "Hotel-Restaurant",
+  "agency": "SEESAW",
+  "family": "seesaw",
+  "region": "Japan",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /stars",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "imai-tsukioka.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-05E567",
+  "url": "https://kocoro.co",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Star",
+    "category": "DesignAgency",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/kocoro-studio/19610",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Star 15 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.5,
+     "Content": 7.4,
+     "Score": 7.5
+    }
+   }
+  ],
+  "industry": "DesignAgency",
+  "purpose": "DesignAgency",
+  "agency": "Kocoro Studio",
+  "family": "kocoro studio",
+  "region": "Spain",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /stars",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "kocoro.co",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-F328FE",
+  "url": "https://seeitalytravel.com",
+  "cohort": "N",
+  "award": [
+   {
+    "body": "CSS Winner (csswinner.com)",
+    "tier": "Star",
+    "category": "Tour-Travel",
+    "year": 2026,
+    "source_url": "https://www.csswinner.com/details/see-italy/19606",
+    "judging_method": null,
+    "evidence_grade": "S",
+    "badge_verbatim": "Star 14 Dec 2026",
+    "body_published_scores": {
+     "Design": null,
+     "Usability": 7.5,
+     "Content": 7.6,
+     "Score": 7.5
+    }
+   }
+  ],
+  "industry": "Tour-Travel",
+  "purpose": "Tour-Travel",
+  "agency": "NOOO Agency",
+  "family": "nooo agency",
+  "region": "Italy",
+  "selection": {
+   "method": "listing order on awarding body site",
+   "frame": "csswinner.com /stars",
+   "retrieved": "2026-12-19"
+  },
+  "site_key": "seeitalytravel.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-97B98F",
+  "url": "https://grrr.nl/",
+  "cohort": "P",
+  "award": [],
+  "industry": "web design",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "grrr.nl",
+  "region": "Netherlands",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q190637 and an official website (P856)",
+   "frame": "wikidata:Q190637 (web design)",
+   "wikidata_item": "Q130209937",
+   "wikidata_label": "Grrr - Bureau Voor Zinnige Zaken",
+   "original_website_value": "https://grrr.nl/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "grrr.nl",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-B68296",
+  "url": "https://ed-performance.de/",
+  "cohort": "P",
+  "award": [],
+  "industry": "web design",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "ed-performance.de",
+  "region": "Germany",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q190637 and an official website (P856)",
+   "frame": "wikidata:Q190637 (web design)",
+   "wikidata_item": "Q138683201",
+   "wikidata_label": "ED Performance",
+   "original_website_value": "https://ed-performance.de/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "ed-performance.de",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-E6C511",
+  "url": "https://www.webiso.pl/",
+  "cohort": "P",
+  "award": [],
+  "industry": "web design",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "webiso.pl",
+  "region": "Poland",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q190637 and an official website (P856)",
+   "frame": "wikidata:Q190637 (web design)",
+   "wikidata_item": "Q142075778",
+   "wikidata_label": "WEBISO",
+   "original_website_value": "https://www.webiso.pl/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "webiso.pl",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-3C04D8",
+  "url": "https://creatif.agency/",
+  "cohort": "P",
+  "award": [],
+  "industry": "web design",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "creatif.agency",
+  "region": "Romania",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q190637 and an official website (P856)",
+   "frame": "wikidata:Q190637 (web design)",
+   "wikidata_item": "Q138758267",
+   "wikidata_label": "Creatif Agency",
+   "original_website_value": "https://creatif.agency/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "creatif.agency",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-F9BEAB",
+  "url": "https://hellolemon.fr",
+  "cohort": "P",
+  "award": [],
+  "industry": "web design",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "hellolemon.fr",
+  "region": "France",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q190637 and an official website (P856)",
+   "frame": "wikidata:Q190637 (web design)",
+   "wikidata_item": "Q138722119",
+   "wikidata_label": "Lemon",
+   "original_website_value": "https://hellolemon.fr",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "hellolemon.fr",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-59DC33",
+  "url": "https://ammunitiongroup.com/",
+  "cohort": "P",
+  "award": [],
+  "industry": "design",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "ammunitiongroup.com",
+  "region": "United States",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q82604 and an official website (P856)",
+   "frame": "wikidata:Q82604 (design)",
+   "wikidata_item": "Q4747334",
+   "wikidata_label": "Ammunition Design Group",
+   "original_website_value": "https://ammunitiongroup.com/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "ammunitiongroup.com",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-D85D0D",
+  "url": "https://daaily.com/",
+  "cohort": "P",
+  "award": [],
+  "industry": "design",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "daaily.com",
+  "region": "Switzerland",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q82604 and an official website (P856)",
+   "frame": "wikidata:Q82604 (design)",
+   "wikidata_item": "Q129365998",
+   "wikidata_label": "DAAily Platforms",
+   "original_website_value": "https://daaily.com/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "daaily.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-87735A",
+  "url": "https://pixayainstitute.web.app",
+  "cohort": "P",
+  "award": [],
+  "industry": "design",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "pixayainstitute.web.app",
+  "region": "Pakistan",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q82604 and an official website (P856)",
+   "frame": "wikidata:Q82604 (design)",
+   "wikidata_item": "Q113280168",
+   "wikidata_label": "Pixaya",
+   "original_website_value": "https://pixayainstitute.web.app",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "pixayainstitute.web.app",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-060477",
+  "url": "https://www.martinwilliams.com/",
+  "cohort": "P",
+  "award": [],
+  "industry": "advertising",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "martinwilliams.com",
+  "region": "United States",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q37038 and an official website (P856)",
+   "frame": "wikidata:Q37038 (advertising)",
+   "wikidata_item": "Q6776895",
+   "wikidata_label": "Martin Williams Advertising",
+   "original_website_value": "http://www.martinwilliams.com/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "martinwilliams.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-EBA99A",
+  "url": "https://mc-performances.fr/",
+  "cohort": "P",
+  "award": [],
+  "industry": "advertising",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "mc-performances.fr",
+  "region": "France",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q37038 and an official website (P856)",
+   "frame": "wikidata:Q37038 (advertising)",
+   "wikidata_item": "Q142194494",
+   "wikidata_label": "MC Performances",
+   "original_website_value": "https://mc-performances.fr/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "mc-performances.fr",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-573B06",
+  "url": "https://goso.io",
+  "cohort": "P",
+  "award": [],
+  "industry": "advertising",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "goso.io",
+  "region": null,
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q37038 and an official website (P856)",
+   "frame": "wikidata:Q37038 (advertising)",
+   "wikidata_item": "Q139501135",
+   "wikidata_label": "GOSO",
+   "original_website_value": "https://goso.io",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "goso.io",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-C78836",
+  "url": "https://www.saif.fr",
+  "cohort": "P",
+  "award": [],
+  "industry": "photography",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "saif.fr",
+  "region": "France",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q11633 and an official website (P856)",
+   "frame": "wikidata:Q11633 (photography)",
+   "wikidata_item": "Q3488110",
+   "wikidata_label": "Société des auteurs des arts visuels et de l'image fixe",
+   "original_website_value": "https://www.saif.fr",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "saif.fr",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-D28F8A",
+  "url": "https://www.polaroid.com",
+  "cohort": "P",
+  "award": [],
+  "industry": "photography",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "polaroid.com",
+  "region": "United States",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q11633 and an official website (P856)",
+   "frame": "wikidata:Q11633 (photography)",
+   "wikidata_item": "Q494389",
+   "wikidata_label": "Polaroid Corporation",
+   "original_website_value": "https://www.polaroid.com",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "polaroid.com",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-EB34C5",
+  "url": "https://landarkitektur.se/",
+  "cohort": "P",
+  "award": [],
+  "industry": "architecture",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "landarkitektur.se",
+  "region": "Sweden",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q12271 and an official website (P856)",
+   "frame": "wikidata:Q12271 (architecture)",
+   "wikidata_item": "Q140444234",
+   "wikidata_label": "Q140444234",
+   "original_website_value": "https://landarkitektur.se/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "landarkitektur.se",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-914C1A",
+  "url": "https://www.fransilvestrearquitectos.com",
+  "cohort": "P",
+  "award": [],
+  "industry": "architecture",
+  "purpose": "design-led professional services (matched to DesignAgency/Portfolio/Art categories)",
+  "agency": null,
+  "family": "fransilvestrearquitectos.com",
+  "region": "Spain",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q12271 and an official website (P856)",
+   "frame": "wikidata:Q12271 (architecture)",
+   "wikidata_item": "Q15150694",
+   "wikidata_label": "Fran Silvestre Arquitectos",
+   "original_website_value": "http://www.fransilvestrearquitectos.com",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "fransilvestrearquitectos.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-B1330F",
+  "url": "https://emspaced.com/",
+  "cohort": "C",
+  "award": [],
+  "industry": "accounting",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "emspaced.com",
+  "region": "Malaysia",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q4116214 and an official website (P856)",
+   "frame": "wikidata:Q4116214 (accounting)",
+   "wikidata_item": "Q141732982",
+   "wikidata_label": "Emspaced Group Sdn Bhd",
+   "original_website_value": "https://emspaced.com/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "emspaced.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-631E8F",
+  "url": "https://rasorce.com",
+  "cohort": "C",
+  "award": [],
+  "industry": "accounting",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "rasorce.com",
+  "region": "Pakistan",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q4116214 and an official website (P856)",
+   "frame": "wikidata:Q4116214 (accounting)",
+   "wikidata_item": "Q142541553",
+   "wikidata_label": "Rasorce",
+   "original_website_value": "https://rasorce.com",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "rasorce.com",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-A94C98",
+  "url": "https://www.vcfoaus.au",
+  "cohort": "C",
+  "award": [],
+  "industry": "accounting",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "vcfoaus.au",
+  "region": "Australia",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q4116214 and an official website (P856)",
+   "frame": "wikidata:Q4116214 (accounting)",
+   "wikidata_item": "Q142242667",
+   "wikidata_label": "Virtual CFO Services Australia",
+   "original_website_value": "https://www.vcfoaus.au",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "vcfoaus.au",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-A96B17",
+  "url": "https://southoffices.com/",
+  "cohort": "C",
+  "award": [],
+  "industry": "accounting",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "southoffices.com",
+  "region": null,
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q4116214 and an official website (P856)",
+   "frame": "wikidata:Q4116214 (accounting)",
+   "wikidata_item": "Q138646007",
+   "wikidata_label": "South Offices",
+   "original_website_value": "https://southoffices.com/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "southoffices.com",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-DF3A0A",
+  "url": "https://www.gentingsingapore.com",
+  "cohort": "C",
+  "award": [],
+  "industry": "tourism",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "gentingsingapore.com",
+  "region": null,
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q49389 and an official website (P856)",
+   "frame": "wikidata:Q49389 (tourism)",
+   "wikidata_item": "Q5533666",
+   "wikidata_label": "Genting Singapore PLC",
+   "original_website_value": "http://www.gentingsingapore.com",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "gentingsingapore.com",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-B99ABD",
+  "url": "https://eimantours.com",
+  "cohort": "C",
+  "award": [],
+  "industry": "tourism",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "eimantours.com",
+  "region": "Egypt",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q49389 and an official website (P856)",
+   "frame": "wikidata:Q49389 (tourism)",
+   "wikidata_item": "Q140119482",
+   "wikidata_label": "Eiman Tours",
+   "original_website_value": "https://eimantours.com",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "eimantours.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-916BF9",
+  "url": "https://www.privatetoursinegypt.com/",
+  "cohort": "C",
+  "award": [],
+  "industry": "tourism",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "privatetoursinegypt.com",
+  "region": "Egypt",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q49389 and an official website (P856)",
+   "frame": "wikidata:Q49389 (tourism)",
+   "wikidata_item": "Q140317539",
+   "wikidata_label": "Egypt Travel Gate",
+   "original_website_value": "https://www.privatetoursinegypt.com/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "privatetoursinegypt.com",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-C59A43",
+  "url": "https://www.kalmar.com/sv/destinationkalmar",
+  "cohort": "C",
+  "award": [],
+  "industry": "tourism",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "kalmar.com",
+  "region": "Sweden",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q49389 and an official website (P856)",
+   "frame": "wikidata:Q49389 (tourism)",
+   "wikidata_item": "Q61779792",
+   "wikidata_label": "Destination Kalmar AB",
+   "original_website_value": "https://www.kalmar.com/sv/destinationkalmar",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "kalmar.com/sv/destinationkalmar",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-1E5061",
+  "url": "https://www.dnaprint.com",
+  "cohort": "C",
+  "award": [],
+  "industry": "pharmaceutical industry",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "dnaprint.com",
+  "region": null,
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q507443 and an official website (P856)",
+   "frame": "wikidata:Q507443 (pharmaceutical industry)",
+   "wikidata_item": "Q5205713",
+   "wikidata_label": "DNAPrint Genomics",
+   "original_website_value": "http://www.dnaprint.com",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "dnaprint.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-CCF789",
+  "url": "https://salcobrand.cl/",
+  "cohort": "C",
+  "award": [],
+  "industry": "pharmaceutical industry",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "salcobrand.cl",
+  "region": "Chile",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q507443 and an official website (P856)",
+   "frame": "wikidata:Q507443 (pharmaceutical industry)",
+   "wikidata_item": "Q2877054",
+   "wikidata_label": "Salcobrand",
+   "original_website_value": "https://salcobrand.cl/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "salcobrand.cl",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-3A35FC",
+  "url": "https://www.protek-group.ru",
+  "cohort": "C",
+  "award": [],
+  "industry": "pharmaceutical industry",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "protek-group.ru",
+  "region": "Russia",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q507443 and an official website (P856)",
+   "frame": "wikidata:Q507443 (pharmaceutical industry)",
+   "wikidata_item": "Q4381702",
+   "wikidata_label": "Protek",
+   "original_website_value": "http://www.protek-group.ru",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "protek-group.ru",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-4ACAFB",
+  "url": "https://www.abbvie.com",
+  "cohort": "C",
+  "award": [],
+  "industry": "pharmaceutical industry",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "abbvie.com",
+  "region": "United States",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q507443 and an official website (P856)",
+   "frame": "wikidata:Q507443 (pharmaceutical industry)",
+   "wikidata_item": "Q14662364",
+   "wikidata_label": "AbbVie",
+   "original_website_value": "http://www.abbvie.com",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "abbvie.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-B2650E",
+  "url": "https://geomaster.uk/",
+  "cohort": "C",
+  "award": [],
+  "industry": "software",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "geomaster.uk",
+  "region": null,
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q7397 and an official website (P856)",
+   "frame": "wikidata:Q7397 (software)",
+   "wikidata_item": "Q142099045",
+   "wikidata_label": "GeoMaster",
+   "original_website_value": "https://geomaster.uk/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "geomaster.uk",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ },
+ {
+  "site_id": "VXS-71AB6A",
+  "url": "https://icestechhub.com/",
+  "cohort": "C",
+  "award": [],
+  "industry": "software",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "icestechhub.com",
+  "region": "India",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q7397 and an official website (P856)",
+   "frame": "wikidata:Q7397 (software)",
+   "wikidata_item": "Q141755629",
+   "wikidata_label": "ICES Tech Hub Private Limited",
+   "original_website_value": "https://icestechhub.com/",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "icestechhub.com",
+  "version_matches_award": "unknown",
+  "split": "discovery"
+ },
+ {
+  "site_id": "VXS-CFCC47",
+  "url": "https://www.kechx.com",
+  "cohort": "C",
+  "award": [],
+  "industry": "software",
+  "purpose": "conventional commercial organisation (matched to Business-Corporate/Services/Tour-Travel/Technology categories)",
+  "agency": null,
+  "family": "kechx.com",
+  "region": "United States",
+  "selection": {
+   "method": "seeded hash order (seed vx-pilot-1) over Wikidata items with industry (P452) = Q7397 and an official website (P856)",
+   "frame": "wikidata:Q7397 (software)",
+   "wikidata_item": "Q141783584",
+   "wikidata_label": "KechX Technologies",
+   "original_website_value": "https://www.kechx.com",
+   "retrieved": "2026-12-19",
+   "award_search": "none performed: \"no award found\" means not searched, not absence"
+  },
+  "site_key": "kechx.com",
+  "version_matches_award": "unknown",
+  "split": "holdout"
+ }
+]

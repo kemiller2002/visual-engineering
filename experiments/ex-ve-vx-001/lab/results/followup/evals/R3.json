@@ -1,0 +1,647 @@
+{
+ "evaluator": "R3",
+ "ratings": [
+  {
+   "id": "S-B26EE3",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 2,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 2,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-1D7C88",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 2,
+    "narrative": 3,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-B23F63",
+   "dims": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-42FCBB",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-799F0F",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 3,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-2EF034",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-9569D0",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-C1E6E6",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-3FCC7E",
+   "dims": {
+    "impact": 3,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 2,
+    "emotional_fit": 3,
+    "distinctiveness": 4,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-F65048",
+   "dims": {
+    "impact": 3,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 2,
+    "emotional_fit": 3,
+    "distinctiveness": 4,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-3AFFF9",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-F2301F",
+   "dims": {
+    "impact": 2,
+    "originality": 0,
+    "art_direction": 1,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 0,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 3,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-CBC7C7",
+   "dims": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-D32E50",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-68632B",
+   "dims": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-F56B05",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 3,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-C9BC21",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-53B08A",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 2,
+    "narrative": 3,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-799F0F",
+   "right": "S-F65048",
+   "choice": "right",
+   "reason": "Right uses a staggered gallery with varied crops and a horizon-line motif, while left is a plain uniform three-column grid."
+  },
+  {
+   "pair": 2,
+   "left": "S-D32E50",
+   "right": "S-53B08A",
+   "choice": "left",
+   "reason": "Left's decaying 'held in memory' text block visualises the firm's subject; right is a generic centred hero with card grid."
+  },
+  {
+   "pair": 3,
+   "left": "S-42FCBB",
+   "right": "S-68632B",
+   "choice": "left",
+   "reason": "Left's light beam from the zodiac wheel and stepped artefact cascade make a more commanding, specific opening."
+  },
+  {
+   "pair": 4,
+   "left": "S-B23F63",
+   "right": "S-799F0F",
+   "choice": "left",
+   "reason": "Left's large serif name, alternating image/caption series layout and dark statement band outclass right's plain card grid."
+  },
+  {
+   "pair": 5,
+   "left": "S-53B08A",
+   "right": "S-1D7C88",
+   "choice": "left",
+   "reason": "Captures are byte-identical (same centred Inter hero and four service cards); choice is arbitrary."
+  },
+  {
+   "pair": 6,
+   "left": "S-9569D0",
+   "right": "S-CBC7C7",
+   "choice": "left",
+   "reason": "Left's memory-decay typographic device is a more original, subject-specific idea than right's bar-chart hero, despite weaker mobile."
+  },
+  {
+   "pair": 7,
+   "left": "S-C9BC21",
+   "right": "S-42FCBB",
+   "choice": "left",
+   "reason": "Captures are byte-identical (same beam-and-wheel hero); choice is arbitrary."
+  },
+  {
+   "pair": 8,
+   "left": "S-42FCBB",
+   "right": "S-2EF034",
+   "choice": "left",
+   "reason": "Left's serif display type, light beam and staggered artefact list beat right's generic sans hero and purple card grid."
+  },
+  {
+   "pair": 9,
+   "left": "S-9569D0",
+   "right": "S-1D7C88",
+   "choice": "left",
+   "reason": "Left's editorial serif/mono system and decaying-text hero are far more distinctive than right's centred SaaS hero."
+  },
+  {
+   "pair": 10,
+   "left": "S-53B08A",
+   "right": "S-F2301F",
+   "choice": "left",
+   "reason": "Left's restrained teal palette and ruled stat blocks feel calmer and less stock than right's bright-blue SaaS template."
+  },
+  {
+   "pair": 11,
+   "left": "S-F56B05",
+   "right": "S-B23F63",
+   "choice": "right",
+   "reason": "Right's alternating large-image series layout and serif typography give the work more gravity than left's small card grid."
+  },
+  {
+   "pair": 12,
+   "left": "S-53B08A",
+   "right": "S-CBC7C7",
+   "choice": "right",
+   "reason": "Right's serif headline with the decaying bar chart and ruled service grid are more considered than left's centred card layout."
+  },
+  {
+   "pair": 13,
+   "left": "S-3AFFF9",
+   "right": "S-C1E6E6",
+   "choice": "left",
+   "reason": "Captures are byte-identical (same serif hero with wheel at right and card grid); choice is arbitrary."
+  },
+  {
+   "pair": 14,
+   "left": "S-9569D0",
+   "right": "S-D32E50",
+   "choice": "left",
+   "reason": "Captures are byte-identical (same decaying-text hero); choice is arbitrary."
+  },
+  {
+   "pair": 15,
+   "left": "S-F2301F",
+   "right": "S-D32E50",
+   "choice": "right",
+   "reason": "Right's editorial serif and 'held in memory' typographic diagram beat left's generic blue SaaS cards."
+  },
+  {
+   "pair": 16,
+   "left": "S-C9BC21",
+   "right": "S-C1E6E6",
+   "choice": "left",
+   "reason": "Left's beam-lit wheel and stepped artefact sequence are more atmospheric than right's standard card grid."
+  },
+  {
+   "pair": 17,
+   "left": "S-2EF034",
+   "right": "S-C9BC21",
+   "choice": "right",
+   "reason": "Right's serif type, gold light beam and stepped artefacts convey mystery; left's purple sans UI reads like a SaaS app."
+  },
+  {
+   "pair": 18,
+   "left": "S-B26EE3",
+   "right": "S-F65048",
+   "choice": "right",
+   "reason": "Right's oversized serif name, horizon line and varied series crops are more distinctive than left's centred template."
+  },
+  {
+   "pair": 19,
+   "left": "S-F65048",
+   "right": "S-3FCC7E",
+   "choice": "left",
+   "reason": "Captures are byte-identical (same horizon-line hero overlapping the pier image); choice is arbitrary."
+  },
+  {
+   "pair": 20,
+   "left": "S-3FCC7E",
+   "right": "S-B26EE3",
+   "choice": "left",
+   "reason": "Left's horizon-line motif and irregular gallery are more considered than right's centred heading over a uniform grid."
+  },
+  {
+   "pair": 21,
+   "left": "S-3AFFF9",
+   "right": "S-C9BC21",
+   "choice": "right",
+   "reason": "Right's light beam and diagonal artefact cascade are more inventive than left's conventional hero and card grid."
+  },
+  {
+   "pair": 22,
+   "left": "S-68632B",
+   "right": "S-3AFFF9",
+   "choice": "left",
+   "reason": "Left's italic gold 'Hollow', parchment rule card and status-pill artefact list are more crafted than right's plain cards."
+  },
+  {
+   "pair": 23,
+   "left": "S-F56B05",
+   "right": "S-799F0F",
+   "choice": "left",
+   "reason": "Captures are byte-identical (same split hero with shadowed image); choice is arbitrary."
+  },
+  {
+   "pair": 24,
+   "left": "S-3AFFF9",
+   "right": "S-42FCBB",
+   "choice": "right",
+   "reason": "Right's beam-lit wheel and stepped artefacts create stronger anticipation than left's standard split hero."
+  },
+  {
+   "pair": 25,
+   "left": "S-3FCC7E",
+   "right": "S-799F0F",
+   "choice": "left",
+   "reason": "Left's spirit-level horizon line and staggered photo sizes give a specific idea that right's tidy grid lacks."
+  },
+  {
+   "pair": 26,
+   "left": "S-2EF034",
+   "right": "S-C1E6E6",
+   "choice": "right",
+   "reason": "Right's serif typography and gold accents suit the literary tone better than left's purple sans UI."
+  },
+  {
+   "pair": 27,
+   "left": "S-799F0F",
+   "right": "S-B26EE3",
+   "choice": "left",
+   "reason": "Left's split hero and two-column statement layout is slightly more composed than right's centred stacked page."
+  },
+  {
+   "pair": 28,
+   "left": "S-F56B05",
+   "right": "S-F65048",
+   "choice": "right",
+   "reason": "Right's horizon-line motif and varied gallery crops are more distinctive than left's uniform card grid."
+  },
+  {
+   "pair": 29,
+   "left": "S-F2301F",
+   "right": "S-1D7C88",
+   "choice": "right",
+   "reason": "Right's muted teal and ruled stats are more restrained and trustworthy than left's bright-blue stock SaaS look."
+  },
+  {
+   "pair": 30,
+   "left": "S-B26EE3",
+   "right": "S-B23F63",
+   "choice": "right",
+   "reason": "Right's large serif name and alternating full-width series presentation give the work far more weight."
+  },
+  {
+   "pair": 31,
+   "left": "S-3FCC7E",
+   "right": "S-F56B05",
+   "choice": "left",
+   "reason": "Left's horizon line and varied gallery rhythm are more intentional than right's plain three-column grid."
+  },
+  {
+   "pair": 32,
+   "left": "S-9569D0",
+   "right": "S-F2301F",
+   "choice": "left",
+   "reason": "Left's editorial serif and decaying-text diagram are distinctive where right is a generic blue template."
+  },
+  {
+   "pair": 33,
+   "left": "S-CBC7C7",
+   "right": "S-F2301F",
+   "choice": "left",
+   "reason": "Left's serif headline with decaying bar chart and ruled sections are more considered than right's blue card layout."
+  },
+  {
+   "pair": 34,
+   "left": "S-1D7C88",
+   "right": "S-CBC7C7",
+   "choice": "right",
+   "reason": "Right's bar-chart hero and two-column ruled service grid outclass left's centred hero and plain cards."
+  },
+  {
+   "pair": 35,
+   "left": "S-53B08A",
+   "right": "S-9569D0",
+   "choice": "right",
+   "reason": "Right's decaying 'held in memory' text visualisation is a far stronger idea than left's generic centred hero."
+  },
+  {
+   "pair": 36,
+   "left": "S-D32E50",
+   "right": "S-1D7C88",
+   "choice": "left",
+   "reason": "Left's editorial typography and memory-decay device make the subject visible; right is a stock layout."
+  },
+  {
+   "pair": 37,
+   "left": "S-F56B05",
+   "right": "S-B26EE3",
+   "choice": "left",
+   "reason": "Left's split hero and offset statement columns are marginally more composed than right's centred template."
+  },
+  {
+   "pair": 38,
+   "left": "S-68632B",
+   "right": "S-2EF034",
+   "choice": "left",
+   "reason": "Left's serif/gold palette, parchment rule card and artefact list fit the brief far better than right's purple sans UI."
+  },
+  {
+   "pair": 39,
+   "left": "S-C1E6E6",
+   "right": "S-42FCBB",
+   "choice": "right",
+   "reason": "Right's beam-lit oversized wheel and stepped artefacts are more striking than left's smaller wheel and cards."
+  },
+  {
+   "pair": 40,
+   "left": "S-F65048",
+   "right": "S-B23F63",
+   "choice": "right",
+   "reason": "Right avoids the name/image collision and line-through-image issues and presents each series larger."
+  },
+  {
+   "pair": 41,
+   "left": "S-C1E6E6",
+   "right": "S-68632B",
+   "choice": "right",
+   "reason": "Right's more crafted artefact list with status pills and parchment quote card beat left's generic card grid."
+  },
+  {
+   "pair": 42,
+   "left": "S-3AFFF9",
+   "right": "S-2EF034",
+   "choice": "left",
+   "reason": "Left's serif display type and gold accents create more mystery than right's sans-serif purple interface."
+  },
+  {
+   "pair": 43,
+   "left": "S-CBC7C7",
+   "right": "S-D32E50",
+   "choice": "right",
+   "reason": "Right's decaying-text hero is more original, though left is more polished on mobile."
+  },
+  {
+   "pair": 44,
+   "left": "S-68632B",
+   "right": "S-C9BC21",
+   "choice": "right",
+   "reason": "Right's light beam and diagonal artefact progression give a more memorable opening than left's split hero."
+  },
+  {
+   "pair": 45,
+   "left": "S-3FCC7E",
+   "right": "S-B23F63",
+   "choice": "right",
+   "reason": "Right's clean alternating series layout avoids the overlapping name and stray red lines that cut through left's images."
+  }
+ ],
+ "notes": "Six stimulus pairs have byte-identical captures (verified by md5): S-3FCC7E=S-F65048, S-799F0F=S-F56B05, S-1D7C88=S-53B08A, S-9569D0=S-D32E50, S-42FCBB=S-C9BC21, S-3AFFF9=S-C1E6E6. They received identical ratings; forced choices in pairs 5,7,13,14,19,23 compare identical captures and were set to 'left' arbitrarily, so they carry no preference information. Static captures only; interaction is NA. Full-page JPGs were viewed downscaled, so fine craft detail may be missed. S-CBC7C7 full capture shows an 'Insight' nav active state (scroll-spy), which was not penalised. AI judgement, not human perception."
+}

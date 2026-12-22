@@ -1,0 +1,42 @@
+{
+  "brief": "photography",
+  "variant": "v5-ablation-typography",
+  "level": "ablation",
+  "concept": "The whole page is levelled: every photograph is hung on one surveyor's datum line at its horizon, and the photographer's name stands on that line. (Ablation: the display typography is replaced by v2's conventional heading treatment.)",
+  "emotional_objective": [
+    "stillness",
+    "patience",
+    "attentiveness",
+    "quiet gravity"
+  ],
+  "traits": {
+    "composition": "Gallery-hang logic: in each row the six plates differ in width and crop and are offset vertically so that every picture's horizon falls on one shared line (hung by horizon, not by top edge). The hero photograph is anchored to the baseline of the name, so the name stands on the picture's horizon. Captions hang at different heights as a result. Single column under 62.5rem, where the line crosses each plate individually.",
+    "typography": "Display treatment REPLACED by v2-refined's conventional heading treatment: system sans, h1 clamp(2.5rem,5vw,4rem)/650/-0.03em, h2 1.75rem/650, plate titles 1.25rem/600 upright, lead 1.5rem/500/1.4, e-mail 1.25rem. Monospace annotations and sans body unchanged.",
+    "colour": "Cool grey-green paper #e6e8e3, blue-black ink #14181a, muted #454d50, neutral hairlines; one accent, vermilion #c4391c, reserved for the datum line and level bubble (and link active/hover).",
+    "imagery": "Same six SVG sources, re-cropped per plate (panoramic, portrait, near-square) via viewBox so the hang can vary; horizon position is computed from each crop, not estimated. Hero uses Salt Roads uncropped.",
+    "motion": "One 2.8s CSS animation: the level bubble swings and settles to centre on load. Removed under reduced motion (bubble rests centred). Hover transitions on links only.",
+    "rhythm": "Slow: one large hero, two staggered rows with generous vertical gaps, then three quiet label/body bands under hairlines.",
+    "signature_moment": "A vermilion datum line runs edge to edge through the hero at the baseline of the name and through every plate exactly at its horizon; a small line level hangs from it under the name, its bubble settling to centre."
+  },
+  "ablation_of": "v3-concept-a",
+  "ablated_ingredient": "display_typography",
+  "known_weaknesses": [
+    "Display sizes use container units (cqw), so the name and plate geometry scale only partly with user text-size settings (rem component only).",
+    "Horizon alignment is exact for flat horizons (Salt Roads, The Long Dusk waterline) but nominal for undulating ones (Quiet Machinery ridge, Snow Fences far ridge, Burn Scar ground line).",
+    "On narrow screens the line level overlaps the hero photograph and the shared-line effect across plates is lost (each plate has its own line).",
+    "The name overlaps the hero photograph's sky; contrast was computed against the darkest sky tone (about 6.8:1) but not measured per pixel through grain.",
+    "Row two leaves a large empty area above the wide plates; intended, but may read as unbalanced.",
+    "Navigation is small monospace text at top left with no site-name link; findable but quiet.",
+    "The smaller name no longer reaches the hero photograph, so the 'name standing on the picture's horizon' overlap is weakened as a side effect of the type change; the ablation is therefore not perfectly isolated from composition.",
+    "Hero top padding is derived from the h1 size, so the hero's vertical position shifts by a few pixels relative to v3.",
+    "Photographs are generative inline SVG, not photographs; they read as illustration at large sizes (flat silhouettes, visible feTurbulence grain). Same sources in every variant.",
+    "System font stacks only; in the lab renderer the serif stack resolved to a Times-like face (Liberation Serif) and the sans stack to Inter, so typeface character is renderer-dependent.",
+    "Series have no detail view (single-file contract); 'find a series' ends at an in-page anchor."
+  ],
+  "creator": "Team I (lab creator, AI: Anthropic Claude subagent)",
+  "created": "2026-12-19",
+  "order_changes": "none (chronological, as in content.json)",
+  "image_treatment": "per-plate viewBox crops: salt-roads 0 170 1200 460; the-long-dusk 260 0 700 800; ferrymen 150 120 900 600; burn-scar 330 0 560 800; quiet-machinery 0 250 1200 500; snow-fences 300 120 700 680; hero salt-roads uncropped",
+  "concept_reasoning": "The brief's emotional objective is stillness and patient attention. The biography supplies the device: a former land surveyor who 'still carries a level' and comes from a town that is 'mostly horizon'. A surveyor's act is to establish one level line and measure everything against it; hanging every picture on a single horizon makes the page itself an act of levelling, slows the eye along one line, and lets image crops, type baseline, the single accent colour and the one piece of motion all answer to the same idea.",
+  "diff_summary": "Exactly one line differs: the :root custom-property line. The 17 --d-* display tokens (family, size, weight, tracking, style for h1/h2/h3/lead/e-mail) take v2's values; all markup and every other CSS rule are byte-identical."
+}

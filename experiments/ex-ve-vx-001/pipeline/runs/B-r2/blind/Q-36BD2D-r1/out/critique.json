@@ -1,0 +1,245 @@
+{
+  "stimulus_id": "Q-36BD2D",
+  "evaluator": "ai",
+  "critic_role": "visual-critic",
+  "round": 1,
+  "blinding": "intact",
+  "first_impression": "A landing page for Hobnail, a work timer, with a heavy black wordmark, a one-sentence description and a single rust-red download button on the left. The eye goes first to the stack of black blocks of unequal height on the right, which turn out to be a day's work entries with times and durations, and only then to the wordmark. It seems to want a visitor to feel that the product is plain, sturdy and unhurried: nothing moves, nothing is decorated, and one colour is spent on one button.",
+  "findings": [
+    {
+      "id": "F-01",
+      "location": {
+        "view": "text-200",
+        "region": "hero receipt 'A Tuesday, for example', second entry '11:05 Answer the email 0 h 25', at 390 px wide with root font-size 200 %",
+        "selector": ".receipt .stint:nth-child(2)",
+        "bbox": [
+          16,
+          1296,
+          374,
+          135
+        ]
+      },
+      "observed_evidence": "At default text size the four entry blocks are 120 / 31 / 156 / 54 px high at 390 px (136 / 34 / 177 / 61 px at 1440 px) for 100 / 25 / 130 / 45 minutes, i.e. 1.2 px (1.36 px) per minute, and the gaps between them follow the same scale. With root font-size 200 % at 390 px the blocks measure 240 / 135 / 312 / 108 px: the scale is 2.4 px per minute for three of them (240, 312, 108) but the 25-minute block is 135 px where 60 px is proportional, because its text wraps to three lines. The 25-minute entry is then drawn taller than the 45-minute entry (135 px vs 108 px). All text remains readable and there is no horizontal scroll (scrollWidth 390).",
+      "principle": "Internal consistency: the page's own evident rule is 'block height is proportional to duration' (source: min-height: calc(var(--dur) * var(--min))). 3 of 4 blocks follow it at 200 % text, 1 breaks it; 4 of 4 follow it at default size. Not a contract breach: the contract's 200 % clause asks only for usability, which holds.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "A visitor reading at 200 % text is likely to get a wrong visual ordering of the two short entries (25 min looks longer than 45 min); the printed durations still give the right answer, so comprehension of the copy is not at risk."
+      },
+      "proposed_experiment": "Below 900 px, put the duration on the first line beside the time (e.g. make .at and .took share a row and let .task take the full width beneath, or drop the block padding to 0.2rem) so that the shortest entry needs at most two lines at 200 %; alternatively raise --min for the narrow layout until 25 * --min >= the wrapped text height.",
+      "expected_improvement": "At 390 px and 200 % text the second block's height is less than the fourth block's, and height/duration is the same for all four blocks within 2 px.",
+      "verification_method": "Deterministic measurement: set document.documentElement.style.fontSize='200%' at a 390 px viewport and read getBoundingClientRect().height of the four .stint elements; check h2 < h4 and constant px/min.",
+      "classification": "defect",
+      "severity": "minor",
+      "confidence": "high",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-02",
+      "location": {
+        "view": "mobile-full",
+        "region": "Price section: the heading 'Price' and the double rule beneath it, above 'Nineteen pounds, once…'",
+        "selector": "#price > .label, #price .body",
+        "bbox": [
+          16,
+          2893,
+          358,
+          77
+        ]
+      },
+      "observed_evidence": "At 390 px a 4 px double rule sits between the heading 'Price' (top y=2893) and its first paragraph (top y=2966): heading-top to body-top distance is 73 px. In the other four labelled sections (How it works, What it won't do, Get Hobnail, The makers) that distance is 33 px and nothing lies between heading and body. At 1440 px the same rule sits above the body column only (x 622–1368), and the heading's first line is level with the body's first line as in every other section.",
+      "principle": "Internal consistency plus Gestalt proximity / common region: a heading belongs to the text nearest it and on its side of a dividing line. The page's own rule (heading 33 px above its body, no divider) is followed by 4 of 5 sections at 390 px and broken by 1; at 1440 px 5 of 5 keep heading and body level.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "On a phone the rule is likely to read as closing off the heading from the price text, so 'Price' looks like a caption for the space above rather than the title of the paragraph below; the price is still found, since it is the next thing read."
+      },
+      "proposed_experiment": "In the narrow layout only, move the double rule above the heading (apply the border-top and padding-top to #price instead of #price .body, and restore the 0.75rem label margin).",
+      "expected_improvement": "At 390 px the rule precedes the heading, and heading-top to body-top in Price measures 33 px like the other four sections; the 1440 px layout is unchanged.",
+      "verification_method": "Measurement of heading/body offsets in all five sections at 390 px before and after; screenshot diff at 1440 px shows no change.",
+      "classification": "defect",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-03",
+      "location": {
+        "view": "desktop-full",
+        "region": "'Get Hobnail' section, the destination of the 'Download Hobnail' button; seen in the viewport after activating the button",
+        "selector": "#download",
+        "bbox": [
+          72,
+          2943,
+          1296,
+          170
+        ]
+      },
+      "observed_evidence": "Activating 'Download Hobnail' at 1440×900 scrolls to scrollY 2681 (the page's maximum), leaving the heading 'Get Hobnail' at viewport y≈342, below the Price section, which occupies the top of the view. The destination is a 16 px bold label, two lines of 17 px text and a 14 px grey 'Version 2.3'; it is set exactly like 'The makers' beneath it and smaller than the Price section above it (21.6 px lead). There is no :target style or other change of state, and the section contains no control (the fixed copy provides none). The only download control on the page is in the opening view, about 2,700 px above the price and trial terms.",
+      "principle": "Feedback after an action / visibility of system status (Nielsen heuristic 1); brief task 4 'Use the primary call to action'. Not a contract breach: the contract fixes one primary call to action linking to #download, and the copy for that section is fixed.",
+      "consequence": {
+        "kind": "functional",
+        "statement": "After pressing the one button a visitor is likely to see a screen headed by the price paragraph with nothing marked as the result of the press, and may not connect the small 'Get Hobnail' label mid-screen with what they just did. Whether this actually confuses anyone depends on real visitors."
+      },
+      "proposed_experiment": "Add a non-textual arrival state to the destination only: e.g. #download:target .label { color: var(--oxide) } or a 4 px ink rule to the left of #download:target, with no new copy.",
+      "expected_improvement": "After activating the button, exactly one region of the viewport differs from its resting state, and it is the 'Get Hobnail' section.",
+      "verification_method": "Deterministic: screenshot after click shows the :target style on #download. Whether it changes comprehension: requires human participants (pending).",
+      "classification": "risk",
+      "severity": "major",
+      "confidence": "medium",
+      "confidence_basis": "visible in render"
+    },
+    {
+      "id": "F-04",
+      "location": {
+        "view": "mobile-fold",
+        "region": "hero receipt blocks and the 'Total' double rule, right-hand edge of the screen",
+        "selector": ".receipt ol",
+        "bbox": [
+          16,
+          342,
+          374,
+          596
+        ]
+      },
+      "observed_evidence": "Below 900 px the receipt list has margin-right −16 px: the black blocks and the Total rule run from x=16 to x=390, touching the right viewport edge, while every other element on the page ends at x=374 or earlier. The text inside the blocks is inset so that the durations end at x=374. No horizontal scroll results (scrollWidth 390). At 900 px and wider the blocks stay inside the column.",
+      "principle": "none — taste. The bleed breaks the page's 16 px right margin, but with an apparent purpose (a strip running off the edge) and the inner text keeps the margin.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "Some visitors are likely to read the block meeting the screen edge as content cut off or horizontally scrollable; others will read it as a deliberate strip. An equally competent critic could ask for either."
+      },
+      "proposed_experiment": "Set .receipt ol { margin-right: 0 } in the narrow layout so the blocks end at x=374.",
+      "expected_improvement": "Left and right margins of the receipt are both 16 px at 390 px.",
+      "verification_method": "Blind before/after pair at 390 px; preference outcome requires human participants (pending).",
+      "classification": "preference",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-05",
+      "location": {
+        "view": "desktop-full",
+        "region": "empty bands above and below the large statement 'Hobnail will not score your focus…'",
+        "selector": "#wont",
+        "bbox": [
+          72,
+          1591,
+          1296,
+          831
+        ]
+      },
+      "observed_evidence": "At 1440 px there is 227 px of empty space between the end of the 'Three things it does' list (y=1591) and the statement (y=1818), and 244 px between the statement's end (y=2178) and the short rule above the quotation (y=2422); other section gaps are 80–112 px. At 390 px the same bands are 229 px and 224 px. Because they are set in rem, at 200 % text on a 390×844 screen they become 416 px and 448 px, each about half the viewport height.",
+      "principle": "none — taste (a sparse-layout prior would be penalised by this; the extra space isolates the page's central statement, which is a defensible purpose).",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "At 200 % text a phone visitor is likely to pass two half-screens with nothing on them around the statement; at default size the bands simply set the statement apart."
+      },
+      "proposed_experiment": "Cap the two bands in viewport terms, e.g. padding: min(calc(4rem + 120 * var(--min)), 28vh) for top and min(calc(120 * var(--min)), 22vh) for bottom.",
+      "expected_improvement": "At 200 % text and 390×844 neither band exceeds about 236 px; default-size renders are unchanged.",
+      "verification_method": "Measurement of the two gaps at default and 200 % text before and after.",
+      "classification": "preference",
+      "severity": "minor",
+      "confidence": "high",
+      "confidence_basis": "measured"
+    }
+  ],
+  "strengths_to_protect": [
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "hero, right column: the day's entries as black blocks",
+        "selector": ".receipt ol",
+        "bbox": [
+          842,
+          150,
+          526,
+          668
+        ]
+      },
+      "what": "Each entry's block height and each gap between blocks is proportional to its minutes (measured 1.36 px/min at 1440 px, 1.2 px/min at 390 px: 100/25/130/45 min → 136/34/177/61 px; gaps of 13/120/20 min → 18/163/27 px), with a 2 px line carrying the day through the gaps.",
+      "why_it_works": "The fixed receipt copy becomes a true picture of a working day, including an empty two-hour middle; it shows what the product produces in the opening view without any added words, and it is accurate enough to survive measurement."
+    },
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "hero, left column: 'Download Hobnail' button",
+        "selector": "a.press",
+        "bbox": [
+          72,
+          408,
+          197,
+          48
+        ]
+      },
+      "what": "The rust red (#B3391B) appears once on the whole page, on the one button; text on it measures 5.29:1; the button is 48 px high at every width.",
+      "why_it_works": "One colour spent on one control makes the primary action findable without size or motion, and matches the product's 'one button' claim."
+    },
+    {
+      "location": {
+        "view": "keyboard",
+        "region": "focus ring on navigation links, the download button and the e-mail link",
+        "selector": "a:focus-visible",
+        "bbox": [
+          66,
+          402,
+          209,
+          60
+        ]
+      },
+      "what": "A 3 px ink outline at 3 px offset on every link (16.3:1 against the page), with a paper-coloured gap between ring and red button; nav links also gain a 2 px underline. Tab order is skip link, four nav links, button, e-mail.",
+      "why_it_works": "The indicator is visible on both the light page and the red button, and meets the contract's keyboard clause without a second colour."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "'What it won't do' statement",
+        "selector": "#wont .refusal",
+        "bbox": [
+          622,
+          1818,
+          486,
+          360
+        ]
+      },
+      "what": "The refusal paragraph is the only body copy set at 36 px / weight 600 (24 px at 390 px); everything else is 17–21.6 px regular.",
+      "why_it_works": "The page's one raised voice is given to what the product refuses, which is where the brief places its humour; nothing else competes at that size below the wordmark."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "last third: Price section, double rule above 'Nineteen pounds, once…'",
+        "selector": "#price .body",
+        "bbox": [
+          622,
+          2719,
+          746,
+          224
+        ]
+      },
+      "what": "The price paragraph sits under the same 4 px double rule that sits above 'Total 5 h 00' in the receipt, and its first line is level with the 'Price' label at x=72.",
+      "why_it_works": "The price is presented with the receipt's own device for a total, tying the bottom of the page to the top with a line rather than a new element; price and trial terms are found in one glance from the label column."
+    }
+  ],
+  "acceptance_checks": {
+    "C1": "Inspected: all six supplied renders; my own crops/screenshots of the receipt at 390 px, focus rings on skip link, two nav links, the download button and the e-mail link (desktop and mobile), button hover, the viewport after activating the button, folds at 320, 768 and 1024 px, and two 1600 px-tall strips at 390 px with 200 % root font size; measured boxes, font sizes and contrast for every text element at 1440 and 390 px, receipt block geometry at six widths, section paddings, horizontal overflow at 320/390/768/1024 px, transitions. Then read the source. Not inspected: widths above 1440 px, print, forced-colours and dark-mode states, the lower half of the page at 200 % text beyond measurements.",
+    "C2": "Yes: desktop-fold, desktop-full, mobile-fold, mobile-full, desktop-reduced-motion-fold (identical to desktop-fold; the only motion is a 120 ms colour and 80 ms 1 px press transition on the button, both removed under reduced motion), mobile-text200-fold.",
+    "C3": "F-03 (the 'Get Hobnail' destination) and F-02 (Price heading on mobile) are in the last third; so is the Price double-rule strength.",
+    "C4": "'Get Hobnail' (#download). It is the destination of the page's only button and is the least differentiated block on the page: a label, two lines and a grey version number, set like the makers note below it. The fixed copy gives it no control, so the design has little to work with, but it also does nothing to mark arrival.",
+    "C5": "wry relief: carried by the enlarged refusal statement and by the receipt's empty two-hour gap and absence of any badge, counter or chart; not contradicted anywhere. trust: carried mostly by copy (makers paragraph, fictional-product footer) and by restraint; visually the makers section is the quietest on the page (17 px body under a 16 px label), so the design neither adds to nor contradicts it — 'not evident' beyond plainness. quiet confidence: carried by the single accent colour, static page, 16.3:1 ink on paper and one large statement; the 100 px weight-800 wordmark is loud in size but alone, which reads as firm rather than shouting. Avoided feelings: no urgency devices, mascots, gradients or retro ornament observed; the monospace receipt is functional, not pastiche.",
+    "C6": "Partly no. The hero could not be reused: its blocks are computed from this product's receipt lines and mean nothing for a timer without a daily receipt. From 'How it works' down, yes: the label-left / text-right ruled layout would serve any small paid utility with only the copy changed.",
+    "C7": "Not 'unremarkable': the hero has a specific, verifiable idea. Below the hero the honest summary is: competent, nothing wrong, plain.",
+    "C8": "Not assessed: perceived timing of the hover/press transition, real devices and browsers other than headless Chromium 158, system fonts other than the ones on this machine (the wordmark's width and the receipt's line breaks will differ per platform font), screen-reader output (only the markup was read: one h1, labelled sections, list structure), touch behaviour, browser zoom as opposed to root-font scaling, and any human response to the timeline, the bleed or the spacing.",
+    "C9": "n/a"
+  },
+  "not_assessed": [
+    "human response (all consequences are predictions)",
+    "screen reader announcement order and verbosity",
+    "real phones and platform system fonts",
+    "browser zoom 200 % and 400 % reflow at 1280 px",
+    "forced-colours / high-contrast mode",
+    "print",
+    "motion timing as perceived",
+    "whether the fixed copy's lack of any control in the download section harms task 4 — a property of the brief, not of this page"
+  ],
+  "verdict": "ready-with-known-issues",
+  "verdict_basis": "No contract breach found: no network requests, one h1, landmarks, skip link, all fixed copy present, no horizontal scroll at 320–1440 px or at 200 % text, lowest text contrast 5.29:1 (button) and 7.07:1 (grey notes), visible 3 px focus ring on every link, motion removed under reduced motion. Two minor internal-consistency defects (F-01 receipt proportion at 200 % text, F-02 Price heading split from its text on mobile), one risk on the button's destination (F-03, needs people to settle), two preferences. No blocker or major defect."
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hollow Almanac</title>
+<meta name="description" content="A serial in five artefacts about a calendar with a missing month.">
+<meta name="color-scheme" content="dark">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+--ink:#0a1115;--ink-2:#0f191e;--ink-3:#15232a;--line:#263840;--line-2:#3b525b;
+--bone:#ece3cf;--bone-2:#c9c8ba;--mute:#9fb0ad;
+--brass:#dcb166;--brass-2:#f0cb85;--verd:#8ccab9;
+--leaf:#e7dbbd;--leaf-ink:#1d1a12;--leaf-mute:#5b4a26;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","URW Palladio L",P052,Georgia,"Times New Roman",serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--pad:clamp(min(1.25rem,5.2vw),5vw,3.5rem);
+}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:6.5rem;background:var(--ink)}
+body{margin:0;font-family:var(--serif);font-size:1.125rem;line-height:1.65;color:var(--bone);background:var(--ink);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+svg{max-width:100%}
+h1,h2,h3,p,ol,ul,figure,blockquote{margin:0}
+h1,h2,h3,p,a,label,button,figcaption{overflow-wrap:break-word}
+ol,ul{padding:0;list-style:none}
+li,section,div{min-width:0}
+a{color:var(--brass-2);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:#fff3d6}
+:focus-visible{outline:2px solid var(--brass-2);outline-offset:3px;border-radius:2px}
+::selection{background:var(--brass);color:var(--ink)}
+.skip{position:absolute;left:1rem;top:-8rem;z-index:100;padding:.75rem 1.1rem;background:var(--brass);color:var(--ink);font-family:var(--sans);font-weight:600;text-decoration:none;border-radius:2px}
+.skip:focus{top:1rem}
+#top{position:relative}
+.wrap{max-width:76rem;margin:0 auto;padding:0 var(--pad)}
+
+/* header */
+.site-header{position:sticky;top:min(0px,calc((16px - 1rem) * 9999));z-index:50;background:rgba(10,17,21,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.75rem;padding-top:.7rem;padding-bottom:.7rem}
+.brand{display:inline-flex;align-items:center;gap:.6rem;color:var(--bone);text-decoration:none;font-size:1.0625rem;letter-spacing:.01em;margin-right:auto;padding:.25rem 0}
+.brand:hover{color:#fff}
+.mark{width:2rem;height:2rem;flex:none;color:var(--brass)}
+.mk-dot{fill:currentColor;stroke:none}
+nav ul{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.6rem}
+nav a{display:inline-block;padding:.6rem 0;font-family:var(--sans);font-size:.875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--bone-2);text-decoration:none;background:linear-gradient(var(--brass),var(--brass)) 0 calc(100% - .35rem)/0 1px no-repeat;transition:background-size .25s ease,color .2s ease}
+nav a:hover,nav a:focus-visible{color:#fff;background-size:100% 1px}
+.btn{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--sans);font-size:1rem;font-weight:600;letter-spacing:.02em;line-height:1.2;color:var(--ink);background:var(--brass);border:1px solid var(--brass);border-radius:2px;padding:.95rem 1.5rem;text-decoration:none;cursor:pointer;transition:background-color .2s ease,box-shadow .2s ease,transform .2s ease}
+.btn:hover{background:var(--brass-2);border-color:var(--brass-2);color:var(--ink);box-shadow:0 0 0 4px rgba(220,177,102,.16)}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline-offset:4px}
+.btn-small{font-size:.875rem;padding:.6rem 1rem}
+.arrow{width:1.1rem;height:.6rem;flex:none;background:linear-gradient(currentColor,currentColor) 0 50%/100% 1.5px no-repeat;position:relative;transition:transform .2s ease}
+.arrow::after{content:"";position:absolute;right:0;top:50%;width:.45rem;height:.45rem;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:translateY(-50%) rotate(45deg)}
+.btn:hover .arrow{transform:translateX(3px)}
+
+/* shared */
+.ticks{display:block;width:8.25rem;height:auto;color:var(--brass);margin-bottom:1.4rem}
+.ticks-open{color:var(--verd)}
+.sec{padding:clamp(4rem,9vw,7.5rem) 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:2.5rem clamp(2rem,6vw,6rem);align-items:start}
+h2{font-size:clamp(1.9rem,3.4vw,2.75rem);font-weight:400;line-height:1.12;letter-spacing:-.01em;color:var(--bone)}
+.lead{font-size:clamp(1.3rem,2.1vw,1.7rem);line-height:1.5;max-width:36em;color:var(--bone)}
+.lead.small{font-size:clamp(1.15rem,1.6vw,1.35rem);line-height:1.6;color:var(--bone-2)}
+.premise .lead::first-letter{float:left;font-size:3.6em;line-height:.82;padding:.08em .12em 0 0;color:var(--brass)}
+.intro{margin-top:1.25rem;color:var(--mute);font-size:1.0625rem;max-width:26em}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(60rem 40rem at 78% 42%,#17313a 0,rgba(23,49,58,0) 62%),var(--ink)}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:center;gap:2rem clamp(1rem,4vw,4rem);min-height:min(46rem,calc(100vh - 4rem));padding-top:clamp(3rem,7vw,5.5rem);padding-bottom:clamp(6rem,11vw,9rem)}
+h1{font-size:clamp(3rem,8.2vw,6.9rem);font-weight:400;line-height:.96;letter-spacing:-.025em;color:var(--bone)}
+h1 em{font-style:italic;color:var(--brass-2);letter-spacing:-.02em}
+.tagline{margin-top:1.75rem;font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.4;color:var(--bone-2);max-width:22em}
+.hero-cta{margin-top:2.25rem}
+.hero-art{justify-self:end;width:min(100%,34rem);color:#93aaa9}
+.wheel{display:block;width:100%;height:auto;overflow:visible}
+.wh-ticks{opacity:.6}.wh-ghost{opacity:.55;stroke:var(--verd)}.wh-star{fill:currentColor;stroke:none}.wh-fill{fill:var(--brass-2);stroke:none}.wh-seven{stroke:var(--brass)}
+.wh-sky>circle:first-child{fill:#060b0e}
+.wh-glyphs{stroke:var(--bone-2)}
+.tide{position:absolute;left:0;right:0;bottom:0;width:100%;height:7.5rem;color:var(--verd);pointer-events:none}
+
+/* catalogue */
+.catalogue{border-top:1px solid var(--line-2)}
+.entry{display:grid;grid-template-columns:3.5rem minmax(0,1fr) auto;grid-template-areas:"sigil no status" "sigil body body";gap:.35rem 1.5rem;align-items:center;padding:1.75rem 0;border-bottom:1px solid var(--line)}
+.entry-sigil{grid-area:sigil;align-self:start;color:var(--brass);line-height:0}
+.sigil{width:3.5rem;height:3.5rem;display:block}
+.sg-fill,.sg-dot{fill:currentColor;stroke:none}
+.entry-no{grid-area:no;font-family:var(--sans);font-size:.8125rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.entry-body{grid-area:body}
+h3{font-size:clamp(1.45rem,2.3vw,1.85rem);font-weight:400;line-height:1.2;color:var(--bone)}
+.teaser{margin-top:.45rem;color:var(--bone-2);font-size:1.0625rem;line-height:1.55;max-width:34em}
+.status{grid-area:status;justify-self:end;max-width:100%;display:inline-flex;align-items:center;gap:.55rem;font-family:var(--sans);font-size:.8125rem;font-weight:600;letter-spacing:.06em;line-height:1.2;padding:.4rem .75rem;border:1px solid var(--line-2);border-radius:999px;color:var(--bone-2)}
+.status-glyph{width:.6rem;height:.6rem;border-radius:50%;border:1.5px solid currentColor;flex:none}
+[data-status=open] .status{color:var(--ink);background:var(--brass);border-color:var(--brass)}
+[data-status=open] .status-glyph{background:currentColor}
+[data-status=soon] .status{color:var(--verd);border-color:#4d7f76}
+[data-status=soon] .status-glyph{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+[data-status=soon] .entry-sigil{color:var(--verd)}
+[data-status=withheld]{border-bottom:1px dashed var(--line-2)}
+[data-status=withheld] .status{border-style:dashed;color:var(--bone-2)}
+[data-status=withheld] .status-glyph{border-style:dotted}
+[data-status=withheld] .entry-sigil{color:var(--mute)}
+[data-status=withheld] .sg-frame{stroke-dasharray:2 4}
+[data-status=withheld] h3{color:var(--bone-2);font-style:italic}
+
+/* lore leaf */
+.lore{background:linear-gradient(180deg,var(--ink) 0,var(--ink-2) 100%)}
+.leaf{position:relative;max-width:54rem;margin:0 auto;padding:clamp(2.5rem,7vw,5rem) clamp(min(1.75rem,7vw),7vw,5.5rem);background:var(--leaf);color:var(--leaf-ink);border-radius:2px;box-shadow:0 2rem 4rem -1.5rem rgba(0,0,0,.7),0 0 0 1px rgba(0,0,0,.4);text-align:center}
+.leaf::before{content:"";position:absolute;inset:.75rem;border:1px solid rgba(91,74,38,.55);pointer-events:none}
+.leaf::after{content:"";position:absolute;inset:1.05rem;border:1px solid rgba(91,74,38,.25);pointer-events:none}
+.leaf h2{font-family:var(--sans);font-size:.875rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--leaf-mute);line-height:1.4}
+.leaf h2::after{content:"";display:block;width:3rem;height:1px;background:var(--leaf-mute);margin:1.25rem auto 0}
+.leaf blockquote{margin-top:2rem;font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.45;font-style:italic;color:var(--leaf-ink);text-wrap:pretty}
+.leaf figcaption{margin-top:2rem;font-family:var(--sans);font-size:.875rem;letter-spacing:.08em;color:var(--leaf-mute)}
+
+.leaf :focus-visible{outline-color:var(--leaf-ink)}
+
+/* begin */
+.begin{background:var(--ink-2)}
+.begin-box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem clamp(2rem,6vw,5rem);align-items:end;padding:clamp(min(1.75rem,7vw),5vw,4rem);border:1px solid var(--brass);background:linear-gradient(135deg,rgba(220,177,102,.1),rgba(220,177,102,0) 55%),var(--ink-3);border-radius:2px;box-shadow:inset 0 0 0 .4rem var(--ink-2),inset 0 0 0 calc(.4rem + 1px) rgba(220,177,102,.35)}
+.begin-text p{margin-top:1.1rem;color:var(--bone-2);max-width:30em}
+.signup label{display:block;margin-bottom:.6rem;font-family:var(--sans);font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--bone-2)}
+.field{display:flex;flex-wrap:wrap;gap:.75rem}
+input{flex:1 1 14rem;min-width:0;font:inherit;font-family:var(--sans);font-size:1rem;color:var(--bone);background:var(--ink);border:1px solid #7d9197;border-radius:2px;padding:.9rem 1rem;transition:border-color .2s ease,box-shadow .2s ease}
+input:hover{border-color:var(--bone-2)}
+input:focus-visible{outline:2px solid var(--brass-2);outline-offset:2px;border-color:var(--brass)}
+button.btn{font-family:var(--sans);flex:0 0 auto}
+
+/* collective + footer */
+.collective{border-top:0}
+.site-footer{border-top:1px solid var(--line);background:#070c0f;padding:3rem 0 3.5rem;color:var(--mute)}
+.foot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.5rem 3rem;align-items:start}
+.foot .brand{margin-right:0;justify-self:start}
+.contact{text-align:right}
+.contact h2{font-family:var(--sans);font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);line-height:1.4}
+.contact a{display:inline-block;padding:.35rem 0;font-size:1.25rem}
+.legal{grid-column:1/-1;padding-top:1.5rem;border-top:1px solid var(--line);font-family:var(--sans);font-size:.875rem;color:var(--mute)}
+
+@media (min-width:60rem){.sec-head.sticky{position:sticky;top:7rem}}
+@media (max-width:59.99rem){
+.split{grid-template-columns:minmax(0,1fr);gap:1.75rem}
+.begin-box{grid-template-columns:minmax(0,1fr);align-items:start}
+.hero-in{grid-template-columns:minmax(0,1fr);min-height:0;padding-bottom:7rem}
+.hero-art{justify-self:center;width:min(86%,26rem)}
+h1{font-size:clamp(2rem,12.5vw,6.9rem)}
+}
+@media (max-width:44rem){
+body{font-size:1.0625rem}
+.bar{gap:0 1rem;padding-top:.5rem;padding-bottom:.25rem}
+.brand{font-size:1rem}
+nav{order:3;flex:1 0 100%;border-top:1px solid var(--line);margin-top:.5rem}
+nav ul{justify-content:space-between;gap:0 1rem}
+nav a{font-size:.75rem;letter-spacing:.07em;padding:.7rem 0}
+.entry{grid-template-columns:min(3rem,13vw) minmax(0,1fr);grid-template-areas:"sigil no" "sigil body" "sigil status";gap:.3rem 1rem;padding:1.5rem 0}
+.sigil{width:100%;height:auto}
+.status{justify-self:start;margin-top:.7rem}
+.foot{grid-template-columns:minmax(0,1fr)}
+.contact{text-align:left}
+.field .btn{flex:1 1 100%;justify-content:center}
+html{scroll-padding-top:7.5rem}
+}
+@media (max-height:30rem){.site-header{position:static}}
+@media (prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.wh-star:nth-of-type(3n){animation:twinkle 5s ease-in-out infinite}
+.wh-star:nth-of-type(5n){animation:twinkle 7s ease-in-out 1.5s infinite}
+.wh-ghost{animation:ghost 6s ease-in-out infinite}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes ghost{0%,100%{opacity:.35}50%{opacity:.85}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="top">
+<header class="site-header"><div class="wrap bar">
+<a class="brand" href="#top"><svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M21.11 6.26L22.74 3.16M25.05 9.75L27.93 7.76M26.92 14.67L30.39 14.25M26.29 19.9L29.56 21.14M23.29 24.23L25.62 26.85M18.63 26.68L19.47 30.08M13.37 26.68L12.53 30.08M8.71 24.23L6.38 26.85M5.71 19.9L2.44 21.14M5.08 14.67L1.61 14.25M6.95 9.75L4.07 7.76M10.89 6.26L9.26 3.16"/><path d="M18.5 10.5A6 6 0 1 0 18.5 21.5A4.8 4.8 0 1 1 18.5 10.5Z"/><circle cx="16" cy="2.2" r="1" class="mk-dot"/></svg><span>The Hollow Almanac</span></a>
+<nav aria-label="Primary"><ul><li><a href="#premise">Premise</a></li><li><a href="#artefacts">Artefacts</a></li><li><a href="#lore">Lore</a></li><li><a href="#collective">The collective</a></li></ul></nav>
+<a class="btn btn-small" href="#begin">Begin reading</a>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-h"><div class="wrap hero-in">
+<div class="hero-text">
+<svg class="ticks" viewBox="0 0 132 14" width="132" height="14" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M2 1V13"/><path d="M12 4V13"/><path d="M22 4V13"/><path d="M32 1V13"/><path d="M42 4V13"/><path d="M52 4V13"/><path d="M62 1V13"/><path d="M72 4V13"/><path d="M82 4V13"/><path d="M92 1V13"/><path d="M102 4V13"/><path d="M112 4V13"/><circle class="ticks-open" cx="126" cy="8" r="4.4" stroke-dasharray="1.6 2.2"/></svg>
+<h1 id="hero-h">The <em>Hollow</em> Almanac</h1>
+<p class="tagline">A serial in five artefacts about a calendar with a missing month.</p>
+<p class="hero-cta"><a class="btn" data-cta="primary" href="#begin">Begin reading<span class="arrow" aria-hidden="true"></span></a></p>
+</div>
+<div class="hero-art"><svg class="wheel" viewBox="-200 -200 400 400" role="img" aria-label="Diagram of the almanac: a wheel of thirteen months, twelve marked with signs and the thirteenth left open" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><g class="wh-rings"><path d="M-180.6 -44.51A186 186 0 1 1 -180.6 44.51M-145.64 -35.9A150 150 0 1 1 -145.64 35.9M-97.09 -23.93A100 100 0 1 1 -97.09 23.93"/><path class="wh-ghost" stroke-dasharray="1 5" d="M-180.6 44.51A186 186 0 0 1 -180.6 -44.51M-145.64 35.9A150 150 0 0 1 -145.64 -35.9M-97.09 23.93A100 100 0 0 1 -97.09 -23.93"/><path d="M-97.09 -23.93L-180.6 -44.51M-74.85 -66.31L-112.28 -99.47M-35.46 -93.5L-53.19 -140.25M12.05 -99.27L18.08 -148.91M56.81 -82.3L85.21 -123.45M88.55 -46.47L132.82 -69.71M100 0L150 0M88.55 46.47L132.82 69.71M56.81 82.3L85.21 123.45M12.05 99.27L18.08 148.91M-35.46 93.5L-53.19 140.25M-74.85 66.31L-112.28 99.47M-97.09 23.93L-180.6 44.51"/><path class="wh-ticks" d="M-155.01 -39.63L-163.73 -41.86M-154.31 -42.3L-162.99 -44.68M-153.55 -44.96L-162.19 -47.49M-152.76 -47.6L-161.35 -50.28M-151.91 -50.23L-160.46 -53.06M-151.02 -52.84L-159.52 -55.82M-150.09 -55.44L-165.1 -60.99M-149.11 -58.03L-157.49 -61.29M-148.08 -60.59L-156.41 -64M-147.02 -63.14L-155.29 -66.69M-145.9 -65.67L-154.11 -69.36M-144.75 -68.17L-152.89 -72.01M-143.55 -70.66L-151.63 -74.64M-142.31 -73.13L-156.54 -80.44M-141.03 -75.58L-148.96 -79.83M-139.7 -78L-147.56 -82.39M-138.33 -80.4L-146.11 -84.92M-136.93 -82.77L-144.63 -87.43M-135.48 -85.13L-143.1 -89.91M-133.99 -87.45L-141.52 -92.37M-132.46 -89.75L-145.7 -98.73M-130.89 -92.02L-138.25 -97.2M-129.28 -94.27L-136.55 -99.57M-127.63 -96.49L-134.81 -101.91M-125.95 -98.68L-133.03 -104.23M-124.23 -100.83L-131.22 -106.51M-122.47 -102.96L-129.36 -108.76M-120.67 -105.06L-132.74 -115.57M-118.84 -107.13L-125.53 -113.16M-116.97 -109.16L-123.55 -115.31M-115.07 -111.17L-121.55 -117.42M-113.14 -113.14L-119.5 -119.5M-111.17 -115.07L-117.42 -121.55M-109.16 -116.97L-115.31 -123.55M-107.13 -118.84L-117.84 -130.73M-105.06 -120.67L-110.97 -127.46M-102.96 -122.47L-108.76 -129.36M-100.83 -124.23L-106.51 -131.22M-98.68 -125.95L-104.23 -133.03M-96.49 -127.63L-101.91 -134.81M-94.27 -129.28L-99.57 -136.55M-92.02 -130.89L-101.23 -143.98M-89.75 -132.46L-94.8 -139.91M-87.45 -133.99L-92.37 -141.52M-85.13 -135.48L-89.91 -143.1M-82.77 -136.93L-87.43 -144.63M-80.4 -138.33L-84.92 -146.11M-78 -139.7L-82.39 -147.56M-75.58 -141.03L-83.13 -155.13M-73.13 -142.31L-77.24 -150.31M-70.66 -143.55L-74.64 -151.63M-68.17 -144.75L-72.01 -152.89M-65.67 -145.9L-69.36 -154.11M-63.14 -147.02L-66.69 -155.29M-60.59 -148.08L-64 -156.41M-58.03 -149.11L-63.83 -164.02M-55.44 -150.09L-58.56 -158.53M-52.84 -151.02L-55.82 -159.52M-50.23 -151.91L-53.06 -160.46M-47.6 -152.76L-50.28 -161.35M-44.96 -153.55L-47.49 -162.19M-42.3 -154.31L-44.68 -162.99M-39.63 -155.01L-43.59 -170.52M-36.95 -155.68L-39.03 -164.43M-34.26 -156.29L-36.18 -165.08M-31.55 -156.86L-33.33 -165.68M-28.84 -157.38L-30.46 -166.23M-26.12 -157.85L-27.59 -166.73M-23.39 -158.28L-24.71 -167.18M-20.66 -158.66L-22.72 -174.53M-17.91 -158.99L-18.92 -167.94M-15.17 -159.28L-16.02 -168.24M-12.42 -159.52L-13.11 -168.49M-9.66 -159.71L-10.2 -168.69M-6.9 -159.85L-7.29 -168.84M-4.14 -159.95L-4.38 -168.94M-1.38 -159.99L-1.52 -175.99M1.38 -159.99L1.46 -168.99M4.14 -159.95L4.38 -168.94M6.9 -159.85L7.29 -168.84M9.66 -159.71L10.2 -168.69M12.42 -159.52L13.11 -168.49M15.17 -159.28L16.02 -168.24M17.91 -158.99L19.71 -174.89M20.66 -158.66L21.82 -167.59M23.39 -158.28L24.71 -167.18M26.12 -157.85L27.59 -166.73M28.84 -157.38L30.46 -166.23M31.55 -156.86L33.33 -165.68M34.26 -156.29L36.18 -165.08M36.95 -155.68L40.64 -171.24M39.63 -155.01L41.86 -163.73M42.3 -154.31L44.68 -162.99M44.96 -153.55L47.49 -162.19M47.6 -152.76L50.28 -161.35M50.23 -151.91L53.06 -160.46M52.84 -151.02L55.82 -159.52M55.44 -150.09L60.99 -165.1M58.03 -149.11L61.29 -157.49M60.59 -148.08L64 -156.41M63.14 -147.02L66.69 -155.29M65.67 -145.9L69.36 -154.11M68.17 -144.75L72.01 -152.89M70.66 -143.55L74.64 -151.63M73.13 -142.31L80.44 -156.54M75.58 -141.03L79.83 -148.96M78 -139.7L82.39 -147.56M80.4 -138.33L84.92 -146.11M82.77 -136.93L87.43 -144.63M85.13 -135.48L89.91 -143.1M87.45 -133.99L92.37 -141.52M89.75 -132.46L98.73 -145.7M92.02 -130.89L97.2 -138.25M94.27 -129.28L99.57 -136.55M96.49 -127.63L101.91 -134.81M98.68 -125.95L104.23 -133.03M100.83 -124.23L106.51 -131.22M102.96 -122.47L108.76 -129.36M105.06 -120.67L115.57 -132.74M107.13 -118.84L113.16 -125.53M109.16 -116.97L115.31 -123.55M111.17 -115.07L117.42 -121.55M113.14 -113.14L119.5 -119.5M115.07 -111.17L121.55 -117.42M116.97 -109.16L123.55 -115.31M118.84 -107.13L130.73 -117.84M120.67 -105.06L127.46 -110.97M122.47 -102.96L129.36 -108.76M124.23 -100.83L131.22 -106.51M125.95 -98.68L133.03 -104.23M127.63 -96.49L134.81 -101.91M129.28 -94.27L136.55 -99.57M130.89 -92.02L143.98 -101.23M132.46 -89.75L139.91 -94.8M133.99 -87.45L141.52 -92.37M135.48 -85.13L143.1 -89.91M136.93 -82.77L144.63 -87.43M138.33 -80.4L146.11 -84.92M139.7 -78L147.56 -82.39M141.03 -75.58L155.13 -83.13M142.31 -73.13L150.31 -77.24M143.55 -70.66L151.63 -74.64M144.75 -68.17L152.89 -72.01M145.9 -65.67L154.11 -69.36M147.02 -63.14L155.29 -66.69M148.08 -60.59L156.41 -64M149.11 -58.03L164.02 -63.83M150.09 -55.44L158.53 -58.56M151.02 -52.84L159.52 -55.82M151.91 -50.23L160.46 -53.06M152.76 -47.6L161.35 -50.28M153.55 -44.96L162.19 -47.49M154.31 -42.3L162.99 -44.68M155.01 -39.63L170.52 -43.59M155.68 -36.95L164.43 -39.03M156.29 -34.26L165.08 -36.18M156.86 -31.55L165.68 -33.33M157.38 -28.84L166.23 -30.46M157.85 -26.12L166.73 -27.59M158.28 -23.39L167.18 -24.71M158.66 -20.66L174.53 -22.72M158.99 -17.91L167.94 -18.92M159.28 -15.17L168.24 -16.02M159.52 -12.42L168.49 -13.11M159.71 -9.66L168.69 -10.2M159.85 -6.9L168.84 -7.29M159.95 -4.14L168.94 -4.38M159.99 -1.38L175.99 -1.52M159.99 1.38L168.99 1.46M159.95 4.14L168.94 4.38M159.85 6.9L168.84 7.29M159.71 9.66L168.69 10.2M159.52 12.42L168.49 13.11M159.28 15.17L168.24 16.02M158.99 17.91L174.89 19.71M158.66 20.66L167.59 21.82M158.28 23.39L167.18 24.71M157.85 26.12L166.73 27.59M157.38 28.84L166.23 30.46M156.86 31.55L165.68 33.33M156.29 34.26L165.08 36.18M155.68 36.95L171.24 40.64M155.01 39.63L163.73 41.86M154.31 42.3L162.99 44.68M153.55 44.96L162.19 47.49M152.76 47.6L161.35 50.28M151.91 50.23L160.46 53.06M151.02 52.84L159.52 55.82M150.09 55.44L165.1 60.99M149.11 58.03L157.49 61.29M148.08 60.59L156.41 64M147.02 63.14L155.29 66.69M145.9 65.67L154.11 69.36M144.75 68.17L152.89 72.01M143.55 70.66L151.63 74.64M142.31 73.13L156.54 80.44M141.03 75.58L148.96 79.83M139.7 78L147.56 82.39M138.33 80.4L146.11 84.92M136.93 82.77L144.63 87.43M135.48 85.13L143.1 89.91M133.99 87.45L141.52 92.37M132.46 89.75L145.7 98.73M130.89 92.02L138.25 97.2M129.28 94.27L136.55 99.57M127.63 96.49L134.81 101.91M125.95 98.68L133.03 104.23M124.23 100.83L131.22 106.51M122.47 102.96L129.36 108.76M120.67 105.06L132.74 115.57M118.84 107.13L125.53 113.16M116.97 109.16L123.55 115.31M115.07 111.17L121.55 117.42M113.14 113.14L119.5 119.5M111.17 115.07L117.42 121.55M109.16 116.97L115.31 123.55M107.13 118.84L117.84 130.73M105.06 120.67L110.97 127.46M102.96 122.47L108.76 129.36M100.83 124.23L106.51 131.22M98.68 125.95L104.23 133.03M96.49 127.63L101.91 134.81M94.27 129.28L99.57 136.55M92.02 130.89L101.23 143.98M89.75 132.46L94.8 139.91M87.45 133.99L92.37 141.52M85.13 135.48L89.91 143.1M82.77 136.93L87.43 144.63M80.4 138.33L84.92 146.11M78 139.7L82.39 147.56M75.58 141.03L83.13 155.13M73.13 142.31L77.24 150.31M70.66 143.55L74.64 151.63M68.17 144.75L72.01 152.89M65.67 145.9L69.36 154.11M63.14 147.02L66.69 155.29M60.59 148.08L64 156.41M58.03 149.11L63.83 164.02M55.44 150.09L58.56 158.53M52.84 151.02L55.82 159.52M50.23 151.91L53.06 160.46M47.6 152.76L50.28 161.35M44.96 153.55L47.49 162.19M42.3 154.31L44.68 162.99M39.63 155.01L43.59 170.52M36.95 155.68L39.03 164.43M34.26 156.29L36.18 165.08M31.55 156.86L33.33 165.68M28.84 157.38L30.46 166.23M26.12 157.85L27.59 166.73M23.39 158.28L24.71 167.18M20.66 158.66L22.72 174.53M17.91 158.99L18.92 167.94M15.17 159.28L16.02 168.24M12.42 159.52L13.11 168.49M9.66 159.71L10.2 168.69M6.9 159.85L7.29 168.84M4.14 159.95L4.38 168.94M1.38 159.99L1.52 175.99M-1.38 159.99L-1.46 168.99M-4.14 159.95L-4.38 168.94M-6.9 159.85L-7.29 168.84M-9.66 159.71L-10.2 168.69M-12.42 159.52L-13.11 168.49M-15.17 159.28L-16.02 168.24M-17.91 158.99L-19.71 174.89M-20.66 158.66L-21.82 167.59M-23.39 158.28L-24.71 167.18M-26.12 157.85L-27.59 166.73M-28.84 157.38L-30.46 166.23M-31.55 156.86L-33.33 165.68M-34.26 156.29L-36.18 165.08M-36.95 155.68L-40.64 171.24M-39.63 155.01L-41.86 163.73M-42.3 154.31L-44.68 162.99M-44.96 153.55L-47.49 162.19M-47.6 152.76L-50.28 161.35M-50.23 151.91L-53.06 160.46M-52.84 151.02L-55.82 159.52M-55.44 150.09L-60.99 165.1M-58.03 149.11L-61.29 157.49M-60.59 148.08L-64 156.41M-63.14 147.02L-66.69 155.29M-65.67 145.9L-69.36 154.11M-68.17 144.75L-72.01 152.89M-70.66 143.55L-74.64 151.63M-73.13 142.31L-80.44 156.54M-75.58 141.03L-79.83 148.96M-78 139.7L-82.39 147.56M-80.4 138.33L-84.92 146.11M-82.77 136.93L-87.43 144.63M-85.13 135.48L-89.91 143.1M-87.45 133.99L-92.37 141.52M-89.75 132.46L-98.73 145.7M-92.02 130.89L-97.2 138.25M-94.27 129.28L-99.57 136.55M-96.49 127.63L-101.91 134.81M-98.68 125.95L-104.23 133.03M-100.83 124.23L-106.51 131.22M-102.96 122.47L-108.76 129.36M-105.06 120.67L-115.57 132.74M-107.13 118.84L-113.16 125.53M-109.16 116.97L-115.31 123.55M-111.17 115.07L-117.42 121.55M-113.14 113.14L-119.5 119.5M-115.07 111.17L-121.55 117.42M-116.97 109.16L-123.55 115.31M-118.84 107.13L-130.73 117.84M-120.67 105.06L-127.46 110.97M-122.47 102.96L-129.36 108.76M-124.23 100.83L-131.22 106.51M-125.95 98.68L-133.03 104.23M-127.63 96.49L-134.81 101.91M-129.28 94.27L-136.55 99.57M-130.89 92.02L-143.98 101.23M-132.46 89.75L-139.91 94.8M-133.99 87.45L-141.52 92.37M-135.48 85.13L-143.1 89.91M-136.93 82.77L-144.63 87.43M-138.33 80.4L-146.11 84.92M-139.7 78L-147.56 82.39M-141.03 75.58L-155.13 83.13M-142.31 73.13L-150.31 77.24M-143.55 70.66L-151.63 74.64M-144.75 68.17L-152.89 72.01M-145.9 65.67L-154.11 69.36M-147.02 63.14L-155.29 66.69M-148.08 60.59L-156.41 64M-149.11 58.03L-164.02 63.83M-150.09 55.44L-158.53 58.56M-151.02 52.84L-159.52 55.82M-151.91 50.23L-160.46 53.06M-152.76 47.6L-161.35 50.28M-153.55 44.96L-162.19 47.49M-154.31 42.3L-162.99 44.68M-155.01 39.63L-170.52 43.59"/><g class="wh-glyphs" stroke-width="1.3"><path transform="translate(-110.68 -58.09) rotate(297.69)" d="M0 -8V8M-5 -3H5"/><path transform="translate(-71.01 -102.87) rotate(325.38)" d="M-6 6L0 -7L6 6"/><path transform="translate(-15.07 -124.09) rotate(353.08)" d="M-5 -2a5 5 0 1 0 10 0a5 5 0 1 0 -10 0M0 3V9"/><path transform="translate(44.33 -116.88) rotate(380.77)" d="M-6 -6H6M0 -6V8"/><path transform="translate(93.56 -82.89) rotate(408.46)" d="M-6 1A6 6 0 0 1 6 1M0 1V8"/><path transform="translate(121.37 -29.91) rotate(436.15)" d="M-5 -7V7M5 -7V7M-5 0H5"/><path transform="translate(121.37 29.91) rotate(463.85)" d="M-6 6L6 -6M-6 -6l4 4"/><path transform="translate(93.56 82.89) rotate(491.54)" d="M0 -8L6 0L0 8L-6 0Z"/><path transform="translate(44.33 116.88) rotate(519.23)" d="M-6 -3Q0 -10 6 -3M-6 5Q0 -2 6 5"/><path transform="translate(-15.07 124.09) rotate(546.92)" d="M-6 7V-2A6 6 0 0 1 6 -2V7"/><path transform="translate(-71.01 102.87) rotate(574.62)" d="M0 -8V3M-5 -2L0 3L5 -2M-3 7H3"/><path transform="translate(-110.68 58.09) rotate(602.31)" d="M-6 0H6M0 -6V6M-4 6H4"/></g></g><g class="wh-sky"><circle r="95" stroke="none"/><circle class="wh-star" cx="-70.2" cy="19.1" r="1.29"/><circle class="wh-star" cx="66.99" cy="20.9" r="0.88"/><circle class="wh-star" cx="-87.99" cy="-28.6" r="0.63"/><circle class="wh-star" cx="-25.4" cy="-70.78" r="1.2"/><circle class="wh-star" cx="-4.11" cy="74.65" r="1.57"/><circle class="wh-star" cx="-25.98" cy="-77.85" r="1.06"/><circle class="wh-star" cx="34.23" cy="64.97" r="1.06"/><circle class="wh-star" cx="68.16" cy="58.83" r="0.7"/><circle class="wh-star" cx="80.95" cy="4.57" r="1.35"/><circle class="wh-star" cx="81.78" cy="-9.71" r="0.67"/><circle class="wh-star" cx="90.74" cy="22.53" r="1.48"/><circle class="wh-star" cx="40.4" cy="61.14" r="1.18"/><circle class="wh-star" cx="54.67" cy="-67.5" r="1.22"/><circle class="wh-star" cx="-1.12" cy="-79.14" r="1.22"/><circle class="wh-star" cx="85.74" cy="28.52" r="1.53"/><circle class="wh-star" cx="-2.68" cy="70.23" r="0.58"/><circle class="wh-star" cx="51.24" cy="48.66" r="1.2"/><circle class="wh-star" cx="-70.76" cy="-26.15" r="1.17"/><circle class="wh-star" cx="73.23" cy="-18.97" r="1.56"/><circle class="wh-star" cx="88.76" cy="6.48" r="1.46"/><circle class="wh-star" cx="62.5" cy="53.18" r="0.66"/><circle class="wh-star" cx="-29.42" cy="-73.64" r="1.42"/><circle class="wh-star" cx="17.59" cy="-84.68" r="0.81"/><circle class="wh-star" cx="-85.16" cy="-28.8" r="1.13"/><circle class="wh-star" cx="86.57" cy="-28.65" r="1.51"/><circle class="wh-star" cx="73.87" cy="-0.65" r="0.95"/><circle class="wh-star" cx="-38.51" cy="-85.67" r="1.36"/><circle class="wh-star" cx="76.98" cy="24.32" r="1.16"/><circle class="wh-star" cx="43.13" cy="-53.55" r="0.58"/><circle class="wh-star" cx="66.36" cy="25.08" r="0.92"/><circle class="wh-star" cx="-86.63" cy="16.65" r="0.84"/><circle class="wh-star" cx="93.33" cy="2.52" r="0.92"/><circle class="wh-star" cx="17.15" cy="-70.05" r="1.17"/><circle class="wh-star" cx="-45.31" cy="54.5" r="1.04"/><circle class="wh-star" cx="54.11" cy="74.46" r="0.57"/><circle class="wh-star" cx="38.75" cy="68.92" r="0.67"/><circle class="wh-star" cx="-66.8" cy="63.13" r="1.58"/><circle class="wh-star" cx="-63.87" cy="-19.72" r="1.29"/><circle class="wh-star" cx="27.79" cy="79.02" r="1.47"/><circle class="wh-star" cx="25.06" cy="69.18" r="1.54"/></g><g class="wh-core"><circle r="60"/><circle r="54" stroke-dasharray="1 4"/><g class="wh-seven" stroke-width="1.1"><path d="M-30 14L-17 -6L-2 2L10 -20L25 -11L20 12L4 24"/><circle class="wh-fill" cx="-30" cy="14" r="2.4"/><circle class="wh-fill" cx="-17" cy="-6" r="2.4"/><circle class="wh-fill" cx="-2" cy="2" r="2.4"/><circle class="wh-fill" cx="10" cy="-20" r="2.4"/><circle class="wh-fill" cx="25" cy="-11" r="2.4"/><circle class="wh-fill" cx="20" cy="12" r="2.4"/><circle class="wh-fill" cx="4" cy="24" r="2.4"/></g></g></svg></div>
+</div><svg class="tide" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"><path opacity="0.12" d="M-20 14Q17.5 9 55 14T130 14Q167.5 9 205 14T280 14Q317.5 9 355 14T430 14Q467.5 9 505 14T580 14Q617.5 9 655 14T730 14Q767.5 9 805 14T880 14Q917.5 9 955 14T1030 14Q1067.5 9 1105 14T1180 14Q1217.5 9 1255 14T1330 14Q1367.5 9 1405 14T1480 14Q1517.5 9 1555 14T1630 14"/><path opacity="0.21" d="M-20 33Q60 26.6 109 33T207 33Q256 26.6 305 33T403 33Q452 26.6 501 33T599 33Q648 26.6 697 33T795 33Q844 26.6 893 33T991 33Q1040 26.6 1089 33T1187 33Q1236 26.6 1285 33T1383 33Q1432 26.6 1481 33T1579 33Q1628 26.6 1677 33T1775 33"/><path opacity="0.30" d="M-20 52Q102.5 44.2 163 52T284 52Q344.5 44.2 405 52T526 52Q586.5 44.2 647 52T768 52Q828.5 44.2 889 52T1010 52Q1070.5 44.2 1131 52T1252 52Q1312.5 44.2 1373 52T1494 52Q1554.5 44.2 1615 52T1736 52Q1796.5 44.2 1857 52T1978 52"/><path opacity="0.39" d="M-20 71Q145 61.8 217 71T361 71Q433 61.8 505 71T649 71Q721 61.8 793 71T937 71Q1009 61.8 1081 71T1225 71Q1297 61.8 1369 71T1513 71Q1585 61.8 1657 71T1801 71Q1873 61.8 1945 71T2089 71"/><path opacity="0.48" d="M-20 90Q187.5 79.4 271 90T438 90Q521.5 79.4 605 90T772 90Q855.5 79.4 939 90T1106 90Q1189.5 79.4 1273 90T1440 90Q1523.5 79.4 1607 90T1774 90Q1857.5 79.4 1941 90T2108 90"/><path opacity="0.57" d="M-20 109Q230 97 325 109T515 109Q610 97 705 109T895 109Q990 97 1085 109T1275 109Q1370 97 1465 109T1655 109Q1750 97 1845 109T2035 109"/></svg></section>
+<section id="premise" class="sec premise" aria-labelledby="premise-h"><div class="wrap split">
+<div class="sec-head"><svg class="ticks" viewBox="0 0 132 14" width="132" height="14" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M2 1V13"/><path d="M12 4V13"/><path d="M22 4V13"/><path d="M32 1V13"/><path d="M42 4V13"/><path d="M52 4V13"/><path d="M62 1V13"/><path d="M72 4V13"/><path d="M82 4V13"/><path d="M92 1V13"/><path d="M102 4V13"/><path d="M112 4V13"/><circle class="ticks-open" cx="126" cy="8" r="4.4" stroke-dasharray="1.6 2.2"/></svg><h2 id="premise-h">The premise</h2></div>
+<p class="lead">In the tidal city of Orrery-under-Salt the year has thirteen months, and nobody can remember the last one. The Custodians of the Hollow Almanac keep what is left of it: an archive of objects that each hold a single lost night. When a junior reader named Ines Varr is handed the key to the sealed stacks, the nights begin to ask for their places back.</p>
+</div></section>
+<section id="artefacts" class="sec artefacts" aria-labelledby="artefacts-h"><div class="wrap split">
+<div class="sec-head sticky"><svg class="ticks" viewBox="0 0 132 14" width="132" height="14" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M2 1V13"/><path d="M12 4V13"/><path d="M22 4V13"/><path d="M32 1V13"/><path d="M42 4V13"/><path d="M52 4V13"/><path d="M62 1V13"/><path d="M72 4V13"/><path d="M82 4V13"/><path d="M92 1V13"/><path d="M102 4V13"/><path d="M112 4V13"/><circle class="ticks-open" cx="126" cy="8" r="4.4" stroke-dasharray="1.6 2.2"/></svg><h2 id="artefacts-h">Five artefacts</h2><p class="intro">Each chapter opens one object from the archive. Read them in order, or do as the Custodians do and start with the one that worries you most.</p></div>
+<ol class="catalogue">
+<li class="entry" id="artefact-1" data-status="open">
+<p class="entry-no">Artefact I</p>
+<div class="entry-sigil"><svg class="sigil" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sg-frame" d="M41.8 3.6 A30 30 0 1 1 22.2 3.6"/><circle class="sg-dot" cx="32" cy="2" r="1.4"/><path d="M32 15 C41 26 41 37 32 42 C23 37 23 26 32 15Z"/><circle cx="32" cy="33" r="2.2" class="sg-fill"/><path d="M20 47H44M24 52H40M17 30h-4M51 30h-4"/></svg></div>
+<div class="entry-body"><h3>The Salt Lantern</h3>
+<p class="teaser">A lamp that burns only while someone near it is lying. Ines carries it into the reading room, and it will not go out.</p></div>
+<p class="status"><span class="status-glyph" aria-hidden="true"></span>Open for reading</p></li>
+<li class="entry" id="artefact-2" data-status="open">
+<p class="entry-no">Artefact II</p>
+<div class="entry-sigil"><svg class="sigil" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sg-frame" d="M41.8 3.6 A30 30 0 1 1 22.2 3.6"/><circle class="sg-dot" cx="32" cy="2" r="1.4"/><path d="M21 21Q32 14 43 21L39 47Q35.5 38 32 47Q28.5 38 25 47Z"/><path d="M27 26H37M32 26V35M32 30h4"/></svg></div>
+<div class="entry-body"><h3>The Cartographer’s Tooth</h3>
+<p class="teaser">A map engraved on bone, showing a street that exists one night a year. Somebody has been adding to it.</p></div>
+<p class="status"><span class="status-glyph" aria-hidden="true"></span>Open for reading</p></li>
+<li class="entry" id="artefact-3" data-status="soon">
+<p class="entry-no">Artefact III</p>
+<div class="entry-sigil"><svg class="sigil" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sg-frame" d="M41.8 3.6 A30 30 0 1 1 22.2 3.6"/><circle class="sg-dot" cx="32" cy="2" r="1.4"/><path d="M21 40Q21 20 32 18Q43 20 43 40Z"/><path d="M17 40H47M32 18V13"/><circle cx="32" cy="47" r="3" stroke-dasharray="1.6 2"/></svg></div>
+<div class="entry-body"><h3>The Bell Without a Tongue</h3>
+<p class="teaser">It has rung twice in four hundred years. Each time, one name was gone from the register by morning.</p></div>
+<p class="status"><span class="status-glyph" aria-hidden="true"></span>Unsealing soon</p></li>
+<li class="entry" id="artefact-4" data-status="soon">
+<p class="entry-no">Artefact IV</p>
+<div class="entry-sigil"><svg class="sigil" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sg-frame" d="M41.8 3.6 A30 30 0 1 1 22.2 3.6"/><circle class="sg-dot" cx="32" cy="2" r="1.4"/><path d="M16 41L24 30L33 34L40 22L48 27L45 40L36 46"/><g class="sg-fill"><circle cx="16" cy="41" r="1.9"/><circle cx="24" cy="30" r="1.9"/><circle cx="33" cy="34" r="1.9"/><circle cx="40" cy="22" r="1.9"/><circle cx="48" cy="27" r="1.9"/><circle cx="45" cy="40" r="1.9"/><circle cx="36" cy="46" r="1.9"/></g></svg></div>
+<div class="entry-body"><h3>The Borrowed Constellation</h3>
+<p class="teaser">Seven stars on loan from a sky no one living has seen. The lender has written, politely, to ask for them back.</p></div>
+<p class="status"><span class="status-glyph" aria-hidden="true"></span>Unsealing soon</p></li>
+<li class="entry" id="artefact-5" data-status="withheld">
+<p class="entry-no">Artefact V</p>
+<div class="entry-sigil"><svg class="sigil" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sg-frame" d="M41.8 3.6 A30 30 0 1 1 22.2 3.6"/><circle class="sg-dot" cx="32" cy="2" r="1.4"/><path d="M21 14H37L43 20V50H21Z"/><path d="M37 14V20H43"/><path d="M35 27A7.5 7.5 0 1 0 35 41A6 6 0 1 1 35 27Z"/></svg></div>
+<div class="entry-body"><h3>The Thirteenth Month</h3>
+<p class="teaser">The last artefact is a single page of the almanac. It is blank on both sides, and it is overdue.</p></div>
+<p class="status"><span class="status-glyph" aria-hidden="true"></span>Withheld</p></li>
+</ol>
+</div></section>
+<section id="lore" class="sec lore" aria-labelledby="lore-h"><div class="wrap">
+<figure class="leaf"><h2 id="lore-h">From the Custodians’ rule</h2>
+<blockquote><p>We do not keep secrets. We keep places for them. A night that is lost is not destroyed; it is only unshelved, and anything unshelved may be asked for. Therefore count the months aloud, leave the thirteenth chair empty, and never lend the Almanac a name you will need again.</p></blockquote>
+<figcaption>Rule of the Custodians, article nine</figcaption></figure>
+</div></section>
+<section id="begin" class="sec begin" aria-labelledby="begin-h"><div class="wrap"><div class="begin-box">
+<div class="begin-text"><svg class="ticks" viewBox="0 0 132 14" width="132" height="14" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M2 1V13"/><path d="M12 4V13"/><path d="M22 4V13"/><path d="M32 1V13"/><path d="M42 4V13"/><path d="M52 4V13"/><path d="M62 1V13"/><path d="M72 4V13"/><path d="M82 4V13"/><path d="M92 1V13"/><path d="M102 4V13"/><path d="M112 4V13"/><circle class="ticks-open" cx="126" cy="8" r="4.4" stroke-dasharray="1.6 2.2"/></svg><h2 id="begin-h">Begin reading</h2><p>The first artefact is open now. Leave an address and each new chapter will arrive by letter on the night it is unsealed: one letter per chapter, nothing else.</p></div>
+<form class="signup" action="#begin" method="get">
+<label for="email">Email address</label>
+<div class="field"><input id="email" name="email" type="email" autocomplete="email" required>
+<button type="submit" class="btn">Send the first night<span class="arrow" aria-hidden="true"></span></button></div>
+</form>
+</div></div></section>
+<section id="collective" class="sec collective" aria-labelledby="collective-h"><div class="wrap split">
+<div class="sec-head"><svg class="ticks" viewBox="0 0 132 14" width="132" height="14" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M2 1V13"/><path d="M12 4V13"/><path d="M22 4V13"/><path d="M32 1V13"/><path d="M42 4V13"/><path d="M52 4V13"/><path d="M62 1V13"/><path d="M72 4V13"/><path d="M82 4V13"/><path d="M92 1V13"/><path d="M102 4V13"/><path d="M112 4V13"/><circle class="ticks-open" cx="126" cy="8" r="4.4" stroke-dasharray="1.6 2.2"/></svg><h2 id="collective-h">The collective</h2></div>
+<p class="lead small">The Hollow Almanac is written by the Nightwatch Collective: four writers and one cartographer who have never all been in the same room. It is a work of fiction; the Custodians, the city and the missing month are invented.</p>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap foot">
+<a class="brand" href="#top"><svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M21.11 6.26L22.74 3.16M25.05 9.75L27.93 7.76M26.92 14.67L30.39 14.25M26.29 19.9L29.56 21.14M23.29 24.23L25.62 26.85M18.63 26.68L19.47 30.08M13.37 26.68L12.53 30.08M8.71 24.23L6.38 26.85M5.71 19.9L2.44 21.14M5.08 14.67L1.61 14.25M6.95 9.75L4.07 7.76M10.89 6.26L9.26 3.16"/><path d="M18.5 10.5A6 6 0 1 0 18.5 21.5A4.8 4.8 0 1 1 18.5 10.5Z"/><circle cx="16" cy="2.2" r="1" class="mk-dot"/></svg><span>The Hollow Almanac</span></a>
+<section class="contact" aria-labelledby="contact-h"><h2 id="contact-h">Write to the collective</h2><p><a href="mailto:letters@example.com">letters@example.com</a></p></section>
+<p class="legal">© 2026 Nightwatch Collective. A work of fiction.</p>
+</div></footer>
+</div>
+</body>
+</html>

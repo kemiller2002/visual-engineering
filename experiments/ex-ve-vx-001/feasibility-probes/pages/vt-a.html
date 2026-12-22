@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cross-document view transition probe: a</title>
+<style>
+@view-transition{navigation:auto}
+body{margin:40px;font:16px system-ui,sans-serif;background:#fbfaf7}
+h1{view-transition-name:probe-title}
+</style>
+<script>
+window.__reveal = { fired: false, hasViewTransition: null };
+addEventListener("pagereveal", (event) => {
+  window.__reveal = { fired: true, hasViewTransition: Boolean(event.viewTransition) };
+});
+</script>
+</head>
+<body>
+<h1>Page a</h1>
+<p><a id="go" href="vt-b.html">Go to page b</a></p>
+</body>
+</html>

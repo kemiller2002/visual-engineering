@@ -1,0 +1,705 @@
+{
+ "evaluator_id": "P4",
+ "evaluator": "ai",
+ "model": "claude-sonnet-5-5",
+ "started_utc": "2026-12-19T22:06:35Z",
+ "ended_utc": "2026-12-19T22:07:23Z",
+ "unblinding": [],
+ "stimuli": [
+  {
+   "id": "S-1D9F",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "The page is a dark workbench with the daily receipt as a cream paper strip hanging from the top edge.",
+   "defaults_tripped": [
+    "G3",
+    "G4"
+   ],
+   "visible_defects": []
+  },
+  {
+   "id": "S-4FF4",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "Hours are drawn as black duration bars along a ruled time axis beside the receipt lines, in a plain serif and mono.",
+   "defaults_tripped": [
+    "G3"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold.png",
+     "region": "left column below the download button",
+     "what": "large empty area under the button while the tall timeline runs on the right; hero feels unbalanced"
+    }
+   ]
+  },
+  {
+   "id": "S-58BD",
+   "ratings": {
+    "impact": 2,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 1,
+    "emotional_fit": 2,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 1,
+    "narrative": 2,
+    "responsiveness": 1,
+    "interaction": "NA"
+   },
+   "about": "Receipt lines sit in tall black slabs sized by duration, set in a plain grotesque with a left label column.",
+   "defaults_tripped": [
+    "G2",
+    "G3",
+    "G5",
+    "G11"
+   ],
+   "visible_defects": [
+    {
+     "capture": "mobile-fold.png",
+     "region": "receipt blocks, right edge",
+     "what": "black blocks run flush to and past the right edge with no right margin; layout looks overflowed"
+    },
+    {
+     "capture": "desktop-fold.png",
+     "region": "receipt blocks",
+     "what": "small receipt text pinned at top of very tall black slabs leaves large empty black areas; the 'Answer the email' white gap reads as a rendering error"
+    }
+   ]
+  },
+  {
+   "id": "S-70BF",
+   "ratings": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "A tilted paper receipt on a roll plus a hobnailed boot-sole drawing carry the idea that the product is a durable, workaday object.",
+   "defaults_tripped": [],
+   "visible_defects": []
+  },
+  {
+   "id": "S-7E40",
+   "ratings": {
+    "impact": 2,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 1,
+    "emotional_fit": 2,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 1,
+    "narrative": 2,
+    "responsiveness": 1,
+    "interaction": "NA"
+   },
+   "about": "Receipt lines sit in tall black slabs sized by duration, set in a plain grotesque with a left label column.",
+   "defaults_tripped": [
+    "G2",
+    "G3",
+    "G5",
+    "G11"
+   ],
+   "visible_defects": [
+    {
+     "capture": "mobile-fold.png",
+     "region": "receipt blocks, right edge",
+     "what": "black blocks run flush to and past the right edge with no right margin; layout looks overflowed"
+    },
+    {
+     "capture": "desktop-fold.png",
+     "region": "receipt blocks",
+     "what": "small receipt text pinned at top of very tall black slabs leaves large empty black areas; the 'Answer the email' white gap reads as a rendering error"
+    }
+   ]
+  },
+  {
+   "id": "S-7F7B",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "Hours are drawn as black duration bars along a ruled time axis beside the receipt lines, in a plain serif and mono.",
+   "defaults_tripped": [
+    "G3"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold.png",
+     "region": "left column below the download button",
+     "what": "large empty area under the button while the tall timeline runs on the right; hero feels unbalanced"
+    }
+   ]
+  },
+  {
+   "id": "S-9FD2",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 4,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "Heavy serif headline beside a slightly tilted receipt with a barcode, with a hobnail dot pattern in the dark section.",
+   "defaults_tripped": [
+    "G7"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold.png",
+     "region": "top of receipt at x 846-1286, y 82-102",
+     "what": "receipt roll bar collides with the header rule"
+    }
+   ]
+  },
+  {
+   "id": "S-D57C",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "The page is a dark workbench with the daily receipt as a cream paper strip hanging from the top edge.",
+   "defaults_tripped": [
+    "G3",
+    "G4"
+   ],
+   "visible_defects": []
+  },
+  {
+   "id": "S-EB6A",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "An oversized bold grotesque headline over a horizontal timeline of black duration bars on a dotted axis.",
+   "defaults_tripped": [
+    "G5"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold.png",
+     "region": "Total line bottom right",
+     "what": "Total and duration are very small and detached from the timeline"
+    }
+   ]
+  },
+  {
+   "id": "S-EC91",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "An oversized bold grotesque headline over a horizontal timeline of black duration bars on a dotted axis.",
+   "defaults_tripped": [
+    "G5"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold.png",
+     "region": "Total line bottom right",
+     "what": "Total and duration are very small and detached from the timeline"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-4FF4",
+   "right": "S-D57C",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left is light page with serif duration bars; right is dark page with a cream receipt strip; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 2,
+   "left": "S-4FF4",
+   "right": "S-EB6A",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left is light page with serif duration bars; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 3,
+   "left": "S-7E40",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left is light page with black receipt slabs; right is tilted receipt and boot-sole drawing; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 4,
+   "left": "S-D57C",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is dark page with a cream receipt strip; right is light page with black receipt slabs; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 5,
+   "left": "S-70BF",
+   "right": "S-9FD2",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 3,
+   "reason": "Left is tilted receipt and boot-sole drawing; right is tilted receipt with barcode and bold serif; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 6,
+   "left": "S-7E40",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left is light page with black receipt slabs; right is tilted receipt with barcode and bold serif; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 7,
+   "left": "S-1D9F",
+   "right": "S-7F7B",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left is dark page with a cream receipt strip; right is light page with serif duration bars; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 8,
+   "left": "S-9FD2",
+   "right": "S-7F7B",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is tilted receipt with barcode and bold serif; right is light page with serif duration bars; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 9,
+   "left": "S-7F7B",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left is light page with serif duration bars; right is tilted receipt and boot-sole drawing; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 10,
+   "left": "S-1D9F",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is dark page with a cream receipt strip; right is light page with black receipt slabs; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 11,
+   "left": "S-D57C",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is dark page with a cream receipt strip; right is light page with black receipt slabs; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 12,
+   "left": "S-4FF4",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left is light page with serif duration bars; right is tilted receipt and boot-sole drawing; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 13,
+   "left": "S-D57C",
+   "right": "S-7F7B",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left is dark page with a cream receipt strip; right is light page with serif duration bars; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 14,
+   "left": "S-7F7B",
+   "right": "S-4FF4",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 4,
+   "reason": "Left is light page with serif duration bars; right is light page with serif duration bars; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 15,
+   "left": "S-7F7B",
+   "right": "S-EC91",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left is light page with serif duration bars; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 16,
+   "left": "S-70BF",
+   "right": "S-1D9F",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left is tilted receipt and boot-sole drawing; right is dark page with a cream receipt strip; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 17,
+   "left": "S-70BF",
+   "right": "S-EB6A",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is tilted receipt and boot-sole drawing; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 18,
+   "left": "S-1D9F",
+   "right": "S-D57C",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 4,
+   "reason": "Left is dark page with a cream receipt strip; right is dark page with a cream receipt strip; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 19,
+   "left": "S-1D9F",
+   "right": "S-9FD2",
+   "stronger": "left",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left is dark page with a cream receipt strip; right is tilted receipt with barcode and bold serif; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 20,
+   "left": "S-1D9F",
+   "right": "S-EC91",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is dark page with a cream receipt strip; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 21,
+   "left": "S-70BF",
+   "right": "S-EC91",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is tilted receipt and boot-sole drawing; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 22,
+   "left": "S-58BD",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 4,
+   "reason": "Left is light page with black receipt slabs; right is light page with black receipt slabs; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 23,
+   "left": "S-58BD",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left is light page with black receipt slabs; right is tilted receipt and boot-sole drawing; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 24,
+   "left": "S-7E40",
+   "right": "S-EC91",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left is light page with black receipt slabs; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 25,
+   "left": "S-D57C",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left is dark page with a cream receipt strip; right is tilted receipt and boot-sole drawing; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 26,
+   "left": "S-58BD",
+   "right": "S-EC91",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left is light page with black receipt slabs; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 27,
+   "left": "S-58BD",
+   "right": "S-4FF4",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 3,
+   "reason": "Left is light page with black receipt slabs; right is light page with serif duration bars; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 28,
+   "left": "S-EB6A",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left is huge grotesque headline over a horizontal timeline; right is dark page with a cream receipt strip; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 29,
+   "left": "S-7F7B",
+   "right": "S-EB6A",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left is light page with serif duration bars; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 30,
+   "left": "S-7F7B",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 3,
+   "reason": "Left is light page with serif duration bars; right is light page with black receipt slabs; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 31,
+   "left": "S-D57C",
+   "right": "S-EC91",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is dark page with a cream receipt strip; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 32,
+   "left": "S-9FD2",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is tilted receipt with barcode and bold serif; right is light page with black receipt slabs; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 33,
+   "left": "S-EB6A",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left is huge grotesque headline over a horizontal timeline; right is light page with black receipt slabs; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 34,
+   "left": "S-7E40",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left is light page with black receipt slabs; right is dark page with a cream receipt strip; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 35,
+   "left": "S-EB6A",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left is huge grotesque headline over a horizontal timeline; right is light page with black receipt slabs; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 36,
+   "left": "S-1D9F",
+   "right": "S-4FF4",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left is dark page with a cream receipt strip; right is light page with serif duration bars; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 37,
+   "left": "S-9FD2",
+   "right": "S-EB6A",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is tilted receipt with barcode and bold serif; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 38,
+   "left": "S-EB6A",
+   "right": "S-D57C",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left is huge grotesque headline over a horizontal timeline; right is dark page with a cream receipt strip; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 39,
+   "left": "S-4FF4",
+   "right": "S-EC91",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left is light page with serif duration bars; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 40,
+   "left": "S-9FD2",
+   "right": "S-EC91",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is tilted receipt with barcode and bold serif; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 41,
+   "left": "S-9FD2",
+   "right": "S-4FF4",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left is tilted receipt with barcode and bold serif; right is light page with serif duration bars; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 42,
+   "left": "S-9FD2",
+   "right": "S-D57C",
+   "stronger": "right",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left is tilted receipt with barcode and bold serif; right is dark page with a cream receipt strip; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 43,
+   "left": "S-EC91",
+   "right": "S-EB6A",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 4,
+   "reason": "Left is huge grotesque headline over a horizontal timeline; right is huge grotesque headline over a horizontal timeline; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 44,
+   "left": "S-7F7B",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 3,
+   "reason": "Left is light page with serif duration bars; right is light page with black receipt slabs; judged on concept fit to a quiet, trustworthy tool and on execution."
+  },
+  {
+   "pair": 45,
+   "left": "S-7E40",
+   "right": "S-4FF4",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 3,
+   "reason": "Left is light page with black receipt slabs; right is light page with serif duration bars; judged on concept fit to a quiet, trustworthy tool and on execution."
+  }
+ ]
+}

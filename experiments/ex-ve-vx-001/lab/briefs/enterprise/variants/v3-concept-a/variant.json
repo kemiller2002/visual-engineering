@@ -1,0 +1,36 @@
+{
+  "brief": "enterprise",
+  "variant": "v3-concept-a",
+  "level": "concept-led",
+  "concept": "The kept record: the page is laid out as a well-kept engineering record (numbered entries, a margin for notes, monospaced metadata), so the site demonstrates the durable documentation the firm sells.",
+  "emotional_objective": [
+    "confidence",
+    "trust",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "A ruled sheet with a persistent left margin column. Each section is a numbered entry: the margin carries the entry number, the side-head and marginal notes; the wide column carries the content. Services are ledger rows, proof points a stepped trio divided by vertical rules, the method a ruled track with tick marks, booking an inverted ink block that bleeds past the sheet margins.",
+    "typography": "Serif text face (Charter-class stack) at regular weight for display and body, italic side-heads, with a monospaced face for all record metadata (entry numbers, navigation, labels, call to action). No bold display type.",
+    "colour": "Paper (#f3efe4), ink (#1b1a17), a muted warm grey for notes and one oxide-red accent (#9b3a16) reserved for numbering, the kept record and the diagram record line.",
+    "imagery": "Shared SVG set (brand mark, four service glyphs, decay diagram) drawn in ink hairlines with oxide accents; diagram labels set in uppercase mono; diagram framed as a plate.",
+    "motion": "None beyond short colour/underline transitions on links and the call-to-action arrow; all removed under prefers-reduced-motion.",
+    "rhythm": "Even, ruled, entry-by-entry; one large typographic moment in the hero, one in the insight title, one in the booking block.",
+    "signature_moment": "A static typographic set-piece directly under the hero: the headline sentence repeated in monospace at 00, 06, 12, 18, 24 and 36 months \"held in memory\", losing words to blank rules until nothing is left, then restored whole in oxide red as the \"written record\". Month labels sit in the margin column. It uses only strings already present in the content (the h1 and two diagram labels)."
+  },
+  "order_changes": "In the booking entry the Contact block sits in the margin column beside the heading (wide viewports) and after the paragraph (narrow viewports). The services intro and the evidence disclaimer are set as margin notes beside their sections rather than under the heading. Reading order in the DOM remains heading, note, items.",
+  "asset_treatment": "Same SVG markup as every variant; recoloured through CSS (ink hairlines, oxide accent, mono uppercase labels). The signature set-piece is additional to the shared asset set and repeats existing content strings only.",
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "System font stacks only: the rendered face depends on the capture machine (Inter, Bitstream Charter and JetBrains Mono resolved in the creator environment); other machines will substitute.",
+    "The insight teaser has no onward link (no essay page exists in a single-file stimulus), so the \"read the essay\" task ends at the teaser.",
+    "The booking action ends at a mailto link and a telephone link; there is no form.",
+    "At 390 px the eroding sentence wraps to two lines per row, so the word-by-word column alignment that makes the set-piece legible on wide screens is weaker.",
+    "The set-piece is exposed to assistive technology as one role=\"img\" with a description; the repeated sentence is not read row by row.",
+    "Marginal notes are 15 px italic in a muted colour (contrast 6.5:1): quiet by intent, and may be overlooked.",
+    "The hero call to action sits at the far right of the content column on wide screens, away from the reading line.",
+    "Service glyphs are small (44 px) relative to the text and carry little weight."
+  ],
+  "creator": "team I (lab creator, enterprise brief)",
+  "created": "2026-12-19"
+}

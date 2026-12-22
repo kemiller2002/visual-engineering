@@ -1,0 +1,213 @@
+{
+  "stimulus_id": "Q-CC6E82",
+  "evaluator": "ai",
+  "critic_role": "visual-critic",
+  "round": 2,
+  "blinding": "intact",
+  "first_impression": "A landing page for a work timer called Hobnail: a very large black wordmark, one sentence and one rust-coloured button on the left, and on the right a day drawn as black blocks of different heights labelled with times, tasks and durations. The eye goes first to the wordmark and then to the stack of black blocks, the largest dark masses on a cream field; the rust button is the only colour. It seems to want a visitor to feel that this is a plain, unhurried tool that states its case once and stops.",
+  "findings": [
+    {
+      "id": "F-01",
+      "location": {
+        "view": "text-200",
+        "region": "hero receipt under 'A Tuesday, for example', second black block ('11:05 Answer the email 0 h 25'), 390 px viewport with root font-size 200 %",
+        "selector": ".receipt .stint:nth-child(2)",
+        "bbox": [
+          16,
+          1296,
+          374,
+          98
+        ]
+      },
+      "observed_evidence": "The page sets each black block's min-height to duration x a per-minute unit (--dur x --min) and each gap to the idle minutes x the same unit. At 390 px/100 % the blocks measure 120/31/156/54 px for 100/25/130/45 minutes (nominal 120/30/156/54) and at 1440 px 136/34/177/61 (nominal 136/34/177/61): 4 of 4 follow the rule in both. At 200 % text the container query moves the task onto its own line and the blocks measure 240/98/312/108 px against min-heights 240/60/312/108: the 25-minute block is 98 px, 63 % taller than its scale height and 91 % of the height of the 45-minute block (true ratio 56 %). Crop: scratch/crops/m-text200-receipt.png. All text stays readable and there is no horizontal scroll.",
+      "principle": "Internal consistency: the page's own evident rule that block height encodes duration (3 of 4 blocks follow it at 200 % text, 1 breaks it); also proportional-ink for a data graphic. Not a stimulus-contract clause: the contract's 200 % requirement (usable, no horizontal scroll) is met.",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "At enlarged text the 25-minute stint is likely to read as nearly as long as the 45-minute one, so the block heights no longer support the durations printed beside them; comprehension of the text itself is unaffected."
+      },
+      "proposed_experiment": "Inside the existing `@container (max-width: 15rem)` rule add `.stint { --min: 0.125rem; }` (and the same unit for the gap/::before), so a 25-minute block's min-height (3.125rem) is at least the height of two text lines plus padding.",
+      "expected_improvement": "At 390 px / 200 % text every block's rendered height equals its min-height again (25-minute block about 100 px, 45-minute about 180 px), restoring the 25:45 ratio; 100 % renders are unchanged because the container query does not apply there.",
+      "verification_method": "Measurement: at 390 px with html font-size 200 %, compare getBoundingClientRect().height of each .stint with its computed min-height; all four must match within 2 px. Re-check 390 px and 1440 px at 100 % are unchanged.",
+      "classification": "defect",
+      "severity": "trivial",
+      "confidence": "high",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-02",
+      "location": {
+        "view": "keyboard",
+        "region": "state after activating the primary button 'Download Hobnail' at 1440x900: viewport shows the end of the page; the target section 'Get Hobnail' sits in the middle band",
+        "selector": "#download, #download:target::before",
+        "bbox": [
+          18,
+          342,
+          1350,
+          90
+        ]
+      },
+      "observed_evidence": "After clicking the primary call to action the page scrolls to its maximum (scrollY 2681 = max 2681) and the target heading 'Get Hobnail' lands 345 px below the viewport top, not at the 24 px scroll margin the page sets. The top of the viewport is occupied by the Price section, whose lead paragraph (21.6 px) and 4 px double rule are the largest items in view; the target is a 16 px/700 label and two lines of 17 px text. The only arrival signal is a 4 px x 90 px ink bar at x=18, 54 px to the left of the label's left edge (x=72) and outside the 72 px content margin. Crop: scratch/crops/d-after-cta.png. At 390x844 the same click puts the label 138 px from the top with the bar 12 px from the label (scratch/crops/m-after-cta.png). The fixed copy supplies no control for this section, so the destination holds text only; that part is a constraint of the brief, not of the design.",
+      "principle": "Feedback for an action should be visible at the point of attention (visibility of system status); and the page's own scroll-margin rule (`[id] { scroll-margin-top: 1.5rem }`), which the last two destinations cannot honour at this viewport height (#download lands at 262 px section-top, #makers at 432 px).",
+      "consequence": {
+        "kind": "both",
+        "statement": "On a desktop-height viewport a visitor who presses the button is likely to see the price paragraph first and may not notice which section the button led to, because the arrival marker is small and outside the text column; whether this delays or confuses real visitors cannot be established without them."
+      },
+      "proposed_experiment": "At >=900 px move the existing :target bar from `left: calc(var(--edge) * -0.75)` to `left: -1rem` so it sits 12 px from the 'Get Hobnail' label, as it already does on mobile. Change nothing else.",
+      "expected_improvement": "In the post-click 1440x900 screenshot the bar is adjacent to the label (x about 56 instead of 18) and inside the same visual group as the section it marks.",
+      "verification_method": "Deterministic: click [data-cta=primary] at 1440x900, measure the ::before box relative to #download-label. Whether visitors then locate the section faster requires human participants (pending).",
+      "classification": "risk",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-03",
+      "location": {
+        "view": "mobile-full",
+        "region": "state after tapping nav link 'What it won't do' at 390x844: top quarter of the viewport",
+        "selector": "#wont",
+        "bbox": [
+          16,
+          0,
+          358,
+          232
+        ]
+      },
+      "observed_evidence": "#wont has padding-top 208 px on mobile (227 px desktop), computed as 4rem + 120 x the receipt's per-minute unit. With the 24 px scroll margin, tapping the nav link leaves the 1 px closing rule of the preceding list at y=23, then 208 px with no content, then the label at y=232 (27 % of the viewport height). The same jump puts the label at y=108 for 'How it works' and y=160 for 'Price'. Desktop equivalents: 139 / 263 / 168 px. Crop: scratch/crops/m-after-wont.png.",
+      "principle": "Anchor navigation should land on the thing named by the link (predictability of in-page navigation). The spacing itself is a deliberate compositional choice and is not being judged.",
+      "consequence": {
+        "kind": "functional",
+        "statement": "On a phone the visitor who taps this link is likely to see a mostly empty band headed by a stray rule before the heading, which may momentarily read as a mis-scroll; this depends on real visitor behaviour."
+      },
+      "proposed_experiment": "Leave the padding as is and set `#wont { scroll-margin-top: calc(1.5rem - 120 * var(--min)); }` so the jump lands with the label about 88 px (mobile) from the top and the previous section's rule out of view.",
+      "expected_improvement": "After tapping the link at 390x844 the label's top is within 80-110 px of the viewport top, in line with 'How it works' (108 px), and no element of the previous section is visible; the scrolled-through page looks identical.",
+      "verification_method": "Deterministic: click nav a[href='#wont'] at 390x844 and 1440x900 and measure the label's viewport top; full-page screenshots before/after must be pixel-identical. Effect on visitors requires human participants (pending).",
+      "classification": "risk",
+      "severity": "minor",
+      "confidence": "medium",
+      "confidence_basis": "measured"
+    },
+    {
+      "id": "F-04",
+      "location": {
+        "view": "mobile-full",
+        "region": "labels 'Three things it does' (inside How it works) and 'Write to us' (inside The makers)",
+        "selector": "h3.label",
+        "bbox": [
+          16,
+          1346,
+          358,
+          21
+        ]
+      },
+      "observed_evidence": "All section headings (h2) and both sub-headings (h3) share one style: 16 px, weight 700, same colour, same left edge x=16 on mobile. On desktop the h2 labels sit in the left column (x=72) and the h3 labels in the body column (x=622), so position separates the levels; on mobile nothing but the space above does (84-208 px above h2, 56 px above 'Three things it does', 28 px above 'Write to us').",
+      "principle": "none — taste (a single label style is a coherent, defensible system; a critic could equally ask for it to be kept).",
+      "consequence": {
+        "kind": "perceptual",
+        "statement": "On a phone 'Three things it does' is likely to be scanned as a sixth top-level section rather than part of 'How it works'; no task depends on the distinction."
+      },
+      "proposed_experiment": "Below 900 px set `h3.label { font-weight: 600; }` or reduce the space above 'Three things it does' from 3.5rem to 2.5rem; pick one.",
+      "expected_improvement": "In the mobile full-page render the two sub-labels group visibly with the paragraph above them.",
+      "verification_method": "Blind before/after pair judged for grouping; requires human participants (pending) to claim any benefit.",
+      "classification": "preference",
+      "severity": "trivial",
+      "confidence": "low",
+      "confidence_basis": "visible in render"
+    }
+  ],
+  "strengths_to_protect": [
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "hero right column, the receipt under 'A Tuesday, for example'",
+        "selector": ".receipt ol",
+        "bbox": [
+          842,
+          150,
+          526,
+          668
+        ]
+      },
+      "what": "The five fixed receipt lines are drawn as a time-scaled day: block heights 136/34/177/61 px for 100/25/130/45 minutes, gaps 18/163/27 px for 13/120/20 idle minutes, joined by a 2 px rule, closed by a double-ruled bold total. The whole receipt, total included, ends at y=818 inside the 900 px fold.",
+      "why_it_works": "It shows what the product outputs without added copy, the encoding is accurate (measured), and it is the one element that belongs to this product only. The text content still reads time, task, duration in order."
+    },
+    {
+      "location": {
+        "view": "desktop-fold",
+        "region": "hero left column",
+        "selector": ".press",
+        "bbox": [
+          72,
+          408,
+          197,
+          48
+        ]
+      },
+      "what": "The rust button is the only chromatic element on the page (every other text and rule is ink #16140F or grey #55504A on cream #F4F1EA). Label contrast 5.29:1; 48 px tall; focus ring 3 px ink at 3 px offset, clearly visible in scratch/crops/d-focus-5.png and m-focus-5.png.",
+      "why_it_works": "One accent used once makes the primary action findable without size or motion, which matches 'does not need to shout' and the product's one-button premise."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "'What it won't do' statement",
+        "selector": ".refusal",
+        "bbox": [
+          622,
+          1818,
+          486,
+          360
+        ]
+      },
+      "what": "The refusal paragraph is the only body copy set at 36 px/600 (24 px on mobile), in an 8-line 486 px column, label baseline-aligned to its first line.",
+      "why_it_works": "The page's largest running text is given to the product's central claim, so emphasis follows the brief's priority (what it refuses to be) rather than decoration."
+    },
+    {
+      "location": {
+        "view": "desktop-full",
+        "region": "Price section, last third of the page",
+        "selector": "#price .body",
+        "bbox": [
+          622,
+          2719,
+          746,
+          224
+        ]
+      },
+      "what": "The price paragraph is opened by the same 4 px double rule that closes the receipt's Total line, and is set in the lead size (21.6 px) with the trial terms directly beneath at 17 px.",
+      "why_it_works": "It reuses an established mark to tie cost to the receipt and makes price and trial terms findable together in one place (visitor task 3). After the 'Price' nav jump the label lands 168 px from the top at 1440x900."
+    },
+    {
+      "location": {
+        "view": "text-200",
+        "region": "whole page at 390 px with 200 % text",
+        "selector": null,
+        "bbox": null
+      },
+      "what": "No horizontal scroll and no clipped or overlapping text at 390 px/200 %, nor at 320, 600, 768, 899, 900, 1024, 1920 px (scrollWidth = clientWidth at each); the receipt reflows time and duration onto one line with the task beneath; nav links keep 44 px hit height.",
+      "why_it_works": "Sizes are rem/ch based and the receipt uses a container query, so robustness does not depend on the 12-column desktop layout."
+    }
+  ],
+  "acceptance_checks": {
+    "C1": "Inspected: all six supplied renders plus self-check.json; computed font size, weight, line height, colour, contrast ratio and bounding box for every text node at 1440 and 390 px; section paddings; keyboard Tab sequence through 8 stops at both widths with screenshots of the skip link, a nav link and the primary button focused; post-click scroll position for the primary button and three nav links at both widths; overflow at 320/600/768/899/900/1024/1920 px; a full-page 390 px render at 200 % root font size and a receipt crop from it; desktop crops of the middle and end of the page; then the source. Not inspected: hover states visually (read from CSS only), the active/pressed state, print, forced-colours mode, dark mode (none is defined), Firefox/WebKit, JS-disabled render (the page has no script).",
+    "C2": "Yes, all six. desktop-reduced-motion-fold.png is visually identical to desktop-fold.png; the only motion in the source is a 120 ms/80 ms button transition, removed under prefers-reduced-motion.",
+    "C3": "Strength: Price section double rule and lead size (y 2719-2943 of 3581). Finding F-02 concerns the 'Get Hobnail' section (y 2943-3113).",
+    "C4": "'Get Hobnail' (#download). It is the destination of the page's single primary action and is the least emphasised section: 90 px tall on desktop, 17 px body with no lead-size paragraph, no rule, and no control because the fixed copy provides none. The design's only response is the small :target bar (F-02).",
+    "C5": "wry relief: carried by the refusal paragraph at the page's largest running size with empty space around it, and by the absence of badges, counters or motion; not contradicted. trust: carried weakly, by restraint and by the plain makers paragraph and visible email link; the makers section is set at the smallest body size with no visual emphasis, so beyond the copy it is 'not evident'. quiet confidence: carried by the single accent colour used once, the static page, and two type families at a small number of sizes; the 100 px weight-800 wordmark is loud in scale but is the only such element. Feelings to avoid: no urgency, gamification, mascots or retro texture found; the monospace receipt stops short of pastiche (no paper texture, perforation or faux-print effects). These are AI readings of the artefact, not observed reactions.",
+    "C6": "Partly no. The hero's time-scaled receipt depends on this product's output and data and would not transfer. From 'How it works' down, the two-column label/body layout would serve any plain-spoken small-software product with only copy changed.",
+    "C7": "Not applicable as worded: the summary is 'competent and restrained, with one product-specific idea (the receipt drawn to scale) executed accurately; the lower two-thirds are conventional; one trivial defect under enlarged text'.",
+    "C8": "Motion timing and feel of the button transition; real devices and touch; screen-reader output (semantics were read from source only: one h1, landmarks, labelled sections, ordered lists); font rendering on platforms whose system-ui/ui-monospace fonts differ from this Chromium build; any human response, including whether the emotional objectives are actually felt.",
+    "C9": "n/a"
+  },
+  "not_assessed": [
+    "human response of any kind",
+    "screen reader behaviour",
+    "real phones and touch",
+    "non-Chromium browsers",
+    "system fonts other than those in the render environment",
+    "forced-colours / high-contrast modes",
+    "pressed-state appearance",
+    "print"
+  ],
+  "verdict": "ready-with-known-issues",
+  "verdict_basis": "No blocker or major defect. Contract items checked by measurement: no network requests, one h1, landmarks, skip link, lang, title, single primary CTA to #download, all four nav targets present, all fixed texts present, no horizontal scroll at 390 px or at 200 % text, lowest text contrast 5.29:1 (button label) and 7.07:1 (grey 14 px text), visible 3 px focus ring, motion removed under reduced motion, no script. Known issues: one trivial internal-consistency defect at 200 % text (F-01), two minor risks about where anchor jumps land (F-02, F-03) that need human participants to confirm, one preference (F-04)."
+}

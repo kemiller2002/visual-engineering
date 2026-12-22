@@ -1,0 +1,32 @@
+{
+  "brief": "pipeline-test",
+  "variant": "C-r2",
+  "level": "single-pass-iterated",
+  "concept": "Hobnail is shown by the one thing it leaves behind: the Tuesday receipt, a real slip of paper hanging into the opening view where a picture of the application would normally go, with every later section set out the way a receipt line is, as a label, a plain statement and nothing else.",
+  "emotional_objective": [
+    "wry relief",
+    "trust",
+    "quiet confidence"
+  ],
+  "traits": {
+    "composition": "Asymmetric: name, sentence and one button at the left; a paper slip hanging from the top edge at the right; below, label-rail plus statement rows. On phones the slip becomes a full-width sheet under the button.",
+    "typography": "Charter-first serif stack for the name and prose; monospace for the slip, labels and navigation. Name about nine times body size; refusal paragraph and the first words of the price set large.",
+    "colour": "Warm near-black ground, off-white text, cream paper for two slips, one brass accent used on the button and focus ring only.",
+    "imagery": "The receipt as real text on a paper block with a pinked lower edge; one small decorative nail-head mark. No other graphics.",
+    "motion": "None.",
+    "rhythm": "Punctuated: loud opening, quiet explanation, loud refusal, quiet price, a second small paper moment for the download, quiet close.",
+    "signature_moment": "A cream slip with the Tuesday receipt and its total hanging from the top edge of the window beside the name, with the single brass button."
+  },
+  "content_order": "The heading 'A Tuesday, for example' and the five receipt lines are moved into the opening view, ahead of the 'How it works' paragraphs; the 'Get Hobnail' block sits between Price and The makers. The concept requires the receipt to be the first evidence shown.",
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "The quiet middle (How it works, Three things it does) is plain; on desktop about a quarter of the frame beside it is empty.",
+    "The row for the download slip has an empty label column on desktop.",
+    "At 200 % text on a phone the navigation fills most of the first view and the button is below it.",
+    "The small nail-head mark may not be recognised as a hobnail.",
+    "Name width and slip wrapping were checked only with the fonts available on the build machine."
+  ],
+  "creator": "pipeline-experiment:single-agent-iterated",
+  "created": "2026-12-19"
+}

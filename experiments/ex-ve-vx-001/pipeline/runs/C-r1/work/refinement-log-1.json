@@ -1,0 +1,116 @@
+{
+ "replicate": "C-r1",
+ "round": 1,
+ "findings": [
+  {
+   "finding_id": "F-01",
+   "classification": "defect",
+   "reproduced": true,
+   "decision": "accept",
+   "decision_reason": "Reproduced by measuring baselines with an inline probe: label vs first text line differed by 6, 23, 63, 6 and 2 px.",
+   "experiments": [
+    {
+     "id": "e1",
+     "change": "Section grid at ≥56rem: align-items: first baseline; removed the labels' fixed 0.3rem top padding.",
+     "render_before": "renders/r1-before",
+     "render_after": "renders/r1-e1",
+     "verification": "Baseline probe: label and first-line baselines now equal in all five rows (917/917, 1738/1738, 2497/2497, 2935/2935, 3157/3157). Looked at desktop-full: 'Price' now sits on the baseline of 'Nineteen pounds,'. Page height unchanged (3443).",
+     "result": "improved",
+     "kept": true,
+     "rejected_variant_file": null
+    }
+   ]
+  },
+  {
+   "finding_id": "F-02",
+   "classification": "risk",
+   "reproduced": true,
+   "decision": "accept",
+   "decision_reason": "Reproduced: after clicking the button at 1440×900 the section top is 346 px down the screen and unmarked (renders/r1-before/after-press-desktop.png). Mitigated within the fixed decisions (no second button, no motion).",
+   "experiments": [
+    {
+     "id": "e2",
+     "change": "#download:target gets a 0.875rem ink top rule instead of 0.125rem. No transition.",
+     "render_before": "renders/r1-before",
+     "render_after": "renders/r1-e2",
+     "verification": "Clicked the button in Playwright at both sizes (after-press-desktop.png, after-press-mobile.png): a heavy ink bar now marks the top of Get Hobnail. Without :target the renders are unchanged. Whether visitors notice it is untested.",
+     "result": "improved",
+     "kept": true,
+     "rejected_variant_file": null
+    }
+   ]
+  },
+  {
+   "finding_id": "F-03",
+   "classification": "risk",
+   "reproduced": true,
+   "decision": "accept",
+   "decision_reason": "Reproduced; cheap to mitigate and makes desktop consistent with mobile.",
+   "experiments": [
+    {
+     "id": "e3",
+     "change": "Desktop total: dashed rule spans the whole scale; 'Total' and '5 h 00' grouped at the right end.",
+     "render_before": "renders/r1-before",
+     "render_after": "renders/r1-e3",
+     "verification": "Measured .total: x 120, width 1200 (was x 1170, width 150). Looked at desktop-fold: the rule now closes the whole day. Side effect: 'Total' starts at x ≈ 1187, 17 px right of the Invoices column edge (1170).",
+     "result": "improved",
+     "kept": true,
+     "rejected_variant_file": null
+    }
+   ]
+  },
+  {
+   "finding_id": "F-04",
+   "classification": "defect",
+   "reproduced": true,
+   "decision": "accept",
+   "decision_reason": "Reproduced in mobile-text200-fold.",
+   "experiments": [
+    {
+     "id": "e4",
+     "change": "Header links: fixed two-column grid replaced by wrapping flex items with a 7.5rem minimum width below 34rem.",
+     "render_before": "renders/r1-before",
+     "render_after": "renders/r1-e4",
+     "verification": "mobile-text200-fold: each link on one line (4 lines instead of 5 broken ones). mobile-fold: still a two-by-two block, second column now at x = 172 instead of 150. Desktop header unchanged.",
+     "result": "improved",
+     "kept": true,
+     "rejected_variant_file": null
+    }
+   ]
+  },
+  {
+   "finding_id": "F-05",
+   "classification": "risk",
+   "reproduced": true,
+   "decision": "defer",
+   "decision_reason": "Needs human participants; the proposed change (ruler graduations for the round studs) would remove the only reference to the name and cannot be judged better from a render.",
+   "experiments": []
+  },
+  {
+   "finding_id": "F-06",
+   "classification": "preference",
+   "reproduced": true,
+   "decision": "reject",
+   "decision_reason": "Preference; the narrower measures are deliberate reading widths from the specification.",
+   "experiments": []
+  }
+ ],
+ "unprompted_changes": [],
+ "drift_check": "Compared renders/r1-before and renders/r1-after at desktop fold, desktop full and mobile full. The signature (four bars to scale, receipt lines beneath, one orange button) is untouched in position and size; the full-width dashed rule makes the day read more as one object. Nothing became more ordinary; no fixed decision changed. Self-check passes with no new failures.",
+ "counts": {
+  "findings": 6,
+  "accepted": 4,
+  "rejected": 1,
+  "deferred": 1,
+  "not_reproduced": 0,
+  "experiments": 4,
+  "kept": 4,
+  "reverted": 0
+ },
+ "remaining_known_issues": [
+  "F-05 unlabelled axis: untested with people",
+  "'Total' on desktop is 17 px off the Invoices column edge after e3",
+  "Get Hobnail is still the quietest section when reached by scrolling rather than by the button",
+  "Lower third of the page would suit another product"
+ ]
+}

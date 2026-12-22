@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "visual-excellence/corpus-schema-v0-1",
+  "title": "Visual Excellence corpus site record v0.1",
+  "type": "object",
+  "required": ["site_id", "url", "cohort", "award", "industry", "purpose", "family", "version_matches_award", "captures", "features", "missingness", "split", "provenance"],
+  "properties": {
+    "site_id": {"type": "string", "pattern": "^VXS-[0-9A-F]{6}$", "description": "First 6 hex of SHA-256 of the lowercased registrable host + path"},
+    "url": {"type": "string"},
+    "cohort": {"enum": ["W", "N", "P", "C", "G", "L"]},
+    "award": {"type": "array", "items": {"type": "object", "required": ["body", "tier", "source_url"], "properties": {"body": {"type": "string"}, "tier": {"type": "string"}, "category": {"type": ["string", "null"]}, "year": {"type": ["integer", "null"]}, "source_url": {"type": "string"}, "judging_method": {"type": ["string", "null"]}, "evidence_grade": {"enum": ["V", "S", "R"]}}}},
+    "industry": {"type": "string"},
+    "purpose": {"type": "string"},
+    "agency": {"type": ["string", "null"]},
+    "family": {"type": "string"},
+    "region": {"type": ["string", "null"]},
+    "version_matches_award": {"enum": ["yes", "no", "unknown"]},
+    "captures": {"type": "array", "items": {"type": "object", "required": ["viewport", "state", "captured_at", "status"], "properties": {"viewport": {"type": "string"}, "state": {"enum": ["default", "reduced-motion", "text-200"]}, "captured_at": {"type": "string"}, "status": {"enum": ["ok", "failed", "blocked", "excluded"]}, "http_status": {"type": ["integer", "null"]}, "final_url": {"type": ["string", "null"]}, "browser": {"type": "string"}, "above_fold_sha256": {"type": ["string", "null"]}, "full_page_sha256": {"type": ["string", "null"]}, "full_page_height": {"type": ["integer", "null"]}, "height_capped": {"type": "boolean"}, "failure_reason": {"type": ["string", "null"]}}}},
+    "features": {"type": "object", "description": "Deterministic features keyed by '<viewport>/<state>'; definitions in feature-definitions-v0-1.json"},
+    "annotations": {"type": "array"},
+    "missingness": {"type": "array", "items": {"type": "string"}},
+    "confounders": {"type": "array", "items": {"type": "string"}},
+    "split": {"enum": ["discovery", "holdout"]},
+    "provenance": {"type": "object", "required": ["collector", "collected_at", "method"]}
+  }
+}

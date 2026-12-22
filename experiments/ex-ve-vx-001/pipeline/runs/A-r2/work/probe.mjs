@@ -1,0 +1,10 @@
+import { createRequire } from 'node:module';
+const { chromium } = createRequire('/home/user/visual-engineering/experiments/ex-ve-vx-001/pipeline/tools/render.mjs')('playwright');
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 390, height: 844 } });
+await p.goto('file://' + process.argv[2]);
+await p.addStyleTag({ content: 'html{font-size:200% !important}' });
+await p.waitForTimeout(700);
+console.log(await p.evaluate(() => [document.documentElement.scrollWidth, ...[...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > 391).map(e => e.tagName + '.' + e.className.baseVal + e.className + ' ' + Math.round(e.getBoundingClientRect().right))].slice(0, 25).join('\n')));
+await p.screenshot({ path: process.argv[3], fullPage: true });
+await b.close();

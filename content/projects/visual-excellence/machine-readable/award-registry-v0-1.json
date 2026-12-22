@@ -1,0 +1,601 @@
+[
+  {
+    "body": "Awwwards",
+    "organiser": "Awwwards Online SL (Spain) per Wikipedia; not confirmed on awwwards.com (about-us returned HTTP 503)",
+    "url": "https://www.awwwards.com/",
+    "tiers": [
+      "Honorable Mention",
+      "Site of the Day",
+      "Developer Award",
+      "Site of the Month",
+      "Site of the Year"
+    ],
+    "categories": [
+      "Not a fixed category competition; winners list is filterable by award, category, tag, technology, country, font, colour"
+    ],
+    "criteria": [
+      {
+        "name": "Design",
+        "weight": 0.4
+      },
+      {
+        "name": "Usability",
+        "weight": 0.3
+      },
+      {
+        "name": "Creativity",
+        "weight": 0.2
+      },
+      {
+        "name": "Content",
+        "weight": 0.1
+      }
+    ],
+    "jury": "Minimum of 18 jury members per approved site; 5-day vote; the 3 scores furthest from the average are removed. Separate developer jury scores Site of the Day winners (Semantics/SEO, Animations/Transitions, Accessibility, WPO, Responsive Design, Markup/Meta-data; unweighted list as observed on one site page). Main-jury applicants must have won at least one Site of the Day; Young Jury applicants must be 25 or younger.",
+    "scoring_public": true,
+    "fee": {
+      "amount": 65,
+      "currency": "USD",
+      "note": "Page shows '65 $ / 1 website' (currency symbol only; USD assumed from symbol, code not stated). 'Standard Submission + User Pro' shown as 165 $ / 1 year. No refunds for submissions (FAQ)."
+    },
+    "cadence": "Continuous; daily Site of the Day; monthly; Site of the Year announced in February of the following year. No entry deadline.",
+    "source_urls": [
+      "https://www.awwwards.com/about-evaluation/",
+      "https://www.awwwards.com/submit/",
+      "https://www.awwwards.com/faqs/",
+      "https://www.awwwards.com/jury/",
+      "https://www.awwwards.com/sites/lacoste-polo-factory",
+      "https://www.awwwards.com/websites/sites_of_the_day/",
+      "https://en.wikipedia.org/wiki/Awwwards"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "S",
+    "unverified_fields": [
+      "organiser (tertiary source only)",
+      "fee.currency (symbol only)",
+      "Site of the Day numeric threshold (none published)",
+      "developer-jury weights",
+      "annual awards categories (page body not retrieved)",
+      "scoring_public scope: about-evaluation/FAQ say jury score is visible only for Site of the Day winners; one SOTD page was observed with full per-juror scores"
+    ]
+  },
+  {
+    "body": "CSS Design Awards (CSSDA)",
+    "organiser": null,
+    "url": "https://www.cssdesignawards.com/",
+    "tiers": [
+      "Special Kudos",
+      "Website of the Day",
+      "Website of the Month",
+      "Website of the Year",
+      "Public awards: Best UI Design, Best UX Design, Best Innovation",
+      "Designer of the Year (third-party source only)"
+    ],
+    "categories": [
+      "UI Design",
+      "UX Design",
+      "Innovation"
+    ],
+    "criteria": [
+      {
+        "name": "UI Design",
+        "weight": null
+      },
+      {
+        "name": "UX Design",
+        "weight": null
+      },
+      {
+        "name": "Innovation",
+        "weight": null
+      }
+    ],
+    "jury": "Named judges with individual UI/UX/INN scores shown on the site page (13 judges on the one page retrieved). WOTD on judges' average; page FAQ states average above 8.10, varying with submission quality; Special Kudos above 6; public awards need 20 votes in a category plus judge average above 6; 96-hour judging window.",
+    "scoring_public": true,
+    "fee": {
+      "amount": null,
+      "currency": null,
+      "note": "Official fee page not retrievable (HTTP 502 via curl; empty body via fetch tool). A competitor index (webdesignawards.io) states $50 per submission, uncited; NOT verified."
+    },
+    "cadence": "Continuous; daily WOTD; monthly and yearly awards. No entry deadline found.",
+    "source_urls": [
+      "https://www.cssdesignawards.com/sites/tag-heuer-x-mario-kart/42870/",
+      "https://www.webdesignawards.io/awards/cssda"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "S (criteria/mechanics from one official site page); U (fee, organiser)",
+    "unverified_fields": [
+      "organiser",
+      "fee",
+      "WOTD threshold (8.10 on official page FAQ vs 8.00 in third-party index)",
+      "criteria weights (the judge overall appears to be the mean of the three; not stated)",
+      "eligibility rules",
+      "Designer of the Year"
+    ]
+  },
+  {
+    "body": "The Webby Awards",
+    "organiser": "The Webby Awards, overseen by the International Academy of Digital Arts and Sciences (IADAS)",
+    "url": "https://www.webbyawards.com/",
+    "tiers": [
+      "Official Honoree (up to 20% of entries)",
+      "Nominee (up to five per category)",
+      "Webby Winner (one per category, Academy)",
+      "People's Voice Winner (public vote among nominees)"
+    ],
+    "categories": [
+      "Websites & Mobile Sites: General Desktop & Mobile Sites",
+      "Features & Design",
+      "Mobile Features & Design",
+      "Email Newsletters",
+      "Responsible Technology"
+    ],
+    "criteria": [
+      {
+        "name": "Content",
+        "weight": null
+      },
+      {
+        "name": "Structure and Navigation",
+        "weight": null
+      },
+      {
+        "name": "Visual Design",
+        "weight": null
+      },
+      {
+        "name": "Functionality",
+        "weight": null
+      },
+      {
+        "name": "Interactivity",
+        "weight": null
+      },
+      {
+        "name": "Innovation",
+        "weight": null
+      },
+      {
+        "name": "Overall Experience",
+        "weight": null
+      }
+    ],
+    "jury": "Two tiers: Associate Academy Members (former winners, nominees and other verified experts) rate every entry against category criteria in Round 1; Executive Academy Members vote on shortlists. Ties broken by the category Jury President. Recusal for conflicts. KPMG provides consulting on the voting process.",
+    "scoring_public": false,
+    "fee": {
+      "amount": 525,
+      "currency": "USD",
+      "note": "31st Annual: 'General Single' $525 early / $595 final; 'Discounted' (# categories) $255 / $265; Student $105 / $115. Which entry type applies to a given website category was not confirmed per category. Extended-deadline price not retrieved. Non-refundable after 4 Nov 2026; withdrawal processing fee $155."
+    },
+    "cadence": "Annual. 31st Annual: call opened 15 Sep 2026 (search snippet); early deadline 30 Oct 2026; final deadline 18 Dec 2026 and extended deadline 5 Feb 2027 (search snippet of an IADAS page, not opened); winners April/May 2027. Websites must be live at time of entry and stay live through mid 2027.",
+    "source_urls": [
+      "https://www.webbyawards.com/judging-criteria/",
+      "https://www.webbyawards.com/judging-process/",
+      "https://www.webbyawards.com/eligibility-and-guidelines/",
+      "https://www.webbyawards.com/faq/",
+      "https://www.webbyawards.com/categories/",
+      "https://winners.webbyawards.com/winners/websites-and-mobile-sites"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "S",
+    "unverified_fields": [
+      "final and extended deadline dates (search snippet only)",
+      "call-open date (search snippet only)",
+      "fee type per website category",
+      "extended-deadline fee",
+      "criteria weights (none published)",
+      "numeric scoring method"
+    ]
+  },
+  {
+    "body": "The Lovie Awards",
+    "organiser": "Presented by The Webbys; judged by IADAS members",
+    "url": "https://www.lovieawards.com/",
+    "tiers": [
+      "Shortlisted (no more than 30% of entries)",
+      "Bronze",
+      "Silver",
+      "Gold",
+      "People's Lovie (public vote)"
+    ],
+    "categories": [
+      "Websites & Mobile Sites",
+      "Video & Film",
+      "Advertising, Media & PR",
+      "Podcasts",
+      "Apps, Immersive & Games",
+      "Social & Creators",
+      "AI & Innovation"
+    ],
+    "criteria": [
+      {
+        "name": "Content",
+        "weight": null
+      },
+      {
+        "name": "Structure and navigation",
+        "weight": null
+      },
+      {
+        "name": "Visual design",
+        "weight": null
+      },
+      {
+        "name": "Functionality",
+        "weight": null
+      },
+      {
+        "name": "Interactivity",
+        "weight": null
+      },
+      {
+        "name": "Overall experience",
+        "weight": null
+      }
+    ],
+    "jury": "IADAS members rate entries against category criteria, then ballot. Non-English entries scored by native-language judges with scores normalised by a proprietary algorithm. Page states that the weight of each criterion varies with the goal of the site.",
+    "scoring_public": false,
+    "fee": {
+      "amount": 415,
+      "currency": "EUR",
+      "note": "16th Annual (2026): Single €415 early / €485 final / €505 extended and grace; Campaign €555/€595/€615; discounted (# categories) €165/€185/€205. Column labels partly interpreted by the fetch tool."
+    },
+    "cadence": "Annual. 16th Annual grace-period deadline 18 Sep 2026 (cycle closed). Next-cycle dates not retrieved.",
+    "source_urls": [
+      "https://www.lovieawards.com/",
+      "https://www.lovieawards.com/datesandfees/",
+      "https://www.lovieawards.com/enter/criteria/",
+      "https://www.lovieawards.com/enter/judging-process/"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "S",
+    "unverified_fields": [
+      "eligibility detail (European scope)",
+      "early/final/extended dates",
+      "next-cycle dates and fees",
+      "fee column labels"
+    ]
+  },
+  {
+    "body": "The FWA",
+    "organiser": "The FWA (Favourite Website Awards), United Kingdom; founder Rob Ford",
+    "url": "https://thefwa.com/",
+    "tiers": [
+      "FWA (jury awarded, shown with jury percentage)",
+      "Golden Ticket (awarded directly by the founder, no vote)"
+    ],
+    "categories": [
+      "AI",
+      "Experiential",
+      "Game",
+      "Others",
+      "Website"
+    ],
+    "criteria": [
+      {
+        "name": "Single jury question: would you award it an FWA? (yes / no / abstain)",
+        "weight": null
+      }
+    ],
+    "jury": "Independent panel of previous winners; each judge declares no affiliation before voting; individual votes anonymous. Awarded when 80% of the jury votes yes after at least 10 judgements within 21 days; abstentions count to neither side. Every paid submission is first read by 'FWAi', an AI first-pass critic that returns a score and critique to the maker and has no vote.",
+    "scoring_public": true,
+    "fee": {
+      "amount": 99,
+      "currency": "GBP",
+      "note": "Non-refundable once paid. Pays for the FWAi report and a place before the jury. Vouchers may replace the fee at the organiser's discretion."
+    },
+    "cadence": "Continuous; no quota; one new winner featured at a time. No entry deadline.",
+    "source_urls": [
+      "https://thefwa.com/about",
+      "https://thefwa.com/judging",
+      "https://thefwa.com/submit",
+      "https://thefwa.com/terms",
+      "https://thefwa.com/how-it-works.js",
+      "https://thefwa.com/api/settings",
+      "https://thefwa.com/api/judging",
+      "https://thefwa.com/api/categories",
+      "https://legacy.thefwa.com/"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "S",
+    "unverified_fields": [
+      "explicit jury criteria (none published beyond the single question)",
+      "jury size",
+      "whether the award check runs after every judgement (inferred from observed vote counts)",
+      "legacy archive contents (page body not retrieved)",
+      "scoring_public scope: jury yes/no/abstain counts are public; FWAi score is public only if the submitter opts in"
+    ]
+  },
+  {
+    "body": "D&AD Awards",
+    "organiser": "D&AD",
+    "url": "https://www.dandad.org/awards/d-ad-awards",
+    "tiers": [
+      "Shortlist",
+      "Wood Pencil",
+      "Graphite Pencil",
+      "Yellow Pencil",
+      "Black Pencil",
+      "White Pencil",
+      "Future Impact Pencil",
+      "President's Award"
+    ],
+    "categories": [
+      "Design > Digital Experience Design: 6101 User Experience (includes websites)",
+      "6102 Connected Experiences",
+      "6103 Inclusive",
+      "6104 Product Evolution",
+      "6105 Service Design",
+      "6106 IP",
+      "6107 Digital Products",
+      "6108 Data Visualisation & Storytelling",
+      "6109 Motion Design",
+      "6110 Use of Data",
+      "6111 Use of AI & Technology"
+    ],
+    "criteria": [
+      {
+        "name": "Is the idea inspiring?",
+        "weight": null
+      },
+      {
+        "name": "Is it brilliantly executed? (for Digital Experience Design, execution is prioritised over idea)",
+        "weight": null
+      },
+      {
+        "name": "Is it fit for purpose?",
+        "weight": null
+      }
+    ],
+    "jury": "Most juries have approximately seven judges led by a Jury President. Questions are considered 'in order of importance'; no numeric weights. Judging rounds and vote thresholds not retrieved.",
+    "scoring_public": false,
+    "fee": {
+      "amount": 310,
+      "currency": "GBP",
+      "note": "Digital Experience Design, 2027 entry kit, VAT not included: £217 (30% deadline, payment by 9 Dec 2026), £248 (20%, 10 Feb 2027), £279 (10%, 10 Mar 2027), £310 (final, 7 Apr 2027). 30% discount code available on request for freelancers, businesses with fewer than 10 employees and non-profits."
+    },
+    "cadence": "Annual. 2027: opened 4 Nov 2026; final payment deadline 7 Apr 2027, finalise submission 14 Apr 2027; shortlist 26 May 2027; Pencils 28 Jun 2027. Eligibility: commercially released 1 Jan 2026 to 21 Apr 2027 (most categories); client-commissioned or client-approved work.",
+    "source_urls": [
+      "https://www.dandad.org/awards/d-ad-awards",
+      "https://www.dandad.org/awards/d-ad-awards/faqs",
+      "https://www.dandad.org/awards/pencils",
+      "https://www.dandad.org/awards/judging",
+      "https://www.dandad.org/awards/d-ad-awards/categories/digital-experience-design",
+      "https://media.dandad.org/documents/Entry_Kit_2027_ENG_1512.pdf"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "S",
+    "unverified_fields": [
+      "judging rounds and vote thresholds",
+      "whether the small-business discount stacks with early-deadline pricing",
+      "fee per subcategory beyond the category-level table"
+    ]
+  },
+  {
+    "body": "ADCE Awards",
+    "organiser": "Art Directors Club of Europe (ADCE)",
+    "url": "https://adceurope.org/awards/",
+    "tiers": [
+      "Nomination",
+      "Bronze",
+      "Silver",
+      "Gold",
+      "Grand Prix",
+      "Member Club Gold Award"
+    ],
+    "categories": [
+      "Interactive & Mobile (includes Websites, UX/UI Design, Interactive Design, Digital Service Experience, Data Visualisation and others)",
+      "Film & Audio",
+      "Print & Outdoor",
+      "Design",
+      "Brand Development & Experience",
+      "Integrated & Innovation",
+      "Creativity by Industry Sectors"
+    ],
+    "criteria": [],
+    "jury": "International jury selected by local clubs; a president per discipline; 8 jurors listed for Interactive & Mobile in 2026. No published criteria or scoring mechanics retrieved.",
+    "scoring_public": false,
+    "fee": {
+      "amount": null,
+      "currency": null,
+      "note": "Not published on the pages retrieved; rules page says fees appear on the entry platform when the call opens."
+    },
+    "cadence": "Annual. 2026: entry deadline 2 Oct 2026, payment 8 Oct 2026, gala 20 Nov 2026 (closed). Eligibility: work must have been entered into an eligible national competition in the 2025-2026 cycle.",
+    "source_urls": [
+      "https://adceurope.org/awards/",
+      "https://adceurope.org/awards/rules/",
+      "https://adceurope.org/awards/disciplines/",
+      "https://adceurope.org/awards/jury/"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "S",
+    "unverified_fields": [
+      "fee",
+      "criteria",
+      "scoring mechanics",
+      "list of eligible national competitions",
+      "2027 dates"
+    ]
+  },
+  {
+    "body": "Communication Arts Interactive Competition",
+    "organiser": "Communication Arts (Coyne & Blanchard, Inc.)",
+    "url": "https://www.commarts.com/competition/2027-interactive",
+    "tiers": [
+      "Award of Excellence (winner; published in the Interactive Annual)",
+      "Shortlist"
+    ],
+    "categories": [
+      "Websites/Microsites",
+      "Social",
+      "Desktop",
+      "Mobile",
+      "Tablets/Handheld Devices",
+      "Environmental",
+      "Other Interactive Media",
+      "Student Work"
+    ],
+    "criteria": [],
+    "jury": "Six named jurors for 2027. Each juror independently votes 'in' or 'out'; majority needed to pass screening; in finals a simple majority is usually the minimum to win. Jurors cannot vote on work they were involved in. No written criteria.",
+    "scoring_public": false,
+    "fee": {
+      "amount": 100,
+      "currency": "USD",
+      "note": "2027 competition, per entry: URL $100, Video $125; Student URL $30, Video $45. Late fee $10 per entry after 9 Oct 2026. Wire transfers add $25. Non-refundable."
+    },
+    "cadence": "Annual. 2027 competition deadline 9 Oct 2026, late entries to 23 Oct 2026 (closed). No eligibility period. Web entries must stay accessible for three months after the deadline.",
+    "source_urls": [
+      "https://www.commarts.com/competition/2027-interactive",
+      "https://www.commarts.com/content/files/competitions/IA2027_Categories.pdf",
+      "https://www.commarts.com/competitions"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "S",
+    "unverified_fields": [
+      "criteria (none published)",
+      "2028 competition dates",
+      "number of entries and winners"
+    ]
+  },
+  {
+    "body": "Red Dot Award: Brands & Communication Design",
+    "organiser": "Red Dot",
+    "url": "https://www.red-dot.org/bcd/dates-fees",
+    "tiers": [
+      "Red Dot",
+      "Further distinctions not retrieved"
+    ],
+    "categories": [
+      "18 categories incl. websites (search snippet only; category page not retrieved)"
+    ],
+    "criteria": [],
+    "jury": "Not retrieved.",
+    "scoring_public": false,
+    "fee": {
+      "amount": 250,
+      "currency": "EUR",
+      "note": "2027 registration per entry, excl. VAT: early bird €250 (25 Jan-19 Feb 2027), regular €350 (20 Feb-23 Apr 2027), latecomer €470 (24 Apr-14 May 2027). Booking a Winner Package is mandatory on winning: 'Regular' from €2,200 excl. VAT."
+    },
+    "cadence": "Annual. 2027 registration opens 25 Jan 2027; judging June 2027; results July 2027; ceremony 23 Nov 2027.",
+    "source_urls": [
+      "https://www.red-dot.org/bcd/dates-fees"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "S (fees, dates); U (criteria, jury, categories)",
+    "unverified_fields": [
+      "criteria",
+      "jury",
+      "categories",
+      "tiers above Red Dot and their package prices"
+    ]
+  },
+  {
+    "body": "European Design Awards",
+    "organiser": "Design Federation OÜ, Tallinn (per page footer)",
+    "url": "https://europeandesign.org/rules/",
+    "tiers": [
+      "Bronze",
+      "Silver",
+      "Gold"
+    ],
+    "categories": [
+      "Not retrieved (rules page has a 'Criteria for websites' section)"
+    ],
+    "criteria": [
+      {
+        "name": "Usability",
+        "weight": null
+      },
+      {
+        "name": "Technical quality",
+        "weight": null
+      },
+      {
+        "name": "Design quality",
+        "weight": null
+      },
+      {
+        "name": "Creativity",
+        "weight": null
+      },
+      {
+        "name": "Relevance",
+        "weight": null
+      }
+    ],
+    "jury": "Design writers, editors, authors, publishers and other critics including curators, researchers and academics; one chair per jury; no single country may hold a majority.",
+    "scoring_public": false,
+    "fee": {
+      "amount": null,
+      "currency": "EUR",
+      "note": "Entry fee amount not stated on the rules page. €50 non-refundable administration fee mentioned in relation to sample returns."
+    },
+    "cadence": "Annual. Dates retrieved are for the 2026 cycle: submissions 15 Dec 2025 to 13 Feb 2026. 2027 dates not retrieved.",
+    "source_urls": [
+      "https://europeandesign.org/rules/"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "S (via fetch tool; direct curl failed)",
+    "unverified_fields": [
+      "fee",
+      "categories",
+      "2027 dates"
+    ]
+  },
+  {
+    "body": "Behance (curated galleries / features)",
+    "organiser": "Adobe (Behance)",
+    "url": "https://www.behance.net/",
+    "tiers": [
+      "Featured in a curated gallery (feature flag)"
+    ],
+    "categories": [],
+    "criteria": [],
+    "jury": "Internal curatorial team (per search-engine summaries of Behance help/blog pages; the primary pages returned HTTP 403).",
+    "scoring_public": false,
+    "fee": {
+      "amount": null,
+      "currency": null,
+      "note": "No entry fee identified; not an award competition. Not verified on a primary page."
+    },
+    "cadence": "Continuous editorial curation.",
+    "source_urls": [
+      "https://help.behance.net/hc/en-us/articles/204483974",
+      "https://medium.com/behance-blog/behance-curation-philosophy-and-approach-6e0ae9ab350f",
+      "https://www.behance.net/galleries"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "U (primary pages unreachable; search summaries only)",
+    "unverified_fields": [
+      "everything: organiser statement, criteria, curation process, share of projects featured"
+    ]
+  },
+  {
+    "body": "SiteInspire (curated showcase)",
+    "organiser": null,
+    "url": "https://www.siteinspire.com/",
+    "tiers": [
+      "Listed in the showcase"
+    ],
+    "categories": [],
+    "criteria": [],
+    "jury": "Not retrieved (HTTP 429 on three attempts). A third-party directory (Gappsy), seen only as a search summary, says criteria and reviewers are not published.",
+    "scoring_public": false,
+    "fee": {
+      "amount": null,
+      "currency": null,
+      "note": "Not retrieved."
+    },
+    "cadence": "Continuous editorial curation.",
+    "source_urls": [
+      "https://www.siteinspire.com/about",
+      "https://www.siteinspire.com/submit",
+      "https://www.gappsy.com/directories/siteinspire/"
+    ],
+    "retrieved_at": "2026-12-19",
+    "evidence_grade": "U (unreachable)",
+    "unverified_fields": [
+      "everything"
+    ]
+  }
+]

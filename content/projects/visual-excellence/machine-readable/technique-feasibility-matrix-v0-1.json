@@ -1,0 +1,2209 @@
+{
+  "$comment": "Technique feasibility matrix v0.1 (pilot). Support facts are copied from machine-readable sources retrieved on the stated date; local_probe facts come from this repository's probe run. Fallback, accessibility mapping and maintainability are design judgments by an AI agent (grade D); performance notes are recalled (grade R) unless they cite the experiment report.",
+  "id": "technique-feasibility-matrix-v0-1",
+  "version": "0.1",
+  "status": "draft",
+  "work_item": "WI-0024",
+  "project": "visual-excellence",
+  "created": "2026-12-19",
+  "author_agent": "Anthropic Claude (subagent, team H)",
+  "related": [
+    "RR-VE-VX-2026-0801",
+    "RR-VE-VX-2026-0802"
+  ],
+  "grades": {
+    "V": "verified here",
+    "S": "sourced (retrieved here)",
+    "R": "recalled",
+    "H": "hypothesis",
+    "D": "design choice",
+    "U": "unresolved"
+  },
+  "sources": {
+    "web_features": {
+      "url": "https://unpkg.com/web-features/data.json",
+      "package_version": "3.51.0",
+      "retrieved": "2026-12-19",
+      "note": "Baseline status and first supporting version per browser. baseline: \"high\" = widely available, \"low\" = newly available, false = limited availability."
+    },
+    "bcd": {
+      "url": "https://unpkg.com/@mdn/browser-compat-data/data.json",
+      "package_version": "8.1.14",
+      "retrieved": "2026-12-19"
+    },
+    "caniuse": {
+      "url": "https://raw.githubusercontent.com/Fyrd/caniuse/main/fulldata-json/data-2.0.json",
+      "data_updated": "2026-12-17",
+      "retrieved": "2026-12-19",
+      "note": "Global usage share with full (y) and partial (a) support."
+    },
+    "local_probe": {
+      "path": "experiments/ex-ve-vx-001/feasibility-probes/results/feature-support.json",
+      "browser": "Chromium 158.0.8127.88",
+      "limits": "one engine, headless, container, software GPU"
+    }
+  },
+  "latest_browser_releases_in_source": {
+    "chrome": {
+      "date": "2026-12-08",
+      "version": "159"
+    },
+    "chrome_android": {
+      "date": "2026-12-08",
+      "version": "159"
+    },
+    "edge": {
+      "date": "2026-12-10",
+      "version": "159"
+    },
+    "firefox": {
+      "date": "2026-12-08",
+      "version": "162"
+    },
+    "firefox_android": {
+      "date": "2026-12-08",
+      "version": "162"
+    },
+    "safari": {
+      "date": "2026-12-14",
+      "version": "27.3"
+    },
+    "safari_ios": {
+      "date": "2026-12-14",
+      "version": "27.3"
+    }
+  },
+  "core_web_vitals": {
+    "grade": "S",
+    "retrieved": "2026-12-19",
+    "percentile": "75th percentile of page loads, segmented mobile/desktop",
+    "LCP": {
+      "good": "<= 2.5 s",
+      "poor": "not stated in retrieved text (recalled: > 4.0 s, grade R)",
+      "source": "https://web.dev/articles/vitals"
+    },
+    "INP": {
+      "good": "<= 200 ms",
+      "needs_improvement": "> 200 ms and <= 500 ms",
+      "poor": "> 500 ms",
+      "source": "https://web.dev/articles/inp",
+      "note": "counts clicks, taps, key presses; not scroll or hover"
+    },
+    "CLS": {
+      "good": "<= 0.1",
+      "poor": "> 0.25",
+      "source": "https://web.dev/articles/cls",
+      "note": "shifts within 500 ms of discrete input are excluded; scrolls do not count as input"
+    }
+  },
+  "wcag_22_criteria": {
+    "grade": "S",
+    "source": "https://www.w3.org/TR/WCAG22/",
+    "retrieved": "2026-12-19",
+    "status": "W3C Recommendation, 12 December 2024",
+    "levels": {
+      "2.2.2 Pause, Stop, Hide": "A",
+      "2.3.1 Three Flashes or Below Threshold": "A",
+      "2.3.3 Animation from Interactions": "AAA",
+      "1.4.10 Reflow": "AA",
+      "1.4.12 Text Spacing": "AA",
+      "2.4.7 Focus Visible": "AA",
+      "2.4.11 Focus Not Obscured (Minimum)": "AA",
+      "1.4.13 Content on Hover or Focus": "AA"
+    },
+    "not_retrieved": "Levels/text for other criteria cited in rows (1.1.1, 1.3.2, 1.4.1, 1.4.3, 1.4.4, 1.4.5, 1.4.8, 1.4.11, 2.1.1, 2.2.1, 2.4.3, 2.5.8, 3.2.2, 3.2.3, 4.1.2, 4.1.3) were not re-read in this session: grade R."
+  },
+  "techniques": [
+    {
+      "id": "grid-subgrid",
+      "name": "CSS Grid and subgrid",
+      "group": "layout",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "grid": {
+            "name": "Grid",
+            "baseline": "high",
+            "baseline_low_date": "2017-10-17",
+            "baseline_high_date": "2020-04-17",
+            "first_version": {
+              "chrome": "57",
+              "chrome_android": "57",
+              "edge": "16",
+              "firefox": "52",
+              "firefox_android": "52",
+              "safari": "10.1",
+              "safari_ios": "10.3"
+            }
+          },
+          "subgrid": {
+            "name": "Subgrid",
+            "baseline": "high",
+            "baseline_low_date": "2023-09-15",
+            "baseline_high_date": "2026-03-15",
+            "first_version": {
+              "chrome": "117",
+              "chrome_android": "117",
+              "edge": "117",
+              "firefox": "71",
+              "firefox_android": "79",
+              "safari": "16",
+              "safari_ios": "16"
+            }
+          }
+        },
+        "caniuse": {
+          "css-grid": {
+            "global_usage_full_pct": 97.36,
+            "global_usage_partial_pct": 0.17
+          },
+          "css-subgrid": {
+            "global_usage_full_pct": 94.74,
+            "global_usage_partial_pct": 0
+          }
+        },
+        "bcd_notes": {}
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "display: grid": true,
+          "grid-template-columns: subgrid": true
+        },
+        "functional": {
+          "subgrid": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Grid is the base. For subgrid, author the nested grid with explicit tracks first and override inside @supports (grid-template-columns: subgrid); without subgrid, alignment across cards degrades but content remains."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.4.10",
+          "1.3.2",
+          "1.4.12"
+        ],
+        "notes": "Visual order can diverge from DOM order (order, grid placement, dense packing): keep DOM order meaningful (1.3.2) and focus order matching reading order (2.4.3). Use minmax(0,1fr) and fluid tracks to keep 320 CSS px reflow (1.4.10)."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Layout cost only; no script. Large or deeply nested intrinsic-sized grids raise layout time.",
+        "how_to_measure": "LayoutDuration/LayoutCount (CDP Performance.getMetrics), CLS for late-sizing content, INP for layout-heavy interactions."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "High: declarative, widely documented, inspectable in DevTools."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": []
+    },
+    {
+      "id": "container-queries",
+      "name": "Container queries (size, style, scroll-state)",
+      "group": "layout",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "container-queries": {
+            "name": "Container queries (size)",
+            "baseline": "high",
+            "baseline_low_date": "2023-02-14",
+            "baseline_high_date": "2025-08-14",
+            "first_version": {
+              "chrome": "105",
+              "chrome_android": "105",
+              "edge": "105",
+              "firefox": "110",
+              "firefox_android": "110",
+              "safari": "16",
+              "safari_ios": "16"
+            }
+          },
+          "container-style-queries": {
+            "name": "Container style queries",
+            "baseline": "low",
+            "baseline_low_date": "2026-05-19",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "111",
+              "chrome_android": "111",
+              "edge": "111",
+              "firefox": "151",
+              "firefox_android": "151",
+              "safari": "18",
+              "safari_ios": "18"
+            }
+          },
+          "container-scroll-state-queries": {
+            "name": "Container scroll-state queries",
+            "baseline": false,
+            "baseline_low_date": null,
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "144",
+              "chrome_android": "144",
+              "edge": "144"
+            }
+          }
+        },
+        "caniuse": {
+          "css-container-queries": {
+            "global_usage_full_pct": 95.96,
+            "global_usage_partial_pct": 0.08
+          },
+          "css-container-queries-style": {
+            "global_usage_full_pct": 1.88,
+            "global_usage_partial_pct": 91.42
+          },
+          "css-container-query-units": {
+            "global_usage_full_pct": 96.03,
+            "global_usage_partial_pct": 0
+          }
+        },
+        "bcd_notes": {
+          "css.at-rules.container.style_queries_for_custom_properties": {
+            "chrome": "111",
+            "edge": "111",
+            "firefox": "151",
+            "safari": "18 NOTE:The document element cannot be a container. See <a href=\"https://webkit.org/b/271040\">bug 271040</a>.",
+            "safari_ios": "18 NOTE:The document element cannot be a container. See <a href=\"https://webkit.org/b/271040\">bug 271040</a>.",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "container-type: inline-size": true,
+          "container-type: scroll-state": true
+        },
+        "functional": {
+          "containerSizeQuery": {
+            "works": true
+          },
+          "containerStyleQuery": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Size queries: safe baseline; write the narrow layout as default. Style queries on custom properties: newly Baseline (2026-05-19 per web-features) so keep a class/attribute fallback for older browsers. Scroll-state queries: Chromium only as retrieved, treat as enhancement."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.4.10",
+          "1.4.4"
+        ],
+        "notes": "Component-level reflow helps 1.4.10 and 200% text because components respond to their own width. Containment (container-type) removes intrinsic sizing in the contained axis: test long text and zoom."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Containment can reduce layout scope; many nested containers add style-recalc work.",
+        "how_to_measure": "RecalcStyleDuration and LayoutDuration during resize; CLS when container state flips after load."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "High for size queries. Style queries couple CSS to custom-property protocols and need documentation."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": [
+        "caniuse reports style queries as mostly partial (91.42% partial): only custom-property style queries are implemented widely."
+      ]
+    },
+    {
+      "id": "view-transitions-same-document",
+      "name": "View Transitions (same-document)",
+      "group": "motion",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "view-transitions": {
+            "name": "View transitions",
+            "baseline": "low",
+            "baseline_low_date": "2025-10-14",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "111",
+              "chrome_android": "111",
+              "edge": "111",
+              "firefox": "144",
+              "firefox_android": "144",
+              "safari": "18",
+              "safari_ios": "18"
+            }
+          },
+          "view-transition-class": {
+            "name": "view-transition-class",
+            "baseline": "low",
+            "baseline_low_date": "2025-10-14",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "125",
+              "chrome_android": "125",
+              "edge": "125",
+              "firefox": "144",
+              "firefox_android": "144",
+              "safari": "18.2",
+              "safari_ios": "18.2"
+            }
+          },
+          "view-transitions-element-scoped": {
+            "name": "Element-scoped view transitions",
+            "baseline": false,
+            "baseline_low_date": null,
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "147",
+              "chrome_android": "147",
+              "edge": "147"
+            }
+          }
+        },
+        "caniuse": {
+          "view-transitions": {
+            "global_usage_full_pct": 93.33,
+            "global_usage_partial_pct": 0
+          }
+        },
+        "bcd_notes": {
+          "api.Document.startViewTransition": {
+            "chrome": "111",
+            "edge": "111",
+            "firefox": "144",
+            "safari": "18",
+            "safari_ios": "18",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "view-transition-name: x": true,
+          "view-transition-class: x": true
+        },
+        "functional": {
+          "sameDocumentViewTransition": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Feature-detect document.startViewTransition and run the DOM update directly when absent (pattern given by MDN and Chrome docs). Element-scoped transitions are Chromium-only as retrieved."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "2.3.3",
+          "2.2.2",
+          "2.4.3",
+          "4.1.3"
+        ],
+        "notes": "Gate or simplify under prefers-reduced-motion (Chrome docs give a snippet and warn reduced motion is not no motion). The page is frozen while the update callback runs (Chrome docs): keep callbacks short. Manage focus and announce the new view yourself; the API does neither."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Snapshot capture plus compositor animation; the update callback blocks rendering while it runs.",
+        "how_to_measure": "INP on the triggering interaction (target <= 200 ms), long-animation-frame entries, visual check for dropped frames on low-end devices."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "Medium: requires JavaScript to start; unique view-transition-name bookkeeping (duplicates skip the transition per MDN)."
+      },
+      "no_js_progressive_enhancement": "no (requires script to start; degrades to instant update)",
+      "notes": []
+    },
+    {
+      "id": "view-transitions-cross-document",
+      "name": "View Transitions (cross-document)",
+      "group": "motion",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "cross-document-view-transitions": {
+            "name": "Cross-document view transitions",
+            "baseline": "low",
+            "baseline_low_date": "2026-12-08",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "126",
+              "chrome_android": "126",
+              "edge": "126",
+              "firefox": "162",
+              "firefox_android": "162",
+              "safari": "18.2",
+              "safari_ios": "18.2"
+            }
+          }
+        },
+        "caniuse": {
+          "cross-document-view-transitions": {
+            "global_usage_full_pct": 88.36,
+            "global_usage_partial_pct": 1.53
+          }
+        },
+        "bcd_notes": {
+          "css.at-rules.view-transition": {
+            "chrome": "126",
+            "edge": "126",
+            "firefox": "162",
+            "safari": "18.2",
+            "safari_ios": "18.2",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {},
+        "functional": {
+          "crossDocumentViewTransition": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Opt-in at-rule (@view-transition { navigation: auto }) is ignored by non-supporting browsers, which perform an ordinary navigation. Same-origin only (MDN)."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "2.3.3",
+          "3.2.3"
+        ],
+        "notes": "Wrap the opt-in in @media (prefers-reduced-motion: no-preference) or restrict to a cross-fade. Navigation semantics are unchanged (real links, real history), which is the main accessibility advantage over scripted page transitions."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Both documents must render quickly; slow destination pages delay or skip the transition.",
+        "how_to_measure": "LCP of the destination document, navigation timing, pagereveal event (viewTransition non-null) as functional check."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "High: one at-rule plus optional names; no router needed."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": [
+        "Baseline newly available only since 2026-12-08 (Firefox 162) per web-features 3.51.0: treat as enhancement for at least the Baseline-widely window."
+      ]
+    },
+    {
+      "id": "scroll-driven-animations",
+      "name": "Scroll-driven animations (scroll() and view() timelines)",
+      "group": "motion",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "scroll-driven-animations": {
+            "name": "Scroll-driven animations",
+            "baseline": "low",
+            "baseline_low_date": "2026-10-27",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "115",
+              "chrome_android": "115",
+              "edge": "115",
+              "firefox": "159",
+              "firefox_android": "159",
+              "safari": "26",
+              "safari_ios": "26"
+            }
+          }
+        },
+        "caniuse": {},
+        "bcd_notes": {
+          "css.properties.animation-timeline.scroll": {
+            "chrome": "115",
+            "edge": "115",
+            "firefox": "159",
+            "safari": "26",
+            "safari_ios": "26",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          },
+          "css.properties.animation-timeline.view": {
+            "chrome": "115",
+            "edge": "115",
+            "firefox": "159",
+            "safari": "26",
+            "safari_ios": "26",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "animation-timeline: scroll()": true,
+          "animation-timeline: view()": true,
+          "animation-range: entry 0% cover 50%": true,
+          "timeline-scope: --x": true
+        },
+        "functional": {
+          "scrollTimeline": {
+            "works": true
+          },
+          "viewTimeline": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Wrap in @supports (animation-timeline: view()) and @media (prefers-reduced-motion: no-preference); the unanimated end state must be the default style so content is visible when unsupported. Avoid the JS polyfill unless the effect is essential."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "2.3.3",
+          "2.2.2",
+          "1.4.10"
+        ],
+        "notes": "Scroll-linked motion and parallax are the examples W3C gives for 2.3.3. Never leave content invisible at rest: in the local probe a scrubbed reveal left 29 of 30 sections dimmed until scrolled and a full-page screenshot captured about 6% of the content ink. Keep scroll semantics native (no scroll hijack)."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Chrome documentation states they can run off the main thread when animating compositor-friendly properties (transform, opacity); not independently verified here. Local probe: no script cost; see RR-VE-VX-2026-0802.",
+        "how_to_measure": "rAF frame intervals do not observe compositor frames; use tracing / frame metrics on real devices. CLS should stay 0 when only transform/opacity animate."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "High when limited to transform/opacity and a small set of shared keyframes; ranges (entry/cover/contain) are easy to mis-specify and need visual tests."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": [
+        "Baseline newly available since 2026-10-27 (Firefox 159, Safari 26) per web-features 3.51.0."
+      ]
+    },
+    {
+      "id": "transforms",
+      "name": "CSS transforms (2D, 3D, individual properties)",
+      "group": "visual",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "transforms2d": {
+            "name": "2D transforms",
+            "baseline": "high",
+            "baseline_low_date": "2015-09-30",
+            "baseline_high_date": "2018-03-30",
+            "first_version": {
+              "chrome": "36",
+              "chrome_android": "36",
+              "edge": "12",
+              "firefox": "16",
+              "firefox_android": "16",
+              "safari": "9",
+              "safari_ios": "9"
+            }
+          },
+          "transforms3d": {
+            "name": "3D transforms",
+            "baseline": "high",
+            "baseline_low_date": "2022-03-14",
+            "baseline_high_date": "2024-09-14",
+            "first_version": {
+              "chrome": "36",
+              "chrome_android": "36",
+              "edge": "12",
+              "firefox": "16",
+              "firefox_android": "16",
+              "safari": "15.4",
+              "safari_ios": "15.4"
+            }
+          },
+          "individual-transforms": {
+            "name": "Individual transform properties",
+            "baseline": "high",
+            "baseline_low_date": "2022-08-05",
+            "baseline_high_date": "2025-02-05",
+            "first_version": {
+              "chrome": "104",
+              "chrome_android": "104",
+              "edge": "104",
+              "firefox": "72",
+              "firefox_android": "79",
+              "safari": "14.1",
+              "safari_ios": "14.5"
+            }
+          }
+        },
+        "caniuse": {},
+        "bcd_notes": {}
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "transform: rotateX(10deg)": true,
+          "transform-style: preserve-3d": true,
+          "translate: 10px 10px": true,
+          "perspective: 100px": true
+        },
+        "functional": {}
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "None needed for 2D/3D. Individual transform properties (translate/rotate/scale) are Baseline widely available."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "2.3.3",
+          "1.4.4",
+          "2.5.8"
+        ],
+        "notes": "Scaling, zooming, spinning and plane-shifting (2.5D tilt) are the vestibular triggers listed by WebKit (2017). Transforms do not change layout: transformed hit targets and focus rings must still be reachable and visible."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Transform and opacity are the cheap-to-animate properties; web.dev CLS guidance says transforms animate without triggering layout shifts.",
+        "how_to_measure": "CLS (must be unaffected), frame pacing, layer count/memory in DevTools Layers."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "High."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": []
+    },
+    {
+      "id": "masks-clip-path",
+      "name": "Masks and clip-path",
+      "group": "visual",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "masks": {
+            "name": "Masks",
+            "baseline": "high",
+            "baseline_low_date": "2023-12-07",
+            "baseline_high_date": "2026-06-07",
+            "first_version": {
+              "chrome": "120",
+              "chrome_android": "120",
+              "edge": "120",
+              "firefox": "53",
+              "firefox_android": "53",
+              "safari": "15.4",
+              "safari_ios": "15.4"
+            }
+          },
+          "clip-path": {
+            "name": "clip-path",
+            "baseline": "high",
+            "baseline_low_date": "2021-01-21",
+            "baseline_high_date": "2023-07-21",
+            "first_version": {
+              "chrome": "88",
+              "chrome_android": "88",
+              "edge": "88",
+              "firefox": "71",
+              "firefox_android": "79",
+              "safari": "13.1",
+              "safari_ios": "13"
+            }
+          },
+          "clip-path-animatable": {
+            "name": "Animatable clipping paths",
+            "baseline": "high",
+            "baseline_low_date": "2020-01-15",
+            "baseline_high_date": "2022-07-15",
+            "first_version": {
+              "chrome": "55",
+              "chrome_android": "55",
+              "edge": "79",
+              "firefox": "49",
+              "firefox_android": "49",
+              "safari": "12.1",
+              "safari_ios": "12.2"
+            }
+          }
+        },
+        "caniuse": {
+          "css-masks": {
+            "global_usage_full_pct": 94.43,
+            "global_usage_partial_pct": 2.95
+          },
+          "css-clip-path": {
+            "global_usage_full_pct": 2.42,
+            "global_usage_partial_pct": 94.94
+          }
+        },
+        "bcd_notes": {
+          "css.properties.mask-image": {
+            "chrome": "120",
+            "edge": "120",
+            "firefox": "53",
+            "safari": "15.4",
+            "safari_ios": "15.4",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "mask-image: linear-gradient(#000, transparent)": true,
+          "clip-path: path('M0 0L10 0L10 10Z')": true,
+          "clip-path: shape(from 0 0, line to 10px 0, close)": true
+        },
+        "functional": {}
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Unclipped rectangle is the fallback; make sure text contrast still holds without the mask. Use @supports for shape()."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.4.3",
+          "1.4.11",
+          "2.4.7",
+          "2.4.11"
+        ],
+        "notes": "Clipping can cut off focus indicators and overflow text at 200% zoom or with text-spacing overrides (1.4.12): test both. Clipped-away content is still in the accessibility tree."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Masks and complex clip paths force offscreen rendering of the element; animated masks are costlier than transform/opacity.",
+        "how_to_measure": "Paint/raster time in a trace; frame pacing during animation; LCP if the LCP element is masked."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "Medium: path coordinates are opaque; prefer shape()/polygon() with custom properties."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": [
+        "caniuse marks css-clip-path as mostly partial (94.94%), reflecting incomplete sub-features rather than absence of basic shapes."
+      ]
+    },
+    {
+      "id": "blend-filter-backdrop",
+      "name": "Blend modes, filters, backdrop-filter",
+      "group": "visual",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "mix-blend-mode": {
+            "name": "mix-blend-mode",
+            "baseline": "high",
+            "baseline_low_date": "2020-01-15",
+            "baseline_high_date": "2022-07-15",
+            "first_version": {
+              "chrome": "41",
+              "chrome_android": "41",
+              "edge": "79",
+              "firefox": "32",
+              "firefox_android": "32",
+              "safari": "8",
+              "safari_ios": "8"
+            }
+          },
+          "background-blend-mode": {
+            "name": "background-blend-mode",
+            "baseline": "high",
+            "baseline_low_date": "2020-01-15",
+            "baseline_high_date": "2022-07-15",
+            "first_version": {
+              "chrome": "35",
+              "chrome_android": "59",
+              "edge": "79",
+              "firefox": "30",
+              "firefox_android": "54",
+              "safari": "8",
+              "safari_ios": "8"
+            }
+          },
+          "filter": {
+            "name": "filter",
+            "baseline": "high",
+            "baseline_low_date": "2016-09-07",
+            "baseline_high_date": "2019-03-07",
+            "first_version": {
+              "chrome": "53",
+              "chrome_android": "53",
+              "edge": "12",
+              "firefox": "35",
+              "firefox_android": "35",
+              "safari": "9.1",
+              "safari_ios": "9.3"
+            }
+          },
+          "backdrop-filter": {
+            "name": "backdrop-filter",
+            "baseline": "low",
+            "baseline_low_date": "2024-09-16",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "76",
+              "chrome_android": "76",
+              "edge": "79",
+              "firefox": "103",
+              "firefox_android": "103",
+              "safari": "18",
+              "safari_ios": "18"
+            }
+          }
+        },
+        "caniuse": {
+          "css-backdrop-filter": {
+            "global_usage_full_pct": 97.21,
+            "global_usage_partial_pct": 0
+          }
+        },
+        "bcd_notes": {
+          "css.properties.backdrop-filter": {
+            "chrome": "76",
+            "edge": "79",
+            "firefox": "103 NOTE:Before Firefox 123, the property was not supported on systems with unknown GPU vendor (see bug <a href=\"https://bugzil.la/1868737#c12\">1868737</a>).",
+            "safari": "18",
+            "safari_ios": "18",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "mix-blend-mode: multiply": true,
+          "background-blend-mode: screen": true,
+          "filter: blur(2px)": true,
+          "backdrop-filter: blur(2px)": true
+        },
+        "functional": {}
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Provide a solid or semi-opaque background colour that meets contrast without the blur/blend; enhance inside @supports (backdrop-filter: blur(1px))."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.4.3",
+          "1.4.11",
+          "2.3.3"
+        ],
+        "notes": "Contrast over blended or blurred live backgrounds is not statically checkable: measure worst case. W3C notes an erratum under which blur effects may count as motion animation for 2.3.3. prefers-reduced-transparency is Chromium-only as retrieved."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "backdrop-filter re-rasterises the backdrop region and is expensive on large or scrolling areas; blend modes create stacking/isolated groups.",
+        "how_to_measure": "Frame pacing while scrolling under the filtered element on low-end hardware; GPU raster time in a trace."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "Medium: stacking-context side effects are a recurring bug source."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": []
+    },
+    {
+      "id": "svg",
+      "name": "SVG (static, filters, SMIL, CSS/WAAPI animation)",
+      "group": "graphics",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "svg": {
+            "name": "SVG",
+            "baseline": "high",
+            "baseline_low_date": "2020-01-15",
+            "baseline_high_date": "2022-07-15",
+            "first_version": {
+              "chrome": "1",
+              "chrome_android": "18",
+              "edge": "79",
+              "firefox": "3",
+              "firefox_android": "4",
+              "safari": "3",
+              "safari_ios": "2"
+            }
+          },
+          "svg-filters": {
+            "name": "SVG filters",
+            "baseline": "high",
+            "baseline_low_date": "2015-07-29",
+            "baseline_high_date": "2018-01-29",
+            "first_version": {
+              "chrome": "5",
+              "chrome_android": "18",
+              "edge": "12",
+              "firefox": "3",
+              "firefox_android": "4",
+              "safari": "6",
+              "safari_ios": "6"
+            }
+          },
+          "smil-svg-animations": {
+            "name": "SMIL SVG animations",
+            "baseline": "high",
+            "baseline_low_date": "2020-01-15",
+            "baseline_high_date": "2022-07-15",
+            "first_version": {
+              "chrome": "19",
+              "chrome_android": "25",
+              "edge": "79",
+              "firefox": "4",
+              "firefox_android": "4",
+              "safari": "6",
+              "safari_ios": "6"
+            }
+          }
+        },
+        "caniuse": {
+          "svg-smil": {
+            "global_usage_full_pct": 97.36,
+            "global_usage_partial_pct": 0
+          }
+        },
+        "bcd_notes": {}
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {},
+        "functional": {
+          "smil": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Inline SVG renders everywhere relevant. Prefer CSS/WAAPI animation of SVG over SMIL when reduced-motion gating is required, because SMIL cannot be gated by a media query without script or a <switch>/CSS display toggle."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.1.1",
+          "2.2.2",
+          "2.3.1",
+          "2.3.3",
+          "1.4.11"
+        ],
+        "notes": "Give informative SVG a name (role=img plus aria-label or <title>); hide decorative SVG. Auto-playing SMIL longer than 5 s alongside content needs a pause mechanism (2.2.2). forced-colors: use currentColor so strokes survive."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "SVG filters (feTurbulence, feDisplacementMap, large blurs) are CPU-heavy in some engines; many animated nodes cost style/layout per frame.",
+        "how_to_measure": "Frame pacing; node counts; trace paint time. LCP if hero is SVG."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "High for static; medium for filter chains."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": []
+    },
+    {
+      "id": "canvas-2d",
+      "name": "Canvas 2D",
+      "group": "graphics",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "canvas-2d": {
+            "name": "2D canvas",
+            "baseline": "high",
+            "baseline_low_date": "2015-07-29",
+            "baseline_high_date": "2018-01-29",
+            "first_version": {
+              "chrome": "1",
+              "chrome_android": "18",
+              "edge": "12",
+              "firefox": "1.5",
+              "firefox_android": "4",
+              "safari": "2",
+              "safari_ios": "1"
+            }
+          },
+          "offscreen-canvas": {
+            "name": "Offscreen canvas",
+            "baseline": "high",
+            "baseline_low_date": "2023-03-27",
+            "baseline_high_date": "2025-09-27",
+            "first_version": {
+              "chrome": "69",
+              "chrome_android": "69",
+              "edge": "79",
+              "firefox": "105",
+              "firefox_android": "105",
+              "safari": "16.4",
+              "safari_ios": "16.4"
+            }
+          }
+        },
+        "caniuse": {},
+        "bcd_notes": {}
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {},
+        "functional": {
+          "canvas2d": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Server-rendered or static <img>/SVG poster inside or behind the canvas; canvas content needs script, so the no-JS state must be designed."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.1.1",
+          "2.1.1",
+          "2.2.2",
+          "2.3.3",
+          "4.1.2"
+        ],
+        "notes": "Canvas is a bitmap: provide fallback content/text alternative and keyboard-operable equivalents for any interaction. Animation loops must stop under prefers-reduced-motion and when not visible."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "All on main thread unless OffscreenCanvas in a worker; cost scales with pixels (DPR squared).",
+        "how_to_measure": "Long tasks/long animation frames, INP while the loop runs, energy (not measurable here)."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "Medium: imperative; no DOM inspection."
+      },
+      "no_js_progressive_enhancement": "no (needs script; static fallback required)",
+      "notes": []
+    },
+    {
+      "id": "webgl",
+      "name": "WebGL / WebGL2",
+      "group": "graphics",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "webgl": {
+            "name": "WebGL",
+            "baseline": "high",
+            "baseline_low_date": "2015-07-29",
+            "baseline_high_date": "2018-01-29",
+            "first_version": {
+              "chrome": "9",
+              "chrome_android": "25",
+              "edge": "12",
+              "firefox": "4",
+              "firefox_android": "4",
+              "safari": "5.1",
+              "safari_ios": "8"
+            }
+          },
+          "webgl2": {
+            "name": "WebGL2",
+            "baseline": "high",
+            "baseline_low_date": "2021-09-20",
+            "baseline_high_date": "2024-03-20",
+            "first_version": {
+              "chrome": "56",
+              "chrome_android": "58",
+              "edge": "79",
+              "firefox": "51",
+              "firefox_android": "51",
+              "safari": "15",
+              "safari_ios": "15"
+            }
+          }
+        },
+        "caniuse": {
+          "webgl": {
+            "global_usage_full_pct": 97.53,
+            "global_usage_partial_pct": 0
+          },
+          "webgl2": {
+            "global_usage_full_pct": 97.26,
+            "global_usage_partial_pct": 0
+          }
+        },
+        "bcd_notes": {
+          "api.HTMLCanvasElement.getContext.webgl2_context": {
+            "chrome": "56",
+            "edge": "79",
+            "firefox": "51",
+            "safari": "15",
+            "safari_ios": "15",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {},
+        "functional": {
+          "webgl": {
+            "works": true
+          },
+          "webgl2": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Static poster image or CSS/SVG composition as default; initialise WebGL only after feature detection, after LCP, and not under prefers-reduced-motion or Save-Data. Handle context loss."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.1.1",
+          "2.1.1",
+          "2.2.2",
+          "2.3.1",
+          "2.3.3"
+        ],
+        "notes": "Same as canvas, plus flashing/strobing shader risk (2.3.1) and vestibular risk from camera motion. Any information or navigation inside the scene needs a DOM equivalent."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Shader compile and texture upload block; library payloads are large. In this container WebGL ran on SwiftShader (software), so no GPU timing is meaningful here.",
+        "how_to_measure": "LCP with and without the scene, total blocking time during init, INP, memory; test on real mid-range mobile hardware."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "Low to medium: specialist skills, GPU/driver variance, context loss."
+      },
+      "no_js_progressive_enhancement": "no (static fallback required)",
+      "notes": []
+    },
+    {
+      "id": "webgpu",
+      "name": "WebGPU",
+      "group": "graphics",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "webgpu": {
+            "name": "WebGPU",
+            "baseline": false,
+            "baseline_low_date": null,
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "144",
+              "chrome_android": "121",
+              "edge": "144",
+              "safari": "26",
+              "safari_ios": "26"
+            }
+          }
+        },
+        "caniuse": {
+          "webgpu": {
+            "global_usage_full_pct": 86.74,
+            "global_usage_partial_pct": 3.25
+          }
+        },
+        "bcd_notes": {
+          "api.GPU": {
+            "chrome": "144 NOTE:Supported on ChromeOS, macOS, Windows, and Linux (Intel Gen12+ GPUs only).",
+            "edge": "144 NOTE:Supported on ChromeOS, macOS, Windows, and Linux (Intel Gen12+ GPUs only).",
+            "firefox": "141(partial) NOTE:Supports all contexts except service workers. See <a href=\"https://bugzil.la/1942431\">bug 1942431</a>. / Supports Windows since Firefox 141. See <a href=\"https://bugzil.la/1972486\">bug 1972486</a>. / Supports macOS Tahoe",
+            "safari": "26",
+            "safari_ios": "26",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {},
+        "functional": {
+          "webgpu": {
+            "works": false,
+            "reason": "requestAdapter() resolved null"
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Not Baseline as retrieved (MDN: Limited availability). Require a WebGL2 or static fallback; detect navigator.gpu and a non-null requestAdapter() before committing."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.1.1",
+          "2.1.1",
+          "2.2.2",
+          "2.3.1",
+          "2.3.3"
+        ],
+        "notes": "As WebGL."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Not measured. Secure context required (MDN).",
+        "how_to_measure": "As WebGL; additionally adapter availability rate in field telemetry."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "Low: young API, platform-conditional support (BCD notes Linux support limited to specific GPUs; Firefox partial)."
+      },
+      "no_js_progressive_enhancement": "no",
+      "notes": [
+        "Discrepancy flagged: web-features/BCD give Chrome desktop first version 144 for the aggregate feature with a platform note, while Chrome Android is 121; recalled (R) knowledge is that Windows/macOS/ChromeOS shipped earlier (Chrome 113). Treat the per-platform history as unresolved.",
+        "Local probe: navigator.gpu present, requestAdapter() resolved null in this headless container."
+      ]
+    },
+    {
+      "id": "wasm",
+      "name": "WebAssembly (incl. .NET / Blazor / F# payloads)",
+      "group": "runtime",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "wasm": {
+            "name": "WebAssembly",
+            "baseline": "high",
+            "baseline_low_date": "2017-10-17",
+            "baseline_high_date": "2020-04-17",
+            "first_version": {
+              "chrome": "57",
+              "chrome_android": "57",
+              "edge": "16",
+              "firefox": "52",
+              "firefox_android": "52",
+              "safari": "11",
+              "safari_ios": "11"
+            }
+          },
+          "wasm-garbage-collection": {
+            "name": "Garbage collection (WebAssembly)",
+            "baseline": "low",
+            "baseline_low_date": "2024-12-11",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "119",
+              "chrome_android": "119",
+              "edge": "119",
+              "firefox": "120",
+              "firefox_android": "120",
+              "safari": "18.2",
+              "safari_ios": "18.2"
+            }
+          },
+          "wasm-simd": {
+            "name": "Fixed-width SIMD (WebAssembly)",
+            "baseline": "high",
+            "baseline_low_date": "2023-03-27",
+            "baseline_high_date": "2025-09-27",
+            "first_version": {
+              "chrome": "91",
+              "chrome_android": "91",
+              "edge": "91",
+              "firefox": "89",
+              "firefox_android": "89",
+              "safari": "16.4",
+              "safari_ios": "16.4"
+            }
+          },
+          "wasm-threads": {
+            "name": "Threads and atomics (WebAssembly)",
+            "baseline": "high",
+            "baseline_low_date": "2021-12-13",
+            "baseline_high_date": "2024-06-13",
+            "first_version": {
+              "chrome": "74",
+              "chrome_android": "88",
+              "edge": "79",
+              "firefox": "79",
+              "firefox_android": "79",
+              "safari": "15.2",
+              "safari_ios": "15.2"
+            }
+          },
+          "wasm-exception-handling": {
+            "name": "Exception handling (WebAssembly)",
+            "baseline": "high",
+            "baseline_low_date": "2022-05-03",
+            "baseline_high_date": "2024-11-03",
+            "first_version": {
+              "chrome": "95",
+              "chrome_android": "95",
+              "edge": "95",
+              "firefox": "100",
+              "firefox_android": "100",
+              "safari": "15.2",
+              "safari_ios": "15.2"
+            }
+          },
+          "wasm-tail-call-optimization": {
+            "name": "Tail call optimization (WebAssembly)",
+            "baseline": "low",
+            "baseline_low_date": "2024-12-11",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "112",
+              "chrome_android": "112",
+              "edge": "112",
+              "firefox": "121",
+              "firefox_android": "121",
+              "safari": "18.2",
+              "safari_ios": "18.2"
+            }
+          }
+        },
+        "caniuse": {
+          "wasm": {
+            "global_usage_full_pct": 97.35,
+            "global_usage_partial_pct": 0
+          }
+        },
+        "bcd_notes": {
+          "webassembly.api": {
+            "chrome": "57",
+            "edge": "16",
+            "firefox": "52",
+            "safari": "11",
+            "safari_ios": "11",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {},
+        "functional": {
+          "wasm": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Server-rendered or statically generated HTML/CSS for first paint and for all content; hydrate or attach WASM behaviour afterwards. For .NET: prerender, lazy-load assemblies, trim, runtime relink, invariant globalization, Brotli (all per Microsoft Learn)."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "2.1.1",
+          "4.1.2",
+          "2.2.1",
+          "3.2.2"
+        ],
+        "notes": "Content and navigation must not depend on the runtime finishing download. Loading states need accessible status (4.1.3). DOM produced by WASM frameworks is ordinary DOM: normal ARIA rules apply."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Microsoft Learn: dotnet.wasm is one of the largest parts of a Blazor WebAssembly app; AOT apps are generally about twice the size of IL-compiled versions and trade load time for runtime speed. No trustworthy absolute size/startup figure was retrieved; this must be measured on an Echelon build.",
+        "how_to_measure": "Transfer size of _framework (Brotli), time to interactive, LCP with prerender vs without, INP after hydration, memory on iOS Safari (Microsoft documents heap-size limits there)."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "Medium: toolchain (wasm-tools workload, Emscripten) and trimming annotations add build complexity."
+      },
+      "no_js_progressive_enhancement": "partial (only if HTML is prerendered and CSS carries the visual design; WASM itself requires script)",
+      "notes": [
+        "Core WASM is Baseline widely available; individual proposals vary (wasm GC Baseline 2024-12-11; memory64, multi-memory, relaxed SIMD newly Baseline 2026-12-14 per web-features).",
+        "Forma research (RP-DESIGN-2026-0002, file read here) already targets a zero-runtime HTML/CSS component tier; that architecture is what makes visual excellence independent of WASM startup."
+      ]
+    },
+    {
+      "id": "variable-fonts-typography",
+      "name": "Variable fonts and advanced typography",
+      "group": "typography",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "font-variation-settings": {
+            "name": "font-variation-settings",
+            "baseline": "high",
+            "baseline_low_date": "2018-09-05",
+            "baseline_high_date": "2021-03-05",
+            "first_version": {
+              "chrome": "62",
+              "chrome_android": "62",
+              "edge": "17",
+              "firefox": "62",
+              "firefox_android": "62",
+              "safari": "11",
+              "safari_ios": "11"
+            }
+          },
+          "font-feature-settings": {
+            "name": "font-feature-settings",
+            "baseline": "high",
+            "baseline_low_date": "2016-03-21",
+            "baseline_high_date": "2018-09-21",
+            "first_version": {
+              "chrome": "48",
+              "chrome_android": "48",
+              "edge": "12",
+              "firefox": "34",
+              "firefox_android": "34",
+              "safari": "9.1",
+              "safari_ios": "9.3"
+            }
+          },
+          "font-variant-numeric": {
+            "name": "font-variant-numeric",
+            "baseline": "high",
+            "baseline_low_date": "2020-01-15",
+            "baseline_high_date": "2022-07-15",
+            "first_version": {
+              "chrome": "52",
+              "chrome_android": "52",
+              "edge": "79",
+              "firefox": "34",
+              "firefox_android": "34",
+              "safari": "9.1",
+              "safari_ios": "9.3"
+            }
+          },
+          "text-wrap-balance": {
+            "name": "text-wrap: balance",
+            "baseline": "high",
+            "baseline_low_date": "2024-05-13",
+            "baseline_high_date": "2026-11-13",
+            "first_version": {
+              "chrome": "114",
+              "chrome_android": "114",
+              "edge": "114",
+              "firefox": "121",
+              "firefox_android": "121",
+              "safari": "17.5",
+              "safari_ios": "17.5"
+            }
+          },
+          "text-wrap-pretty": {
+            "name": "text-wrap: pretty",
+            "baseline": false,
+            "baseline_low_date": null,
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "117",
+              "chrome_android": "117",
+              "edge": "117",
+              "safari": "26",
+              "safari_ios": "26"
+            }
+          },
+          "hanging-punctuation": {
+            "name": "Hanging punctuation",
+            "baseline": false,
+            "baseline_low_date": null,
+            "baseline_high_date": null,
+            "first_version": {
+              "safari": "26.5",
+              "safari_ios": "26.5"
+            }
+          },
+          "font-size-adjust": {
+            "name": "font-size-adjust",
+            "baseline": "low",
+            "baseline_low_date": "2024-07-25",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "127",
+              "chrome_android": "127",
+              "edge": "127",
+              "firefox": "118",
+              "firefox_android": "118",
+              "safari": "17",
+              "safari_ios": "17"
+            }
+          },
+          "initial-letter": {
+            "name": "initial-letter",
+            "baseline": false,
+            "baseline_low_date": null,
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "110",
+              "chrome_android": "110",
+              "edge": "110"
+            }
+          }
+        },
+        "caniuse": {
+          "variable-fonts": {
+            "global_usage_full_pct": 97.33,
+            "global_usage_partial_pct": 0
+          },
+          "css-text-wrap-balance": {
+            "global_usage_full_pct": 89.54,
+            "global_usage_partial_pct": 4.4
+          },
+          "css-hanging-punctuation": {
+            "global_usage_full_pct": 15,
+            "global_usage_partial_pct": 1.04
+          },
+          "font-size-adjust": {
+            "global_usage_full_pct": 90,
+            "global_usage_partial_pct": 0.54
+          },
+          "css-initial-letter": {
+            "global_usage_full_pct": 0,
+            "global_usage_partial_pct": 93.08
+          }
+        },
+        "bcd_notes": {
+          "css.properties.hanging-punctuation": {
+            "chrome": "False",
+            "edge": "False",
+            "firefox": "False",
+            "safari": "26.5",
+            "safari_ios": "26.5",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          },
+          "css.properties.initial-letter": {
+            "chrome": "110",
+            "edge": "110",
+            "firefox": "False",
+            "safari": "9(prefix -webkit-) NOTE:See <a href=\"https://webkit.org/b/229090\">bug 229090</a> for the unprefixed property.",
+            "safari_ios": "9(partial)(prefix -webkit-) NOTE:See <a href=\"https://webkit.org/b/229090\">bug 229090</a> for the unprefixed property. / Does not support decimal values. See <a href=\"https://webkit.org/b/296785\">bug 296785</a>.",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          },
+          "css.properties.text-wrap.pretty": {
+            "chrome": "117",
+            "edge": "117",
+            "firefox": "False",
+            "safari": "26",
+            "safari_ios": "26",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          },
+          "css.properties.font-size-adjust": {
+            "chrome": "127",
+            "edge": "127",
+            "firefox": "3 NOTE:Before Firefox 40, <code>font-size-adjust: 0</code> was incorrectly interpreted as <code>font-size-adjust: none</code> (<a href=\"https://bugzil.la/1144885\">bug 1144885</a>).",
+            "safari": "16.4",
+            "safari_ios": "16.4",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "font-variation-settings: 'wght' 500": true,
+          "font-optical-sizing: auto": true,
+          "font-feature-settings: 'liga' 1": true,
+          "font-variant-numeric: tabular-nums": true,
+          "text-wrap: balance": true,
+          "text-wrap: pretty": true,
+          "hanging-punctuation: first": false,
+          "font-size-adjust: 0.5": true,
+          "font-size-adjust: ex-height from-font": true,
+          "initial-letter: 3": true
+        },
+        "functional": {
+          "textWrapBalance": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "All are safe to declare without @supports because unsupported declarations are dropped and text still renders. Exceptions needing a guard: initial-letter (pair with a float-based drop cap inside @supports not), and any layout that assumes hanging punctuation. Prefer high-level font-variant-* and font-weight/stretch over font-variation-settings/font-feature-settings."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.4.4",
+          "1.4.12",
+          "1.4.8",
+          "1.4.10"
+        ],
+        "notes": "Test with the 1.4.12 text-spacing overrides and 200% zoom: balance/pretty change line breaks, never content. Animated variable-font axes are motion (2.3.3) and can reflow text (CLS)."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Variable font files can replace several static files but are larger individually; font swap causes layout shift unless metrics are matched (font-size-adjust, size-adjust). text-wrap: balance is limited to short blocks by engines (R).",
+        "how_to_measure": "CLS around font swap, LCP when the LCP element is text, font transfer size."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "High for properties; medium for font pipeline (subsetting, axes, licensing)."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": [
+        "As retrieved: text-wrap: pretty has no Firefox support; hanging-punctuation is Safari-only; initial-letter is Chromium-only unprefixed (Safari prefixed, Firefox none).",
+        "Local Chromium 158: hanging-punctuation unsupported (the only CSS.supports miss of 43 checks); text-wrap: balance changed line breaks at 8 of 11 tested widths."
+      ]
+    },
+    {
+      "id": "responsive-images",
+      "name": "Responsive images (srcset/sizes, picture, AVIF/WebP)",
+      "group": "media",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "srcset": {
+            "name": "srcset and sizes",
+            "baseline": "high",
+            "baseline_low_date": "2017-03-27",
+            "baseline_high_date": "2019-09-27",
+            "first_version": {
+              "chrome": "38",
+              "chrome_android": "38",
+              "edge": "13",
+              "firefox": "38",
+              "firefox_android": "38",
+              "safari": "10.1",
+              "safari_ios": "10.3"
+            }
+          },
+          "picture": {
+            "name": "<picture>",
+            "baseline": "high",
+            "baseline_low_date": "2016-03-21",
+            "baseline_high_date": "2018-09-21",
+            "first_version": {
+              "chrome": "38",
+              "chrome_android": "38",
+              "edge": "13",
+              "firefox": "38",
+              "firefox_android": "38",
+              "safari": "9.1",
+              "safari_ios": "9.3"
+            }
+          },
+          "avif": {
+            "name": "AVIF",
+            "baseline": "high",
+            "baseline_low_date": "2024-01-25",
+            "baseline_high_date": "2026-07-25",
+            "first_version": {
+              "chrome": "85",
+              "chrome_android": "85",
+              "edge": "121",
+              "firefox": "113",
+              "firefox_android": "113",
+              "safari": "16.4",
+              "safari_ios": "16.1"
+            }
+          },
+          "webp": {
+            "name": "WebP",
+            "baseline": "high",
+            "baseline_low_date": "2020-09-16",
+            "baseline_high_date": "2023-03-16",
+            "first_version": {
+              "chrome": "32",
+              "chrome_android": "32",
+              "edge": "18",
+              "firefox": "65",
+              "firefox_android": "65",
+              "safari": "14",
+              "safari_ios": "14"
+            }
+          }
+        },
+        "caniuse": {
+          "srcset": {
+            "global_usage_full_pct": 90.73,
+            "global_usage_partial_pct": 6.63
+          },
+          "picture": {
+            "global_usage_full_pct": 97.36,
+            "global_usage_partial_pct": 0
+          },
+          "avif": {
+            "global_usage_full_pct": 96.58,
+            "global_usage_partial_pct": 0.02
+          },
+          "webp": {
+            "global_usage_full_pct": 97.22,
+            "global_usage_partial_pct": 0.08
+          }
+        },
+        "bcd_notes": {}
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "background-image: image-set(url(a.avif) type('image/avif'))": true
+        },
+        "functional": {
+          "responsiveImages": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "<picture> with AVIF then WebP sources and a JPEG/PNG <img> fallback; always set width/height (or aspect-ratio) to reserve space."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.1.1",
+          "1.4.5",
+          "1.4.10"
+        ],
+        "notes": "Art direction must not change meaning between crops without matching alt text. Avoid text in images (1.4.5)."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Images are commonly the LCP element; format and correct sizes are the main levers. Missing dimensions cause CLS.",
+        "how_to_measure": "LCP (good <= 2.5 s at p75), CLS (good <= 0.1), transfer bytes per breakpoint."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "Medium: needs an image pipeline; sizes attributes drift from CSS."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": [
+        "Local probe checked API presence only; AVIF/WebP decode not probed."
+      ]
+    },
+    {
+      "id": "anchor-positioning",
+      "name": "CSS anchor positioning",
+      "group": "layout",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "anchor-positioning": {
+            "name": "Anchor positioning",
+            "baseline": "low",
+            "baseline_low_date": "2026-12-08",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "157",
+              "chrome_android": "157",
+              "edge": "157",
+              "firefox": "162",
+              "firefox_android": "162",
+              "safari": "27",
+              "safari_ios": "27"
+            }
+          }
+        },
+        "caniuse": {
+          "css-anchor-positioning": {
+            "global_usage_full_pct": 64.34,
+            "global_usage_partial_pct": 23.61
+          }
+        },
+        "bcd_notes": {
+          "css.properties.anchor-name": {
+            "chrome": "125",
+            "edge": "125",
+            "firefox": "147",
+            "safari": "26",
+            "safari_ios": "26",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          },
+          "css.properties.position-area": {
+            "chrome": "129 NOTE:The <code>position-area</code> property changes the position of absolutely positioned elements that do not find an anchor. See <a href=\"https://crbug.com/388575663\">bug 388575663</a>.",
+            "edge": "129 NOTE:The <code>position-area</code> property changes the position of absolutely positioned elements that do not find an anchor. See <a href=\"https://crbug.com/388575663\">bug 388575663</a>.",
+            "firefox": "147",
+            "safari": "26",
+            "safari_ios": "26",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "anchor-name: --a": true,
+          "position-anchor: --a": true,
+          "position-area: bottom": true,
+          "top: anchor(bottom)": true,
+          "position-try-fallbacks: flip-block": true
+        },
+        "functional": {
+          "anchorPositioning": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Newly Baseline (2026-12-08 per web-features) and caniuse reports only 64.34% full global support: keep a static in-flow or simple absolute placement as default and enhance inside @supports (anchor-name: --a)."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "1.4.13",
+          "2.4.11",
+          "1.4.10",
+          "2.1.1"
+        ],
+        "notes": "Anchored popovers/tooltips must be dismissible, hoverable and persistent (1.4.13) and must not obscure the focused control (2.4.11). Anchoring is visual only: DOM/focus order still needs to make sense."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Layout-time positioning replaces scroll/resize JS handlers.",
+        "how_to_measure": "LayoutDuration during scroll with anchored elements; INP on open."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "High once supported; removes positioning libraries."
+      },
+      "no_js_progressive_enhancement": "yes (with popover attribute for show/hide)",
+      "notes": []
+    },
+    {
+      "id": "starting-style-discrete",
+      "name": "@starting-style and discrete transitions (transition-behavior, interpolate-size)",
+      "group": "motion",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "starting-style": {
+            "name": "@starting-style",
+            "baseline": "low",
+            "baseline_low_date": "2024-08-06",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "117",
+              "chrome_android": "117",
+              "edge": "117",
+              "firefox": "129",
+              "firefox_android": "129",
+              "safari": "17.5",
+              "safari_ios": "17.5"
+            }
+          },
+          "transition-behavior": {
+            "name": "transition-behavior",
+            "baseline": "low",
+            "baseline_low_date": "2024-08-06",
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "117",
+              "chrome_android": "117",
+              "edge": "117",
+              "firefox": "129",
+              "firefox_android": "129",
+              "safari": "17.4",
+              "safari_ios": "17.4"
+            }
+          },
+          "interpolate-size": {
+            "name": "interpolate-size",
+            "baseline": false,
+            "baseline_low_date": null,
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "129",
+              "chrome_android": "129",
+              "edge": "129"
+            }
+          }
+        },
+        "caniuse": {},
+        "bcd_notes": {}
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "transition-behavior: allow-discrete": true,
+          "interpolate-size: allow-keywords": true
+        },
+        "functional": {
+          "startingStyle": {
+            "works": true
+          },
+          "discreteDisplayTransition": {
+            "works": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "Unsupported browsers show/hide instantly, which is an acceptable default. interpolate-size is Chromium-only as retrieved: do not depend on it for layout."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "2.3.3",
+          "2.2.2",
+          "4.1.3"
+        ],
+        "notes": "Entry/exit transitions are interaction-triggered motion: keep to opacity or small transforms and gate on reduced motion. Exit transitions delay removal from the accessibility tree by the transition duration."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "Negligible when opacity/transform; height interpolation triggers layout each frame.",
+        "how_to_measure": "INP of the opening interaction; CLS if animating size outside the 500 ms input window (web.dev)."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "High: removes JS class-toggle timing code."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": []
+    },
+    {
+      "id": "user-preferences",
+      "name": "User preference media features (reduced motion, contrast, forced colors)",
+      "group": "preferences",
+      "support": {
+        "grade": "S",
+        "web_features": {
+          "prefers-reduced-motion": {
+            "name": "prefers-reduced-motion media query",
+            "baseline": "high",
+            "baseline_low_date": "2020-01-15",
+            "baseline_high_date": "2022-07-15",
+            "first_version": {
+              "chrome": "74",
+              "chrome_android": "74",
+              "edge": "79",
+              "firefox": "63",
+              "firefox_android": "64",
+              "safari": "10.1",
+              "safari_ios": "10.3"
+            }
+          },
+          "prefers-contrast": {
+            "name": "prefers-contrast media query",
+            "baseline": "high",
+            "baseline_low_date": "2022-05-31",
+            "baseline_high_date": "2024-11-30",
+            "first_version": {
+              "chrome": "96",
+              "chrome_android": "96",
+              "edge": "96",
+              "firefox": "101",
+              "firefox_android": "101",
+              "safari": "14.1",
+              "safari_ios": "14.5"
+            }
+          },
+          "forced-colors": {
+            "name": "Forced colors",
+            "baseline": "high",
+            "baseline_low_date": "2022-09-12",
+            "baseline_high_date": "2025-03-12",
+            "first_version": {
+              "chrome": "89",
+              "chrome_android": "89",
+              "edge": "79",
+              "firefox": "89",
+              "firefox_android": "89",
+              "safari": "16",
+              "safari_ios": "16"
+            }
+          },
+          "prefers-reduced-transparency": {
+            "name": "prefers-reduced-transparency media query",
+            "baseline": false,
+            "baseline_low_date": null,
+            "baseline_high_date": null,
+            "first_version": {
+              "chrome": "119",
+              "chrome_android": "119",
+              "edge": "119"
+            }
+          }
+        },
+        "caniuse": {
+          "prefers-reduced-motion": {
+            "global_usage_full_pct": 97.32,
+            "global_usage_partial_pct": 0
+          }
+        },
+        "bcd_notes": {
+          "css.at-rules.media.forced-colors": {
+            "chrome": "89",
+            "edge": "79",
+            "firefox": "89",
+            "safari": "16 NOTE:<code>forced-colors: active</code> is never true, as Apple platforms have no forced colors mode. The feature always matches <code>forced-colors: none</code>. See <a href=\"https://webkit.org/b/225281\">bug 225281</a>.",
+            "safari_ios": "16 NOTE:<code>forced-colors: active</code> is never true, as Apple platforms have no forced colors mode. The feature always matches <code>forced-colors: none</code>. See <a href=\"https://webkit.org/b/225281\">bug 225281</a>.",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          },
+          "css.at-rules.media.prefers-reduced-motion": {
+            "chrome": "74",
+            "edge": "79",
+            "firefox": "63",
+            "safari": "10.1",
+            "safari_ios": "10.3",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          },
+          "css.at-rules.media.prefers-contrast": {
+            "chrome": "96",
+            "edge": "96",
+            "firefox": "101",
+            "safari": "14.1",
+            "safari_ios": "14.5",
+            "status": {
+              "deprecated": false,
+              "experimental": false,
+              "standard_track": true
+            }
+          }
+        }
+      },
+      "local_probe": {
+        "grade": "V",
+        "engine": "Chromium 158.0.8127.88 headless (container)",
+        "css_supports": {
+          "forced-color-adjust: none": true
+        },
+        "functional": {},
+        "media_feature_recognised": {
+          "(prefers-reduced-motion)": true,
+          "(prefers-contrast)": true,
+          "(forced-colors)": true,
+          "(prefers-reduced-transparency)": true,
+          "(prefers-reduced-data)": true,
+          "(prefers-color-scheme)": true,
+          "(scripting: enabled)": true,
+          "(update: fast)": true,
+          "(dynamic-range: high)": true
+        },
+        "emulation": {
+          "default": {
+            "reducedMotion": false,
+            "forcedColors": false,
+            "contrastMore": false,
+            "dark": false
+          },
+          "reducedMotion: reduce": {
+            "reducedMotion": true,
+            "forcedColors": false,
+            "contrastMore": false,
+            "dark": false
+          },
+          "forcedColors: active": {
+            "reducedMotion": false,
+            "forcedColors": true,
+            "contrastMore": false,
+            "dark": false
+          },
+          "contrast: more": {
+            "reducedMotion": false,
+            "forcedColors": false,
+            "contrastMore": true,
+            "dark": false
+          },
+          "colorScheme: dark": {
+            "reducedMotion": false,
+            "forcedColors": false,
+            "contrastMore": false,
+            "dark": true
+          }
+        }
+      },
+      "fallback": {
+        "grade": "D",
+        "strategy": "These are the fallback mechanism. Author motion inside (prefers-reduced-motion: no-preference) so that the absence of the feature yields the calm state."
+      },
+      "accessibility": {
+        "grade": "D",
+        "wcag_22": [
+          "2.3.3",
+          "2.2.2",
+          "1.4.3",
+          "1.4.11",
+          "1.4.1"
+        ],
+        "notes": "W3C lists the prefers-reduced-motion query as sufficient technique C39 for 2.3.3. BCD notes forced-colors: active never matches in Safari (Apple platforms have no forced-colors mode). Reduced motion means reduced, not necessarily none (Chrome docs, WebKit)."
+      },
+      "performance": {
+        "grade": "R",
+        "cost": "None.",
+        "how_to_measure": "Automated: emulate each preference and assert computed animation state (see application-polish-motion-probes reduced-motion probe and RR-VE-VX-2026-0802)."
+      },
+      "maintainability": {
+        "grade": "D",
+        "notes": "High, if motion tokens are centralised."
+      },
+      "no_js_progressive_enhancement": "yes",
+      "notes": []
+    }
+  ]
+}

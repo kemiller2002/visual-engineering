@@ -1,0 +1,816 @@
+{
+ "evaluator_id": "P2",
+ "evaluator": "ai",
+ "model": "claude-fable-5-2",
+ "started_utc": "2026-12-19T22:06:35Z",
+ "ended_utc": "2026-12-19T22:07:56Z",
+ "unblinding": [],
+ "stimuli": [
+  {
+   "id": "S-1D9F",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "The day's receipt as a pale paper strip hanging from the top edge of a near-black page, with the product name set very large in a heavy serif beside it and the receipt paper returning for the download slip.",
+   "defaults_tripped": [
+    "G3",
+    "G11"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-full",
+     "region": "Get Hobnail section",
+     "what": "the download slip sits alone in the content column with no left-hand label, unlike every other section, and the right third of the page is empty throughout"
+    },
+    {
+     "capture": "desktop-full",
+     "region": "quote under 'What it won't do'",
+     "what": "customer quote is set at small body size and reads as a footnote directly under the large statement"
+    }
+   ]
+  },
+  {
+   "id": "S-4FF4",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 2,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 2,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "The receipt redrawn as a vertical day-ruler whose black bars are proportional to each stint, beside a plain serif masthead on a paper-coloured page.",
+   "defaults_tripped": [
+    "G3",
+    "G4"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold",
+     "region": "left half below the button",
+     "what": "large empty area under the call to action while the timeline runs the full height opposite; hero reads lopsided"
+    },
+    {
+     "capture": "desktop-full",
+     "region": "'What it won't do' statement",
+     "what": "statement starts on a different left edge from every other content column and its label sits tight against it; the rule below stops short of the right content edge"
+    },
+    {
+     "capture": "mobile-fold",
+     "region": "bar strip under 'A Tuesday, for example'",
+     "what": "bar strip runs past the text margins on both sides while the rows below keep the margin"
+    }
+   ]
+  },
+  {
+   "id": "S-58BD",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 2,
+    "emotional_fit": 2,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 1,
+    "interaction": "NA"
+   },
+   "about": "The receipt lines turned into solid black blocks whose heights are proportional to the time spent, stacked down the right of a plain sans-serif page.",
+   "defaults_tripped": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "visible_defects": [
+    {
+     "capture": "mobile-fold",
+     "region": "receipt blocks, right edge",
+     "what": "black blocks run to the viewport's right edge with no margin while the left keeps one; looks clipped or overflowing"
+    },
+    {
+     "capture": "mobile-fold",
+     "region": "whole view",
+     "what": "the block chart is so tall that only two and a half entries fit and the total is far below the fold"
+    },
+    {
+     "capture": "desktop-fold",
+     "region": "left half below the button",
+     "what": "large empty area under the call to action opposite a full-height black chart"
+    },
+    {
+     "capture": "desktop-full",
+     "region": "section labels column",
+     "what": "very wide empty gutter between left labels and content; 'Three things it does' label sits in the content column unlike the other labels"
+    }
+   ]
+  },
+  {
+   "id": "S-70BF",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 4,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "A tilted till receipt hanging from a black bar, with a small crossed-box mark repeated as a label bullet and a studded boot-sole drawing in the dark refusal band; several motifs rather than one idea.",
+   "defaults_tripped": [
+    "G2",
+    "G11"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold",
+     "region": "hero, button bottom edge",
+     "what": "the button's hard shadow touches the horizontal rule that closes the hero"
+    },
+    {
+     "capture": "mobile-fold",
+     "region": "navigation",
+     "what": "four links wrap to three plus one orphan ('The makers') on its own line"
+    },
+    {
+     "capture": "desktop-full",
+     "region": "whole page type",
+     "what": "condensed-looking serif display, sans body and mono labels sit together without a clear rule for which is used where (e.g. small sans paragraph under large serif paragraph in How it works)"
+    },
+    {
+     "capture": "desktop-full",
+     "region": "boot sole in dark band",
+     "what": "low-contrast illustration floats in the right half unrelated to the grid"
+    }
+   ]
+  },
+  {
+   "id": "S-7E40",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 2,
+    "emotional_fit": 2,
+    "distinctiveness": 3,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 1,
+    "interaction": "NA"
+   },
+   "about": "The receipt lines turned into solid black blocks whose heights are proportional to the time spent, stacked down the right of a plain sans-serif page.",
+   "defaults_tripped": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "visible_defects": [
+    {
+     "capture": "mobile-fold",
+     "region": "receipt blocks, right edge",
+     "what": "black blocks run to the viewport's right edge with no margin while the left keeps one; looks clipped or overflowing"
+    },
+    {
+     "capture": "mobile-fold",
+     "region": "whole view",
+     "what": "the block chart is so tall that only two and a half entries fit and the total is far below the fold"
+    },
+    {
+     "capture": "desktop-fold",
+     "region": "left half below the button",
+     "what": "large empty area under the call to action opposite a full-height black chart"
+    },
+    {
+     "capture": "desktop-full",
+     "region": "section labels column",
+     "what": "very wide empty gutter between left labels and content; 'Three things it does' label sits in the content column unlike the other labels"
+    }
+   ]
+  },
+  {
+   "id": "S-7F7B",
+   "ratings": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 2,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 2,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "The receipt redrawn as a vertical day-ruler whose black bars are proportional to each stint, beside a plain serif masthead on a paper-coloured page.",
+   "defaults_tripped": [
+    "G3",
+    "G4"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold",
+     "region": "left half below the button",
+     "what": "large empty area under the call to action while the timeline runs the full height opposite; hero reads lopsided"
+    },
+    {
+     "capture": "desktop-full",
+     "region": "'What it won't do' statement",
+     "what": "statement starts on a different left edge from every other content column and its label sits tight against it; the rule below stops short of the right content edge"
+    },
+    {
+     "capture": "mobile-fold",
+     "region": "bar strip under 'A Tuesday, for example'",
+     "what": "bar strip runs past the text margins on both sides while the rows below keep the margin"
+    }
+   ]
+  },
+  {
+   "id": "S-9FD2",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "The receipt printed out of the header rule itself, as if the page were the till, with the sentence-headline in heavy serif and hobnail studs as the only other motif (logo dot, bullets, stud field in the dark band).",
+   "defaults_tripped": [
+    "G2"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold",
+     "region": "header rule",
+     "what": "header rule runs wider than the content column on both sides, so logo and nav do not align to its ends"
+    },
+    {
+     "capture": "desktop-full",
+     "region": "dark band, right edge",
+     "what": "stud pattern is cut by the viewport edge and is very low contrast; reads as texture more than image"
+    },
+    {
+     "capture": "desktop-full",
+     "region": "price section",
+     "what": "the first supporting paragraph under 'Nineteen pounds, once.' is set smaller and greyer than the trial terms below it, inverting their order of importance"
+    }
+   ]
+  },
+  {
+   "id": "S-D57C",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   },
+   "about": "The day's receipt as a pale paper strip hanging from the top edge of a near-black page, with the product name set very large in a heavy serif beside it and the receipt paper returning for the download slip.",
+   "defaults_tripped": [
+    "G3",
+    "G11"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-full",
+     "region": "Get Hobnail section",
+     "what": "the download slip sits alone in the content column with no left-hand label, unlike every other section, and the right third of the page is empty throughout"
+    },
+    {
+     "capture": "desktop-full",
+     "region": "quote under 'What it won't do'",
+     "what": "customer quote is set at small body size and reads as a footnote directly under the large statement"
+    },
+    {
+     "capture": "desktop-fold",
+     "region": "section rule at bottom",
+     "what": "section rules extend beyond the content column on both sides, not aligned with nav, headline or receipt edges"
+    }
+   ]
+  },
+  {
+   "id": "S-EB6A",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "The day laid out as a horizontal timeline of black bars under a very large sans sentence-headline; the same heavy sans is reused for the refusal band and the price.",
+   "defaults_tripped": [
+    "G5"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-full",
+     "region": "Price label",
+     "what": "'PRICE' label sits well below the top of its section, not on the line the other section labels take"
+    },
+    {
+     "capture": "mobile-fold",
+     "region": "timeline",
+     "what": "vertical timeline is tall; the total and later entries fall below the fold"
+    }
+   ]
+  },
+  {
+   "id": "S-EC91",
+   "ratings": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 3,
+    "narrative": 4,
+    "responsiveness": 4,
+    "interaction": "NA"
+   },
+   "about": "The day laid out as a horizontal timeline of black bars under a very large sans sentence-headline; the same heavy sans is reused for the refusal band and the price.",
+   "defaults_tripped": [
+    "G5"
+   ],
+   "visible_defects": [
+    {
+     "capture": "desktop-fold",
+     "region": "Total, bottom right of timeline",
+     "what": "the total is a small stub under the last entry only, detached from the timeline it sums"
+    },
+    {
+     "capture": "mobile-fold",
+     "region": "timeline",
+     "what": "vertical timeline is tall; the total and later entries fall below the fold"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-1D9F",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'; right shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile."
+  },
+  {
+   "pair": 2,
+   "left": "S-58BD",
+   "right": "S-4FF4",
+   "stronger": "right",
+   "more_distinctive": "left",
+   "similarity": 3,
+   "reason": "Left shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile; right shows the thin vertical day-ruler with serif masthead and a half-empty hero."
+  },
+  {
+   "pair": 3,
+   "left": "S-EC91",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the full-width sans sentence-headline over a horizontal bar timeline; right shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'."
+  },
+  {
+   "pair": 4,
+   "left": "S-70BF",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 3,
+   "reason": "Left shows the tilted receipt on a black bar, the mixed serif/sans type and the boot-sole drawing; right shows the receipt feeding out of the header rule with barcode and the heavy serif sentence-headline."
+  },
+  {
+   "pair": 5,
+   "left": "S-EB6A",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the full-width sans sentence-headline over a horizontal bar timeline; right shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'."
+  },
+  {
+   "pair": 6,
+   "left": "S-7F7B",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the thin vertical day-ruler with serif masthead and a half-empty hero; right shows the tilted receipt on a black bar, the mixed serif/sans type and the boot-sole drawing."
+  },
+  {
+   "pair": 7,
+   "left": "S-D57C",
+   "right": "S-70BF",
+   "stronger": "left",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'; right shows the tilted receipt on a black bar, the mixed serif/sans type and the boot-sole drawing."
+  },
+  {
+   "pair": 8,
+   "left": "S-EB6A",
+   "right": "S-70BF",
+   "stronger": "left",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the full-width sans sentence-headline over a horizontal bar timeline; right shows the tilted receipt on a black bar, the mixed serif/sans type and the boot-sole drawing."
+  },
+  {
+   "pair": 9,
+   "left": "S-EB6A",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the full-width sans sentence-headline over a horizontal bar timeline; right shows the receipt feeding out of the header rule with barcode and the heavy serif sentence-headline."
+  },
+  {
+   "pair": 10,
+   "left": "S-D57C",
+   "right": "S-EB6A",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'; right shows the full-width sans sentence-headline over a horizontal bar timeline."
+  },
+  {
+   "pair": 11,
+   "left": "S-7E40",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile; right shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'."
+  },
+  {
+   "pair": 12,
+   "left": "S-EB6A",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows the full-width sans sentence-headline over a horizontal bar timeline; right shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile."
+  },
+  {
+   "pair": 13,
+   "left": "S-4FF4",
+   "right": "S-7F7B",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 4,
+   "reason": "No visible difference found between the two captures sets (the thin vertical day-ruler with serif masthead and a half-empty hero in both); forced choices here are arbitrary."
+  },
+  {
+   "pair": 14,
+   "left": "S-7E40",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile; right shows the tilted receipt on a black bar, the mixed serif/sans type and the boot-sole drawing."
+  },
+  {
+   "pair": 15,
+   "left": "S-EB6A",
+   "right": "S-EC91",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 4,
+   "reason": "Near-identical timeline pages; S-EB6A closes the timeline with a full-width dashed total line where S-EC91 leaves a small total stub under the last entry."
+  },
+  {
+   "pair": 16,
+   "left": "S-7E40",
+   "right": "S-D57C",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile; right shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'."
+  },
+  {
+   "pair": 17,
+   "left": "S-EB6A",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows the full-width sans sentence-headline over a horizontal bar timeline; right shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile."
+  },
+  {
+   "pair": 18,
+   "left": "S-7F7B",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "right",
+   "similarity": 3,
+   "reason": "Left shows the thin vertical day-ruler with serif masthead and a half-empty hero; right shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile."
+  },
+  {
+   "pair": 19,
+   "left": "S-58BD",
+   "right": "S-D57C",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile; right shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'."
+  },
+  {
+   "pair": 20,
+   "left": "S-D57C",
+   "right": "S-4FF4",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'; right shows the thin vertical day-ruler with serif masthead and a half-empty hero."
+  },
+  {
+   "pair": 21,
+   "left": "S-9FD2",
+   "right": "S-4FF4",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows the receipt feeding out of the header rule with barcode and the heavy serif sentence-headline; right shows the thin vertical day-ruler with serif masthead and a half-empty hero."
+  },
+  {
+   "pair": 22,
+   "left": "S-D57C",
+   "right": "S-7F7B",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'; right shows the thin vertical day-ruler with serif masthead and a half-empty hero."
+  },
+  {
+   "pair": 23,
+   "left": "S-EC91",
+   "right": "S-70BF",
+   "stronger": "left",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the full-width sans sentence-headline over a horizontal bar timeline; right shows the tilted receipt on a black bar, the mixed serif/sans type and the boot-sole drawing."
+  },
+  {
+   "pair": 24,
+   "left": "S-4FF4",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the thin vertical day-ruler with serif masthead and a half-empty hero; right shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'."
+  },
+  {
+   "pair": 25,
+   "left": "S-7E40",
+   "right": "S-58BD",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 4,
+   "reason": "No visible difference found between the two captures sets (the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile in both); forced choices here are arbitrary."
+  },
+  {
+   "pair": 26,
+   "left": "S-70BF",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows the tilted receipt on a black bar, the mixed serif/sans type and the boot-sole drawing; right shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'."
+  },
+  {
+   "pair": 27,
+   "left": "S-4FF4",
+   "right": "S-EB6A",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows the thin vertical day-ruler with serif masthead and a half-empty hero; right shows the full-width sans sentence-headline over a horizontal bar timeline."
+  },
+  {
+   "pair": 28,
+   "left": "S-EC91",
+   "right": "S-7E40",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows the full-width sans sentence-headline over a horizontal bar timeline; right shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile."
+  },
+  {
+   "pair": 29,
+   "left": "S-1D9F",
+   "right": "S-D57C",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 4,
+   "reason": "Near-identical dark receipt pages; the one whose section rules stay on the content column (S-1D9F) is marginally tidier than the one whose rules overhang it (S-D57C)."
+  },
+  {
+   "pair": 30,
+   "left": "S-58BD",
+   "right": "S-7F7B",
+   "stronger": "right",
+   "more_distinctive": "left",
+   "similarity": 3,
+   "reason": "Left shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile; right shows the thin vertical day-ruler with serif masthead and a half-empty hero."
+  },
+  {
+   "pair": 31,
+   "left": "S-70BF",
+   "right": "S-58BD",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows the tilted receipt on a black bar, the mixed serif/sans type and the boot-sole drawing; right shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile."
+  },
+  {
+   "pair": 32,
+   "left": "S-58BD",
+   "right": "S-EC91",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile; right shows the full-width sans sentence-headline over a horizontal bar timeline."
+  },
+  {
+   "pair": 33,
+   "left": "S-9FD2",
+   "right": "S-1D9F",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows the receipt feeding out of the header rule with barcode and the heavy serif sentence-headline; right shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'."
+  },
+  {
+   "pair": 34,
+   "left": "S-7F7B",
+   "right": "S-EC91",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows the thin vertical day-ruler with serif masthead and a half-empty hero; right shows the full-width sans sentence-headline over a horizontal bar timeline."
+  },
+  {
+   "pair": 35,
+   "left": "S-4FF4",
+   "right": "S-70BF",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the thin vertical day-ruler with serif masthead and a half-empty hero; right shows the tilted receipt on a black bar, the mixed serif/sans type and the boot-sole drawing."
+  },
+  {
+   "pair": 36,
+   "left": "S-7E40",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile; right shows the receipt feeding out of the header rule with barcode and the heavy serif sentence-headline."
+  },
+  {
+   "pair": 37,
+   "left": "S-7F7B",
+   "right": "S-1D9F",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the thin vertical day-ruler with serif masthead and a half-empty hero; right shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'."
+  },
+  {
+   "pair": 38,
+   "left": "S-9FD2",
+   "right": "S-D57C",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows the receipt feeding out of the header rule with barcode and the heavy serif sentence-headline; right shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'."
+  },
+  {
+   "pair": 39,
+   "left": "S-7F7B",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the thin vertical day-ruler with serif masthead and a half-empty hero; right shows the receipt feeding out of the header rule with barcode and the heavy serif sentence-headline."
+  },
+  {
+   "pair": 40,
+   "left": "S-7E40",
+   "right": "S-4FF4",
+   "stronger": "right",
+   "more_distinctive": "left",
+   "similarity": 3,
+   "reason": "Left shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile; right shows the thin vertical day-ruler with serif masthead and a half-empty hero."
+  },
+  {
+   "pair": 41,
+   "left": "S-58BD",
+   "right": "S-9FD2",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 1,
+   "reason": "Left shows the stack of heavy black time-blocks beside a plain sans masthead, which overruns the right edge on mobile; right shows the receipt feeding out of the header rule with barcode and the heavy serif sentence-headline."
+  },
+  {
+   "pair": 42,
+   "left": "S-9FD2",
+   "right": "S-EC91",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows the receipt feeding out of the header rule with barcode and the heavy serif sentence-headline; right shows the full-width sans sentence-headline over a horizontal bar timeline."
+  },
+  {
+   "pair": 43,
+   "left": "S-D57C",
+   "right": "S-EC91",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 1,
+   "reason": "Left shows the pale receipt strip hanging off the top of a near-black page beside a huge serif 'Hobnail'; right shows the full-width sans sentence-headline over a horizontal bar timeline."
+  },
+  {
+   "pair": 44,
+   "left": "S-EC91",
+   "right": "S-4FF4",
+   "stronger": "left",
+   "more_distinctive": "left",
+   "similarity": 2,
+   "reason": "Left shows the full-width sans sentence-headline over a horizontal bar timeline; right shows the thin vertical day-ruler with serif masthead and a half-empty hero."
+  },
+  {
+   "pair": 45,
+   "left": "S-7F7B",
+   "right": "S-EB6A",
+   "stronger": "right",
+   "more_distinctive": "right",
+   "similarity": 2,
+   "reason": "Left shows the thin vertical day-ruler with serif masthead and a half-empty hero; right shows the full-width sans sentence-headline over a horizontal bar timeline."
+  }
+ ]
+}

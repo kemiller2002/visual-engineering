@@ -1,0 +1,34 @@
+{
+  "brief": "occult",
+  "variant": "v3-concept-a",
+  "level": "concept-led",
+  "concept": "Twelve places filled and one left lit: every composition on the page is a thirteen-part division with one part conspicuously absent, and the only warm light on the page comes through that absence.",
+  "concept_reasoning": "The emotional objective is mystery and anticipation with intellectual engagement, not dread. A visible, countable gap gives the reader something to notice and work out (count the marks, find the missing one) before the copy explains it, and puts the anticipation on the withheld fifth artefact rather than on atmosphere alone.",
+  "emotional_objective": [
+    "mystery",
+    "anticipation",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "Thirteen-column grid used literally: section labels in columns 1-4, text from column 5; the five artefacts descend a staircase across the columns (visible hairlines) toward the last columns, where the fifth, withheld artefact is the only one lit; hero is text left, cropped wheel right.",
+    "typography": "One serif family throughout; very large roman/italic two-line title; everything structural (nav, section labels, statuses) in small letterspaced capitals so headings behave as catalogue labels and the prose carries the weight.",
+    "colour": "Near-black blue ink, bone text, a single lamp amber reserved for the gap, the withheld artefact, open statuses and calls to action.",
+    "imagery": "Shared asset set: calendar wheel (13 divisions, one open), five sigils, order mark; plus a thirteen-mark counting rule (one mark replaced by an amber dot, position changes per section) and feTurbulence grain.",
+    "motion": "Slow counter-rotation of the star field and central constellation inside the wheel (420 s / 300 s), lamp beam fades in once then breathes (9 s), colour transitions on links and sigils; all inside prefers-reduced-motion: no-preference.",
+    "rhythm": "Tall quiet sections separated by hairlines; one idea per screen; the amber returns at the end from the right edge of the Begin section.",
+    "signature_moment": "Hero: the calendar wheel with its thirteenth segment missing, and lamplight leaving through the gap in a soft wedge that falls across the title (on narrow screens the wheel is turned so the light falls down onto the title)."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "On wide screens the artefact staircase leaves large empty areas left and right; this is the composition, but it may read as unbalanced and lengthens scanning.",
+    "Section headings are small letterspaced labels; hierarchy depends on the body copy size, which may weaken scanning for 'find a chapter'.",
+    "At 200% text on a 390px viewport the staircase indent and labels wrap heavily; readable, no horizontal scroll, but cramped.",
+    "Dark-on-dark hairlines and grain are subtle and may be invisible on some displays.",
+    "Counting rules and wheel glyphs are decorative (aria-hidden); the thirteen-with-a-gap idea is only described to assistive technology through the wheel's label.",
+    "Serif stack resolves to Liberation Serif (Times-like) in the lab's Chromium/Linux render environment; Iowan/Charter/Palatino are not available there, so the intended typeface is not what evaluators see.",
+    "Signup form has no backend; submitting reloads the page at #begin (static stimulus)."
+  ],
+  "creator": "team I (lab creator, occult)",
+  "created": "2026-12-19"
+}

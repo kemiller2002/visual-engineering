@@ -1,0 +1,647 @@
+{
+ "evaluator": "R2",
+ "ratings": [
+  {
+   "id": "S-3036D1",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 2,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 2,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-1058A6",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-B517ED",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-D79A82",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 4,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 4,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-311344",
+   "dims": {
+    "impact": 3,
+    "originality": 3,
+    "art_direction": 3,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 4,
+    "narrative": 4,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-D14D8C",
+   "dims": {
+    "impact": 4,
+    "originality": 3,
+    "art_direction": 4,
+    "craftsmanship": 4,
+    "emotional_fit": 4,
+    "distinctiveness": 3,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 4,
+    "narrative": 3,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-CC4268",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-BCE775",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-56EA65",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 5,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 5,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 5,
+    "narrative": 3,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-C52500",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 2,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 3,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-D5701E",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-FAF6EA",
+   "dims": {
+    "impact": 5,
+    "originality": 4,
+    "art_direction": 5,
+    "craftsmanship": 4,
+    "emotional_fit": 5,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 5,
+    "narrative": 4,
+    "responsiveness": 5,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-EE321E",
+   "dims": {
+    "impact": 5,
+    "originality": 4,
+    "art_direction": 5,
+    "craftsmanship": 4,
+    "emotional_fit": 5,
+    "distinctiveness": 4,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 5,
+    "narrative": 4,
+    "responsiveness": 5,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-1D9BA8",
+   "dims": {
+    "impact": 4,
+    "originality": 4,
+    "art_direction": 5,
+    "craftsmanship": 3,
+    "emotional_fit": 4,
+    "distinctiveness": 5,
+    "coherence": 4,
+    "typography": 3,
+    "composition": 4,
+    "imagery": 5,
+    "narrative": 3,
+    "responsiveness": 4,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-3B97A4",
+   "dims": {
+    "impact": 1,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 2,
+    "emotional_fit": 2,
+    "distinctiveness": 1,
+    "coherence": 2,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-32843F",
+   "dims": {
+    "impact": 2,
+    "originality": 1,
+    "art_direction": 1,
+    "craftsmanship": 2,
+    "emotional_fit": 1,
+    "distinctiveness": 1,
+    "coherence": 2,
+    "typography": 2,
+    "composition": 2,
+    "imagery": 2,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-397984",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  },
+  {
+   "id": "S-AA630D",
+   "dims": {
+    "impact": 3,
+    "originality": 2,
+    "art_direction": 2,
+    "craftsmanship": 3,
+    "emotional_fit": 3,
+    "distinctiveness": 2,
+    "coherence": 3,
+    "typography": 3,
+    "composition": 3,
+    "imagery": 3,
+    "narrative": 2,
+    "responsiveness": 2,
+    "interaction": "NA"
+   }
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-D14D8C",
+   "right": "S-EE321E",
+   "choice": "right",
+   "reason": "Right's amber beam through the dial's missing segment gives the hero a specific focal idea and the artefacts step diagonally."
+  },
+  {
+   "pair": 2,
+   "left": "S-BCE775",
+   "right": "S-B517ED",
+   "choice": "right",
+   "reason": "Right's headline decaying word by word in the 'held in memory' strip turns the premise into the page's visual idea."
+  },
+  {
+   "pair": 3,
+   "left": "S-B517ED",
+   "right": "S-D79A82",
+   "choice": "left",
+   "reason": "Stimuli appear visually identical in all three captures; forced choice is arbitrary."
+  },
+  {
+   "pair": 4,
+   "left": "S-1D9BA8",
+   "right": "S-311344",
+   "choice": "left",
+   "reason": "Left's red horizon line running through name and every photograph ties the layout to the surveyor idea."
+  },
+  {
+   "pair": 5,
+   "left": "S-3B97A4",
+   "right": "S-BCE775",
+   "choice": "right",
+   "reason": "Right's restrained teal/ink palette and ruled stats are calmer than the saturated blue template look."
+  },
+  {
+   "pair": 6,
+   "left": "S-3036D1",
+   "right": "S-C52500",
+   "choice": "right",
+   "reason": "Right's split hero with warm ground and two-column text is more composed than the centred stack."
+  },
+  {
+   "pair": 7,
+   "left": "S-56EA65",
+   "right": "S-311344",
+   "choice": "left",
+   "reason": "Left's red horizon line running through name and every photograph ties the layout to the surveyor idea."
+  },
+  {
+   "pair": 8,
+   "left": "S-BCE775",
+   "right": "S-D5701E",
+   "choice": "left",
+   "reason": "Stimuli appear visually identical in all three captures; forced choice is arbitrary."
+  },
+  {
+   "pair": 9,
+   "left": "S-C52500",
+   "right": "S-56EA65",
+   "choice": "right",
+   "reason": "Right's red horizon line running through name and every photograph ties the layout to the surveyor idea."
+  },
+  {
+   "pair": 10,
+   "left": "S-CC4268",
+   "right": "S-56EA65",
+   "choice": "right",
+   "reason": "Right's red horizon line running through name and every photograph ties the layout to the surveyor idea."
+  },
+  {
+   "pair": 11,
+   "left": "S-D79A82",
+   "right": "S-1058A6",
+   "choice": "left",
+   "reason": "Left's headline decaying word by word in the 'held in memory' strip turns the premise into the page's visual idea."
+  },
+  {
+   "pair": 12,
+   "left": "S-56EA65",
+   "right": "S-3036D1",
+   "choice": "left",
+   "reason": "Left's red horizon line running through name and every photograph ties the layout to the surveyor idea."
+  },
+  {
+   "pair": 13,
+   "left": "S-311344",
+   "right": "S-3036D1",
+   "choice": "left",
+   "reason": "Left's large alternating series images and dark statement band give the work more room and gravity."
+  },
+  {
+   "pair": 14,
+   "left": "S-1058A6",
+   "right": "S-D5701E",
+   "choice": "left",
+   "reason": "Left's serif headline with decay bar-chart hero and ruled service grid feels more specific and trustworthy."
+  },
+  {
+   "pair": 15,
+   "left": "S-3036D1",
+   "right": "S-CC4268",
+   "choice": "right",
+   "reason": "Right's split hero with warm ground and two-column text is more composed than the centred stack."
+  },
+  {
+   "pair": 16,
+   "left": "S-BCE775",
+   "right": "S-1058A6",
+   "choice": "right",
+   "reason": "Right's serif headline with decay bar-chart hero and ruled service grid feels more specific and trustworthy."
+  },
+  {
+   "pair": 17,
+   "left": "S-C52500",
+   "right": "S-1D9BA8",
+   "choice": "right",
+   "reason": "Right's red horizon line running through name and every photograph ties the layout to the surveyor idea."
+  },
+  {
+   "pair": 18,
+   "left": "S-D79A82",
+   "right": "S-BCE775",
+   "choice": "left",
+   "reason": "Left's headline decaying word by word in the 'held in memory' strip turns the premise into the page's visual idea."
+  },
+  {
+   "pair": 19,
+   "left": "S-AA630D",
+   "right": "S-D14D8C",
+   "choice": "right",
+   "reason": "Right's teal-lit dial hero, drop cap, status pills and parchment rule card are more atmospheric and considered."
+  },
+  {
+   "pair": 20,
+   "left": "S-D5701E",
+   "right": "S-D79A82",
+   "choice": "right",
+   "reason": "Right's headline decaying word by word in the 'held in memory' strip turns the premise into the page's visual idea."
+  },
+  {
+   "pair": 21,
+   "left": "S-3B97A4",
+   "right": "S-D79A82",
+   "choice": "right",
+   "reason": "Right's headline decaying word by word in the 'held in memory' strip turns the premise into the page's visual idea."
+  },
+  {
+   "pair": 22,
+   "left": "S-397984",
+   "right": "S-EE321E",
+   "choice": "right",
+   "reason": "Right's amber beam through the dial's missing segment gives the hero a specific focal idea and the artefacts step diagonally."
+  },
+  {
+   "pair": 23,
+   "left": "S-FAF6EA",
+   "right": "S-32843F",
+   "choice": "left",
+   "reason": "Left's amber beam through the dial's missing segment gives the hero a specific focal idea and the artefacts step diagonally."
+  },
+  {
+   "pair": 24,
+   "left": "S-AA630D",
+   "right": "S-FAF6EA",
+   "choice": "right",
+   "reason": "Right's amber beam through the dial's missing segment gives the hero a specific focal idea and the artefacts step diagonally."
+  },
+  {
+   "pair": 25,
+   "left": "S-1058A6",
+   "right": "S-B517ED",
+   "choice": "right",
+   "reason": "Right's headline decaying word by word in the 'held in memory' strip turns the premise into the page's visual idea."
+  },
+  {
+   "pair": 26,
+   "left": "S-CC4268",
+   "right": "S-C52500",
+   "choice": "left",
+   "reason": "Stimuli appear visually identical in all three captures; forced choice is arbitrary."
+  },
+  {
+   "pair": 27,
+   "left": "S-D5701E",
+   "right": "S-3B97A4",
+   "choice": "left",
+   "reason": "Left's restrained teal/ink palette and ruled stats are calmer than the saturated blue template look."
+  },
+  {
+   "pair": 28,
+   "left": "S-32843F",
+   "right": "S-AA630D",
+   "choice": "right",
+   "reason": "Right's serif titles and gold accents on a split hero suit the fiction better than the other's generic treatment."
+  },
+  {
+   "pair": 29,
+   "left": "S-1058A6",
+   "right": "S-3B97A4",
+   "choice": "left",
+   "reason": "Left's serif headline with decay bar-chart hero and ruled service grid feels more specific and trustworthy."
+  },
+  {
+   "pair": 30,
+   "left": "S-FAF6EA",
+   "right": "S-D14D8C",
+   "choice": "left",
+   "reason": "Left's amber beam through the dial's missing segment gives the hero a specific focal idea and the artefacts step diagonally."
+  },
+  {
+   "pair": 31,
+   "left": "S-CC4268",
+   "right": "S-311344",
+   "choice": "right",
+   "reason": "Right's large alternating series images and dark statement band give the work more room and gravity."
+  },
+  {
+   "pair": 32,
+   "left": "S-FAF6EA",
+   "right": "S-EE321E",
+   "choice": "left",
+   "reason": "Stimuli appear visually identical in all three captures; forced choice is arbitrary."
+  },
+  {
+   "pair": 33,
+   "left": "S-D14D8C",
+   "right": "S-397984",
+   "choice": "left",
+   "reason": "Left's teal-lit dial hero, drop cap, status pills and parchment rule card are more atmospheric and considered."
+  },
+  {
+   "pair": 34,
+   "left": "S-AA630D",
+   "right": "S-EE321E",
+   "choice": "right",
+   "reason": "Right's amber beam through the dial's missing segment gives the hero a specific focal idea and the artefacts step diagonally."
+  },
+  {
+   "pair": 35,
+   "left": "S-32843F",
+   "right": "S-397984",
+   "choice": "right",
+   "reason": "Right's serif titles and gold accents on a split hero suit the fiction better than the other's generic treatment."
+  },
+  {
+   "pair": 36,
+   "left": "S-1D9BA8",
+   "right": "S-CC4268",
+   "choice": "left",
+   "reason": "Left's red horizon line running through name and every photograph ties the layout to the surveyor idea."
+  },
+  {
+   "pair": 37,
+   "left": "S-D14D8C",
+   "right": "S-32843F",
+   "choice": "left",
+   "reason": "Left's teal-lit dial hero, drop cap, status pills and parchment rule card are more atmospheric and considered."
+  },
+  {
+   "pair": 38,
+   "left": "S-397984",
+   "right": "S-AA630D",
+   "choice": "left",
+   "reason": "Stimuli appear visually identical in all three captures; forced choice is arbitrary."
+  },
+  {
+   "pair": 39,
+   "left": "S-C52500",
+   "right": "S-311344",
+   "choice": "right",
+   "reason": "Right's large alternating series images and dark statement band give the work more room and gravity."
+  },
+  {
+   "pair": 40,
+   "left": "S-56EA65",
+   "right": "S-1D9BA8",
+   "choice": "left",
+   "reason": "Stimuli appear visually identical in all three captures; forced choice is arbitrary."
+  },
+  {
+   "pair": 41,
+   "left": "S-B517ED",
+   "right": "S-3B97A4",
+   "choice": "left",
+   "reason": "Left's headline decaying word by word in the 'held in memory' strip turns the premise into the page's visual idea."
+  },
+  {
+   "pair": 42,
+   "left": "S-EE321E",
+   "right": "S-32843F",
+   "choice": "left",
+   "reason": "Left's amber beam through the dial's missing segment gives the hero a specific focal idea and the artefacts step diagonally."
+  },
+  {
+   "pair": 43,
+   "left": "S-397984",
+   "right": "S-FAF6EA",
+   "choice": "right",
+   "reason": "Right's amber beam through the dial's missing segment gives the hero a specific focal idea and the artefacts step diagonally."
+  },
+  {
+   "pair": 44,
+   "left": "S-1D9BA8",
+   "right": "S-3036D1",
+   "choice": "left",
+   "reason": "Left's red horizon line running through name and every photograph ties the layout to the surveyor idea."
+  },
+  {
+   "pair": 45,
+   "left": "S-B517ED",
+   "right": "S-D5701E",
+   "choice": "left",
+   "reason": "Left's headline decaying word by word in the 'held in memory' strip turns the premise into the page's visual idea."
+  }
+ ],
+ "notes": "AI judgement from static captures only. Six stimulus pairs looked identical and their desktop-full.jpg files are byte-identical (B517ED=D79A82, CC4268=C52500, BCE775=D5701E, 56EA65=1D9BA8, FAF6EA=EE321E, 397984=AA630D); they received identical ratings, and pairs 3, 8, 26, 32, 38, 40 are arbitrary 'left' choices, not preferences. Full-page captures were viewed downscaled, so fine craftsmanship and small-type judgements are coarse. Mobile rated from first view only. Several pages render headings in what looks like a system fallback serif, which lowered typography scores. Ratings of later duplicates were not independent of the earlier copy once the duplication was noticed."
+}

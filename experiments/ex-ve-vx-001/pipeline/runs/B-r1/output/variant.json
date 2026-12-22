@@ -1,0 +1,36 @@
+{
+  "brief": "pipeline-test",
+  "variant": "B-r1",
+  "level": "pipeline-multi-pass",
+  "concept": "A working day is a few measured lengths with gaps between them, so the page draws the example Tuesday to scale, four stints as solid ink and the unworked hours as bare paper, and sets everything else as plain notes beside that one measurement.",
+  "emotional_objective": [
+    "wry relief",
+    "trust",
+    "quiet confidence"
+  ],
+  "traits": {
+    "composition": "Desktop: split first view on a 12-column grid, name/opening line/one button top-left with empty paper beneath, a 600 px vertical 09:00-17:00 track with receipt lines on the right; later sections are margin heading plus reading column. Phone: single column with the track turned into an edge-to-edge horizontal strip.",
+    "typography": "Two system voices: Charter-led serif for the makers' sentences and headings, monospace for times, durations, total, labels, version and address. Name about 104 px, refusal paragraph 44 px, the rest near body size; no uppercase, no emphasis inside paragraphs.",
+    "colour": "One warm paper ground (#F1EEE6), blue-black ink, one muted ink, and an oxide red (#B3361B) used only as the fill of the single download button.",
+    "imagery": "One diagram only: four ink bars on a ticked line, lengths true to the receipt (1.25 px per minute on desktop, percentages of screen width on phone). It contains no text and is aria-hidden; the receipt lines are its text.",
+    "motion": "None. No transitions, animation, smooth scrolling or JavaScript.",
+    "rhythm": "Dense exact first view; two quiet reading sections; the refusal paragraph large with 160 px of paper above and below; an italic quotation; price under one 2 px rule; a quiet trailing end.",
+    "signature_moment": "The Tuesday drawn as four black lengths with the lunch gap left blank, each bar level with its receipt line, totalling 5 h 00 under a heavy rule."
+  },
+  "content_order_changes": "'A Tuesday, for example' and the five receipt lines are moved into the first view, ahead of 'How it works'. All other content follows content.json order.",
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "The opening line wraps to two lines at 1440 px, not the roughly three the specification pictures.",
+    "The primary action lands on 'Get Hobnail', which has no control of its own (a property of the fixed content and the one-button rule); on arrival the section is marked only by a 4 px ink rule at its left edge, and whether that is enough for visitors is untested.",
+    "Whether a stranger reads the four bars as a day is untested; on phone the strip has no visible hour labels and sits above its receipt lines rather than beside them.",
+    "With enlarged text on desktop, bars keep their true rail positions as long as each wrapped receipt line fits within its bar plus the blank after it (exact at 1440 px wide up to 200 % text); on narrower desktop widths at 200 % text a row still grows and later bars drift below their true position and past the end of the rail (lengths stay true, labels never overlap).",
+    "Typefaces depend on what the system provides; where Charter is absent the serif falls back and the name's width and colour change.",
+    "The lower-left of the desktop first view and the right third of later sections are intentionally empty and may read as unfinished to some viewers.",
+    "On desktop viewports shorter than about 650 px the total row falls below the first view (the track does not scale under 0.9 px per minute).",
+    "Between about 577 and 859 px wide the edge-to-edge strip is wider than the receipt lines beneath it, which stop at the 34 rem text measure, so at those widths a bar's ends no longer sit over the row extent (the strip's full bleed is a fixed decision; the button is now held to the same measure).",
+    "On a phone with text enlarged past about 140 % each receipt description drops to its own line beneath its time and duration; the reading order in the document is unchanged but the visual order of description and duration is swapped in that state."
+  ],
+  "creator": "pipeline-experiment:multi-pass",
+  "created": "2026-12-19"
+}

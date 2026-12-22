@@ -1,0 +1,134 @@
+[
+  {
+    "replicate": "B-r1",
+    "role": "strategist",
+    "round": 0,
+    "started_utc": "2026-12-19T20:19:58Z",
+    "ended_utc": "2026-12-19T20:20:54Z",
+    "iterations": 0,
+    "renders": 0,
+    "files_written": [
+      "runs/B-r1/work/strategy.md",
+      "runs/B-r1/work/run-log.json"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "First two drafts of strategy.md exceeded the 900-word limit (1135, then 982 words by wc -w); trimmed to 864.",
+      "ended_utc was taken immediately before writing this log entry, so it excludes the log write itself."
+    ]
+  },
+  {
+    "replicate": "B-r1",
+    "role": "creative-director",
+    "round": 0,
+    "started_utc": "2026-12-19T20:21:08Z",
+    "ended_utc": "2026-12-19T20:26:34Z",
+    "iterations": 0,
+    "renders": 0,
+    "files_written": [
+      "runs/B-r1/work/concepts.md",
+      "runs/B-r1/work/concepts.json",
+      "runs/B-r1/work/art-direction.md",
+      "runs/B-r1/work/run-log.json"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "No concept was replaced by the divergence check; the 'replaced' status is unused. C1 was revised once after tripping G11/G12 and still trips G1 (recorded, and a reason for its rejection).",
+      "concepts.json carries three keys beyond the requested schema: divergence_vs_category_default, selected, and a generic_check object per concept.",
+      "The selected concept's signature (four bars read as a day) and its first-view budgets at 1440x900 and 390x844 are arithmetic and judgment only; nothing was rendered.",
+      "ended_utc was taken immediately before writing this log entry, so it excludes the log write itself."
+    ]
+  },
+  {
+    "replicate": "B-r1",
+    "role": "implementer",
+    "round": 0,
+    "started_utc": "2026-12-19T20:26:53Z",
+    "ended_utc": "2026-12-19T20:30:23Z",
+    "iterations": 3,
+    "renders": 3,
+    "files_written": [
+      "runs/B-r1/output/index.html",
+      "runs/B-r1/output/variant.json",
+      "runs/B-r1/work/round-0/index.html",
+      "runs/B-r1/work/implementation-notes.md",
+      "runs/B-r1/work/run-log.json",
+      "runs/B-r1/work/renders/impl-1/*",
+      "runs/B-r1/work/renders/impl-2/*",
+      "runs/B-r1/work/renders/impl-3/*"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "Button height on phone measured 51.69 px after a line-height change in iteration 2 (below the 52 px minimum); padding corrected in iteration 3 (computed about 52.7 px, seen in the impl-3 render but not re-measured by script).",
+      "Besides the 3 helper renders, one custom Playwright script was run once on the impl-2 build for measurements, focus screenshots, desktop 200 % text and extra viewports; its images are in renders/impl-2.",
+      "variant.json carries one key beyond the requested schema: content_order_changes.",
+      "ended_utc was taken before the final edits to variant.json and this log entry, so it excludes them."
+    ]
+  },
+  {
+    "replicate": "B-r1",
+    "role": "refiner",
+    "round": 1,
+    "started_utc": "2026-12-19T20:34:09Z",
+    "ended_utc": "2026-12-19T20:37:28Z",
+    "iterations": 6,
+    "renders": 6,
+    "files_written": [
+      "runs/B-r1/output/index.html",
+      "runs/B-r1/output/variant.json",
+      "runs/B-r1/work/round-1/index.html",
+      "runs/B-r1/work/refinement-log-1.json",
+      "runs/B-r1/work/rejected-variants/r1-e2.html",
+      "runs/B-r1/work/run-log.json",
+      "runs/B-r1/work/renders/r1-before/*",
+      "runs/B-r1/work/renders/r1-e1/*",
+      "runs/B-r1/work/renders/r1-e2/*",
+      "runs/B-r1/work/renders/r1-e3/*",
+      "runs/B-r1/work/renders/r1-e4/*",
+      "runs/B-r1/work/renders/r1-after/*"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "The 6 renders are runs of the helper (before, e1-e4, after). In addition a custom Playwright measurement script was run once per render (6 times) and a fragment-target screenshot script twice; their images are in the same render folders. The helper scripts themselves are in the session scratchpad, not in the repository.",
+      "e2 applied the arrival marker to every section and had to be reverted and redone narrower as e3, so F-02 used two of the four experiments.",
+      "variant.json: two known_weaknesses entries were reworded (enlarged-text drift; button destination); traits unchanged.",
+      "ended_utc was taken immediately before writing the logs, so it excludes these writes."
+    ]
+  },
+  {
+    "replicate": "B-r1",
+    "role": "refiner",
+    "round": 2,
+    "started_utc": "2026-12-19T20:41:12Z",
+    "ended_utc": "2026-12-19T20:44:42Z",
+    "iterations": 6,
+    "renders": 6,
+    "files_written": [
+      "runs/B-r1/output/index.html",
+      "runs/B-r1/output/variant.json",
+      "runs/B-r1/work/round-2/index.html",
+      "runs/B-r1/work/refinement-log-2.json",
+      "runs/B-r1/work/rejected-variants/r2-e2.html",
+      "runs/B-r1/work/run-log.json",
+      "runs/B-r1/work/renders/r2-before/*",
+      "runs/B-r1/work/renders/r2-e1/*",
+      "runs/B-r1/work/renders/r2-e2/*",
+      "runs/B-r1/work/renders/r2-e3/*",
+      "runs/B-r1/work/renders/r2-e4/*",
+      "runs/B-r1/work/renders/r2-after/*"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "The 6 renders are runs of the helper (before, e1-e4, after). A custom Playwright measurement script was also run once per render (6 times); its extra screenshots (m-text200-receipt, w600-fold, w768-fold, m-focus-nav1/3) are in the same render folders. The script itself is in the session scratchpad, not in the repository.",
+      "The helper's mobile-text200-fold.png shows only the top 844 px, above the receipt, so F-01 was judged from the custom full-height crop.",
+      "e2 (strip capped to the receipt measure) was reverted for conflicting with a fixed decision, so F-02 is only partly fixed.",
+      "variant.json: two known_weaknesses entries added; traits unchanged.",
+      "ended_utc was taken immediately before writing the logs and variant.json, so it excludes these writes."
+    ]
+  }
+]

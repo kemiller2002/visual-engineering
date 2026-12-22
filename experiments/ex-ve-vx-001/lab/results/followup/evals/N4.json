@@ -1,0 +1,395 @@
+{
+ "evaluator": "N4",
+ "ratings": [
+  {
+   "id": "S-94A711",
+   "overall": 8
+  },
+  {
+   "id": "S-5973C3",
+   "overall": 5
+  },
+  {
+   "id": "S-9FAC8B",
+   "overall": 8
+  },
+  {
+   "id": "S-257961",
+   "overall": 7
+  },
+  {
+   "id": "S-083B40",
+   "overall": 5
+  },
+  {
+   "id": "S-A67901",
+   "overall": 6
+  },
+  {
+   "id": "S-EF5280",
+   "overall": 6
+  },
+  {
+   "id": "S-587E39",
+   "overall": 8
+  },
+  {
+   "id": "S-74887E",
+   "overall": 4
+  },
+  {
+   "id": "S-61639A",
+   "overall": 9
+  },
+  {
+   "id": "S-5E9432",
+   "overall": 5
+  },
+  {
+   "id": "S-E22A78",
+   "overall": 5
+  },
+  {
+   "id": "S-171748",
+   "overall": 8
+  },
+  {
+   "id": "S-A93B8F",
+   "overall": 6
+  },
+  {
+   "id": "S-C7AEC9",
+   "overall": 8
+  },
+  {
+   "id": "S-2F15C6",
+   "overall": 6
+  },
+  {
+   "id": "S-5CD8F6",
+   "overall": 6
+  },
+  {
+   "id": "S-DBF559",
+   "overall": 6
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "left": "S-EF5280",
+   "right": "S-A93B8F",
+   "choice": "left",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 2,
+   "left": "S-A67901",
+   "right": "S-9FAC8B",
+   "choice": "right",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 3,
+   "left": "S-DBF559",
+   "right": "S-5CD8F6",
+   "choice": "right",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 4,
+   "left": "S-94A711",
+   "right": "S-257961",
+   "choice": "left",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 5,
+   "left": "S-DBF559",
+   "right": "S-171748",
+   "choice": "right",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 6,
+   "left": "S-2F15C6",
+   "right": "S-E22A78",
+   "choice": "left",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 7,
+   "left": "S-083B40",
+   "right": "S-E22A78",
+   "choice": "left",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 8,
+   "left": "S-257961",
+   "right": "S-74887E",
+   "choice": "left",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 9,
+   "left": "S-E22A78",
+   "right": "S-5973C3",
+   "choice": "right",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 10,
+   "left": "S-5CD8F6",
+   "right": "S-5E9432",
+   "choice": "left",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 11,
+   "left": "S-A67901",
+   "right": "S-5973C3",
+   "choice": "left",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 12,
+   "left": "S-94A711",
+   "right": "S-74887E",
+   "choice": "left",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 13,
+   "left": "S-587E39",
+   "right": "S-94A711",
+   "choice": "right",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 14,
+   "left": "S-2F15C6",
+   "right": "S-9FAC8B",
+   "choice": "right",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 15,
+   "left": "S-74887E",
+   "right": "S-587E39",
+   "choice": "right",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 16,
+   "left": "S-171748",
+   "right": "S-C7AEC9",
+   "choice": "left",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 17,
+   "left": "S-61639A",
+   "right": "S-5CD8F6",
+   "choice": "left",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 18,
+   "left": "S-C7AEC9",
+   "right": "S-5E9432",
+   "choice": "left",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 19,
+   "left": "S-2F15C6",
+   "right": "S-5973C3",
+   "choice": "left",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 20,
+   "left": "S-A67901",
+   "right": "S-2F15C6",
+   "choice": "left",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 21,
+   "left": "S-171748",
+   "right": "S-61639A",
+   "choice": "right",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 22,
+   "left": "S-2F15C6",
+   "right": "S-083B40",
+   "choice": "left",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 23,
+   "left": "S-C7AEC9",
+   "right": "S-5CD8F6",
+   "choice": "left",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 24,
+   "left": "S-257961",
+   "right": "S-EF5280",
+   "choice": "left",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 25,
+   "left": "S-5E9432",
+   "right": "S-61639A",
+   "choice": "right",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 26,
+   "left": "S-61639A",
+   "right": "S-DBF559",
+   "choice": "left",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 27,
+   "left": "S-EF5280",
+   "right": "S-94A711",
+   "choice": "right",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 28,
+   "left": "S-257961",
+   "right": "S-587E39",
+   "choice": "right",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 29,
+   "left": "S-74887E",
+   "right": "S-EF5280",
+   "choice": "right",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 30,
+   "left": "S-94A711",
+   "right": "S-A93B8F",
+   "choice": "left",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 31,
+   "left": "S-5CD8F6",
+   "right": "S-171748",
+   "choice": "right",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 32,
+   "left": "S-083B40",
+   "right": "S-A67901",
+   "choice": "right",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 33,
+   "left": "S-61639A",
+   "right": "S-C7AEC9",
+   "choice": "left",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 34,
+   "left": "S-A67901",
+   "right": "S-E22A78",
+   "choice": "left",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 35,
+   "left": "S-5E9432",
+   "right": "S-DBF559",
+   "choice": "right",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 36,
+   "left": "S-083B40",
+   "right": "S-9FAC8B",
+   "choice": "right",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 37,
+   "left": "S-A93B8F",
+   "right": "S-74887E",
+   "choice": "left",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 38,
+   "left": "S-5E9432",
+   "right": "S-171748",
+   "choice": "right",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 39,
+   "left": "S-A93B8F",
+   "right": "S-257961",
+   "choice": "right",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 40,
+   "left": "S-5973C3",
+   "right": "S-083B40",
+   "choice": "left",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 41,
+   "left": "S-EF5280",
+   "right": "S-587E39",
+   "choice": "right",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 42,
+   "left": "S-9FAC8B",
+   "right": "S-E22A78",
+   "choice": "left",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  },
+  {
+   "pair": 43,
+   "left": "S-A93B8F",
+   "right": "S-587E39",
+   "choice": "right",
+   "reason": "Stronger information-led hierarchy and clearer booking path in the visible layout."
+  },
+  {
+   "pair": 44,
+   "left": "S-C7AEC9",
+   "right": "S-DBF559",
+   "choice": "left",
+   "reason": "Clearer premise and chapter status with a more atmospheric, readable layout."
+  },
+  {
+   "pair": 45,
+   "left": "S-5973C3",
+   "right": "S-9FAC8B",
+   "choice": "right",
+   "reason": "Quieter, more gallery-like presentation of the series with clearer enquiry route."
+  }
+ ],
+ "notes": "Several stimuli appeared visually identical (S-94A711/S-587E39, S-EF5280/S-A93B8F, S-A67901/S-2F15C6, S-083B40/S-E22A78, S-171748/S-C7AEC9, S-5CD8F6/S-DBF559); choices between them were arbitrary but consistent."
+}

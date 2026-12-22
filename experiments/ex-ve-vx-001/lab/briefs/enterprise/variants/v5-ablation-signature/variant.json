@@ -1,0 +1,33 @@
+{
+  "brief": "enterprise",
+  "variant": "v5-ablation-signature",
+  "level": "ablation",
+  "concept": "The kept record (v3-concept-a) without its signature set-piece.",
+  "emotional_objective": [
+    "confidence",
+    "trust",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "A ruled sheet with a persistent left margin column. Each section is a numbered entry: the margin carries the entry number, the side-head and marginal notes; the wide column carries the content. Services are ledger rows, proof points a stepped trio divided by vertical rules, the method a ruled track with tick marks, booking an inverted ink block that bleeds past the sheet margins.",
+    "typography": "Serif text face (Charter-class stack) at regular weight for display and body, italic side-heads, with a monospaced face for all record metadata (entry numbers, navigation, labels, call to action). No bold display type.",
+    "colour": "Paper (#f3efe4), ink (#1b1a17), a muted warm grey for notes and one oxide-red accent (#9b3a16) reserved for numbering, the kept record and the diagram record line.",
+    "imagery": "Shared SVG set (brand mark, four service glyphs, decay diagram) drawn in ink hairlines with oxide accents; diagram labels set in uppercase mono; diagram framed as a plate.",
+    "motion": "None beyond short colour/underline transitions on links and the call-to-action arrow; all removed under prefers-reduced-motion.",
+    "rhythm": "Even, ruled, entry-by-entry; one large typographic moment in the hero, one in the insight title, one in the booking block.",
+    "signature_moment": "Removed."
+  },
+  "order_changes": "As v3-concept-a.",
+  "ablation_of": "v3-concept-a",
+  "ablated_ingredient": "signature_moment",
+  "ablation_detail": "The erosion set-piece element (div.erosion) and its CSS block are removed. No other markup or CSS differs from v3-concept-a. Consequence: the hero section is shorter by the height of the set-piece and its row gap, and the two diagram-label strings now appear once (in the insight diagram) instead of twice.",
+  "known_weaknesses": [
+    "System font stacks only: the rendered face depends on the capture machine (Inter, Bitstream Charter and JetBrains Mono resolved in the creator environment); other machines will substitute.",
+    "The insight teaser has no onward link (no essay page exists in a single-file stimulus), so the \"read the essay\" task ends at the teaser.",
+    "The booking action ends at a mailto link and a telephone link; there is no form.",
+    "Removing the set-piece also removes page height and the only visual explanation of the headline above the fold, so \"signature\" and \"hero density\" are confounded.",
+    "Other weaknesses as v3-concept-a (margin notes quiet, small glyphs, call to action far right)."
+  ],
+  "creator": "team I (lab creator, enterprise brief)",
+  "created": "2026-12-19"
+}

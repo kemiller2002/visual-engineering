@@ -1,0 +1,138 @@
+{
+  "schema": "praxis.inbox-claim/1",
+  "claimId": "INPUT-8d5ca6b9c57fb5aa",
+  "state": "completed",
+  "source": {
+    "path": ".praxis/inbox/documents/2026-12-19-engineering-visual-excellence.md",
+    "fileName": "2026-12-19-engineering-visual-excellence.md",
+    "sha256": "27a9f6327feedb4210cbb88cd7b3e1ddaabbc28210764147ede400461d152aa0",
+    "size": 14905
+  },
+  "claimedAt": "2026-12-19T19:55:53.570Z",
+  "claimant": {
+    "kind": "agent",
+    "id": "anthropic/claude-code",
+    "provider": "anthropic",
+    "model": "unknown",
+    "runtime": "claude-code"
+  },
+  "executionId": null,
+  "derivations": [
+    {
+      "kind": "reference",
+      "targetKind": "path",
+      "target": "content/projects/visual-excellence/research-execution-package/RP-VE-VX-2026-0001--engineering-visual-excellence.md",
+      "summary": "Research execution package for the first run; acceptance test not met",
+      "locator": null,
+      "recordedAt": "2026-12-19T22:13:06.873Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T195557715Z-30dcaf6e"
+    },
+    {
+      "kind": "decision",
+      "targetKind": "path",
+      "target": "content/projects/visual-excellence/decision-record/DF-VE-VX-2026-0001--responses-to-red-team-and-experiment-results.md",
+      "summary": "Decisions after red team and experiments; requirements re-tiered",
+      "locator": null,
+      "recordedAt": "2026-12-19T22:13:07.168Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T195557715Z-30dcaf6e"
+    },
+    {
+      "kind": "evidence",
+      "targetKind": "path",
+      "target": "content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0F02--lab-blind-evaluation-results.md",
+      "summary": "Blind AI evaluation and gate results for 18 lab stimuli",
+      "locator": null,
+      "recordedAt": "2026-12-19T22:13:07.483Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T195557715Z-30dcaf6e"
+    },
+    {
+      "kind": "evidence",
+      "targetKind": "path",
+      "target": "content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0505--pipeline-versus-single-pass-results.md",
+      "summary": "Pipeline versus single pass results; pipeline lost",
+      "locator": null,
+      "recordedAt": "2026-12-19T22:13:07.782Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T195557715Z-30dcaf6e"
+    },
+    {
+      "kind": "evidence",
+      "targetKind": "path",
+      "target": "content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0B01--corpus-pilot-capture-and-feature-analysis.md",
+      "summary": "Corpus pilot, 49 sites, no feature separation",
+      "locator": null,
+      "recordedAt": "2026-12-19T22:13:08.082Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T195557715Z-30dcaf6e"
+    },
+    {
+      "kind": "requirement",
+      "targetKind": "path",
+      "target": "content/projects/visual-excellence/requirements/RR-VE-VX-2026-0C02--proposed-forma-and-forma-studio-requirements.md",
+      "summary": "28 proposed Forma requirements, re-tiered, not filed",
+      "locator": null,
+      "recordedAt": "2026-12-19T22:13:08.405Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T195557715Z-30dcaf6e"
+    },
+    {
+      "kind": "risk",
+      "targetKind": "path",
+      "target": "content/projects/visual-excellence/research-report/RR-VE-VX-2026-0601--adversarial-red-team-review.md",
+      "summary": "Adversarial red-team review of all claims",
+      "locator": null,
+      "recordedAt": "2026-12-19T22:13:08.716Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261219T195557715Z-30dcaf6e"
+    }
+  ],
+  "noDerivationReason": null,
+  "closedAt": "2026-12-19T22:41:03.626Z",
+  "releaseReason": null,
+  "rejectionReason": null
+}

@@ -1,0 +1,348 @@
+{
+ "rating_order": [
+  {
+   "id": "S-0455D0",
+   "brief": "enterprise"
+  },
+  {
+   "id": "S-287CC7",
+   "brief": "photography"
+  },
+  {
+   "id": "S-7163EB",
+   "brief": "photography"
+  },
+  {
+   "id": "S-9A0F35",
+   "brief": "occult"
+  },
+  {
+   "id": "S-362AD7",
+   "brief": "enterprise"
+  },
+  {
+   "id": "S-88BD66",
+   "brief": "enterprise"
+  },
+  {
+   "id": "S-D0DE93",
+   "brief": "occult"
+  },
+  {
+   "id": "S-8FDFB6",
+   "brief": "photography"
+  },
+  {
+   "id": "S-80095A",
+   "brief": "occult"
+  },
+  {
+   "id": "S-C13315",
+   "brief": "enterprise"
+  },
+  {
+   "id": "S-1B3712",
+   "brief": "occult"
+  },
+  {
+   "id": "S-2CE385",
+   "brief": "occult"
+  },
+  {
+   "id": "S-20D186",
+   "brief": "photography"
+  },
+  {
+   "id": "S-5D5EC7",
+   "brief": "photography"
+  },
+  {
+   "id": "S-06924B",
+   "brief": "occult"
+  },
+  {
+   "id": "S-31C148",
+   "brief": "enterprise"
+  },
+  {
+   "id": "S-28A8A9",
+   "brief": "enterprise"
+  },
+  {
+   "id": "S-CA7DF0",
+   "brief": "photography"
+  }
+ ],
+ "pairs": [
+  {
+   "pair": 1,
+   "brief": "photography",
+   "left": "S-7163EB",
+   "right": "S-8FDFB6"
+  },
+  {
+   "pair": 2,
+   "brief": "enterprise",
+   "left": "S-362AD7",
+   "right": "S-88BD66"
+  },
+  {
+   "pair": 3,
+   "brief": "enterprise",
+   "left": "S-28A8A9",
+   "right": "S-362AD7"
+  },
+  {
+   "pair": 4,
+   "brief": "occult",
+   "left": "S-06924B",
+   "right": "S-D0DE93"
+  },
+  {
+   "pair": 5,
+   "brief": "occult",
+   "left": "S-9A0F35",
+   "right": "S-1B3712"
+  },
+  {
+   "pair": 6,
+   "brief": "photography",
+   "left": "S-5D5EC7",
+   "right": "S-20D186"
+  },
+  {
+   "pair": 7,
+   "brief": "photography",
+   "left": "S-287CC7",
+   "right": "S-CA7DF0"
+  },
+  {
+   "pair": 8,
+   "brief": "photography",
+   "left": "S-20D186",
+   "right": "S-CA7DF0"
+  },
+  {
+   "pair": 9,
+   "brief": "occult",
+   "left": "S-1B3712",
+   "right": "S-06924B"
+  },
+  {
+   "pair": 10,
+   "brief": "enterprise",
+   "left": "S-0455D0",
+   "right": "S-28A8A9"
+  },
+  {
+   "pair": 11,
+   "brief": "enterprise",
+   "left": "S-C13315",
+   "right": "S-28A8A9"
+  },
+  {
+   "pair": 12,
+   "brief": "photography",
+   "left": "S-287CC7",
+   "right": "S-20D186"
+  },
+  {
+   "pair": 13,
+   "brief": "occult",
+   "left": "S-80095A",
+   "right": "S-2CE385"
+  },
+  {
+   "pair": 14,
+   "brief": "enterprise",
+   "left": "S-C13315",
+   "right": "S-0455D0"
+  },
+  {
+   "pair": 15,
+   "brief": "occult",
+   "left": "S-D0DE93",
+   "right": "S-80095A"
+  },
+  {
+   "pair": 16,
+   "brief": "photography",
+   "left": "S-287CC7",
+   "right": "S-7163EB"
+  },
+  {
+   "pair": 17,
+   "brief": "enterprise",
+   "left": "S-0455D0",
+   "right": "S-31C148"
+  },
+  {
+   "pair": 18,
+   "brief": "occult",
+   "left": "S-80095A",
+   "right": "S-9A0F35"
+  },
+  {
+   "pair": 19,
+   "brief": "enterprise",
+   "left": "S-C13315",
+   "right": "S-88BD66"
+  },
+  {
+   "pair": 20,
+   "brief": "occult",
+   "left": "S-2CE385",
+   "right": "S-06924B"
+  },
+  {
+   "pair": 21,
+   "brief": "photography",
+   "left": "S-CA7DF0",
+   "right": "S-8FDFB6"
+  },
+  {
+   "pair": 22,
+   "brief": "photography",
+   "left": "S-20D186",
+   "right": "S-7163EB"
+  },
+  {
+   "pair": 23,
+   "brief": "enterprise",
+   "left": "S-88BD66",
+   "right": "S-0455D0"
+  },
+  {
+   "pair": 24,
+   "brief": "occult",
+   "left": "S-D0DE93",
+   "right": "S-2CE385"
+  },
+  {
+   "pair": 25,
+   "brief": "photography",
+   "left": "S-287CC7",
+   "right": "S-5D5EC7"
+  },
+  {
+   "pair": 26,
+   "brief": "enterprise",
+   "left": "S-28A8A9",
+   "right": "S-88BD66"
+  },
+  {
+   "pair": 27,
+   "brief": "photography",
+   "left": "S-5D5EC7",
+   "right": "S-7163EB"
+  },
+  {
+   "pair": 28,
+   "brief": "photography",
+   "left": "S-7163EB",
+   "right": "S-CA7DF0"
+  },
+  {
+   "pair": 29,
+   "brief": "enterprise",
+   "left": "S-31C148",
+   "right": "S-362AD7"
+  },
+  {
+   "pair": 30,
+   "brief": "occult",
+   "left": "S-2CE385",
+   "right": "S-9A0F35"
+  },
+  {
+   "pair": 31,
+   "brief": "occult",
+   "left": "S-80095A",
+   "right": "S-1B3712"
+  },
+  {
+   "pair": 32,
+   "brief": "photography",
+   "left": "S-8FDFB6",
+   "right": "S-20D186"
+  },
+  {
+   "pair": 33,
+   "brief": "occult",
+   "left": "S-06924B",
+   "right": "S-9A0F35"
+  },
+  {
+   "pair": 34,
+   "brief": "occult",
+   "left": "S-80095A",
+   "right": "S-06924B"
+  },
+  {
+   "pair": 35,
+   "brief": "enterprise",
+   "left": "S-88BD66",
+   "right": "S-31C148"
+  },
+  {
+   "pair": 36,
+   "brief": "occult",
+   "left": "S-1B3712",
+   "right": "S-2CE385"
+  },
+  {
+   "pair": 37,
+   "brief": "enterprise",
+   "left": "S-362AD7",
+   "right": "S-C13315"
+  },
+  {
+   "pair": 38,
+   "brief": "photography",
+   "left": "S-5D5EC7",
+   "right": "S-8FDFB6"
+  },
+  {
+   "pair": 39,
+   "brief": "enterprise",
+   "left": "S-C13315",
+   "right": "S-31C148"
+  },
+  {
+   "pair": 40,
+   "brief": "enterprise",
+   "left": "S-31C148",
+   "right": "S-28A8A9"
+  },
+  {
+   "pair": 41,
+   "brief": "enterprise",
+   "left": "S-0455D0",
+   "right": "S-362AD7"
+  },
+  {
+   "pair": 42,
+   "brief": "occult",
+   "left": "S-D0DE93",
+   "right": "S-9A0F35"
+  },
+  {
+   "pair": 43,
+   "brief": "occult",
+   "left": "S-D0DE93",
+   "right": "S-1B3712"
+  },
+  {
+   "pair": 44,
+   "brief": "photography",
+   "left": "S-CA7DF0",
+   "right": "S-5D5EC7"
+  },
+  {
+   "pair": 45,
+   "brief": "photography",
+   "left": "S-287CC7",
+   "right": "S-8FDFB6"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "stimulus_id": "Q-36BD2D",
+    "role": "visual-critic",
+    "round": 1,
+    "started_utc": "2026-12-19T20:33:48Z",
+    "ended_utc": "2026-12-19T20:37:13Z",
+    "iterations": 4,
+    "renders": 4,
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "mobile-full.png as displayed to me was downscaled, and I first misread the receipt as having a right margin at 390 px; resolved by measurement (blocks end at x=390)."
+    ]
+  }
+]

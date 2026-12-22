@@ -4,7 +4,7 @@
   "repository": "visual-engineering",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-09-21T14:51:43.813Z",
-  "updatedAt": "2026-11-26T00:29:13Z",
+  "updatedAt": "2026-12-22T18:06:30.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -969,6 +969,82 @@
         }
       },
       "completedAt": "2026-11-26T00:29:13Z"
+    },
+    {
+      "id": "WI-0024",
+      "type": "research",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "content/projects/visual-excellence/research-execution-package/RP-VE-VX-2026-0001--engineering-visual-excellence.md"
+        }
+      ],
+      "updatedAt": "2026-12-19T22:41:12.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261219T195557715Z-30dcaf6e"
+      ],
+      "latestCheckpoint": {
+        "id": "b226f3a7a981a0c50dd1ba17",
+        "recordedAt": "2026-12-19T22:41:02.000Z",
+        "executionId": "EXE-20261219T195557715Z-30dcaf6e",
+        "repository": "visual-engineering",
+        "branch": "claude/gallant-curie-esxesu",
+        "commit": "24824a81af89703e4e1f84ff91869e3b4cbe1c78",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/gallant-curie-esxesu",
+        "remoteCommit": "24824a81af89703e4e1f84ff91869e3b4cbe1c78",
+        "summary": "Evidence base, corpus pilot, lab and pipeline experiments, gates, red team, decisions, journal and research execution package committed and pushed. Acceptance test not met: AI-only preference, gate degradation on concept pages, pipeline lost to single pass.",
+        "nextAction": "Owner decision on human forced-choice study (protocol 0D03); meanwhile run effort-matched baselines and evaluator noise-floor experiments from the package's Recommended Next Research.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-19T22:41:12.000Z",
+      "conclusion": "inconclusive"
+    },
+    {
+      "id": "WI-0025",
+      "type": "research",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0F04--follow-up-results-matched-baselines-noise-floor-rubric-swap.md"
+        }
+      ],
+      "updatedAt": "2026-12-22T18:06:30.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261222T175355456Z-173d8dc9"
+      ],
+      "latestCheckpoint": {
+        "id": "03d811a6619f616fdaa239ce",
+        "recordedAt": "2026-12-22T18:06:29.000Z",
+        "executionId": "EXE-20261222T175355456Z-173d8dc9",
+        "repository": "visual-engineering",
+        "branch": "claude/gallant-curie-esxesu",
+        "commit": "d04c43a48be58f0f5a6a1d6caf0d4339d3fcdb6e",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/gallant-curie-esxesu",
+        "remoteCommit": "d04c43a48be58f0f5a6a1d6caf0d4339d3fcdb6e",
+        "summary": "Pre-registered follow-up run: effort-matched conventional pages, rubric swap and duplicate noise floor. Effort and rubric explain most of the earlier preference for concept-led pages; noise-floor method defeated by file hashing.",
+        "nextAction": "Owner decision on a human forced-choice study comparing concept-led with effort-matched conventional pages, asked both ways.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-22T18:06:30.000Z",
+      "conclusion": "inconclusive"
     }
   ]
 }

@@ -1,0 +1,100 @@
+{
+  "replicate": "B-r1",
+  "round": 1,
+  "findings": [
+    {
+      "finding_id": "F-01",
+      "classification": "defect",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Reproduced by measurement: at 1440x900 with 200 % text the bars sat 15 / 156.25 / 407.03 / 594.53 px below the rail top (true: 15 / 156.25 / 337.5 / 525) and the last bar ended 50.78 px past the rail; at 1366x768 default text the third bar was 1.6 px low. The critic's literal proposal (absolute positions or fixed row heights with visible overflow) was not used: my arithmetic on the baseline text heights showed it would overlap labels at 1366x768 and at 900-1100 px with 200 % text (e.g. a 201.6 px label in a 126.75 px row followed by a 19.5 px blank), which the specification forbids ('labels never overlap'). A variant that keeps the specified grow-and-push fallback was used instead.",
+      "experiments": [
+        {
+          "id": "e1",
+          "change": "Desktop track CSS only: each stint row's min-height is now its duration plus the blank after it (113u, 145u, 150u, 60u) with no top margin on rows 2-4, and 0.5rem bottom padding inside that box; the total row's top margin becomes 16px. Bars keep their own fixed heights. A wrapped label now uses the blank beneath its bar before the row grows.",
+          "render_before": "runs/B-r1/work/renders/r1-before",
+          "render_after": "runs/B-r1/work/renders/r1-e1",
+          "verification": "Playwright bounding boxes of .rail and .receipt .bar. 1440x900 at 100 %, 150 % and 200 % text: tops 15 / 156.25 / 337.5 / 525, heights 125 / 31.25 / 162.5 / 56.25, last bar ends 18.75 px above rail end (before, at 200 %: 407.03 and 594.53, 50.78 px past the rail; at 150 %: 345.25 and 532.75). 1366x768 at 100 %: third bar 263.23 (true 263.25; before 264.86). Label-to-label gaps stay >= 16 px in every case measured (1440, 1366, 1100, 900 wide at 200 %). Default-size desktop-fold, desktop-full and all mobile renders are pixel-identical to r1-before. Self-check all_pass. Not fixed: 1366x768 at 200 % still drifts (fourth bar 487.41 vs true 409.5, 63 px past the rail; before 563.98, 140 px past); at 900 and 1100 px wide with 200 % text the drift is large as before (third bar about 547-548 px vs true 243 / 281), slightly less than before.",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    },
+    {
+      "finding_id": "F-02",
+      "classification": "risk",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Reproduced: after activating the button the target's top is at viewport y=368.5 (1440x900) and y=245.1 (390x844), with no marking. Mitigated with a copy-free ink marker. The critic's first suggested marker uses the accent colour and the second draws a box round the section; both conflict with fixed decisions (accent on the button only; no box), so an ink rule in the left margin was used. Whether it actually shortens orientation needs human participants.",
+      "experiments": [
+        {
+          "id": "e2",
+          "change": "Added `.part:target::after`: a 4 px ink vertical rule 10 px left of the content edge, the height of whichever section is the current fragment target.",
+          "render_before": "runs/B-r1/work/renders/r1-before/d-after-cta.png",
+          "render_after": "runs/B-r1/work/renders/r1-e2/d-after-cta.png, m-after-cta.png, d-target-price.png, d-target-wont.png",
+          "verification": "Screenshots after clicking the button at both viewports: Get Hobnail is distinguishable without reading. But screenshots of #wont and #price as targets showed the same rule beside the refusal paragraph (a fixed decision says it gets no treatment other than size and space) and joined to the Price rule as a corner bracket.",
+          "result": "broke something else",
+          "kept": false,
+          "rejected_variant_file": "runs/B-r1/work/rejected-variants/r1-e2.html"
+        },
+        {
+          "id": "e3",
+          "change": "Same marker restricted to `#download:target::after` only.",
+          "render_before": "runs/B-r1/work/renders/r1-before/d-after-cta.png",
+          "render_after": "runs/B-r1/work/renders/r1-e3/d-after-cta.png, m-after-cta.png, d-target-wont.png",
+          "verification": "After-click screenshots byte-identical to e2's (marker present at x=110-114 desktop, x=6-10 phone, full height of the section); #wont as target shows no marker; the six standard renders are byte-identical to e1. No accent colour, no text, no motion, no box. Scroll position is unchanged (the section still lands at y=368.5 / 245.1 because the page is at its maximum scroll).",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    },
+    {
+      "finding_id": "F-03",
+      "classification": "risk",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Reproduced at 768x900: receipt rows 736 px wide, description-to-duration gaps 394.8-557.9 px, while the prose column ends at x=560. Cheap to mitigate and it applies the page's own 34rem measure.",
+      "experiments": [
+        {
+          "id": "e4",
+          "change": "`.receipt { max-width: 34rem }` in the narrow layout, reset to `none` in the >= 860 px layout. The strip and the button stay full width.",
+          "render_before": "runs/B-r1/work/renders/r1-before/w768-fold.png",
+          "render_after": "runs/B-r1/work/renders/r1-e4/w768-fold.png",
+          "verification": "At 768 px the gaps fall to 202.8-365.9 px (largest 557.9 -> 365.9) and the receipt's right edge is 560, equal to the paragraph column's. Renders at 390 px (default and 200 % text) and all desktop renders are byte-identical to e3. Self-check all_pass.",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    },
+    {
+      "finding_id": "F-04",
+      "classification": "preference",
+      "reproduced": true,
+      "decision": "reject",
+      "decision_reason": "Preference, and the specification states the Price rule runs across columns 1-11 (art-direction 2.3, item 6). The rule ends where the refusal paragraph and quotation column end (x=1218), which reads as deliberate. Not tried.",
+      "experiments": []
+    }
+  ],
+  "unprompted_changes": [],
+  "drift_check": "Compared r1-before with r1-after for all six standard renders (desktop fold/full, mobile fold/full, reduced motion, mobile 200 % text): every pair is byte-identical, and I looked at the desktop and mobile folds after e1. The signature moment, the single accent, the refusal paragraph and the Price block are untouched at default settings. The kept changes show only in three states: enlarged text on desktop (bars now stay on scale at 1440 px), after following the button (one ink rule beside Get Hobnail), and at 544-859 px wide (receipt capped to the text measure). The page has not become more ordinary. One reservation: the arrival rule is a second ink mark of bar-like character on a page whose rule is 'one drawing'; it is 4 px wide, state-dependent and contains no data, and I judged it a rule and not a graphic, but a second critic may disagree.",
+  "counts": {
+    "findings": 4,
+    "accepted": 3,
+    "rejected": 1,
+    "deferred": 0,
+    "not_reproduced": 0,
+    "experiments": 4,
+    "kept": 3,
+    "reverted": 1
+  },
+  "remaining_known_issues": [
+    "F-01 is fixed at 1440 px wide up to 200 % text but not everywhere: at 1366x768 with 200 % text the fourth bar is about 78 px low and ends 63 px past the rail, and at 860-1100 px wide with 200 % text rows still grow far beyond their bars. Labels never overlap. This residue is the degradation art-direction 2.5 allows.",
+    "After following the button the Get Hobnail section still lands part-way down the viewport (y=368.5 desktop, 245.1 phone) because the page cannot scroll further; only its marking changed. The section has no control (fixed content).",
+    "'The makers', the other target near the page end, gets no arrival marker.",
+    "Whether the arrival marker and the narrower receipt help real visitors is untested.",
+    "The marker was not checked in forced-colours mode; none of the round's changes were checked in browsers other than Chromium."
+  ]
+}

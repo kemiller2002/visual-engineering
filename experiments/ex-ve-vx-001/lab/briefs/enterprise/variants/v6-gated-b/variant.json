@@ -1,0 +1,46 @@
+{
+  "brief": "enterprise",
+  "variant": "v6-gated-b",
+  "level": "ambitious",
+  "concept": "Core sample: knowledge consolidates like sediment, so the page is a single vertical section through strata, loose marks at the surface settling into continuous layers and ending on bedrock where the visitor books.",
+  "emotional_objective": [
+    "confidence",
+    "trust",
+    "intellectual engagement"
+  ],
+  "traits": {
+    "composition": "A fixed dark rail on the left (brand, vertical navigation, secondary booking link, depth gauge) beside full-bleed horizontal bands of unequal tone, joined by irregular generated seams. Content is left-aligned inside each band; services are thick-ruled rows, proof points are full-width rows with very large figures, method steps descend as a staircase, booking fills the darkest band.",
+    "typography": "Heavy grotesque sans (Inter Display / system sans, weight 750-800) with tight negative tracking at very large sizes; monospace only for small labels. No serif.",
+    "colour": "Six mineral tones read top to bottom: chalk, sand, clay red, moss, slate, bedrock black; ochre as the single highlight on dark bands.",
+    "imagery": "Shared SVG set recoloured per band, plus generated strata: seam paths between bands and a hero field of fifteen lines that change from short broken dashes to thick continuous strokes.",
+    "motion": "CSS only. The loose dashes in the hero field drift very slowly (70 s+ per cycle); the rail gauge marker tracks page scroll through a CSS scroll timeline where supported. Both are removed under prefers-reduced-motion; neither hides content.",
+    "rhythm": "Large, slow, band-by-band; each band has one dominant typographic element and changes tone.",
+    "signature_moment": "The hero consolidation field: loose broken marks under the headline settling into dense continuous strata that become the first seam, continued by the seams and the darkening bands down to the booking block."
+  },
+  "order_changes": "None. The footer note sits inside the final (bedrock) band rather than in a separate strip; on wide viewports the navigation is a vertical list in the rail.",
+  "asset_treatment": "Same SVG markup; recoloured per band. Strata seams and the consolidation field are additional decorative SVG (aria-hidden).",
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "System font stacks only: the rendered face depends on the capture machine (Inter, Bitstream Charter and JetBrains Mono resolved in the creator environment); other machines will substitute.",
+    "The insight teaser has no onward link (no essay page exists in a single-file stimulus), so the \"read the essay\" task ends at the teaser.",
+    "The booking action ends at a mailto link and a telephone link; there is no form.",
+    "In full-page (stitched) screenshots the fixed rail is drawn once at the top; a body background keeps the dark strip and ticks continuous, but the navigation appears only in the first viewport of such captures.",
+    "The scroll-linked gauge marker needs CSS scroll-timeline support; elsewhere the gauge is a static ruler.",
+    "The geological metaphor is stated visually only; a visitor may read the bands simply as colour blocks.",
+    "Clay band text contrast is 5.9:1 (passes AA, below the other bands).",
+    "At 390 px the headline breaks unevenly (\"knowledge\" alone on a line) and the rail becomes an ordinary dark header, so the composition idea is weaker on small screens.",
+    "Below 1280 px viewport width the method staircase is replaced by a plain two-column (or single-column) grid.",
+    "Very heavy display type with tight tracking may read as loud for a brief whose stated register is restrained."
+  ],
+  "creator": "team I (lab creator, enterprise brief)",
+  "created": "2026-12-19",
+  "derived_from": "v4-concept-b",
+  "repairs": [
+    "semantics: moved <footer class=\"bed\"> (markup and text unchanged) out of main > section#book to be a direct child of <body> immediately after </main>, so it is exposed as the contentinfo landmark.",
+    "semantics (visual compensation): added background:var(--bed) to the .bed rule, because the footer no longer sits on the .b-book band background.",
+    "motion-safety: .st-loose animation changed from 'drift calc(70s + var(--i)*9s) linear infinite' to 'drift 4.5s linear 1 forwards'.",
+    "motion-safety: @keyframes drift end value changed from stroke-dashoffset:-1200 to calc(-5400px/(70 + var(--i)*9)), i.e. each line travels at its original speed for 4.5 s and then holds; the first 4.5 s are frame-for-frame the original motion, after which the hero field is still.",
+    "No pause control was added (it would add a visible element to the first view). Consequence: the 'drift very slowly (70 s+ per cycle)' motion trait is now a 4.5 s settle, not continuous ambient motion."
+  ]
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Feature probe</title>
+<style>
+body{margin:0;font:16px/1.4 system-ui,sans-serif}
+.fx{position:relative;margin:8px;border:1px solid #999}
+/* container size query */
+#cq{container-type:inline-size;width:400px}
+#cq-child{width:10px;height:10px}
+@container (min-width:300px){#cq-child{width:77px}}
+/* container style query */
+#sq{--probe:on}
+#sq-child{width:10px;height:10px}
+@container style(--probe:on){#sq-child{width:66px}}
+/* subgrid */
+#sg{display:grid;grid-template-columns:50px 120px 70px;width:240px}
+#sg-inner{grid-column:1 / -1;display:grid;grid-template-columns:subgrid}
+#sg-inner>div{height:10px}
+/* scroll-driven: scroll() */
+#sd-scroller{height:100px;width:200px;overflow:auto}
+#sd-content{height:500px}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+#sd-target{position:sticky;top:0;height:20px;background:#06c;animation:fade linear both;animation-timeline:scroll(nearest block)}
+/* scroll-driven: view() */
+#vt-scroller{height:100px;width:200px;overflow:auto}
+#vt-spacer{height:300px}
+#vt-target{height:40px;background:#c60;animation:fade linear both;animation-timeline:view();animation-range:entry 0% cover 50%}
+#vt-tail{height:300px}
+/* @starting-style */
+.ss{opacity:1;transition:opacity 2s linear;width:20px;height:20px;background:#090}
+@starting-style{.ss{opacity:0}}
+/* discrete transition */
+#disc{display:block;opacity:1;transition:opacity 1s linear,display 1s allow-discrete;width:20px;height:20px;background:#909}
+#disc.off{display:none;opacity:0}
+/* text-wrap */
+.tw{width:300px;font:20px/1.2 serif;margin:0}
+#tw-balance{text-wrap:balance}
+/* anchor positioning */
+#ap-anchor{anchor-name:--probe-anchor;position:absolute;left:40px;top:30px;width:80px;height:20px;background:#ccc}
+#ap-target{position:absolute;position-anchor:--probe-anchor;top:anchor(bottom);left:anchor(left);width:30px;height:10px;background:#c00}
+#ap{height:90px}
+/* view transition name for same-document probe */
+#vtn{view-transition-name:probe-box;width:20px;height:20px;background:#333}
+</style>
+</head>
+<body>
+<div class="fx" id="cq"><div id="cq-child"></div></div>
+<div class="fx" id="sq"><div id="sq-child"></div></div>
+<div class="fx" id="sg"><div id="sg-inner"><div id="sg-a"></div><div id="sg-b"></div><div id="sg-c"></div></div></div>
+<div class="fx" id="sd-scroller"><div id="sd-content"><div id="sd-target"></div></div></div>
+<div class="fx" id="vt-scroller"><div id="vt-spacer"></div><div id="vt-target"></div><div id="vt-tail"></div></div>
+<div class="fx" id="ss-host"></div>
+<div class="fx"><div id="disc"></div></div>
+<h3 class="tw" id="tw-plain">An original heading that wraps across two lines in this box</h3>
+<h3 class="tw" id="tw-balance">An original heading that wraps across two lines in this box</h3>
+<div class="fx" id="ap"><div id="ap-anchor"></div><div id="ap-target"></div></div>
+<div id="vtn"></div>
+<svg id="smil" width="100" height="20"><rect id="smil-rect" x="0" y="0" width="10" height="10"><animate attributeName="x" from="0" to="80" dur="0.4s" fill="freeze"/></rect></svg>
+<canvas id="c2d" width="16" height="16"></canvas>
+</body>
+</html>

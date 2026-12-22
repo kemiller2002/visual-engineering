@@ -1,0 +1,41 @@
+{
+  "brief": "photography",
+  "variant": "v4-concept-b",
+  "level": "ambitious",
+  "concept": "The site is one long exposure: a dark room in which ten years of work develop out of black, each series measured by the time it took.",
+  "emotional_objective": [
+    "stillness",
+    "patience",
+    "attentiveness",
+    "quiet gravity"
+  ],
+  "traits": {
+    "composition": "Full-bleed, edge-to-edge, no container. Hero: six tall vertical slits (one slice of each photograph) form a wordless index that opens like an aperture on hover/focus; the name runs the full width beneath, rising out of the dark base of the slits. Then one full-bleed scene per series, each fading into black at its foot, with the years as monumental numerals alternating right/left across the fade, a 2014-2024 ruler marking the span, and title/caption below. Ends on a full-bleed amber enquiry slab.",
+    "typography": "Heavy grotesque (system sans 750-800) at monumental sizes with tight negative tracking for the name, years, titles and statement lead; small tracked labels; captions in serif italic as the one soft counter-voice.",
+    "colour": "Near-black #0b0c0d, warm white #ece9e2, muted #aaa79f, one accent: sodium/safelight amber #f0b24a (CTA, ruler spans, label ticks, focus rings, the closing slab).",
+    "imagery": "Same six SVG sources. Slits show the central vertical slice of each (preserveAspectRatio slice); chapter scenes are full-bleed wide crops by the same mechanism; every image has a bottom scrim to black.",
+    "motion": "Slits widen with a 0.7s flex-grow transition on hover/focus; colour transitions on links. Under reduced motion transitions are removed and slits do not change width.",
+    "rhythm": "One series per screen; long dark pauses between scenes; large jumps in scale (15vw numerals against 0.875rem labels).",
+    "signature_moment": "The aperture index: six slits of the six series that open on approach, with the name developing out of their dark base."
+  },
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Very long page (about 9,600px at 1440 wide): slower to scan for a specific series than the grids, although the slit index and sticky nav mitigate this.",
+    "Monumental sizes are viewport-relative (vw), so the name, year numerals and series titles do not grow with user text-size settings; body text does.",
+    "The hero adds a second nav landmark ('Series index') linking to the six series anchors; other variants have no per-series links, so navigation affordances are not perfectly constant across variants.",
+    "Slits crop each picture to its central slice; Quiet Machinery and Snow Fences lose their subject in the slit until opened.",
+    "Vertical series labels in the slits are small (0.78rem) and rotated; readable but slower to read.",
+    "Year numerals overlap the lower fade of each scene; contrast was estimated from the scrim opacity (worst case about 10:1 over the lightest image) rather than measured per pixel.",
+    "The ruler is wordless (aria-hidden); its meaning (position in 2014-2024) must be inferred.",
+    "Sticky header is dropped below 40rem.",
+    "Photographs are generative inline SVG, not photographs; they read as illustration at large sizes (flat silhouettes, visible feTurbulence grain). Same sources in every variant.",
+    "System font stacks only; in the lab renderer the serif stack resolved to a Times-like face (Liberation Serif) and the sans stack to Inter, so typeface character is renderer-dependent.",
+    "Series have no detail view (single-file contract); 'find a series' ends at an in-page anchor."
+  ],
+  "creator": "Team I (lab creator, AI: Anthropic Claude subagent)",
+  "created": "2026-12-19",
+  "order_changes": "none",
+  "image_treatment": "slice crops via preserveAspectRatio (slits: central vertical slice; scenes: full-bleed wide crop) with bottom scrim to page black",
+  "concept_reasoning": "Where concept A answers 'stillness' with measurement and paper, concept B answers 'made slowly' with duration and darkness: long exposures, winter dusk, the darkroom. Time becomes the organising dimension (years as the largest type, a ruler per series), the composition switches from a levelled hang to a vertical sequence of full-bleed scenes, and the typographic voice switches from quiet serif to heavy grotesque. Risk is higher: scale extremes, a dark full-bleed page, a non-standard index."
+}

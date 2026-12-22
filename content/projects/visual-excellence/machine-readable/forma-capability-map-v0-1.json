@@ -1,0 +1,243 @@
+{
+  "id": "forma-capability-map-v0-1",
+  "schemaVersion": "0.1",
+  "project": "visual-excellence",
+  "workItem": "WI-0024",
+  "created": "2026-12-19",
+  "author": "Anthropic Claude (subagent, team K)",
+  "report": "RR-VE-VX-2026-0C01",
+  "requirements": "RR-VE-VX-2026-0C02",
+  "method": "Read-only inspection of local clones on 2026-12-19. Counts are ripgrep/grep line counts over the named source files; they are reproducible from the commits listed. No .NET SDK was available, so no F# tool, Forma build or Forma Studio build was executed.",
+  "inspectedCommits": {
+    "forma": "88a533b (2026-12-11), package version 1.6.0",
+    "forma-studio": "8cf78de (2026-11-25)",
+    "limen": "3eac420 (2026-12-04), package version 0.9.1",
+    "echelon-design-system": "ffcaf9a (2026-11-30), package version 1.1.3",
+    "percepta": "3a9e03f (2026-11-25)",
+    "folio": "645c268 (2026-11-25)",
+    "textus": "5f59dfe (2026-12-16)",
+    "echelon-knowledge-store": "8305b8b (2026-11-26)",
+    "echelon-foundry": "6391ae4 (2026-11-26)",
+    "aevor": "c3c4c16 (2026-12-19)",
+    "helix-note-website": "d6a3498 (2026-10-13)",
+    "photography": "0c22200 (2026-10-14)",
+    "signal": "20afb0f (2026-12-04)"
+  },
+  "statusVocabulary": {
+    "present": "A public Forma contract exists and was read in source.",
+    "partial": "Some mechanism exists but does not cover the art-direction use.",
+    "absent": "No occurrence found in the inspected source files.",
+    "prohibited": "A requirement, agent rule or enforced tool forbids it for a marketing site.",
+    "site-local-only": "Observed only in a consuming site's own CSS, not in Forma."
+  },
+  "layerVocabulary": ["primitive", "theme", "art-direction", "agent-procedure", "studio"],
+  "technology": {
+    "forma": {
+      "runtime": "none (semantic HTML + CSS; one opt-in theme bootstrap script and a package-version diagnostic entry point)",
+      "buildTooling": "F# (.NET 10 SDK pinned in global.json) for TokenCompiler, BrandCompiler, TokenValidator, SiteCssPolicy, NamespaceMigrator, PresentationBundler; Node for site build, motion audit and tests",
+      "separatePackages": "forma-workflow renderer/editor (src/workflow, C# WASM interop) is a separate package, not part of the CSS system",
+      "evidence": ["EV-VE-VX-2026-C001"]
+    },
+    "formaStudio": {
+      "runtime": "F# engine compiled to .NET WebAssembly behind a Limen BrowserKernel; kernel JavaScript is transport and gesture wiring only",
+      "evidence": ["EV-VE-VX-2026-C013"]
+    },
+    "limen": { "runtime": "dependency-free TypeScript browser kernel with optional capability packs", "evidence": ["EV-VE-VX-2026-C014"] },
+    "customElements": "Not used by Forma (DS-ARCH-003). Folio uses light-DOM custom elements for print.",
+    "fable": "Not used: DS-ARCH-003 names 'Fable browser output' among things Forma shall not require.",
+    "blazor": "Not found in the inspected repositories; F# reaches the browser through .NET WebAssembly with a thin C# interop file."
+  },
+  "areas": [
+    {
+      "id": "composition",
+      "name": "Composition and arbitrary layout",
+      "present": [
+        { "what": "Flow composition primitives: stack, cluster, sidebar, frame, measure, switcher", "where": "forma/src/styles/components.css:3284-3346, 3551-3560", "layer": "primitive" },
+        { "what": "Four-column mosaic with span-2 and full spans", "where": "forma/src/styles/foundations.css:390-393", "layer": "primitive" },
+        { "what": "Marketing container widths, split, hero (content + aside), documentation grid", "where": "forma/src/marketing/layouts.css:39-93, 100-128", "layer": "primitive" },
+        { "what": "Subgrid and grid-template-areas inside specific components", "where": "forma/src/styles/components.css (10 and 5 matching lines), forma/src/marketing/components.css (5 and 4)", "layer": "primitive" }
+      ],
+      "partial": [
+        { "what": "Asymmetry: LAY-ASYMMETRIC-EDITORIAL is a wrapping two-column flex (switcher), not a designed asymmetric grid", "where": "forma/catalog/specimens/LAY-ASYMMETRIC-EDITORIAL.html; forma/catalog/layouts.json" }
+      ],
+      "absent": ["page-level named-line grid", "full-bleed/breakout track", "overlap or stacked grid-area primitive", "free placement", "negative-margin bleed (0 matches)", "multi-column text (column-count 0)", "writing-mode (0)"],
+      "prohibited": [
+        { "what": "Restyling any .forma-* class, unqualified element selectors, or non-allowlisted --forma-* tokens in site CSS", "where": "forma/tools/SiteCssPolicy/Program.fs (codes FORMA-COMPONENT, GLOBAL-ELEMENT, TOKEN-OVERRIDE, IDENTITY-VALUE, PALETTE-COPY); forma/requirements/MARKETING-PRESENTATION.md:137-163" },
+        { "what": "CSS visual reordering that conflicts with source order", "where": "forma/requirements/VISUAL-ENGINEERING-VERIFICATION.md (Responsive comparison); MKT-A11Y" }
+      ],
+      "agentsAreTold": "Start from the marketing shell, compose from the listed patterns, 'Write content, not CSS' (forma/docs/MARKETING-SITES.md:30; forma/docs/AGENT-USAGE.md:374-389).",
+      "siteLocalOnly": "Aevor draws overlapping scene heroes and gateways with absolute positioning and grid in website/brand/cinematic.css.",
+      "evidence": ["EV-VE-VX-2026-C002", "EV-VE-VX-2026-C003", "EV-VE-VX-2026-C004", "EV-VE-VX-2026-C005", "EV-VE-VX-2026-C015"],
+      "proposedRequirements": ["RQ-VE-VX-2026-C001", "RQ-VE-VX-2026-C002"]
+    },
+    {
+      "id": "typography",
+      "name": "Typography and optical adjustments",
+      "present": [
+        { "what": "Role tokens for family (3), size (9), leading (4), weight (5), tracking (3); fluid display sizes with a rem term", "where": "forma/src/marketing/roles.css:40-67; forma/tokens/forma.tokens.json primitive.font-size-fluid", "layer": "primitive" },
+        { "what": "text-wrap: balance on site headings (one declaration)", "where": "forma/src/marketing/foundations.css:135", "layer": "primitive" },
+        { "what": "Heading measures 14ch / 18ch; reading measure 72ch", "where": "forma/src/marketing/roles.css:55-56; tokens primitive.size.measure", "layer": "primitive" },
+        { "what": "Typography roles application / dense / accessible", "where": "forma/src/styles/foundations.css:439-510", "layer": "primitive" },
+        { "what": "Tabular numerals for identifiers and values", "where": "forma/src/styles/components.css:3660 and 6 font-variant-numeric lines", "layer": "primitive" },
+        { "what": "Editorial masthead name treatment (family, size, weight, tracking, transform, colour)", "where": "forma/docs/MARKETING-SITES.md (Opt-in editorial masthead)", "layer": "theme" }
+      ],
+      "partial": [
+        { "what": "Variable fonts: the Echelon theme ships Manrope and Newsreader as weight-axis variable files only", "where": "echelon-design-system/theme/echelon-fonts.json (members *-latin-wght-*.woff2)" }
+      ],
+      "absent": ["font-variation-settings (0)", "font-optical-sizing (0)", "hanging-punctuation (0)", "initial-letter (0)", "hyphens (0)", "text-wrap: pretty (0)", "text-box / leading trim (0)", "size-dependent tracking", "display sizes above 7.25rem", "a label family role distinct from mono (Aevor GAP-WEB-006)", "marketing table and numeric role (Aevor GAP-WEB-007)"],
+      "prohibited": [
+        { "what": "Site CSS may not set --forma-type-* tokens (not on the identity allowlist) or restyle h1-h6/p globally", "where": "forma/tools/SiteCssPolicy/Program.fs identityTokens, globalElements" }
+      ],
+      "agentsAreTold": "Do not restate --forma-type-size-* in application CSS; use data-forma-type roles (forma/docs/AGENT-USAGE.md:154).",
+      "evidence": ["EV-VE-VX-2026-C006", "EV-VE-VX-2026-C008"],
+      "proposedRequirements": ["RQ-VE-VX-2026-C005", "RQ-VE-VX-2026-C006", "RQ-VE-VX-2026-C007"]
+    },
+    {
+      "id": "responsive-art-direction",
+      "name": "Responsive art direction",
+      "present": [
+        { "what": "Container queries on header, main, doc and index; content-driven wrapping; breakpoint register with reasons", "where": "forma/src/marketing/layouts.css:100-128; forma/requirements/MARKETING-PRESENTATION.md MKT-RESP", "layer": "primitive" },
+        { "what": "320 px and 390 px containment, 200 % text and zoom tests", "where": "forma/tests/browser/marketing.spec.mjs; MKT-A11Y table", "layer": "primitive" }
+      ],
+      "partial": [
+        { "what": "Recomposition is wrap-or-stack; there is no per-breakpoint change of composition, crop or emphasis", "where": "forma/src/marketing/layouts.css header comment ('All other recomposition is content-driven')" }
+      ],
+      "absent": ["<picture> art-direction pattern in patterns/", "per-breakpoint focal point or crop", "per-breakpoint composition variants"],
+      "prohibited": [],
+      "agentsAreTold": "Forma Studio requirement TRT-060/061: prefer intrinsic behaviour over breakpoint-specific overrides; no breakpoint override unless the contract supports it.",
+      "siteLocalOnly": "Aevor renders approved art as one <picture> with a phone <source> (website/artslots.fsx; checkpoint vp04 README, WEB-FP-005).",
+      "evidence": ["EV-VE-VX-2026-C004", "EV-VE-VX-2026-C009", "EV-VE-VX-2026-C015"],
+      "proposedRequirements": ["RQ-VE-VX-2026-C004"]
+    },
+    {
+      "id": "layering-image",
+      "name": "Layering, masking and image treatment",
+      "present": [
+        { "what": "frame primitive: aspect-ratio custom property, object-fit: cover", "where": "forma/src/styles/components.css:3322-3334", "layer": "primitive" },
+        { "what": "Optional fixed site backdrop hook (image, size, opacity)", "where": "forma/src/marketing/foundations.css:110-119", "layer": "theme" },
+        { "what": "Surface tones page / surface / elevated / inverse with validated text pairs", "where": "forma/src/marketing/foundations.css:15-80", "layer": "primitive" }
+      ],
+      "partial": [
+        { "what": "clip-path used for visually-hidden text and the character-grid reveal only", "where": "forma/src/styles/components.css:4215, 4483-4496, 6960" }
+      ],
+      "absent": ["media hero and scrim (GAP-MKT-03)", "figure with caption in the marketing layer (GAP-MKT-06)", "object-position / focal point (0)", "mix-blend-mode and background-blend-mode (0)", "mask-image for imagery", "duotone or filter treatment for imagery", "a z-index scale token"],
+      "prohibited": [
+        { "what": "color-mix() derived surfaces in application CSS (contrast cannot be checked)", "where": "forma/docs/AGENT-USAGE.md:152" }
+      ],
+      "agentsAreTold": "Local CSS may hold identity imagery and bespoke figures (forma/docs/MARKETING-SITES.md section 5).",
+      "siteLocalOnly": "Aevor uses mask-image feathering, clip-path frames, scrims and CSS-drawn scenes (website/brand/cinematic.css:273-303, 478-505; scenes.css).",
+      "evidence": ["EV-VE-VX-2026-C009", "EV-VE-VX-2026-C015"],
+      "proposedRequirements": ["RQ-VE-VX-2026-C003", "RQ-VE-VX-2026-C004", "RQ-VE-VX-2026-C011"]
+    },
+    {
+      "id": "motion",
+      "name": "Sequenced motion and transitions",
+      "present": [
+        { "what": "Five-model motion taxonomy with audited tokens and a closed debt ledger", "where": "forma/catalog/motion/models.json; forma/requirements/MOTION-AND-INTERACTION.md MOT-010..MOT-030; forma/tools/motion-audit.mjs", "layer": "primitive" },
+        { "what": "Opt-in View Transition timing on :root[data-forma-view-transitions]", "where": "forma/src/styles/components.css:933-950", "layer": "primitive" },
+        { "what": "Model-aware reduced-motion policy", "where": "MOT-003, MOT-027", "layer": "primitive" },
+        { "what": "Limen presentation capability: engine-requested view transitions with outcomes", "where": "limen/docs/45-hints-and-transitions.md", "layer": "primitive" }
+      ],
+      "partial": [
+        { "what": "Marketing layer motion is state feedback only: 0 @keyframes in src/marketing; durations 0-280 ms", "where": "forma/src/marketing/*.css; tokens primitive.motion-duration" }
+      ],
+      "absent": ["entrance or reveal choreography", "stagger or sequence tokens", "narrative timeline", "cross-document view-transition (@view-transition) guidance for static sites", "a motion purpose that covers pacing or atmosphere"],
+      "prohibited": [
+        { "what": "Animation without one of seven communication purposes 'should be removable without loss'", "where": "MOT-001" },
+        { "what": "A sixth motion model in CSS without a ROS-recorded gap", "where": "forma/docs/AGENT-USAGE.md:248" },
+        { "what": "JavaScript-computed animation timing", "where": "forma/docs/AGENT-USAGE.md:224" },
+        { "what": "Morphing unrelated elements in a view transition", "where": "MOT-022" }
+      ],
+      "agentsAreTold": "Pick the model before the timing; never record motion debt (forma/docs/AGENT-USAGE.md:232-253).",
+      "evidence": ["EV-VE-VX-2026-C010", "EV-VE-VX-2026-C014"],
+      "proposedRequirements": ["RQ-VE-VX-2026-C008", "RQ-VE-VX-2026-C010"]
+    },
+    {
+      "id": "scroll",
+      "name": "Scroll experiences",
+      "present": [
+        { "what": "Reading-progress bar on a root scroll timeline, hidden when unsupported or under reduced motion", "where": "forma/src/styles/components.css:958-992", "layer": "primitive" },
+        { "what": "Sticky header and documentation rails gated by width and height", "where": "forma/src/marketing/layouts.css:23-25, 152-160", "layer": "primitive" },
+        { "what": "Requirement that scroll-linked effects are a deterministic function of scroll and progressive enhancement", "where": "MOT-023", "layer": "primitive" }
+      ],
+      "partial": [],
+      "absent": ["view-timeline reveals (0)", "pinned or sticky storytelling sections", "scroll-snap (0)", "parallax primitive or an explicit parallax limit"],
+      "prohibited": [
+        { "what": "Spring lag layered on scroll; consequential operations triggered by scroll thresholds", "where": "MOT-023" },
+        { "what": "Parallax under reduced motion ('should normally be removed')", "where": "MOT-003" }
+      ],
+      "agentsAreTold": "Decorative lag on scroll is a listed anti-pattern (.visual-engineering/UI-ANTI-PATTERNS.md).",
+      "evidence": ["EV-VE-VX-2026-C010"],
+      "proposedRequirements": ["RQ-VE-VX-2026-C009"]
+    },
+    {
+      "id": "interaction",
+      "name": "Adaptive interaction",
+      "present": [
+        { "what": "44 px minimum targets; coarse-pointer adjustments in two places", "where": "forma/src/styles/foundations.css:424; forma/src/styles/components.css:4553", "layer": "primitive" },
+        { "what": "One focus treatment per shell; hover lift only under no-preference", "where": "forma/src/marketing/foundations.css:218-222; MKT-A11Y", "layer": "primitive" }
+      ],
+      "partial": [],
+      "absent": ["@media (hover: hover) gating (0 matches)", "pointer-aware or custom cursor treatment", "hover reveal with a touch equivalent as a documented pattern"],
+      "prohibited": [
+        { "what": "Hover, drag, colour or pointer input as the only interaction path", "where": "forma/docs/AGENT-USAGE.md boundary rules" },
+        { "what": "Limen data-bind-style (inline style binding) is refused", "where": "limen/docs/29-binding-security.md:26" }
+      ],
+      "agentsAreTold": "Behaviour beyond native HTML belongs to the application, normally through Limen (forma/docs/AGENT-USAGE.md decision order step 6).",
+      "evidence": ["EV-VE-VX-2026-C011", "EV-VE-VX-2026-C014"],
+      "proposedRequirements": ["RQ-VE-VX-2026-C012"]
+    },
+    {
+      "id": "identity",
+      "name": "Theming and brand identity differentiation",
+      "present": [
+        { "what": "Brand manifest: 3 font families, 3 radii, light/dark colour roles, elevation, logo assets, terminology; contrast gates in the compiler", "where": "forma/schemas/brand-manifest.schema.json; forma/docs/BRANDING.md", "layer": "theme" },
+        { "what": "Organisation marketing theme package loaded after Forma", "where": "echelon-design-system/theme/echelon-marketing.tokens.json, echelon-marketing.template.css", "layer": "theme" },
+        { "what": "Site identity allowlist: accent retargets, backdrop, masthead name", "where": "MKT-LOCAL-2", "layer": "theme" },
+        { "what": "Skins: compact / comfortable / square", "where": "forma/src/styles/skins.css", "layer": "theme" }
+      ],
+      "partial": [
+        { "what": "A product differs through content, imagery, the allowlist or a brand manifest; type scale, rhythm, layout width, motion character and composition are not brand dimensions", "where": "MKT-OWN-3; brand-manifest schema" }
+      ],
+      "absent": ["brand-level type scale, leading, tracking, weight roles in the manifest", "brand-level spacing rhythm and layout measure", "brand-level motion character", "any test that two brands look different"],
+      "prohibited": [
+        { "what": "A separate component stylesheet per product; per-product component variants; style escape hatches beyond role tokens", "where": "MKT-OWN-3; MKT-API (MARKETING-PRESENTATION.md:218-230)" },
+        { "what": "A Landing page layout distinct from the Marketing page", "where": "MARKETING-PRESENTATION.md:55" }
+      ],
+      "agentsAreTold": "Do not fork canonical component CSS or accept arbitrary customer CSS as the normal white-label path (forma/docs/AGENT-USAGE.md:155).",
+      "evidence": ["EV-VE-VX-2026-C007", "EV-VE-VX-2026-C008", "EV-VE-VX-2026-C016", "EV-VE-VX-2026-C017"],
+      "proposedRequirements": ["RQ-VE-VX-2026-C006", "RQ-VE-VX-2026-C013"]
+    },
+    {
+      "id": "tooling",
+      "name": "Tooling: visual regression, screenshot comparison, variant management",
+      "present": [
+        { "what": "Playwright browser suites for containment, axe, focus, zoom, forced colours, print; screenshots attached as artefacts", "where": "forma/tests/browser/*.spec.mjs (screenshot calls in 3 specs)", "layer": "primitive" },
+        { "what": "Echelon theme render tests with per-node contrast measurement", "where": "echelon-design-system/tests/visual/run.cjs", "layer": "theme" },
+        { "what": "Visual Engineering application-polish browser gate", "where": "visual-engineering/scripts/application-polish-*.mjs", "layer": "agent-procedure" },
+        { "what": "Forma Studio semantic diff and merge review of project documents", "where": "forma-studio/src/engine/FormaStudio.Engine/Diff.fs, Interaction.Review.fs", "layer": "studio" }
+      ],
+      "partial": [
+        { "what": "Forma Studio requirements name viewport presets, theme preview and comparison, but comparison is SHOULD and visual difference tooling is MAY", "where": "forma-studio/requirements/04-tokens-responsive-themes.md TRT-020, TRT-040; 05-scenarios-prototyping.md SP-100..SP-103" }
+      ],
+      "absent": ["pixel or perceptual screenshot comparison in Forma tests (no toHaveScreenshot / pixelmatch)", "variant management", "screenshot history", "located visual annotations", "scoring records", "decision lineage for visual choices", "asset provenance in Studio (Aevor has its own artwork gate)"],
+      "prohibited": [
+        { "what": "Studio must not treat screenshots as the specification", "where": "forma-studio/requirements/00-product-scope.md PS-002, PS-022" }
+      ],
+      "agentsAreTold": "Percepta states it is not 'a screenshot-only visual regression system' (percepta/PROJECT-CHARTER.md non-goals).",
+      "evidence": ["EV-VE-VX-2026-C012", "EV-VE-VX-2026-C013", "EV-VE-VX-2026-C020"],
+      "proposedRequirements": ["RQ-VE-VX-2026-C016", "RQ-VE-VX-2026-C017", "RQ-VE-VX-2026-C018", "RQ-VE-VX-2026-C019", "RQ-VE-VX-2026-C020", "RQ-VE-VX-2026-C021", "RQ-VE-VX-2026-C022", "RQ-VE-VX-2026-C023", "RQ-VE-VX-2026-C024", "RQ-VE-VX-2026-C025", "RQ-VE-VX-2026-C026", "RQ-VE-VX-2026-C027", "RQ-VE-VX-2026-C028"]
+    }
+  ],
+  "siteConsumption": [
+    { "site": "echelon-foundry", "formaClassTokensInMarkup": 0, "ownCss": "assets/css/style.css (220 lines)", "formaDependency": "@echelon-foundry/design-system 0.2.0 as a devDependency; not linked from the layout template" },
+    { "site": "helix-note-website", "formaClassTokensInMarkup": 0, "ownCss": "styles.css (483 lines)", "formaDependency": "none" },
+    { "site": "forma-studio marketing site", "formaClassTokensInMarkup": 0, "ownCss": "site/styles.css (171 lines)", "formaDependency": "loads Forma all.css and the Echelon theme, then uses local classes" },
+    { "site": "aevor website", "formaClassTokensInMarkup": 219, "localClassTokensInMarkup": 292, "ownCss": "website/brand/*.css (1 781 lines)", "formaDependency": "forma-marketing.css 1.6.0 pinned in forma.lock; BrandCompiler at build" }
+  ],
+  "limits": [
+    "Absence is absence in the inspected files at the listed commits; it is not proof that a capability is impossible with Forma.",
+    "No Forma, Forma Studio, Textus or Aevor build was run because the .NET SDK is not installed in this environment.",
+    "Homogenisation is a hypothesis here (HY-VE-VX-2026-C002); no blind comparison of two brands was run."
+  ]
+}

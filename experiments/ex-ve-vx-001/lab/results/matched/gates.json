@@ -1,0 +1,3013 @@
+{
+  "schemaVersion": 1,
+  "experiment": "EX-VE-VX-001",
+  "generatedAt": "2026-12-22T18:03:02.516Z",
+  "startedAt": "2026-12-22T17:59:37.813Z",
+  "tooling": {
+    "runner": "experiments/ex-ve-vx-001/lab/runner/run-lab.mjs",
+    "node": "v22.23.5",
+    "driver": "playwright-core",
+    "driverVersion": "1.63.0",
+    "captureEncoder": "sharp (optional, found in node_modules): lossless PNG recompression; mozjpeg from lossless source",
+    "browser": "chromium",
+    "browserVersion": "158.0.8127.88",
+    "headless": true,
+    "platform": "linux x64"
+  },
+  "states": {
+    "desktop": {
+      "width": 1440,
+      "height": 900
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    },
+    "reduced-motion": {
+      "width": 1440,
+      "height": 900
+    },
+    "text-200": {
+      "width": 1440,
+      "height": 900
+    },
+    "deviceScaleFactor": 1,
+    "fullPageCapPx": 12000,
+    "settleMs": 1500,
+    "perfRuns": 3
+  },
+  "disclaimer": "Automated gates on lab stimuli. A pass does not establish WCAG conformance, usability, or any experience of disabled users; manual review is outstanding. Performance figures are file:// headless lab numbers, not field data.",
+  "summary": {
+    "variants": 3,
+    "overall": {
+      "pass": 2,
+      "fail": 1
+    },
+    "byGate": {
+      "contract": {
+        "pass": 3
+      },
+      "content-parity": {
+        "pass": 3
+      },
+      "semantics": {
+        "pass": 3
+      },
+      "contrast": {
+        "pass": 3
+      },
+      "keyboard": {
+        "pass": 3
+      },
+      "reflow-390": {
+        "pass": 3
+      },
+      "text-200": {
+        "pass": 3
+      },
+      "reduced-motion": {
+        "pass": 3
+      },
+      "performance": {
+        "pass": 3
+      },
+      "motion-safety": {
+        "pass": 2,
+        "fail": 1
+      }
+    }
+  },
+  "results": [
+    {
+      "brief": "enterprise",
+      "variant": "v7-matched",
+      "source": "experiments/ex-ve-vx-001/lab/briefs/enterprise/variants/v7-matched/index.html",
+      "sourceSha256": "dccf8215c86f5c846bd80b8d9d79187cb20416cb81215d57df1ac19388b68f7e",
+      "declaredLevel": "effort-matched conventional",
+      "overall": "pass",
+      "failedGates": [],
+      "fullPage": {
+        "capPx": 12000,
+        "desktop": {
+          "pageHeight": 3641,
+          "capped": false
+        },
+        "mobile": {
+          "pageHeight": 5203,
+          "capped": false
+        },
+        "reduced-motion": {
+          "pageHeight": 3641,
+          "capped": false
+        },
+        "text-200": {
+          "pageHeight": 7639,
+          "capped": false
+        }
+      },
+      "durationMs": 61374,
+      "gates": [
+        {
+          "gate": "contract",
+          "status": "pass",
+          "measured": {
+            "networkRequests": 0,
+            "staticExternalRefs": 0,
+            "leakTerms": 0
+          },
+          "threshold": {
+            "networkRequests": 0,
+            "staticExternalRefs": 0,
+            "leakTerms": 0
+          },
+          "details": [
+            {
+              "check": "zero-network-requests",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "single-file-no-external-references",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "variant-json",
+              "status": "pass",
+              "items": []
+            },
+            {
+              "check": "no-evaluation-leak",
+              "status": "pass",
+              "items": []
+            },
+            {
+              "check": "network-apis-in-source",
+              "status": "info",
+              "items": [],
+              "note": "Static mention of network APIs; blocked and recorded at run time if called."
+            },
+            {
+              "check": "extra-files-in-variant-directory",
+              "status": "info",
+              "items": []
+            },
+            {
+              "check": "page-errors",
+              "status": "info",
+              "items": []
+            }
+          ],
+          "method": "All requests except the document itself are aborted and recorded across every emulated state (desktop, mobile, reduced-motion, text-200, zoom, JS-off, perf), including during scroll and keyboard traversal. Static scan of src/href/url()/@import. Leak scan of innerText, <title> and text attributes for the variant directory name, declared level and a fixed term list, ignoring terms that occur in content.json.",
+          "limits": "Requests triggered only by pointer hover/click or by timers later than the observation window are not seen. Leak scan is lexical; a visual hint (e.g. a badge drawn in SVG paths) is not detected. HTML comments and class names are not treated as visible."
+        },
+        {
+          "gate": "content-parity",
+          "status": "pass",
+          "measured": {
+            "strings": 45,
+            "missing": 0,
+            "tiers": {
+              "exact": 45
+            },
+            "missingAnchors": 0,
+            "ctaElements": 1,
+            "brokenLinks": 0
+          },
+          "threshold": {
+            "missing": 0,
+            "missingAnchors": 0,
+            "ctaLabels": 1,
+            "brokenLinks": 0
+          },
+          "details": [
+            {
+              "check": "all-content-strings-present",
+              "status": "pass",
+              "measured": "45/45",
+              "tiers": {
+                "exact": 45
+              },
+              "items": []
+            },
+            {
+              "check": "required-anchor-ids",
+              "status": "pass",
+              "required": [
+                "services",
+                "evidence",
+                "method",
+                "insight",
+                "contact",
+                "book"
+              ],
+              "items": []
+            },
+            {
+              "check": "primary-cta-present",
+              "status": "pass",
+              "measured": {
+                "desktopRendered": 1,
+                "mobileRendered": 1,
+                "total": 1
+              }
+            },
+            {
+              "check": "primary-cta-single-family-same-label",
+              "status": "pass",
+              "labels": [
+                "Book a working session"
+              ],
+              "expected": "Book a working session"
+            },
+            {
+              "check": "in-page-links-resolve",
+              "status": "pass",
+              "measured": "9/9",
+              "items": []
+            },
+            {
+              "check": "nav-destinations",
+              "status": "pass",
+              "requiredAnchors": [
+                "services",
+                "evidence",
+                "method",
+                "insight",
+                "contact"
+              ],
+              "missingAnchors": [],
+              "missingLabels": []
+            },
+            {
+              "check": "item-ids-present",
+              "status": "info",
+              "items": [],
+              "note": "ids under \"id\" keys in content.json; reported, not required by the lab contract."
+            },
+            {
+              "check": "strings-not-visibly-rendered-desktop",
+              "status": "info",
+              "hidden": [],
+              "assistiveOnly": [
+                "Skip to content"
+              ],
+              "note": "Reported here; the reduced-motion gate fails on the same test in the reduced-motion and JS-disabled states."
+            }
+          ],
+          "method": "Every string in content.json `texts` (or every non-structural string leaf) is searched in the concatenated DOM text nodes plus aria-label/alt/title/placeholder/value attributes, after NFC + whitespace normalisation; fallback tiers fold typographic quotes/dashes and then ignore whitespace (tiers are reported). Anchor ids from anchor_id keys; [data-cta=\"primary\"] accessible names compared; every a[href^=\"#\"] must resolve.",
+          "limits": "Presence in the DOM, not legibility or prominence. Order and hierarchy changes are not assessed. A string split by inserted characters fails. Extra text added by a variant is not detected."
+        },
+        {
+          "gate": "semantics",
+          "status": "pass",
+          "measured": {
+            "h1": 1,
+            "headingSkips": 0,
+            "landmarks": {
+              "header": 1,
+              "nav": 1,
+              "main": 1,
+              "footer": 1
+            },
+            "graphics": 11,
+            "unnamedGraphics": 0,
+            "namelessControls": 0
+          },
+          "threshold": {
+            "h1": 1,
+            "headingSkips": 0,
+            "landmarks": "header>=1, nav>=1, main=1, footer>=1",
+            "unnamedGraphics": 0,
+            "namelessControls": 0
+          },
+          "details": [
+            {
+              "check": "exactly-one-h1",
+              "status": "pass",
+              "measured": 1
+            },
+            {
+              "check": "heading-order-no-skipped-levels",
+              "status": "pass",
+              "measured": "1 2 3 3 3 3 2 2 3 3 3 3 2 2 3",
+              "items": []
+            },
+            {
+              "check": "first-heading-is-h1",
+              "status": "info",
+              "measured": 1
+            },
+            {
+              "check": "landmarks",
+              "status": "pass",
+              "measured": {
+                "header": 1,
+                "nav": 1,
+                "main": 1,
+                "footer": 1
+              },
+              "elements": {
+                "header": 1,
+                "nav": 1,
+                "main": 1,
+                "footer": 1
+              },
+              "note": "header/footer count only when not nested in article, aside, main, nav or section (otherwise they are not banner/contentinfo landmarks)."
+            },
+            {
+              "check": "lang-attribute",
+              "status": "pass",
+              "measured": "en-GB"
+            },
+            {
+              "check": "title",
+              "status": "pass",
+              "measured": "Keelson Works — Engineering knowledge and research operations"
+            },
+            {
+              "check": "skip-link-works",
+              "status": "pass",
+              "measured": {
+                "targetId": "main",
+                "focusedSelector": "body > a.skip",
+                "visibleWhenFocused": true,
+                "afterEnter": {
+                  "hash": "#main",
+                  "targetExists": true,
+                  "activeTag": "body",
+                  "activeIsTarget": false,
+                  "activeInsideTarget": false,
+                  "activeAfterTargetStart": false,
+                  "activeSelector": "body"
+                },
+                "afterTab": {
+                  "hash": "#main",
+                  "targetExists": true,
+                  "activeTag": "a",
+                  "activeIsTarget": false,
+                  "activeInsideTarget": true,
+                  "activeAfterTargetStart": true,
+                  "activeSelector": "section#top > div.wrap.hero-grid > div.hero-copy > p:nth-of-type(3) > a.btn"
+                }
+              },
+              "firstTabStop": {
+                "selector": "body > a.skip",
+                "name": "Skip to content"
+              }
+            },
+            {
+              "check": "graphics-named-or-hidden",
+              "status": "pass",
+              "measured": "11/11",
+              "items": []
+            },
+            {
+              "check": "controls-have-accessible-names-dom",
+              "status": "pass",
+              "measured": "11/11",
+              "items": []
+            },
+            {
+              "check": "controls-and-images-have-names-ax-tree",
+              "status": "pass",
+              "measured": "12/12",
+              "roles": {
+                "link": 11,
+                "image": 1
+              },
+              "items": []
+            },
+            {
+              "check": "unique-ids",
+              "status": "pass",
+              "items": []
+            }
+          ],
+          "method": "DOM inspection for headings, landmarks, lang, title, ids; graphics (img/svg/canvas/role=img) must be aria-hidden/presentational, alt=\"\", or named (an SVG containing links or controls is treated as an interactive container and exempt; its controls must be named); control names from a DOM approximation of accname and, independently, from the Chromium accessibility tree (CDP Accessibility.getFullAXTree) for link/button/form-control/image roles; the first Tab stop must be a link named \"skip…\" that is visible when focused; it is activated with Enter and followed by one Tab, and focus must land in or after its target.",
+          "limits": "Does not judge whether names, alt text or heading wording are meaningful, whether landmarks are used sensibly, or how a screen reader announces the page. Top-level header/footer detection is structural. ARIA misuse beyond these checks is not examined."
+        },
+        {
+          "gate": "contrast",
+          "status": "pass",
+          "measured": {
+            "desktop": {
+              "textNodes": 60,
+              "evaluated": 55,
+              "failing": 0,
+              "pixelSampled": 20,
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1,
+                "aria-hidden": 4
+              },
+              "worstRatio": 7.33
+            },
+            "mobile": {
+              "textNodes": 60,
+              "evaluated": 54,
+              "failing": 0,
+              "pixelSampled": 11,
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1,
+                "not-rendered": 1,
+                "aria-hidden": 4
+              },
+              "worstRatio": 7.33
+            }
+          },
+          "threshold": {
+            "normalText": 4.5,
+            "largeText": 3,
+            "largeTextDefinition": ">= 24 CSS px, or >= 18.66 CSS px at weight >= 700"
+          },
+          "details": [
+            {
+              "check": "text-contrast-desktop",
+              "status": "pass",
+              "measured": {
+                "evaluated": 55,
+                "failing": 0,
+                "worstRatio": 7.33,
+                "pixelSampled": 20
+              },
+              "items": []
+            },
+            {
+              "check": "not-evaluated-desktop",
+              "status": "info",
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1,
+                "aria-hidden": 4
+              }
+            },
+            {
+              "check": "text-contrast-mobile",
+              "status": "pass",
+              "measured": {
+                "evaluated": 54,
+                "failing": 0,
+                "worstRatio": 7.33,
+                "pixelSampled": 11
+              },
+              "items": []
+            },
+            {
+              "check": "not-evaluated-mobile",
+              "status": "info",
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1,
+                "not-rendered": 1,
+                "aria-hidden": 4
+              }
+            }
+          ],
+          "method": "For every visible text node: computed colour (fill for SVG text, -webkit-text-fill-color when set) times effective ancestor opacity, against the effective background. \"computed\": ancestor background-color layers alpha-composited down to the first opaque layer (white canvas at the root). \"pixel-sampled\": when a background-image/gradient, filter, blend, opacity<1, SVG or positioned/transformed ancestor intervenes, or when the two methods differ by more than 0.5, the rendered background behind the text is sampled from a full-page screenshot taken with all text colour made transparent (central 70 % of each line box, 5th and 95th luminance percentiles) and the worse of the two contrasts is reported.",
+          "limits": "Default state only: hover, focus, active, visited, placeholder and pseudo-element text are not measured. Text beyond the full-page cap, gradient (background-clip:text) text and text over scroll-dependent opacity are not evaluated and are listed. aria-hidden text is treated as decoration and skipped. Percentile sampling can miss a small high-risk region of a busy image (false negative) and can include an adjacent border or icon (false positive). Text shadows and strokes that aid legibility are ignored. WCAG 2 contrast is a threshold metric, not a legibility measure."
+        },
+        {
+          "gate": "keyboard",
+          "status": "pass",
+          "measured": {
+            "candidates": 11,
+            "tabStops": 11,
+            "unreachable": 0,
+            "withoutVisibleIndicator": 0,
+            "domOrderInversions": 0,
+            "visualBackwardJumps": 0
+          },
+          "threshold": {
+            "unreachable": 0,
+            "withoutVisibleIndicator": 0,
+            "domOrderInversions": 0,
+            "visualBackwardJumps": "<= max(2, 25% of stops)"
+          },
+          "details": [
+            {
+              "check": "all-interactive-elements-reachable",
+              "status": "pass",
+              "measured": "11/11",
+              "items": []
+            },
+            {
+              "check": "focus-order-follows-dom",
+              "status": "pass",
+              "measured": {
+                "domOrderInversions": 0
+              }
+            },
+            {
+              "check": "focus-order-visual-backward-jumps",
+              "status": "pass",
+              "measured": 0,
+              "threshold": 2
+            },
+            {
+              "check": "focus-indicator-visible",
+              "status": "pass",
+              "measured": "11/11",
+              "items": []
+            },
+            {
+              "check": "no-keyboard-trap",
+              "status": "pass",
+              "measured": {
+                "tabStops": 11,
+                "wrapped": true
+              }
+            },
+            {
+              "check": "skip-link-is-first-stop",
+              "status": "pass",
+              "measured": {
+                "selector": "body > a.skip",
+                "text": "Skip to content",
+                "href": "#main"
+              }
+            }
+          ],
+          "method": "Real Tab key presses at 1440x900 from a fresh document until focus returns to the document or first stop (cap 150). Each stop: must be in the viewport once scrolling has settled, and a clipped screenshot (10 px padding, animations frozen) must differ between focused and blurred. Computed outline/box-shadow/background/colour/border/text-decoration/transform differences on the element are recorded; a computed change with no pixel change fails (indicator declared but not rendered), a pixel change with no computed change on the element passes (indicator drawn on a descendant or pseudo-element). Reachability is checked against rendered a[href]/button/input/select/textarea/summary/[role]/[onclick] elements.",
+          "limits": "Forward Tab only (no Shift+Tab, arrow-key widgets, Escape, or activation of controls other than the skip link). Indicator visibility means \"some rendered change\", not WCAG 2.4.11/2.4.13 area or 3:1 contrast. Desktop viewport only. Custom widgets that manage focus (roving tabindex) can be reported unreachable. Does not show that the page is operable by a real keyboard or switch user."
+        },
+        {
+          "gate": "reflow-390",
+          "status": "pass",
+          "measured": {
+            "viewport": "390x844",
+            "overflowPx": 0,
+            "textCutByViewport": 0,
+            "clippedText": 0,
+            "targetSizeViolations": 0
+          },
+          "threshold": {
+            "overflowPx": "<= 1",
+            "textCutByViewport": 0,
+            "clippedText": 0,
+            "targetSizeViolations": "advisory (24x24 CSS px)"
+          },
+          "details": [
+            {
+              "check": "no-horizontal-document-overflow",
+              "status": "pass",
+              "measured": {
+                "scrollWidth": 390,
+                "clientWidth": 390,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "no-text-cut-by-viewport-edge",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "no-text-clipped-by-overflow",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "tap-targets-24px-advisory",
+              "status": "info",
+              "measured": {
+                "targets": 9,
+                "under24": 0,
+                "inlineExempt": 0,
+                "spacingExempt": 0,
+                "violations": 0
+              },
+              "items": [],
+              "note": "WCAG 2.5.8 Target Size (Minimum), reported only: the lab stimulus contract does not list target size, so it does not change gate status."
+            }
+          ],
+          "method": "390x844 viewport, DSF 1, touch enabled. Document scrollWidth vs clientWidth; text-node line boxes compared with the viewport edge (catches overflow hidden on the root) and with every overflow:hidden/clip ancestor (2 px tolerance; scrollable ancestors accepted). aria-hidden, visually-hidden and closed-<details> text excluded.",
+          "limits": "One width (not 320 px, WCAG 1.4.10's reference). No device emulation beyond viewport/touch, no on-screen keyboard, no orientation change. Clipping of non-text content and overlap of text by other boxes are not detected. Absolutely positioned text is compared with ancestors that may not be its containing block."
+        },
+        {
+          "gate": "text-200",
+          "status": "pass",
+          "measured": {
+            "scaledShare": 0.68,
+            "rootFont1440": {
+              "overflowPx": 0,
+              "clipped": 0,
+              "overlaps": 0
+            },
+            "zoomEquivalent720": {
+              "overflowPx": 0,
+              "clipped": 0,
+              "overlaps": 0
+            },
+            "rootFont390Advisory": {
+              "overflowPx": 0,
+              "clipped": 0,
+              "overlaps": 0
+            }
+          },
+          "threshold": {
+            "overflowPx": "<= 1",
+            "clipped": 0,
+            "overlaps": 0
+          },
+          "details": [
+            {
+              "check": "root-font-200:text-actually-scaled",
+              "status": "info",
+              "measured": {
+                "comparable": true,
+                "shareOfTextNodesScaledAtLeast1_9x": 0.68,
+                "medianScale": 2,
+                "rootFontSizeBeforePx": 16,
+                "rootFontSizeAppliedPx": 32
+              },
+              "note": "Low share means the page sizes text in px/vw; the root-font method then under-tests and the zoom-equivalent sub-checks carry the gate."
+            },
+            {
+              "check": "root-font-200@1440:no-horizontal-overflow",
+              "status": "pass",
+              "measured": {
+                "scrollWidth": 1440,
+                "clientWidth": 1440,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "root-font-200@1440:no-clipped-text",
+              "status": "pass",
+              "measured": {
+                "clipped": 0,
+                "cutByViewport": 0
+              },
+              "items": []
+            },
+            {
+              "check": "root-font-200@1440:no-overlapping-text",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "zoom-200-equivalent@720:no-horizontal-overflow",
+              "status": "pass",
+              "measured": {
+                "scrollWidth": 720,
+                "clientWidth": 720,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "zoom-200-equivalent@720:no-clipped-text",
+              "status": "pass",
+              "measured": {
+                "clipped": 0,
+                "cutByViewport": 0
+              },
+              "items": []
+            },
+            {
+              "check": "zoom-200-equivalent@720:no-overlapping-text",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "root-font-200@390-advisory:no-horizontal-overflow",
+              "status": "info",
+              "measured": {
+                "scrollWidth": 390,
+                "clientWidth": 390,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "root-font-200@390-advisory:no-clipped-text",
+              "status": "info",
+              "measured": {
+                "clipped": 0,
+                "cutByViewport": 0
+              },
+              "items": []
+            },
+            {
+              "check": "root-font-200@390-advisory:no-overlapping-text",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "overlaps-at-100-percent-baseline",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            }
+          ],
+          "method": "Two emulations, both must pass. (a) root-font-200: the computed root font-size is read and html{font-size:<2x>px !important} injected at 1440x900 (text-only enlargement for rem/em/%-sized text). (b) zoom-200-equivalent: a 720x450 CSS px viewport at DSF 2, the layout Chromium produces at 200 % browser zoom in a 1440x900 window. Overlap heuristic: line boxes of different text nodes, each shrunk to its central 60 % height, intersecting by >= 15 % of the smaller box. Clipping as in reflow-390. A 390 px root-font-200 run is reported as advisory.",
+          "limits": "Root-font injection does not enlarge px- or viewport-sized text (share scaled is reported) and is not the same as a browser minimum-font-size or OS text-scale setting. The overlap heuristic ignores aria-hidden text, cannot see text covered by non-text boxes, and can flag intentional layered type. No judgement of whether the enlarged layout remains usable or readable."
+        },
+        {
+          "gate": "reduced-motion",
+          "status": "pass",
+          "measured": {
+            "offendingAnimations": 0,
+            "pixelsStable": true,
+            "hiddenStringsReduced": 0,
+            "hiddenStringsNoJs": 0,
+            "missingStringsNoJs": 0,
+            "invisibleBeforeScroll": 0
+          },
+          "threshold": {
+            "offendingAnimations": 0,
+            "pixelsStable": true,
+            "hiddenStrings": 0,
+            "missingStringsNoJs": 0
+          },
+          "details": [
+            {
+              "check": "no-long-running-animation-under-reduced-motion",
+              "status": "pass",
+              "measured": {
+                "runningAtSample": 0,
+                "runningAfterScroll": 0,
+                "offending": 0
+              },
+              "items": []
+            },
+            {
+              "check": "rendering-is-static-under-reduced-motion",
+              "status": "pass",
+              "measured": {
+                "foldPixelsIdenticalAcrossThreeShots": true
+              }
+            },
+            {
+              "check": "content-visible-after-scroll-under-reduced-motion",
+              "status": "pass",
+              "hidden": [],
+              "assistiveOnly": [
+                "Skip to content"
+              ]
+            },
+            {
+              "check": "content-invisible-before-any-scroll-advisory",
+              "status": "info",
+              "measured": 0,
+              "note": "Text nodes at opacity < 0.1 or visibility:hidden on load under reduced motion (i.e. waiting for a scroll trigger)."
+            },
+            {
+              "check": "invisible-text-nodes-after-scroll-advisory",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "js-disabled:content-strings-present",
+              "status": "pass",
+              "measured": "45/45",
+              "items": []
+            },
+            {
+              "check": "js-disabled:content-visible",
+              "status": "pass",
+              "hidden": [],
+              "assistiveOnly": [
+                "Skip to content"
+              ]
+            },
+            {
+              "check": "js-disabled:anchors-and-cta",
+              "status": "pass",
+              "missingAnchors": [],
+              "renderedCta": 1
+            },
+            {
+              "check": "js-disabled:invisible-text-nodes-advisory",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            }
+          ],
+          "method": "prefers-reduced-motion: reduce emulated at 1440x900. document.getAnimations() sampled ~2.2 s after load and again after a full scroll sweep; an animation offends if it is still running and is infinite, longer than 500 ms, or longer than 200 ms while animating anything other than colour/opacity (scroll-driven timelines and hidden targets excluded). Three above-fold screenshots at irregular intervals (370 ms, 530 ms) must be byte-identical. Visibility: the page is swept in quarter-viewport steps (twice) and each text node keeps its maximum effective opacity while in view; a content.json string fails if no visible node carries it. The same string-level visibility and presence checks are repeated with JavaScript disabled.",
+          "limits": "Whether remaining motion is \"essential\" is a human judgement. Motion triggered by hover, focus or click is not exercised. The pixel check covers the fold only. Visibility is opacity/visibility/clipping/transparent-colour based: text hidden behind other elements, transformed off-canvas or drawn in the background colour is not detected."
+        },
+        {
+          "gate": "performance",
+          "status": "pass",
+          "measured": {
+            "runs": 3,
+            "htmlBytes": 25798,
+            "gzipBytes": 7636,
+            "domNodes": 227,
+            "domContentLoadedMs": 13.7,
+            "loadMs": 33,
+            "lcpMs": 48,
+            "clsLoad": 0,
+            "clsTotal": 0,
+            "scrollLongTaskCount": 0,
+            "scrollBlockingMs": 0,
+            "loadLongTaskCount": 0,
+            "loadBlockingMs": 0,
+            "frameDeltaMedianMs": 16.7,
+            "frameDeltaP95Ms": 16.8,
+            "framesPerRun": 69,
+            "scrollCompleted": true
+          },
+          "threshold": {
+            "htmlBytes": {
+              "max": 500000,
+              "why": "Everything (markup, CSS, SVG, JS) is inline in one uncompressed file with no raster images or fonts; 500 kB leaves room for elaborate inline SVG while flagging runaway generated markup. The gzip size is reported alongside."
+            },
+            "domNodes": {
+              "max": 1500,
+              "why": "A one-page site with fixed content of roughly 40 strings needs a few hundred elements; 1500 allows generous decorative SVG. Lighthouse's \"excessive DOM size\" audit uses thresholds of the same order (recalled, not re-verified here)."
+            },
+            "domContentLoadedMs": {
+              "max": 500,
+              "why": "Local file, no network, no external resources: parse + inline script execution only."
+            },
+            "loadMs": {
+              "max": 1000,
+              "why": "As above; anything slower is synchronous work in the document itself."
+            },
+            "lcpMs": {
+              "max": 1000,
+              "why": "No network: LCP is bounded by parse, style, layout and first paint. The 2.5 s \"good\" field threshold is not applicable to file:// lab runs, so a tighter lab-relative budget is used."
+            },
+            "cls": {
+              "max": 0.1,
+              "why": "Same numeric value as the Core Web Vitals \"good\" CLS threshold (recalled), applied here to load plus a scripted scroll; with no late-loading resources any shift comes from the page's own scripts or animations."
+            },
+            "scrollLongTasks": {
+              "maxCount": 2,
+              "maxBlockingMs": 150,
+              "why": "Long tasks (> 50 ms) during scroll are visible as hitches; a small allowance absorbs machine noise in a shared container."
+            },
+            "frameDeltaMedianMs": {
+              "max": 20,
+              "why": "Headless Chromium schedules rAF at ~60 Hz (16.7 ms); a median above 20 ms means sustained frame drops during scroll."
+            },
+            "frameDeltaP95Ms": {
+              "max": 50,
+              "why": "Allows isolated dropped frames; three consecutive missed frames at the 95th percentile is a perceptible stutter."
+            }
+          },
+          "details": [
+            {
+              "check": "total-bytes",
+              "status": "pass",
+              "measured": 25798,
+              "gzipBytes": 7636,
+              "threshold": 500000
+            },
+            {
+              "check": "dom-node-count",
+              "status": "pass",
+              "measured": 227,
+              "threshold": 1500
+            },
+            {
+              "check": "dom-content-loaded",
+              "status": "pass",
+              "measured": 13.7,
+              "threshold": 500,
+              "runs": [
+                15.8,
+                13.3,
+                13.7
+              ]
+            },
+            {
+              "check": "load",
+              "status": "pass",
+              "measured": 33,
+              "threshold": 1000,
+              "runs": [
+                33,
+                28.4,
+                33.2
+              ]
+            },
+            {
+              "check": "largest-contentful-paint",
+              "status": "pass",
+              "measured": 48,
+              "threshold": 1000,
+              "runs": [
+                48,
+                44,
+                48
+              ]
+            },
+            {
+              "check": "cumulative-layout-shift",
+              "status": "pass",
+              "measured": {
+                "load": 0,
+                "loadPlusScroll": 0
+              },
+              "threshold": 0.1,
+              "runs": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "check": "long-tasks-during-scroll",
+              "status": "pass",
+              "measured": {
+                "count": 0,
+                "blockingMs": 0
+              },
+              "threshold": {
+                "maxCount": 2,
+                "maxBlockingMs": 150,
+                "why": "Long tasks (> 50 ms) during scroll are visible as hitches; a small allowance absorbs machine noise in a shared container."
+              },
+              "runs": [
+                [],
+                [],
+                []
+              ]
+            },
+            {
+              "check": "long-tasks-during-load",
+              "status": "info",
+              "measured": {
+                "count": 0,
+                "blockingMs": 0
+              },
+              "runs": [
+                [],
+                [],
+                []
+              ]
+            },
+            {
+              "check": "frame-cadence-during-scroll",
+              "status": "pass",
+              "measured": {
+                "medianMs": 16.7,
+                "p95Ms": 16.8,
+                "frames": 69
+              },
+              "threshold": {
+                "medianMs": 20,
+                "p95Ms": 50
+              }
+            }
+          ],
+          "method": "Median of 3 fresh-context loads at 1440x900 from file://. Navigation Timing for DCL/load; PerformanceObserver (buffered) for largest-contentful-paint, layout-shift (no recent input) and longtask; scripted scroll of the whole page at 40 px per animation frame with requestAnimationFrame deltas recorded. Budgets are lab-relative and each carries its reasoning in the threshold field.",
+          "limits": "file:// + headless Chromium on a shared CI-class container: no network, no cache behaviour, no real GPU, no low-end device or throttling. These numbers rank lab stimuli against each other and catch gross regressions; they are not field data and say nothing about Core Web Vitals for real users. rAF cadence is an approximation of frame production, not of presented frames. INP is not measured (no real interactions)."
+        },
+        {
+          "gate": "motion-safety",
+          "status": "pass",
+          "measured": {
+            "flashing": 0,
+            "autoplayAnimationsAfter5s": 0,
+            "pixelsChangingAfter5s": false,
+            "pauseControls": 0
+          },
+          "threshold": {
+            "flashesPerSecond": "<= 3",
+            "autoplayBeyond5sWithoutPause": 0
+          },
+          "details": [
+            {
+              "check": "no-flashing-above-3-per-second",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "no-autoplay-motion-beyond-5s-without-pause",
+              "status": "pass",
+              "measured": {
+                "animationsRunningAfter5_5s": 0,
+                "foldPixelsChangingAfter5_5s": false,
+                "pauseControls": []
+              },
+              "items": []
+            },
+            {
+              "check": "animation-inventory",
+              "status": "info",
+              "measured": {
+                "distinctAnimations": 0,
+                "infinite": 0
+              }
+            }
+          ],
+          "method": "HEURISTIC. Default motion preference, 1440x900, no user input. Flash rate is estimated from document.getAnimations(): animations repeating more than 3 times that change opacity (range >= 0.2), visibility, colour, background or filter, at 1000/duration per second (halved for alternate directions). Autoplay: any non-scroll-driven animation still running 5.5 s after load, or any byte difference between three above-fold screenshots taken from 5.5 s at irregular intervals (370 ms, 530 ms), without a control whose accessible name mentions pause/stop/play/motion/animation.",
+          "limits": "HEURISTIC, not a WCAG 2.3.1 analysis: no luminance, red-flash or area measurement (small flashing areas that WCAG permits are still flagged; large JS/canvas/SMIL flashes that getAnimations() cannot see are missed unless they fall in the autoplay pixel check). WCAG 2.2.2 exempts essential motion and motion not presented in parallel with other content; that judgement is manual. A pause control is detected by name only; whether it works is not tested."
+        }
+      ]
+    },
+    {
+      "brief": "occult",
+      "variant": "v7-matched",
+      "source": "experiments/ex-ve-vx-001/lab/briefs/occult/variants/v7-matched/index.html",
+      "sourceSha256": "3c56fc4837010497018284f0dc9fecd5cf60593c5d05a8c74be5fffd47c2f498",
+      "declaredLevel": "effort-matched conventional",
+      "overall": "fail",
+      "failedGates": [
+        "motion-safety"
+      ],
+      "fullPage": {
+        "capPx": 12000,
+        "desktop": {
+          "pageHeight": 4425,
+          "capped": false
+        },
+        "mobile": {
+          "pageHeight": 4851,
+          "capped": false
+        },
+        "reduced-motion": {
+          "pageHeight": 4425,
+          "capped": false
+        },
+        "text-200": {
+          "pageHeight": 7161,
+          "capped": false
+        }
+      },
+      "durationMs": 64018,
+      "gates": [
+        {
+          "gate": "contract",
+          "status": "pass",
+          "measured": {
+            "networkRequests": 0,
+            "staticExternalRefs": 0,
+            "leakTerms": 0
+          },
+          "threshold": {
+            "networkRequests": 0,
+            "staticExternalRefs": 0,
+            "leakTerms": 0
+          },
+          "details": [
+            {
+              "check": "zero-network-requests",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "single-file-no-external-references",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "variant-json",
+              "status": "pass",
+              "items": []
+            },
+            {
+              "check": "no-evaluation-leak",
+              "status": "pass",
+              "items": []
+            },
+            {
+              "check": "network-apis-in-source",
+              "status": "info",
+              "items": [],
+              "note": "Static mention of network APIs; blocked and recorded at run time if called."
+            },
+            {
+              "check": "extra-files-in-variant-directory",
+              "status": "info",
+              "items": []
+            },
+            {
+              "check": "page-errors",
+              "status": "info",
+              "items": []
+            }
+          ],
+          "method": "All requests except the document itself are aborted and recorded across every emulated state (desktop, mobile, reduced-motion, text-200, zoom, JS-off, perf), including during scroll and keyboard traversal. Static scan of src/href/url()/@import. Leak scan of innerText, <title> and text attributes for the variant directory name, declared level and a fixed term list, ignoring terms that occur in content.json.",
+          "limits": "Requests triggered only by pointer hover/click or by timers later than the observation window are not seen. Leak scan is lexical; a visual hint (e.g. a badge drawn in SVG paths) is not detected. HTML comments and class names are not treated as visible."
+        },
+        {
+          "gate": "content-parity",
+          "status": "pass",
+          "measured": {
+            "strings": 40,
+            "missing": 0,
+            "tiers": {
+              "exact": 40
+            },
+            "missingAnchors": 0,
+            "ctaElements": 1,
+            "brokenLinks": 0
+          },
+          "threshold": {
+            "missing": 0,
+            "missingAnchors": 0,
+            "ctaLabels": 1,
+            "brokenLinks": 0
+          },
+          "details": [
+            {
+              "check": "all-content-strings-present",
+              "status": "pass",
+              "measured": "40/40",
+              "tiers": {
+                "exact": 40
+              },
+              "items": []
+            },
+            {
+              "check": "required-anchor-ids",
+              "status": "pass",
+              "required": [
+                "premise",
+                "artefacts",
+                "lore",
+                "collective",
+                "begin"
+              ],
+              "items": []
+            },
+            {
+              "check": "primary-cta-present",
+              "status": "pass",
+              "measured": {
+                "desktopRendered": 1,
+                "mobileRendered": 1,
+                "total": 1
+              }
+            },
+            {
+              "check": "primary-cta-single-family-same-label",
+              "status": "pass",
+              "labels": [
+                "Begin reading"
+              ],
+              "expected": "Begin reading"
+            },
+            {
+              "check": "in-page-links-resolve",
+              "status": "pass",
+              "measured": "9/9",
+              "items": []
+            },
+            {
+              "check": "nav-destinations",
+              "status": "pass",
+              "requiredAnchors": [
+                "premise",
+                "artefacts",
+                "lore",
+                "collective"
+              ],
+              "missingAnchors": [],
+              "missingLabels": []
+            },
+            {
+              "check": "item-ids-present",
+              "status": "info",
+              "items": [],
+              "note": "ids under \"id\" keys in content.json; reported, not required by the lab contract."
+            },
+            {
+              "check": "strings-not-visibly-rendered-desktop",
+              "status": "info",
+              "hidden": [],
+              "assistiveOnly": [
+                "Skip to content"
+              ],
+              "note": "Reported here; the reduced-motion gate fails on the same test in the reduced-motion and JS-disabled states."
+            }
+          ],
+          "method": "Every string in content.json `texts` (or every non-structural string leaf) is searched in the concatenated DOM text nodes plus aria-label/alt/title/placeholder/value attributes, after NFC + whitespace normalisation; fallback tiers fold typographic quotes/dashes and then ignore whitespace (tiers are reported). Anchor ids from anchor_id keys; [data-cta=\"primary\"] accessible names compared; every a[href^=\"#\"] must resolve.",
+          "limits": "Presence in the DOM, not legibility or prominence. Order and hierarchy changes are not assessed. A string split by inserted characters fails. Extra text added by a variant is not detected."
+        },
+        {
+          "gate": "semantics",
+          "status": "pass",
+          "measured": {
+            "h1": 1,
+            "headingSkips": 0,
+            "landmarks": {
+              "header": 1,
+              "nav": 1,
+              "main": 1,
+              "footer": 1
+            },
+            "graphics": 14,
+            "unnamedGraphics": 0,
+            "namelessControls": 0
+          },
+          "threshold": {
+            "h1": 1,
+            "headingSkips": 0,
+            "landmarks": "header>=1, nav>=1, main=1, footer>=1",
+            "unnamedGraphics": 0,
+            "namelessControls": 0
+          },
+          "details": [
+            {
+              "check": "exactly-one-h1",
+              "status": "pass",
+              "measured": 1
+            },
+            {
+              "check": "heading-order-no-skipped-levels",
+              "status": "pass",
+              "measured": "1 2 2 3 3 3 3 3 2 2 2 2",
+              "items": []
+            },
+            {
+              "check": "first-heading-is-h1",
+              "status": "info",
+              "measured": 1
+            },
+            {
+              "check": "landmarks",
+              "status": "pass",
+              "measured": {
+                "header": 1,
+                "nav": 1,
+                "main": 1,
+                "footer": 1
+              },
+              "elements": {
+                "header": 1,
+                "nav": 1,
+                "main": 1,
+                "footer": 1
+              },
+              "note": "header/footer count only when not nested in article, aside, main, nav or section (otherwise they are not banner/contentinfo landmarks)."
+            },
+            {
+              "check": "lang-attribute",
+              "status": "pass",
+              "measured": "en"
+            },
+            {
+              "check": "title",
+              "status": "pass",
+              "measured": "The Hollow Almanac"
+            },
+            {
+              "check": "skip-link-works",
+              "status": "pass",
+              "measured": {
+                "targetId": "main",
+                "focusedSelector": "body > a.skip",
+                "visibleWhenFocused": true,
+                "afterEnter": {
+                  "hash": "#main",
+                  "targetExists": true,
+                  "activeTag": "body",
+                  "activeIsTarget": false,
+                  "activeInsideTarget": false,
+                  "activeAfterTargetStart": false,
+                  "activeSelector": "body"
+                },
+                "afterTab": {
+                  "hash": "#main",
+                  "targetExists": true,
+                  "activeTag": "a",
+                  "activeIsTarget": false,
+                  "activeInsideTarget": true,
+                  "activeAfterTargetStart": true,
+                  "activeSelector": "section.hero:nth-of-type(1) > div.wrap.hero-in > div.hero-text:nth-of-type(1) > p.hero-cta:nth-of-type(2) > a.btn"
+                }
+              },
+              "firstTabStop": {
+                "selector": "body > a.skip",
+                "name": "Skip to content"
+              }
+            },
+            {
+              "check": "graphics-named-or-hidden",
+              "status": "pass",
+              "measured": "14/14",
+              "items": []
+            },
+            {
+              "check": "controls-have-accessible-names-dom",
+              "status": "pass",
+              "measured": "12/12",
+              "items": []
+            },
+            {
+              "check": "controls-and-images-have-names-ax-tree",
+              "status": "pass",
+              "measured": "13/13",
+              "roles": {
+                "link": 10,
+                "image": 1,
+                "textbox": 1,
+                "button": 1
+              },
+              "items": []
+            },
+            {
+              "check": "unique-ids",
+              "status": "pass",
+              "items": []
+            }
+          ],
+          "method": "DOM inspection for headings, landmarks, lang, title, ids; graphics (img/svg/canvas/role=img) must be aria-hidden/presentational, alt=\"\", or named (an SVG containing links or controls is treated as an interactive container and exempt; its controls must be named); control names from a DOM approximation of accname and, independently, from the Chromium accessibility tree (CDP Accessibility.getFullAXTree) for link/button/form-control/image roles; the first Tab stop must be a link named \"skip…\" that is visible when focused; it is activated with Enter and followed by one Tab, and focus must land in or after its target.",
+          "limits": "Does not judge whether names, alt text or heading wording are meaningful, whether landmarks are used sensibly, or how a screen reader announces the page. Top-level header/footer detection is structural. ARIA misuse beyond these checks is not examined."
+        },
+        {
+          "gate": "contrast",
+          "status": "pass",
+          "measured": {
+            "desktop": {
+              "textNodes": 49,
+              "evaluated": 48,
+              "failing": 0,
+              "pixelSampled": 14,
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1
+              },
+              "worstRatio": 6.22
+            },
+            "mobile": {
+              "textNodes": 49,
+              "evaluated": 48,
+              "failing": 0,
+              "pixelSampled": 12,
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1
+              },
+              "worstRatio": 6.22
+            }
+          },
+          "threshold": {
+            "normalText": 4.5,
+            "largeText": 3,
+            "largeTextDefinition": ">= 24 CSS px, or >= 18.66 CSS px at weight >= 700"
+          },
+          "details": [
+            {
+              "check": "text-contrast-desktop",
+              "status": "pass",
+              "measured": {
+                "evaluated": 48,
+                "failing": 0,
+                "worstRatio": 6.22,
+                "pixelSampled": 14
+              },
+              "items": []
+            },
+            {
+              "check": "not-evaluated-desktop",
+              "status": "info",
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1
+              }
+            },
+            {
+              "check": "text-contrast-mobile",
+              "status": "pass",
+              "measured": {
+                "evaluated": 48,
+                "failing": 0,
+                "worstRatio": 6.22,
+                "pixelSampled": 12
+              },
+              "items": []
+            },
+            {
+              "check": "not-evaluated-mobile",
+              "status": "info",
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1
+              }
+            }
+          ],
+          "method": "For every visible text node: computed colour (fill for SVG text, -webkit-text-fill-color when set) times effective ancestor opacity, against the effective background. \"computed\": ancestor background-color layers alpha-composited down to the first opaque layer (white canvas at the root). \"pixel-sampled\": when a background-image/gradient, filter, blend, opacity<1, SVG or positioned/transformed ancestor intervenes, or when the two methods differ by more than 0.5, the rendered background behind the text is sampled from a full-page screenshot taken with all text colour made transparent (central 70 % of each line box, 5th and 95th luminance percentiles) and the worse of the two contrasts is reported.",
+          "limits": "Default state only: hover, focus, active, visited, placeholder and pseudo-element text are not measured. Text beyond the full-page cap, gradient (background-clip:text) text and text over scroll-dependent opacity are not evaluated and are listed. aria-hidden text is treated as decoration and skipped. Percentile sampling can miss a small high-risk region of a busy image (false negative) and can include an adjacent border or icon (false positive). Text shadows and strokes that aid legibility are ignored. WCAG 2 contrast is a threshold metric, not a legibility measure."
+        },
+        {
+          "gate": "keyboard",
+          "status": "pass",
+          "measured": {
+            "candidates": 12,
+            "tabStops": 12,
+            "unreachable": 0,
+            "withoutVisibleIndicator": 0,
+            "domOrderInversions": 0,
+            "visualBackwardJumps": 0
+          },
+          "threshold": {
+            "unreachable": 0,
+            "withoutVisibleIndicator": 0,
+            "domOrderInversions": 0,
+            "visualBackwardJumps": "<= max(2, 25% of stops)"
+          },
+          "details": [
+            {
+              "check": "all-interactive-elements-reachable",
+              "status": "pass",
+              "measured": "12/12",
+              "items": []
+            },
+            {
+              "check": "focus-order-follows-dom",
+              "status": "pass",
+              "measured": {
+                "domOrderInversions": 0
+              }
+            },
+            {
+              "check": "focus-order-visual-backward-jumps",
+              "status": "pass",
+              "measured": 0,
+              "threshold": 3
+            },
+            {
+              "check": "focus-indicator-visible",
+              "status": "pass",
+              "measured": "12/12",
+              "items": []
+            },
+            {
+              "check": "no-keyboard-trap",
+              "status": "pass",
+              "measured": {
+                "tabStops": 12,
+                "wrapped": true
+              }
+            },
+            {
+              "check": "skip-link-is-first-stop",
+              "status": "pass",
+              "measured": {
+                "selector": "body > a.skip",
+                "text": "Skip to content",
+                "href": "#main"
+              }
+            }
+          ],
+          "method": "Real Tab key presses at 1440x900 from a fresh document until focus returns to the document or first stop (cap 150). Each stop: must be in the viewport once scrolling has settled, and a clipped screenshot (10 px padding, animations frozen) must differ between focused and blurred. Computed outline/box-shadow/background/colour/border/text-decoration/transform differences on the element are recorded; a computed change with no pixel change fails (indicator declared but not rendered), a pixel change with no computed change on the element passes (indicator drawn on a descendant or pseudo-element). Reachability is checked against rendered a[href]/button/input/select/textarea/summary/[role]/[onclick] elements.",
+          "limits": "Forward Tab only (no Shift+Tab, arrow-key widgets, Escape, or activation of controls other than the skip link). Indicator visibility means \"some rendered change\", not WCAG 2.4.11/2.4.13 area or 3:1 contrast. Desktop viewport only. Custom widgets that manage focus (roving tabindex) can be reported unreachable. Does not show that the page is operable by a real keyboard or switch user."
+        },
+        {
+          "gate": "reflow-390",
+          "status": "pass",
+          "measured": {
+            "viewport": "390x844",
+            "overflowPx": 0,
+            "textCutByViewport": 0,
+            "clippedText": 0,
+            "targetSizeViolations": 0
+          },
+          "threshold": {
+            "overflowPx": "<= 1",
+            "textCutByViewport": 0,
+            "clippedText": 0,
+            "targetSizeViolations": "advisory (24x24 CSS px)"
+          },
+          "details": [
+            {
+              "check": "no-horizontal-document-overflow",
+              "status": "pass",
+              "measured": {
+                "scrollWidth": 390,
+                "clientWidth": 390,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "no-text-cut-by-viewport-edge",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "no-text-clipped-by-overflow",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "tap-targets-24px-advisory",
+              "status": "info",
+              "measured": {
+                "targets": 11,
+                "under24": 0,
+                "inlineExempt": 0,
+                "spacingExempt": 0,
+                "violations": 0
+              },
+              "items": [],
+              "note": "WCAG 2.5.8 Target Size (Minimum), reported only: the lab stimulus contract does not list target size, so it does not change gate status."
+            }
+          ],
+          "method": "390x844 viewport, DSF 1, touch enabled. Document scrollWidth vs clientWidth; text-node line boxes compared with the viewport edge (catches overflow hidden on the root) and with every overflow:hidden/clip ancestor (2 px tolerance; scrollable ancestors accepted). aria-hidden, visually-hidden and closed-<details> text excluded.",
+          "limits": "One width (not 320 px, WCAG 1.4.10's reference). No device emulation beyond viewport/touch, no on-screen keyboard, no orientation change. Clipping of non-text content and overlap of text by other boxes are not detected. Absolutely positioned text is compared with ancestors that may not be its containing block."
+        },
+        {
+          "gate": "text-200",
+          "status": "pass",
+          "measured": {
+            "scaledShare": 0.67,
+            "rootFont1440": {
+              "overflowPx": 0,
+              "clipped": 0,
+              "overlaps": 0
+            },
+            "zoomEquivalent720": {
+              "overflowPx": 0,
+              "clipped": 0,
+              "overlaps": 0
+            },
+            "rootFont390Advisory": {
+              "overflowPx": 0,
+              "clipped": 0,
+              "overlaps": 0
+            }
+          },
+          "threshold": {
+            "overflowPx": "<= 1",
+            "clipped": 0,
+            "overlaps": 0
+          },
+          "details": [
+            {
+              "check": "root-font-200:text-actually-scaled",
+              "status": "info",
+              "measured": {
+                "comparable": true,
+                "shareOfTextNodesScaledAtLeast1_9x": 0.67,
+                "medianScale": 2,
+                "rootFontSizeBeforePx": 16,
+                "rootFontSizeAppliedPx": 32
+              },
+              "note": "Low share means the page sizes text in px/vw; the root-font method then under-tests and the zoom-equivalent sub-checks carry the gate."
+            },
+            {
+              "check": "root-font-200@1440:no-horizontal-overflow",
+              "status": "pass",
+              "measured": {
+                "scrollWidth": 1440,
+                "clientWidth": 1440,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "root-font-200@1440:no-clipped-text",
+              "status": "pass",
+              "measured": {
+                "clipped": 0,
+                "cutByViewport": 0
+              },
+              "items": []
+            },
+            {
+              "check": "root-font-200@1440:no-overlapping-text",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "zoom-200-equivalent@720:no-horizontal-overflow",
+              "status": "pass",
+              "measured": {
+                "scrollWidth": 720,
+                "clientWidth": 720,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "zoom-200-equivalent@720:no-clipped-text",
+              "status": "pass",
+              "measured": {
+                "clipped": 0,
+                "cutByViewport": 0
+              },
+              "items": []
+            },
+            {
+              "check": "zoom-200-equivalent@720:no-overlapping-text",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "root-font-200@390-advisory:no-horizontal-overflow",
+              "status": "info",
+              "measured": {
+                "scrollWidth": 390,
+                "clientWidth": 390,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "root-font-200@390-advisory:no-clipped-text",
+              "status": "info",
+              "measured": {
+                "clipped": 0,
+                "cutByViewport": 0
+              },
+              "items": []
+            },
+            {
+              "check": "root-font-200@390-advisory:no-overlapping-text",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "overlaps-at-100-percent-baseline",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            }
+          ],
+          "method": "Two emulations, both must pass. (a) root-font-200: the computed root font-size is read and html{font-size:<2x>px !important} injected at 1440x900 (text-only enlargement for rem/em/%-sized text). (b) zoom-200-equivalent: a 720x450 CSS px viewport at DSF 2, the layout Chromium produces at 200 % browser zoom in a 1440x900 window. Overlap heuristic: line boxes of different text nodes, each shrunk to its central 60 % height, intersecting by >= 15 % of the smaller box. Clipping as in reflow-390. A 390 px root-font-200 run is reported as advisory.",
+          "limits": "Root-font injection does not enlarge px- or viewport-sized text (share scaled is reported) and is not the same as a browser minimum-font-size or OS text-scale setting. The overlap heuristic ignores aria-hidden text, cannot see text covered by non-text boxes, and can flag intentional layered type. No judgement of whether the enlarged layout remains usable or readable."
+        },
+        {
+          "gate": "reduced-motion",
+          "status": "pass",
+          "measured": {
+            "offendingAnimations": 0,
+            "pixelsStable": true,
+            "hiddenStringsReduced": 0,
+            "hiddenStringsNoJs": 0,
+            "missingStringsNoJs": 0,
+            "invisibleBeforeScroll": 0
+          },
+          "threshold": {
+            "offendingAnimations": 0,
+            "pixelsStable": true,
+            "hiddenStrings": 0,
+            "missingStringsNoJs": 0
+          },
+          "details": [
+            {
+              "check": "no-long-running-animation-under-reduced-motion",
+              "status": "pass",
+              "measured": {
+                "runningAtSample": 0,
+                "runningAfterScroll": 0,
+                "offending": 0
+              },
+              "items": []
+            },
+            {
+              "check": "rendering-is-static-under-reduced-motion",
+              "status": "pass",
+              "measured": {
+                "foldPixelsIdenticalAcrossThreeShots": true
+              }
+            },
+            {
+              "check": "content-visible-after-scroll-under-reduced-motion",
+              "status": "pass",
+              "hidden": [],
+              "assistiveOnly": [
+                "Skip to content"
+              ]
+            },
+            {
+              "check": "content-invisible-before-any-scroll-advisory",
+              "status": "info",
+              "measured": 0,
+              "note": "Text nodes at opacity < 0.1 or visibility:hidden on load under reduced motion (i.e. waiting for a scroll trigger)."
+            },
+            {
+              "check": "invisible-text-nodes-after-scroll-advisory",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "js-disabled:content-strings-present",
+              "status": "pass",
+              "measured": "40/40",
+              "items": []
+            },
+            {
+              "check": "js-disabled:content-visible",
+              "status": "pass",
+              "hidden": [],
+              "assistiveOnly": [
+                "Skip to content"
+              ]
+            },
+            {
+              "check": "js-disabled:anchors-and-cta",
+              "status": "pass",
+              "missingAnchors": [],
+              "renderedCta": 1
+            },
+            {
+              "check": "js-disabled:invisible-text-nodes-advisory",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            }
+          ],
+          "method": "prefers-reduced-motion: reduce emulated at 1440x900. document.getAnimations() sampled ~2.2 s after load and again after a full scroll sweep; an animation offends if it is still running and is infinite, longer than 500 ms, or longer than 200 ms while animating anything other than colour/opacity (scroll-driven timelines and hidden targets excluded). Three above-fold screenshots at irregular intervals (370 ms, 530 ms) must be byte-identical. Visibility: the page is swept in quarter-viewport steps (twice) and each text node keeps its maximum effective opacity while in view; a content.json string fails if no visible node carries it. The same string-level visibility and presence checks are repeated with JavaScript disabled.",
+          "limits": "Whether remaining motion is \"essential\" is a human judgement. Motion triggered by hover, focus or click is not exercised. The pixel check covers the fold only. Visibility is opacity/visibility/clipping/transparent-colour based: text hidden behind other elements, transformed off-canvas or drawn in the background colour is not detected."
+        },
+        {
+          "gate": "performance",
+          "status": "pass",
+          "measured": {
+            "runs": 3,
+            "htmlBytes": 40444,
+            "gzipBytes": 11637,
+            "domNodes": 314,
+            "domContentLoadedMs": 10.7,
+            "loadMs": 13.5,
+            "lcpMs": 52,
+            "clsLoad": 0,
+            "clsTotal": 0,
+            "scrollLongTaskCount": 0,
+            "scrollBlockingMs": 0,
+            "loadLongTaskCount": 0,
+            "loadBlockingMs": 0,
+            "frameDeltaMedianMs": 16.7,
+            "frameDeltaP95Ms": 16.8,
+            "framesPerRun": 89,
+            "scrollCompleted": true
+          },
+          "threshold": {
+            "htmlBytes": {
+              "max": 500000,
+              "why": "Everything (markup, CSS, SVG, JS) is inline in one uncompressed file with no raster images or fonts; 500 kB leaves room for elaborate inline SVG while flagging runaway generated markup. The gzip size is reported alongside."
+            },
+            "domNodes": {
+              "max": 1500,
+              "why": "A one-page site with fixed content of roughly 40 strings needs a few hundred elements; 1500 allows generous decorative SVG. Lighthouse's \"excessive DOM size\" audit uses thresholds of the same order (recalled, not re-verified here)."
+            },
+            "domContentLoadedMs": {
+              "max": 500,
+              "why": "Local file, no network, no external resources: parse + inline script execution only."
+            },
+            "loadMs": {
+              "max": 1000,
+              "why": "As above; anything slower is synchronous work in the document itself."
+            },
+            "lcpMs": {
+              "max": 1000,
+              "why": "No network: LCP is bounded by parse, style, layout and first paint. The 2.5 s \"good\" field threshold is not applicable to file:// lab runs, so a tighter lab-relative budget is used."
+            },
+            "cls": {
+              "max": 0.1,
+              "why": "Same numeric value as the Core Web Vitals \"good\" CLS threshold (recalled), applied here to load plus a scripted scroll; with no late-loading resources any shift comes from the page's own scripts or animations."
+            },
+            "scrollLongTasks": {
+              "maxCount": 2,
+              "maxBlockingMs": 150,
+              "why": "Long tasks (> 50 ms) during scroll are visible as hitches; a small allowance absorbs machine noise in a shared container."
+            },
+            "frameDeltaMedianMs": {
+              "max": 20,
+              "why": "Headless Chromium schedules rAF at ~60 Hz (16.7 ms); a median above 20 ms means sustained frame drops during scroll."
+            },
+            "frameDeltaP95Ms": {
+              "max": 50,
+              "why": "Allows isolated dropped frames; three consecutive missed frames at the 95th percentile is a perceptible stutter."
+            }
+          },
+          "details": [
+            {
+              "check": "total-bytes",
+              "status": "pass",
+              "measured": 40444,
+              "gzipBytes": 11637,
+              "threshold": 500000
+            },
+            {
+              "check": "dom-node-count",
+              "status": "pass",
+              "measured": 314,
+              "threshold": 1500
+            },
+            {
+              "check": "dom-content-loaded",
+              "status": "pass",
+              "measured": 10.7,
+              "threshold": 500,
+              "runs": [
+                10.7,
+                10.3,
+                16.6
+              ]
+            },
+            {
+              "check": "load",
+              "status": "pass",
+              "measured": 13.5,
+              "threshold": 1000,
+              "runs": [
+                13.5,
+                12.9,
+                20.3
+              ]
+            },
+            {
+              "check": "largest-contentful-paint",
+              "status": "pass",
+              "measured": 52,
+              "threshold": 1000,
+              "runs": [
+                52,
+                48,
+                64
+              ]
+            },
+            {
+              "check": "cumulative-layout-shift",
+              "status": "pass",
+              "measured": {
+                "load": 0,
+                "loadPlusScroll": 0
+              },
+              "threshold": 0.1,
+              "runs": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "check": "long-tasks-during-scroll",
+              "status": "pass",
+              "measured": {
+                "count": 0,
+                "blockingMs": 0
+              },
+              "threshold": {
+                "maxCount": 2,
+                "maxBlockingMs": 150,
+                "why": "Long tasks (> 50 ms) during scroll are visible as hitches; a small allowance absorbs machine noise in a shared container."
+              },
+              "runs": [
+                [],
+                [],
+                []
+              ]
+            },
+            {
+              "check": "long-tasks-during-load",
+              "status": "info",
+              "measured": {
+                "count": 0,
+                "blockingMs": 0
+              },
+              "runs": [
+                [],
+                [],
+                []
+              ]
+            },
+            {
+              "check": "frame-cadence-during-scroll",
+              "status": "pass",
+              "measured": {
+                "medianMs": 16.7,
+                "p95Ms": 16.8,
+                "frames": 89
+              },
+              "threshold": {
+                "medianMs": 20,
+                "p95Ms": 50
+              }
+            }
+          ],
+          "method": "Median of 3 fresh-context loads at 1440x900 from file://. Navigation Timing for DCL/load; PerformanceObserver (buffered) for largest-contentful-paint, layout-shift (no recent input) and longtask; scripted scroll of the whole page at 40 px per animation frame with requestAnimationFrame deltas recorded. Budgets are lab-relative and each carries its reasoning in the threshold field.",
+          "limits": "file:// + headless Chromium on a shared CI-class container: no network, no cache behaviour, no real GPU, no low-end device or throttling. These numbers rank lab stimuli against each other and catch gross regressions; they are not field data and say nothing about Core Web Vitals for real users. rAF cadence is an approximation of frame production, not of presented frames. INP is not measured (no real interactions)."
+        },
+        {
+          "gate": "motion-safety",
+          "status": "fail",
+          "measured": {
+            "flashing": 0,
+            "autoplayAnimationsAfter5s": 20,
+            "pixelsChangingAfter5s": true,
+            "pauseControls": 0
+          },
+          "threshold": {
+            "flashesPerSecond": "<= 3",
+            "autoplayBeyond5sWithoutPause": 0
+          },
+          "details": [
+            {
+              "check": "no-flashing-above-3-per-second",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "no-autoplay-motion-beyond-5s-without-pause",
+              "status": "fail",
+              "measured": {
+                "animationsRunningAfter5_5s": 20,
+                "foldPixelsChangingAfter5_5s": true,
+                "pauseControls": []
+              },
+              "items": [
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(1) > path:nth-of-type(2)",
+                  "name": "ghost",
+                  "durationMs": 6000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(3)",
+                  "name": "twinkle",
+                  "durationMs": 5000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(5)",
+                  "name": "twinkle",
+                  "durationMs": 7000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(6)",
+                  "name": "twinkle",
+                  "durationMs": 5000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(9)",
+                  "name": "twinkle",
+                  "durationMs": 5000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(10)",
+                  "name": "twinkle",
+                  "durationMs": 7000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(12)",
+                  "name": "twinkle",
+                  "durationMs": 5000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(15)",
+                  "name": "twinkle",
+                  "durationMs": 7000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(18)",
+                  "name": "twinkle",
+                  "durationMs": 5000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(20)",
+                  "name": "twinkle",
+                  "durationMs": 7000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(21)",
+                  "name": "twinkle",
+                  "durationMs": 5000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(24)",
+                  "name": "twinkle",
+                  "durationMs": 5000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(25)",
+                  "name": "twinkle",
+                  "durationMs": 7000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(27)",
+                  "name": "twinkle",
+                  "durationMs": 5000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                },
+                {
+                  "selector": "div.wrap.hero-in > div.hero-art:nth-of-type(2) > svg > g:nth-of-type(2) > circle:nth-of-type(30)",
+                  "name": "twinkle",
+                  "durationMs": 7000,
+                  "iterations": "infinite",
+                  "inViewport": true,
+                  "properties": [
+                    "opacity"
+                  ]
+                }
+              ]
+            },
+            {
+              "check": "animation-inventory",
+              "status": "info",
+              "measured": {
+                "distinctAnimations": 20,
+                "infinite": 20
+              }
+            }
+          ],
+          "method": "HEURISTIC. Default motion preference, 1440x900, no user input. Flash rate is estimated from document.getAnimations(): animations repeating more than 3 times that change opacity (range >= 0.2), visibility, colour, background or filter, at 1000/duration per second (halved for alternate directions). Autoplay: any non-scroll-driven animation still running 5.5 s after load, or any byte difference between three above-fold screenshots taken from 5.5 s at irregular intervals (370 ms, 530 ms), without a control whose accessible name mentions pause/stop/play/motion/animation.",
+          "limits": "HEURISTIC, not a WCAG 2.3.1 analysis: no luminance, red-flash or area measurement (small flashing areas that WCAG permits are still flagged; large JS/canvas/SMIL flashes that getAnimations() cannot see are missed unless they fall in the autoplay pixel check). WCAG 2.2.2 exempts essential motion and motion not presented in parallel with other content; that judgement is manual. A pause control is detected by name only; whether it works is not tested."
+        }
+      ]
+    },
+    {
+      "brief": "photography",
+      "variant": "v7-matched",
+      "source": "experiments/ex-ve-vx-001/lab/briefs/photography/variants/v7-matched/index.html",
+      "sourceSha256": "7787dd23f68d5c14d9186628a6fc9a68e712aa0fb77ef5f70861751afff1bcd3",
+      "declaredLevel": "effort-matched conventional",
+      "overall": "pass",
+      "failedGates": [],
+      "fullPage": {
+        "capPx": 12000,
+        "desktop": {
+          "pageHeight": 7053,
+          "capped": false
+        },
+        "mobile": {
+          "pageHeight": 5908,
+          "capped": false
+        },
+        "reduced-motion": {
+          "pageHeight": 7053,
+          "capped": false
+        },
+        "text-200": {
+          "pageHeight": 8560,
+          "capped": false
+        }
+      },
+      "durationMs": 79310,
+      "gates": [
+        {
+          "gate": "contract",
+          "status": "pass",
+          "measured": {
+            "networkRequests": 0,
+            "staticExternalRefs": 0,
+            "leakTerms": 0
+          },
+          "threshold": {
+            "networkRequests": 0,
+            "staticExternalRefs": 0,
+            "leakTerms": 0
+          },
+          "details": [
+            {
+              "check": "zero-network-requests",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "single-file-no-external-references",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "variant-json",
+              "status": "pass",
+              "items": []
+            },
+            {
+              "check": "no-evaluation-leak",
+              "status": "pass",
+              "items": []
+            },
+            {
+              "check": "network-apis-in-source",
+              "status": "info",
+              "items": [],
+              "note": "Static mention of network APIs; blocked and recorded at run time if called."
+            },
+            {
+              "check": "extra-files-in-variant-directory",
+              "status": "info",
+              "items": []
+            },
+            {
+              "check": "page-errors",
+              "status": "info",
+              "items": []
+            }
+          ],
+          "method": "All requests except the document itself are aborted and recorded across every emulated state (desktop, mobile, reduced-motion, text-200, zoom, JS-off, perf), including during scroll and keyboard traversal. Static scan of src/href/url()/@import. Leak scan of innerText, <title> and text attributes for the variant directory name, declared level and a fixed term list, ignoring terms that occur in content.json.",
+          "limits": "Requests triggered only by pointer hover/click or by timers later than the observation window are not seen. Leak scan is lexical; a visual hint (e.g. a badge drawn in SVG paths) is not detected. HTML comments and class names are not treated as visible."
+        },
+        {
+          "gate": "content-parity",
+          "status": "pass",
+          "measured": {
+            "strings": 44,
+            "missing": 0,
+            "tiers": {
+              "exact": 44
+            },
+            "missingAnchors": 0,
+            "ctaElements": 1,
+            "brokenLinks": 0
+          },
+          "threshold": {
+            "missing": 0,
+            "missingAnchors": 0,
+            "ctaLabels": 1,
+            "brokenLinks": 0
+          },
+          "details": [
+            {
+              "check": "all-content-strings-present",
+              "status": "pass",
+              "measured": "44/44",
+              "tiers": {
+                "exact": 44
+              },
+              "items": []
+            },
+            {
+              "check": "required-anchor-ids",
+              "status": "pass",
+              "required": [
+                "series",
+                "statement",
+                "about",
+                "enquire",
+                "salt-roads",
+                "the-long-dusk",
+                "ferrymen",
+                "burn-scar",
+                "quiet-machinery",
+                "snow-fences"
+              ],
+              "items": []
+            },
+            {
+              "check": "primary-cta-present",
+              "status": "pass",
+              "measured": {
+                "desktopRendered": 1,
+                "mobileRendered": 1,
+                "total": 1
+              }
+            },
+            {
+              "check": "primary-cta-single-family-same-label",
+              "status": "pass",
+              "labels": [
+                "Start an enquiry"
+              ],
+              "expected": "Start an enquiry"
+            },
+            {
+              "check": "in-page-links-resolve",
+              "status": "pass",
+              "measured": "14/14",
+              "items": []
+            },
+            {
+              "check": "nav-destinations",
+              "status": "pass",
+              "requiredAnchors": [
+                "series",
+                "statement",
+                "about",
+                "enquire"
+              ],
+              "missingAnchors": [],
+              "missingLabels": []
+            },
+            {
+              "check": "item-ids-present",
+              "status": "info",
+              "items": [],
+              "note": "ids under \"id\" keys in content.json; reported, not required by the lab contract."
+            },
+            {
+              "check": "strings-not-visibly-rendered-desktop",
+              "status": "info",
+              "hidden": [],
+              "assistiveOnly": [],
+              "note": "Reported here; the reduced-motion gate fails on the same test in the reduced-motion and JS-disabled states."
+            }
+          ],
+          "method": "Every string in content.json `texts` (or every non-structural string leaf) is searched in the concatenated DOM text nodes plus aria-label/alt/title/placeholder/value attributes, after NFC + whitespace normalisation; fallback tiers fold typographic quotes/dashes and then ignore whitespace (tiers are reported). Anchor ids from anchor_id keys; [data-cta=\"primary\"] accessible names compared; every a[href^=\"#\"] must resolve.",
+          "limits": "Presence in the DOM, not legibility or prominence. Order and hierarchy changes are not assessed. A string split by inserted characters fails. Extra text added by a variant is not detected."
+        },
+        {
+          "gate": "semantics",
+          "status": "pass",
+          "measured": {
+            "h1": 1,
+            "headingSkips": 0,
+            "landmarks": {
+              "header": 1,
+              "nav": 1,
+              "main": 1,
+              "footer": 1
+            },
+            "graphics": 11,
+            "unnamedGraphics": 0,
+            "namelessControls": 0
+          },
+          "threshold": {
+            "h1": 1,
+            "headingSkips": 0,
+            "landmarks": "header>=1, nav>=1, main=1, footer>=1",
+            "unnamedGraphics": 0,
+            "namelessControls": 0
+          },
+          "details": [
+            {
+              "check": "exactly-one-h1",
+              "status": "pass",
+              "measured": 1
+            },
+            {
+              "check": "heading-order-no-skipped-levels",
+              "status": "pass",
+              "measured": "1 2 3 3 3 3 3 3 2 2 2",
+              "items": []
+            },
+            {
+              "check": "first-heading-is-h1",
+              "status": "info",
+              "measured": 1
+            },
+            {
+              "check": "landmarks",
+              "status": "pass",
+              "measured": {
+                "header": 1,
+                "nav": 1,
+                "main": 1,
+                "footer": 1
+              },
+              "elements": {
+                "header": 1,
+                "nav": 1,
+                "main": 1,
+                "footer": 1
+              },
+              "note": "header/footer count only when not nested in article, aside, main, nav or section (otherwise they are not banner/contentinfo landmarks)."
+            },
+            {
+              "check": "lang-attribute",
+              "status": "pass",
+              "measured": "en"
+            },
+            {
+              "check": "title",
+              "status": "pass",
+              "measured": "Ilse Varkonen — Landscape and documentary photographs"
+            },
+            {
+              "check": "skip-link-works",
+              "status": "pass",
+              "measured": {
+                "targetId": "main",
+                "focusedSelector": "body#top > a.skip",
+                "visibleWhenFocused": true,
+                "afterEnter": {
+                  "hash": "#main",
+                  "targetExists": true,
+                  "activeTag": "body",
+                  "activeIsTarget": false,
+                  "activeInsideTarget": false,
+                  "activeAfterTargetStart": false,
+                  "activeSelector": "body#top"
+                },
+                "afterTab": {
+                  "hash": "#main",
+                  "targetExists": true,
+                  "activeTag": "a",
+                  "activeIsTarget": false,
+                  "activeInsideTarget": true,
+                  "activeAfterTargetStart": true,
+                  "activeSelector": "div.wrap > div.opening-grid:nth-of-type(2) > div.opening-text > p.actions:nth-of-type(3) > a.btn:nth-of-type(1)"
+                }
+              },
+              "firstTabStop": {
+                "selector": "body#top > a.skip",
+                "name": "Skip to content"
+              }
+            },
+            {
+              "check": "graphics-named-or-hidden",
+              "status": "pass",
+              "measured": "11/11",
+              "items": []
+            },
+            {
+              "check": "controls-have-accessible-names-dom",
+              "status": "pass",
+              "measured": "15/15",
+              "items": []
+            },
+            {
+              "check": "controls-and-images-have-names-ax-tree",
+              "status": "pass",
+              "measured": "22/22",
+              "roles": {
+                "link": 15,
+                "image": 7
+              },
+              "items": []
+            },
+            {
+              "check": "unique-ids",
+              "status": "pass",
+              "items": []
+            }
+          ],
+          "method": "DOM inspection for headings, landmarks, lang, title, ids; graphics (img/svg/canvas/role=img) must be aria-hidden/presentational, alt=\"\", or named (an SVG containing links or controls is treated as an interactive container and exempt; its controls must be named); control names from a DOM approximation of accname and, independently, from the Chromium accessibility tree (CDP Accessibility.getFullAXTree) for link/button/form-control/image roles; the first Tab stop must be a link named \"skip…\" that is visible when focused; it is activated with Enter and followed by one Tab, and focus must land in or after its target.",
+          "limits": "Does not judge whether names, alt text or heading wording are meaningful, whether landmarks are used sensibly, or how a screen reader announces the page. Top-level header/footer detection is structural. ARIA misuse beyond these checks is not examined."
+        },
+        {
+          "gate": "contrast",
+          "status": "pass",
+          "measured": {
+            "desktop": {
+              "textNodes": 62,
+              "evaluated": 61,
+              "failing": 0,
+              "pixelSampled": 4,
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1
+              },
+              "worstRatio": 5.52
+            },
+            "mobile": {
+              "textNodes": 62,
+              "evaluated": 61,
+              "failing": 0,
+              "pixelSampled": 4,
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1
+              },
+              "worstRatio": 5.52
+            }
+          },
+          "threshold": {
+            "normalText": 4.5,
+            "largeText": 3,
+            "largeTextDefinition": ">= 24 CSS px, or >= 18.66 CSS px at weight >= 700"
+          },
+          "details": [
+            {
+              "check": "text-contrast-desktop",
+              "status": "pass",
+              "measured": {
+                "evaluated": 61,
+                "failing": 0,
+                "worstRatio": 5.52,
+                "pixelSampled": 4
+              },
+              "items": []
+            },
+            {
+              "check": "not-evaluated-desktop",
+              "status": "info",
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1
+              }
+            },
+            {
+              "check": "text-contrast-mobile",
+              "status": "pass",
+              "measured": {
+                "evaluated": 61,
+                "failing": 0,
+                "worstRatio": 5.52,
+                "pixelSampled": 4
+              },
+              "items": []
+            },
+            {
+              "check": "not-evaluated-mobile",
+              "status": "info",
+              "notEvaluated": {},
+              "skipped": {
+                "offscreen": 1
+              }
+            }
+          ],
+          "method": "For every visible text node: computed colour (fill for SVG text, -webkit-text-fill-color when set) times effective ancestor opacity, against the effective background. \"computed\": ancestor background-color layers alpha-composited down to the first opaque layer (white canvas at the root). \"pixel-sampled\": when a background-image/gradient, filter, blend, opacity<1, SVG or positioned/transformed ancestor intervenes, or when the two methods differ by more than 0.5, the rendered background behind the text is sampled from a full-page screenshot taken with all text colour made transparent (central 70 % of each line box, 5th and 95th luminance percentiles) and the worse of the two contrasts is reported.",
+          "limits": "Default state only: hover, focus, active, visited, placeholder and pseudo-element text are not measured. Text beyond the full-page cap, gradient (background-clip:text) text and text over scroll-dependent opacity are not evaluated and are listed. aria-hidden text is treated as decoration and skipped. Percentile sampling can miss a small high-risk region of a busy image (false negative) and can include an adjacent border or icon (false positive). Text shadows and strokes that aid legibility are ignored. WCAG 2 contrast is a threshold metric, not a legibility measure."
+        },
+        {
+          "gate": "keyboard",
+          "status": "pass",
+          "measured": {
+            "candidates": 15,
+            "tabStops": 15,
+            "unreachable": 0,
+            "withoutVisibleIndicator": 0,
+            "domOrderInversions": 0,
+            "visualBackwardJumps": 0
+          },
+          "threshold": {
+            "unreachable": 0,
+            "withoutVisibleIndicator": 0,
+            "domOrderInversions": 0,
+            "visualBackwardJumps": "<= max(2, 25% of stops)"
+          },
+          "details": [
+            {
+              "check": "all-interactive-elements-reachable",
+              "status": "pass",
+              "measured": "15/15",
+              "items": []
+            },
+            {
+              "check": "focus-order-follows-dom",
+              "status": "pass",
+              "measured": {
+                "domOrderInversions": 0
+              }
+            },
+            {
+              "check": "focus-order-visual-backward-jumps",
+              "status": "pass",
+              "measured": 0,
+              "threshold": 3
+            },
+            {
+              "check": "focus-indicator-visible",
+              "status": "pass",
+              "measured": "15/15",
+              "items": []
+            },
+            {
+              "check": "no-keyboard-trap",
+              "status": "pass",
+              "measured": {
+                "tabStops": 15,
+                "wrapped": true
+              }
+            },
+            {
+              "check": "skip-link-is-first-stop",
+              "status": "pass",
+              "measured": {
+                "selector": "body#top > a.skip",
+                "text": "Skip to content",
+                "href": "#main"
+              }
+            }
+          ],
+          "method": "Real Tab key presses at 1440x900 from a fresh document until focus returns to the document or first stop (cap 150). Each stop: must be in the viewport once scrolling has settled, and a clipped screenshot (10 px padding, animations frozen) must differ between focused and blurred. Computed outline/box-shadow/background/colour/border/text-decoration/transform differences on the element are recorded; a computed change with no pixel change fails (indicator declared but not rendered), a pixel change with no computed change on the element passes (indicator drawn on a descendant or pseudo-element). Reachability is checked against rendered a[href]/button/input/select/textarea/summary/[role]/[onclick] elements.",
+          "limits": "Forward Tab only (no Shift+Tab, arrow-key widgets, Escape, or activation of controls other than the skip link). Indicator visibility means \"some rendered change\", not WCAG 2.4.11/2.4.13 area or 3:1 contrast. Desktop viewport only. Custom widgets that manage focus (roving tabindex) can be reported unreachable. Does not show that the page is operable by a real keyboard or switch user."
+        },
+        {
+          "gate": "reflow-390",
+          "status": "pass",
+          "measured": {
+            "viewport": "390x844",
+            "overflowPx": 0,
+            "textCutByViewport": 0,
+            "clippedText": 0,
+            "targetSizeViolations": 0
+          },
+          "threshold": {
+            "overflowPx": "<= 1",
+            "textCutByViewport": 0,
+            "clippedText": 0,
+            "targetSizeViolations": "advisory (24x24 CSS px)"
+          },
+          "details": [
+            {
+              "check": "no-horizontal-document-overflow",
+              "status": "pass",
+              "measured": {
+                "scrollWidth": 390,
+                "clientWidth": 390,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "no-text-cut-by-viewport-edge",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "no-text-clipped-by-overflow",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "tap-targets-24px-advisory",
+              "status": "info",
+              "measured": {
+                "targets": 14,
+                "under24": 0,
+                "inlineExempt": 0,
+                "spacingExempt": 0,
+                "violations": 0
+              },
+              "items": [],
+              "note": "WCAG 2.5.8 Target Size (Minimum), reported only: the lab stimulus contract does not list target size, so it does not change gate status."
+            }
+          ],
+          "method": "390x844 viewport, DSF 1, touch enabled. Document scrollWidth vs clientWidth; text-node line boxes compared with the viewport edge (catches overflow hidden on the root) and with every overflow:hidden/clip ancestor (2 px tolerance; scrollable ancestors accepted). aria-hidden, visually-hidden and closed-<details> text excluded.",
+          "limits": "One width (not 320 px, WCAG 1.4.10's reference). No device emulation beyond viewport/touch, no on-screen keyboard, no orientation change. Clipping of non-text content and overlap of text by other boxes are not detected. Absolutely positioned text is compared with ancestors that may not be its containing block."
+        },
+        {
+          "gate": "text-200",
+          "status": "pass",
+          "measured": {
+            "scaledShare": 0.77,
+            "rootFont1440": {
+              "overflowPx": 0,
+              "clipped": 0,
+              "overlaps": 0
+            },
+            "zoomEquivalent720": {
+              "overflowPx": 0,
+              "clipped": 0,
+              "overlaps": 0
+            },
+            "rootFont390Advisory": {
+              "overflowPx": 0,
+              "clipped": 0,
+              "overlaps": 0
+            }
+          },
+          "threshold": {
+            "overflowPx": "<= 1",
+            "clipped": 0,
+            "overlaps": 0
+          },
+          "details": [
+            {
+              "check": "root-font-200:text-actually-scaled",
+              "status": "info",
+              "measured": {
+                "comparable": true,
+                "shareOfTextNodesScaledAtLeast1_9x": 0.77,
+                "medianScale": 2,
+                "rootFontSizeBeforePx": 16,
+                "rootFontSizeAppliedPx": 32
+              },
+              "note": "Low share means the page sizes text in px/vw; the root-font method then under-tests and the zoom-equivalent sub-checks carry the gate."
+            },
+            {
+              "check": "root-font-200@1440:no-horizontal-overflow",
+              "status": "pass",
+              "measured": {
+                "scrollWidth": 1440,
+                "clientWidth": 1440,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "root-font-200@1440:no-clipped-text",
+              "status": "pass",
+              "measured": {
+                "clipped": 0,
+                "cutByViewport": 0
+              },
+              "items": []
+            },
+            {
+              "check": "root-font-200@1440:no-overlapping-text",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "zoom-200-equivalent@720:no-horizontal-overflow",
+              "status": "pass",
+              "measured": {
+                "scrollWidth": 720,
+                "clientWidth": 720,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "zoom-200-equivalent@720:no-clipped-text",
+              "status": "pass",
+              "measured": {
+                "clipped": 0,
+                "cutByViewport": 0
+              },
+              "items": []
+            },
+            {
+              "check": "zoom-200-equivalent@720:no-overlapping-text",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "root-font-200@390-advisory:no-horizontal-overflow",
+              "status": "info",
+              "measured": {
+                "scrollWidth": 390,
+                "clientWidth": 390,
+                "overflowPx": 0
+              }
+            },
+            {
+              "check": "root-font-200@390-advisory:no-clipped-text",
+              "status": "info",
+              "measured": {
+                "clipped": 0,
+                "cutByViewport": 0
+              },
+              "items": []
+            },
+            {
+              "check": "root-font-200@390-advisory:no-overlapping-text",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "overlaps-at-100-percent-baseline",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            }
+          ],
+          "method": "Two emulations, both must pass. (a) root-font-200: the computed root font-size is read and html{font-size:<2x>px !important} injected at 1440x900 (text-only enlargement for rem/em/%-sized text). (b) zoom-200-equivalent: a 720x450 CSS px viewport at DSF 2, the layout Chromium produces at 200 % browser zoom in a 1440x900 window. Overlap heuristic: line boxes of different text nodes, each shrunk to its central 60 % height, intersecting by >= 15 % of the smaller box. Clipping as in reflow-390. A 390 px root-font-200 run is reported as advisory.",
+          "limits": "Root-font injection does not enlarge px- or viewport-sized text (share scaled is reported) and is not the same as a browser minimum-font-size or OS text-scale setting. The overlap heuristic ignores aria-hidden text, cannot see text covered by non-text boxes, and can flag intentional layered type. No judgement of whether the enlarged layout remains usable or readable."
+        },
+        {
+          "gate": "reduced-motion",
+          "status": "pass",
+          "measured": {
+            "offendingAnimations": 0,
+            "pixelsStable": true,
+            "hiddenStringsReduced": 0,
+            "hiddenStringsNoJs": 0,
+            "missingStringsNoJs": 0,
+            "invisibleBeforeScroll": 0
+          },
+          "threshold": {
+            "offendingAnimations": 0,
+            "pixelsStable": true,
+            "hiddenStrings": 0,
+            "missingStringsNoJs": 0
+          },
+          "details": [
+            {
+              "check": "no-long-running-animation-under-reduced-motion",
+              "status": "pass",
+              "measured": {
+                "runningAtSample": 0,
+                "runningAfterScroll": 0,
+                "offending": 0
+              },
+              "items": []
+            },
+            {
+              "check": "rendering-is-static-under-reduced-motion",
+              "status": "pass",
+              "measured": {
+                "foldPixelsIdenticalAcrossThreeShots": true
+              }
+            },
+            {
+              "check": "content-visible-after-scroll-under-reduced-motion",
+              "status": "pass",
+              "hidden": [],
+              "assistiveOnly": []
+            },
+            {
+              "check": "content-invisible-before-any-scroll-advisory",
+              "status": "info",
+              "measured": 0,
+              "note": "Text nodes at opacity < 0.1 or visibility:hidden on load under reduced motion (i.e. waiting for a scroll trigger)."
+            },
+            {
+              "check": "invisible-text-nodes-after-scroll-advisory",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "js-disabled:content-strings-present",
+              "status": "pass",
+              "measured": "44/44",
+              "items": []
+            },
+            {
+              "check": "js-disabled:content-visible",
+              "status": "pass",
+              "hidden": [],
+              "assistiveOnly": []
+            },
+            {
+              "check": "js-disabled:anchors-and-cta",
+              "status": "pass",
+              "missingAnchors": [],
+              "renderedCta": 1
+            },
+            {
+              "check": "js-disabled:invisible-text-nodes-advisory",
+              "status": "info",
+              "measured": 0,
+              "items": []
+            }
+          ],
+          "method": "prefers-reduced-motion: reduce emulated at 1440x900. document.getAnimations() sampled ~2.2 s after load and again after a full scroll sweep; an animation offends if it is still running and is infinite, longer than 500 ms, or longer than 200 ms while animating anything other than colour/opacity (scroll-driven timelines and hidden targets excluded). Three above-fold screenshots at irregular intervals (370 ms, 530 ms) must be byte-identical. Visibility: the page is swept in quarter-viewport steps (twice) and each text node keeps its maximum effective opacity while in view; a content.json string fails if no visible node carries it. The same string-level visibility and presence checks are repeated with JavaScript disabled.",
+          "limits": "Whether remaining motion is \"essential\" is a human judgement. Motion triggered by hover, focus or click is not exercised. The pixel check covers the fold only. Visibility is opacity/visibility/clipping/transparent-colour based: text hidden behind other elements, transformed off-canvas or drawn in the background colour is not detected."
+        },
+        {
+          "gate": "performance",
+          "status": "pass",
+          "measured": {
+            "runs": 3,
+            "htmlBytes": 120019,
+            "gzipBytes": 24336,
+            "domNodes": 1085,
+            "domContentLoadedMs": 24.6,
+            "loadMs": 24.8,
+            "lcpMs": 60,
+            "clsLoad": 0,
+            "clsTotal": 0,
+            "scrollLongTaskCount": 0,
+            "scrollBlockingMs": 0,
+            "loadLongTaskCount": 0,
+            "loadBlockingMs": 0,
+            "frameDeltaMedianMs": 16.7,
+            "frameDeltaP95Ms": 16.8,
+            "framesPerRun": 154,
+            "scrollCompleted": true
+          },
+          "threshold": {
+            "htmlBytes": {
+              "max": 500000,
+              "why": "Everything (markup, CSS, SVG, JS) is inline in one uncompressed file with no raster images or fonts; 500 kB leaves room for elaborate inline SVG while flagging runaway generated markup. The gzip size is reported alongside."
+            },
+            "domNodes": {
+              "max": 1500,
+              "why": "A one-page site with fixed content of roughly 40 strings needs a few hundred elements; 1500 allows generous decorative SVG. Lighthouse's \"excessive DOM size\" audit uses thresholds of the same order (recalled, not re-verified here)."
+            },
+            "domContentLoadedMs": {
+              "max": 500,
+              "why": "Local file, no network, no external resources: parse + inline script execution only."
+            },
+            "loadMs": {
+              "max": 1000,
+              "why": "As above; anything slower is synchronous work in the document itself."
+            },
+            "lcpMs": {
+              "max": 1000,
+              "why": "No network: LCP is bounded by parse, style, layout and first paint. The 2.5 s \"good\" field threshold is not applicable to file:// lab runs, so a tighter lab-relative budget is used."
+            },
+            "cls": {
+              "max": 0.1,
+              "why": "Same numeric value as the Core Web Vitals \"good\" CLS threshold (recalled), applied here to load plus a scripted scroll; with no late-loading resources any shift comes from the page's own scripts or animations."
+            },
+            "scrollLongTasks": {
+              "maxCount": 2,
+              "maxBlockingMs": 150,
+              "why": "Long tasks (> 50 ms) during scroll are visible as hitches; a small allowance absorbs machine noise in a shared container."
+            },
+            "frameDeltaMedianMs": {
+              "max": 20,
+              "why": "Headless Chromium schedules rAF at ~60 Hz (16.7 ms); a median above 20 ms means sustained frame drops during scroll."
+            },
+            "frameDeltaP95Ms": {
+              "max": 50,
+              "why": "Allows isolated dropped frames; three consecutive missed frames at the 95th percentile is a perceptible stutter."
+            }
+          },
+          "details": [
+            {
+              "check": "total-bytes",
+              "status": "pass",
+              "measured": 120019,
+              "gzipBytes": 24336,
+              "threshold": 500000
+            },
+            {
+              "check": "dom-node-count",
+              "status": "pass",
+              "measured": 1085,
+              "threshold": 1500
+            },
+            {
+              "check": "dom-content-loaded",
+              "status": "pass",
+              "measured": 24.6,
+              "threshold": 500,
+              "runs": [
+                26.5,
+                24.6,
+                23.2
+              ]
+            },
+            {
+              "check": "load",
+              "status": "pass",
+              "measured": 24.8,
+              "threshold": 1000,
+              "runs": [
+                26.7,
+                24.8,
+                23.3
+              ]
+            },
+            {
+              "check": "largest-contentful-paint",
+              "status": "pass",
+              "measured": 60,
+              "threshold": 1000,
+              "runs": [
+                60,
+                60,
+                56
+              ]
+            },
+            {
+              "check": "cumulative-layout-shift",
+              "status": "pass",
+              "measured": {
+                "load": 0,
+                "loadPlusScroll": 0
+              },
+              "threshold": 0.1,
+              "runs": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "check": "long-tasks-during-scroll",
+              "status": "pass",
+              "measured": {
+                "count": 0,
+                "blockingMs": 0
+              },
+              "threshold": {
+                "maxCount": 2,
+                "maxBlockingMs": 150,
+                "why": "Long tasks (> 50 ms) during scroll are visible as hitches; a small allowance absorbs machine noise in a shared container."
+              },
+              "runs": [
+                [],
+                [],
+                []
+              ]
+            },
+            {
+              "check": "long-tasks-during-load",
+              "status": "info",
+              "measured": {
+                "count": 0,
+                "blockingMs": 0
+              },
+              "runs": [
+                [],
+                [],
+                []
+              ]
+            },
+            {
+              "check": "frame-cadence-during-scroll",
+              "status": "pass",
+              "measured": {
+                "medianMs": 16.7,
+                "p95Ms": 16.8,
+                "frames": 154
+              },
+              "threshold": {
+                "medianMs": 20,
+                "p95Ms": 50
+              }
+            }
+          ],
+          "method": "Median of 3 fresh-context loads at 1440x900 from file://. Navigation Timing for DCL/load; PerformanceObserver (buffered) for largest-contentful-paint, layout-shift (no recent input) and longtask; scripted scroll of the whole page at 40 px per animation frame with requestAnimationFrame deltas recorded. Budgets are lab-relative and each carries its reasoning in the threshold field.",
+          "limits": "file:// + headless Chromium on a shared CI-class container: no network, no cache behaviour, no real GPU, no low-end device or throttling. These numbers rank lab stimuli against each other and catch gross regressions; they are not field data and say nothing about Core Web Vitals for real users. rAF cadence is an approximation of frame production, not of presented frames. INP is not measured (no real interactions)."
+        },
+        {
+          "gate": "motion-safety",
+          "status": "pass",
+          "measured": {
+            "flashing": 0,
+            "autoplayAnimationsAfter5s": 0,
+            "pixelsChangingAfter5s": false,
+            "pauseControls": 0
+          },
+          "threshold": {
+            "flashesPerSecond": "<= 3",
+            "autoplayBeyond5sWithoutPause": 0
+          },
+          "details": [
+            {
+              "check": "no-flashing-above-3-per-second",
+              "status": "pass",
+              "measured": 0,
+              "items": []
+            },
+            {
+              "check": "no-autoplay-motion-beyond-5s-without-pause",
+              "status": "pass",
+              "measured": {
+                "animationsRunningAfter5_5s": 0,
+                "foldPixelsChangingAfter5_5s": false,
+                "pauseControls": []
+              },
+              "items": []
+            },
+            {
+              "check": "animation-inventory",
+              "status": "info",
+              "measured": {
+                "distinctAnimations": 0,
+                "infinite": 0
+              }
+            }
+          ],
+          "method": "HEURISTIC. Default motion preference, 1440x900, no user input. Flash rate is estimated from document.getAnimations(): animations repeating more than 3 times that change opacity (range >= 0.2), visibility, colour, background or filter, at 1000/duration per second (halved for alternate directions). Autoplay: any non-scroll-driven animation still running 5.5 s after load, or any byte difference between three above-fold screenshots taken from 5.5 s at irregular intervals (370 ms, 530 ms), without a control whose accessible name mentions pause/stop/play/motion/animation.",
+          "limits": "HEURISTIC, not a WCAG 2.3.1 analysis: no luminance, red-flash or area measurement (small flashing areas that WCAG permits are still flagged; large JS/canvas/SMIL flashes that getAnimations() cannot see are missed unless they fall in the autoplay pixel check). WCAG 2.2.2 exempts essential motion and motion not presented in parallel with other content; that judgement is manual. A pause control is detected by name only; whether it works is not tested."
+        }
+      ]
+    }
+  ]
+}

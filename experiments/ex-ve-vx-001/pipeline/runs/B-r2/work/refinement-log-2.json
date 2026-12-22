@@ -1,0 +1,91 @@
+{
+  "replicate": "B-r2",
+  "round": 2,
+  "findings": [
+    {
+      "finding_id": "F-01",
+      "classification": "defect",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Reproduced: at 390 px with root 200 % the blocks are 240 / 98.4 / 312 / 108 px against min-heights 240 / 60 / 312 / 108. Accepted for trial as proposed. The trial was then reverted (see e1), so the defect stands; a second reviewer should check this outcome. No alternative fix was found: two lines of 28 px mono text plus padding need 98.4 px, so a 25-minute block can only be to scale if one minute is at least 0.123rem, and smaller text or a fixed height/clipping are ruled out (art direction 2.2: min-height only, nothing clips).",
+      "experiments": [
+        {
+          "id": "e1",
+          "change": "Inside the existing @container (max-width: 15rem) rule added .stint { --min: 0.125rem; } (blocks, gaps and day-rule segments all take the unit from .stint).",
+          "render_before": "work/renders/r2-before/mobile-text200-receipt.png",
+          "render_after": "work/renders/r2-e1/mobile-text200-receipt.png",
+          "verification": "390 px, root 200 %: heights 400 / 100 / 520 / 180 px = min-heights 400 / 100 / 520 / 180 (all four match; 25:45 ratio restored). 100 % renders at 1440 and 390 byte-identical to before; no horizontal scroll; self-check all_pass. Page-level at 200 %: page height 10767 -> 11454 px (+687); the stack grows from about 1125 to about 1812 px (more than two 844 px screens) with a 480 px blank and a 520 px solid block; the 'What it won't do' padding stays 288 px, so it no longer equals the day's long blank (480 px) as art direction 3.2 item 3 specifies; and 0.125rem is outside the 0.07-0.08rem range the art direction leaves open for --min below 900 px. Art direction 2.2 also states that a block growing off scale at 200 % text 'is accepted'.",
+          "result": "broke something else",
+          "kept": false,
+          "rejected_variant_file": "work/rejected-variants/r2-e1.html"
+        }
+      ]
+    },
+    {
+      "finding_id": "F-02",
+      "classification": "risk",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Reproduced: after the button at 1440x900 scrollY 2681 (max), label top 342 px, bar at x=18, 54 px left of the label at x=72. Mitigated as proposed. Not addressed: the section cannot reach the top of a 900 px-high view and has no control (fixed decision 3, fixed copy).",
+      "experiments": [
+        {
+          "id": "e2",
+          "change": "At 900 px and wider, #download:target::before left changed from calc(var(--edge) * -0.75) to -1rem. Narrow layout untouched.",
+          "render_before": "work/renders/r2-before/desktop-after-cta.png",
+          "render_after": "work/renders/r2-e2/desktop-after-cta.png",
+          "verification": "After clicking [data-cta=primary] at 1440x900: bar x=56-60, label x=72 (12 px apart, was 50). Also 16 px left of the label at 900 and 1920 px wide. Mobile after-click screenshot and all six resting renders byte-identical to before; scrollWidth = clientWidth; self-check all_pass. Whether visitors find the section sooner is untested (needs people).",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    },
+    {
+      "finding_id": "F-03",
+      "classification": "risk",
+      "reproduced": true,
+      "decision": "accept",
+      "decision_reason": "Reproduced: after the nav link at 390x844 the previous list's closing rule sits at y=23 and the label at y=232 (my desktop figure is 251, the critic's 263). Mitigated as proposed; the section padding (specified) is unchanged. The art direction's 'each id target gets scroll-margin-top 1.5rem' is not among the fixed decisions.",
+      "experiments": [
+        {
+          "id": "e3",
+          "change": "#wont given scroll-margin-top: calc(1.5rem - 120 * var(--min)), cancelling the extra blank-height padding for anchor jumps only.",
+          "render_before": "work/renders/r2-before/mobile-after-wont.png",
+          "render_after": "work/renders/r2-e3/mobile-after-wont.png",
+          "verification": "Label top after the nav click: 88 px at 390x844 (was 232), 88 px at 1440x900 (was 251), 88 px at 320 and 900 and 1920 px wide, 176 px at 390 px with 200 % text; the preceding list's rule is above the view in every case. 'How it works' (108 / 136) and 'Price' (136 / 136) jumps unchanged. All six resting renders byte-identical to before; self-check all_pass. Chromium only. Effect on visitors untested.",
+          "result": "improved",
+          "kept": true,
+          "rejected_variant_file": null
+        }
+      ]
+    },
+    {
+      "finding_id": "F-04",
+      "classification": "preference",
+      "reproduced": true,
+      "decision": "reject",
+      "decision_reason": "Reproduced (h2 and h3 labels share one style and one left edge below 900 px). Rejected as preference: the art direction specifies one label style ('labels keep their style' on mobile; 'Write to us' as a small bold label) and the critic records no principle or task behind the change.",
+      "experiments": []
+    }
+  ],
+  "unprompted_changes": [],
+  "drift_check": "Compared r2-before with r2-after: desktop-fold, desktop-full, mobile-fold, mobile-full, mobile-text200-fold and desktop-reduced-motion-fold are byte-identical, so the first view, the receipt (136/34/176.8/61.2 px blocks, 17.7/163.2/27.2 px gaps), the single oxide button, the refusal statement and the Price rule are untouched. The two kept changes show only after a link is followed. One thing lost: following 'What it won't do' no longer shows the empty band above the statement (it is still there when scrolling, and the band below is still in view). The page is no more ordinary; nothing reverted on drift grounds.",
+  "counts": {
+    "findings": 4,
+    "accepted": 3,
+    "rejected": 1,
+    "deferred": 0,
+    "not_reproduced": 0,
+    "experiments": 3,
+    "kept": 2,
+    "reverted": 1
+  },
+  "remaining_known_issues": [
+    "F-01 not fixed: at 390 px with 200 % text the 25-minute block is 98.4 px where 60 px is to scale (91 % of the 45-minute block's height). The only fix found was reverted for its page-level cost and for leaving the art direction's --min range.",
+    "F-02: the download destination still has no control and cannot reach the top of a 1440x900 view; the bar appears only for visitors who arrive by the link; its effect is untested.",
+    "F-03: the negative scroll margin was checked in headless Chromium only.",
+    "F-04 left as is: on narrow screens sub-labels and section labels look the same.",
+    "Carried over, untouched: at 200 % text on 390x844 the bands around the refusal statement are about half a screen each; focused skip link overlaps the first navigation link; font-dependent cap-top offset; visual order in the narrow receipt (time, duration, description) differs from DOM order.",
+    "Not checked this round: hover/active states, other browsers and fonts, screen readers, contrast (no colours changed)."
+  ]
+}

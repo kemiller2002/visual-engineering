@@ -1,0 +1,1528 @@
+{
+  "environment": {
+    "generatedAt": "2026-12-19T20:09:50.099Z",
+    "browser": "chromium",
+    "browserVersion": "158.0.8127.88",
+    "executable": "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome",
+    "headless": true,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "platform": "linux 6.18.44-fc-v3140 x64",
+    "cpus": 4,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "loadAverageAtStart": [
+      2.4,
+      0.81,
+      0.31
+    ],
+    "node": "v22.23.5",
+    "servedFrom": "http://localhost (ephemeral port; secure context)",
+    "caveats": [
+      "single engine, headless, containerised; no physical display or GPU guarantees",
+      "frame timing in headless Chromium reflects the software compositor and scheduler of this host",
+      "other processes were running on the same host; timing noise is expected"
+    ],
+    "loadAverageAtEnd": [
+      3.08,
+      2.77,
+      1.61
+    ]
+  },
+  "config": {
+    "reps": 5,
+    "rafStepPx": 48,
+    "wheelStepPx": 120
+  },
+  "summary": {
+    "none|cpu1x|raf": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 349,
+        "min": 349,
+        "max": 349
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0318,
+        "min": 0.0234,
+        "max": 0.0346
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.1478,
+        "min": 0.117,
+        "max": 0.2396
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "none|cpu1x|wheel": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 300,
+        "min": 299,
+        "max": 302
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0079,
+        "min": 0.0065,
+        "max": 0.0123
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.1017,
+        "min": 0.0861,
+        "max": 0.1179
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "sda|cpu1x|raf": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 349,
+        "min": 349,
+        "max": 349
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0247,
+        "min": 0.0194,
+        "max": 0.0369
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.0217,
+        "min": 0.0188,
+        "max": 0.0286
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.2228,
+        "min": 0.1859,
+        "max": 0.3903
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 348,
+        "min": 348,
+        "max": 348
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "sda|cpu1x|wheel": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 301,
+        "min": 300,
+        "max": 303
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0097,
+        "min": 0.0075,
+        "max": 0.0133
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.0119,
+        "min": 0.0064,
+        "max": 0.0122
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.1712,
+        "min": 0.1289,
+        "max": 0.1945
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 114,
+        "min": 114,
+        "max": 114
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "io|cpu1x|raf": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.76,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 349,
+        "min": 349,
+        "max": 349
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0262,
+        "min": 0.0239,
+        "max": 0.0422
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0.0031,
+        "min": 0.003,
+        "max": 0.0036
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.0322,
+        "min": 0.0259,
+        "max": 0.0377
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.2263,
+        "min": 0.2168,
+        "max": 0.3546
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 29,
+        "min": 29,
+        "max": 29
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 379,
+        "min": 379,
+        "max": 380
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "io|cpu1x|wheel": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 343,
+        "min": 341,
+        "max": 345
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0095,
+        "min": 0.0076,
+        "max": 0.0221
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0.0031,
+        "min": 0.003,
+        "max": 0.0051
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.0369,
+        "min": 0.0278,
+        "max": 0.0471
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.2506,
+        "min": 0.2201,
+        "max": 0.2635
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 30,
+        "min": 30,
+        "max": 30
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 329,
+        "min": 326,
+        "max": 330
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "scrolljs|cpu1x|raf": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 349,
+        "min": 349,
+        "max": 349
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0686,
+        "min": 0.0533,
+        "max": 0.0831
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.0122,
+        "min": 0.0087,
+        "max": 0.0139
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.2409,
+        "min": 0.2012,
+        "max": 0.3164
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 220,
+        "min": 220,
+        "max": 220
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "scrolljs|cpu1x|wheel": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 301,
+        "min": 298,
+        "max": 302
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0261,
+        "min": 0.0251,
+        "max": 0.03
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.0068,
+        "min": 0.0065,
+        "max": 0.0081
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.1538,
+        "min": 0.1337,
+        "max": 0.1905
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 105,
+        "min": 105,
+        "max": 105
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "none|cpu4x|raf": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.76
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 349,
+        "min": 349,
+        "max": 349
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0848,
+        "min": 0.0683,
+        "max": 0.1641
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.6646,
+        "min": 0.3606,
+        "max": 1.2986
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 1
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 23
+      }
+    },
+    "none|cpu4x|wheel": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.71,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 302,
+        "min": 299,
+        "max": 304
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0301,
+        "min": 0.0234,
+        "max": 0.0466
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.3635,
+        "min": 0.2391,
+        "max": 0.4771
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "sda|cpu4x|raf": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 349,
+        "min": 349,
+        "max": 349
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.1204,
+        "min": 0.0773,
+        "max": 0.2025
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.1048,
+        "min": 0.0949,
+        "max": 0.1109
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.7617,
+        "min": 0.6013,
+        "max": 1.3065
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 348,
+        "min": 348,
+        "max": 348
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "sda|cpu4x|wheel": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 16.8
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 302,
+        "min": 301,
+        "max": 304
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0351,
+        "min": 0.0218,
+        "max": 0.0543
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.0381,
+        "min": 0.0215,
+        "max": 0.0506
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.5388,
+        "min": 0.3632,
+        "max": 0.7754
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 114,
+        "min": 114,
+        "max": 114
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 1
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 19
+      }
+    },
+    "io|cpu4x|raf": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 33.4
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 1
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 349,
+        "min": 349,
+        "max": 349
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.148,
+        "min": 0.0886,
+        "max": 0.2146
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0.0161,
+        "min": 0.0113,
+        "max": 0.0168
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.1266,
+        "min": 0.1023,
+        "max": 0.1736
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 1.0257,
+        "min": 0.8133,
+        "max": 1.4039
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 29,
+        "min": 29,
+        "max": 29
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 379,
+        "min": 379,
+        "max": 380
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "io|cpu4x|wheel": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 33.4,
+        "min": 33.3,
+        "max": 50
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 3,
+        "min": 1,
+        "max": 6
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 344,
+        "min": 343,
+        "max": 348
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.0619,
+        "min": 0.04,
+        "max": 0.0762
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0.0148,
+        "min": 0.011,
+        "max": 0.0189
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.1283,
+        "min": 0.0923,
+        "max": 0.1633
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.9559,
+        "min": 0.6853,
+        "max": 1.016
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 30,
+        "min": 30,
+        "max": 30
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 331,
+        "min": 328,
+        "max": 334
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "scrolljs|cpu4x|raf": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 33.4
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 1
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 349,
+        "min": 349,
+        "max": 349
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.2741,
+        "min": 0.226,
+        "max": 0.4506
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.0604,
+        "min": 0.0456,
+        "max": 0.0666
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.9846,
+        "min": 0.7729,
+        "max": 1.9202
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 220,
+        "min": 220,
+        "max": 220
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 1
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "scrolljs|cpu4x|wheel": {
+      "runs": 5,
+      "frameMedianMs": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.7
+      },
+      "frameP95Ms": {
+        "n": 5,
+        "median": 16.7,
+        "min": 16.7,
+        "max": 16.8
+      },
+      "frameMaxMs": {
+        "n": 5,
+        "median": 16.8,
+        "min": 16.8,
+        "max": 33.2
+      },
+      "framesOver25Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 1
+      },
+      "framesOver50Ms": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "frameCount": {
+        "n": 5,
+        "median": 303,
+        "min": 301,
+        "max": 305
+      },
+      "scriptDurationS": {
+        "n": 5,
+        "median": 0.1122,
+        "min": 0.0958,
+        "max": 0.2083
+      },
+      "layoutDurationS": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleDurationS": {
+        "n": 5,
+        "median": 0.0261,
+        "min": 0.0209,
+        "max": 0.0322
+      },
+      "taskDurationS": {
+        "n": 5,
+        "median": 0.7021,
+        "min": 0.6297,
+        "max": 1.2285
+      },
+      "layoutCount": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "recalcStyleCount": {
+        "n": 5,
+        "median": 105,
+        "min": 105,
+        "max": 105
+      },
+      "cls": {
+        "n": 5,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "longTaskCount": {
+        "n": 5,
+        "median": 1,
+        "min": 0,
+        "max": 1
+      },
+      "totalBlockingMs": {
+        "n": 5,
+        "median": 12,
+        "min": 0,
+        "max": 47
+      }
+    }
+  }
+}

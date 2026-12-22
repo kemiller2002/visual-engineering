@@ -1,0 +1,14 @@
+{
+ "photography": {
+  "signature": "v5-ablation-signature",
+  "second": "v5-ablation-typography"
+ },
+ "occult": {
+  "signature": "v5-ablation-signature",
+  "second": "v5-ablation-motion-or-composition"
+ },
+ "enterprise": {
+  "signature": "v5-ablation-signature",
+  "second": "v5-ablation-composition"
+ }
+}

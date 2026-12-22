@@ -1,0 +1,31 @@
+[
+  {
+    "replicate": "A-r2",
+    "role": "single-pass",
+    "round": 0,
+    "started_utc": "2026-12-19T20:19:57Z",
+    "ended_utc": "2026-12-19T20:23:36Z",
+    "iterations": 3,
+    "renders": 3,
+    "files_written": [
+      "output/index.html",
+      "output/variant.json",
+      "work/template.html",
+      "work/build.py",
+      "work/probe.mjs",
+      "work/focus.mjs",
+      "work/run-log.json",
+      "work/renders/r1/*",
+      "work/renders/r2/*",
+      "work/renders/r3/*"
+    ],
+    "model": "claude-fable-5-2",
+    "tokens": "unavailable — not zero",
+    "problems": [
+      "Render 1 failed the self-check item no_horizontal_scroll_390_text200 (receipt rows and total line overflowed at 200% text); fixed by letting receipt rows wrap, passed from render 2.",
+      "Render 1 left the desktop right column empty below the receipt; the layout was changed so the receipt paragraph sits under it.",
+      "renders counts runs of tools/render.mjs only; two extra custom Playwright scripts (200% full-page probe twice, keyboard focus capture once) were also run.",
+      "ended_utc was taken just before this log entry was written, so it slightly precedes the true end."
+    ]
+  }
+]

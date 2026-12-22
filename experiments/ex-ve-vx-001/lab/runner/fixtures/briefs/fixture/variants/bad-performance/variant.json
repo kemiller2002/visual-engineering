@@ -1,0 +1,15 @@
+{
+  "brief": "fixture",
+  "variant": "bad-performance",
+  "level": "fixture defect",
+  "concept": "Very large DOM, a 400 ms synchronous task on every scroll event and a late layout shift.",
+  "emotional_objective": [],
+  "traits": {},
+  "ablation_of": null,
+  "ablated_ingredient": null,
+  "known_weaknesses": [
+    "Very large DOM, a 400 ms synchronous task on every scroll event and a late layout shift."
+  ],
+  "creator": "team I-runner (self-test fixture)",
+  "created": "2026-12-19"
+}
