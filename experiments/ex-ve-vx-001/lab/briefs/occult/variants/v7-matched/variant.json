@@ -1,0 +1,23 @@
+{
+ "brief": "occult",
+ "variant": "v7-matched",
+ "level": "effort-matched conventional",
+ "creator": "fresh AI agent, hypothesis-blind (RR-VE-VX-2026-0F03)",
+ "cycles_allowed": 5,
+ "creator_notes": {
+  "cycles_used": 3,
+  "started_utc": "2026-12-22T17:55:16Z",
+  "ended_utc": "2026-12-22T17:58:38Z",
+  "design_summary": "An archive catalogue at night: ink-teal ground, bone serif type, brass and verdigris accents, with the client's almanac wheel as the hero and its open thirteenth segment echoed in a thirteen-tick ruler that marks each section. The five artefacts are a ledger of catalogue entries with distinct status treatments (filled, half, dashed) rather than cards; the Custodians' rule is set as a parchment leaf, and the sign-up sits in a brass-framed panel reachable from a sticky header.",
+  "known_weaknesses": [
+   "Serif stack depends on installed system fonts; only checked in headless Chromium on Linux (fallback serif), not on Apple/Windows faces.",
+   "Sticky header is deliberately released when root text size exceeds 16px, so at 200% text the CTA is no longer pinned; header is two rows (104px) on phones.",
+   "Artefact entries are not links because the content provides no reading destinations; 'Open for reading' is a status only.",
+   "No JS, so the email form has no inline confirmation; it submits by GET to #begin as the old page did.",
+   "Contrast was checked by colour-pair calculation and eye, not an automated audit; 200% test simulated via root font-size, not browser zoom."
+  ],
+  "content_order_changes": [
+   "The collective moved from the footer into main as the last section (still after Begin reading); contact and legal line remain in the footer. No wording changes."
+  ]
+ }
+}

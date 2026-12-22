@@ -1,0 +1,22 @@
+{
+ "brief": "enterprise",
+ "variant": "v7-matched",
+ "level": "effort-matched conventional",
+ "creator": "fresh AI agent, hypothesis-blind (RR-VE-VX-2026-0F03)",
+ "cycles_allowed": 5,
+ "creator_notes": {
+  "cycles_used": 3,
+  "started_utc": "2026-12-22T17:55:16Z",
+  "ended_utc": "2026-12-22T17:59:20Z",
+  "design_summary": "A ruled record-sheet layout: each section is an entry with its heading and note in a left margin and the material to the right, separated by hairlines, in a cool paper/ink palette with one viridian accent, a serif display face over system sans, and mono for small labels. The hero carries an original decorative graphic (fading ribs with recorded ones kept at full height) echoing the brand mark and decay diagram; booking closes the page as a dark band with large email and telephone links. Lists use container queries so they reflow by their own column width and at 200% text.",
+  "known_weaknesses": [
+   "Decay diagram labels are part of the fixed SVG and render small (about 11px) at 390px wide",
+   "Hero graphic leaves empty space above it on wide screens and partly overlaps in meaning with the insight diagram",
+   "Scroll-spy cannot mark Contact as current because the page ends before it reaches the trigger band; Insight stays marked",
+   "Single light theme only; no dark theme",
+   "At 200% text on a 390px screen long words in headings break mid-word and the email wraps",
+   "Typeface depends on the system serif available (Charter, Iowan, Cambria or Georgia)"
+  ],
+  "content_order_changes": []
+ }
+}
