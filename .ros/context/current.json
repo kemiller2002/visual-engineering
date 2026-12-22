@@ -1017,7 +1017,27 @@
       "updatedAt": "2026-12-22T17:53:55.000Z",
       "telemetryExecutionIds": [
         "EXE-20261222T175355456Z-173d8dc9"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "03d811a6619f616fdaa239ce",
+        "recordedAt": "2026-12-22T18:06:29.000Z",
+        "executionId": "EXE-20261222T175355456Z-173d8dc9",
+        "repository": "visual-engineering",
+        "branch": "claude/gallant-curie-esxesu",
+        "commit": "d04c43a48be58f0f5a6a1d6caf0d4339d3fcdb6e",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/gallant-curie-esxesu",
+        "remoteCommit": "d04c43a48be58f0f5a6a1d6caf0d4339d3fcdb6e",
+        "summary": "Pre-registered follow-up run: effort-matched conventional pages, rubric swap and duplicate noise floor. Effort and rubric explain most of the earlier preference for concept-led pages; noise-floor method defeated by file hashing.",
+        "nextAction": "Owner decision on a human forced-choice study comparing concept-led with effort-matched conventional pages, asked both ways.",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      }
     }
   ]
 }
