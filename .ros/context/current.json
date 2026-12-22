@@ -4,7 +4,7 @@
   "repository": "visual-engineering",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-09-21T14:51:43.813Z",
-  "updatedAt": "2026-12-22T17:53:55.000Z",
+  "updatedAt": "2026-12-22T18:06:30.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -1011,10 +1011,15 @@
     {
       "id": "WI-0025",
       "type": "research",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-22T17:53:55.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "content/projects/visual-excellence/experiment-report/RR-VE-VX-2026-0F04--follow-up-results-matched-baselines-noise-floor-rubric-swap.md"
+        }
+      ],
+      "updatedAt": "2026-12-22T18:06:30.000Z",
       "telemetryExecutionIds": [
         "EXE-20261222T175355456Z-173d8dc9"
       ],
@@ -1037,7 +1042,9 @@
           "status": "verified",
           "mechanism": "git-remote-observation"
         }
-      }
+      },
+      "completedAt": "2026-12-22T18:06:30.000Z",
+      "conclusion": "inconclusive"
     }
   ]
 }
