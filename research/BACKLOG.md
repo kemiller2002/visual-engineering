@@ -102,7 +102,7 @@ Requirements that originate here and are implemented elsewhere. Linking is not e
 | RQ-VE-2026-EDC1 | percepta#36 PERCEPTA-VIS-001 | The standard as treatment-arm guidance | Open |
 | RQ-VE-2026-EDC1 | forma#159, forma#160 | Provide `forma.color-contract/1.0.0` | Closed; contract shipped in design system 1.6.0 |
 | RQ-VE-2026-EDC1 | summa#110 | Pilot | Closed before the standard existed; see WI-0028 |
-| RQ-VE-2026-E604 | forma PR #232 (inbox document, VE-DBC-FORMA-1 to 5) | Taxonomy agreement, meaning of "representable", contracts beyond forms, family mappings, first reference | Draft pull request; not merged, not ingested |
+| RQ-VE-2026-E604 | forma PR #232 (inbox document, VE-DBC-FORMA-1 to 5) | Taxonomy agreement, meaning of "representable", contracts beyond forms, family mappings, first reference | Merged 2026-12-23 (forma `89c9180`); not yet ingested by Forma's Praxis |
 | Issue #47 | research-publisher, Forma, Folio, forma-conformance | Upstream defects listed in the 2026-11-30 update | Not re-verified |
 
 ## Open research questions worth a research execution package
