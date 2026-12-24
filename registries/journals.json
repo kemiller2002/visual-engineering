@@ -1,1 +1,153 @@
-[]
+[
+  {
+    "author_agent": "Anthropic Claude",
+    "created": "2026-12-19",
+    "derived_from": [
+      "INPUT-c823d7cd636a51e0"
+    ],
+    "evidence_ids": [],
+    "hypothesis_ids": [],
+    "id": "JR-VE-2026-2B7E",
+    "path": "research/journals/JR-VE-2026-2B7E--design-by-construction-certification-seed.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261219T135304988Z-80be2261": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-19T13:55:59.610Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Design by Construction intake: certification matrix and evidence methodology"
+        }
+      }
+    },
+    "related_mission": {},
+    "related_package": {},
+    "research_area": "layout",
+    "tags": [
+      "design-by-construction",
+      "layouts",
+      "certification"
+    ],
+    "theory_ids": [],
+    "title": "Design by Construction intake and certification seed"
+  },
+  {
+    "author_agent": "Anthropic Claude",
+    "created": "2026-12-19",
+    "evidence_ids": [],
+    "hypothesis_ids": [],
+    "id": "JR-VE-2026-7112",
+    "path": "research/journals/JR-VE-2026-7112--product-visual-decision-standard-proposal.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261219T134452184Z-671d7e9c": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-19T13:52:03.072Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Journal for the VE-COLOR-001 standard proposal"
+        }
+      }
+    },
+    "related_mission": {},
+    "related_package": {},
+    "research_area": "color",
+    "tags": [
+      "color",
+      "standards",
+      "visual-decision",
+      "evidence"
+    ],
+    "theory_ids": [],
+    "title": "Product Visual Decision standard proposal (VE-COLOR-001)"
+  },
+  {
+    "author_agent": "Anthropic Claude",
+    "created": "2026-12-19",
+    "evidence_ids": [],
+    "hypothesis_ids": [],
+    "id": "JR-VE-2026-8379",
+    "path": "research/journals/JR-VE-2026-8379--signal-pilot-product-visual-decision.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261219T144501335Z-43132964": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-19T14:45:46.126Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Journal for the Signal pilot of the Product Visual Decision standard"
+        }
+      }
+    },
+    "related_mission": {},
+    "related_package": {},
+    "research_area": "color",
+    "tags": [
+      "color",
+      "standards",
+      "visual-decision",
+      "pilot",
+      "signal"
+    ],
+    "theory_ids": [],
+    "title": "Signal pilot of the Product Visual Decision standard (WI-0027)"
+  },
+  {
+    "author_agent": "Anthropic Claude",
+    "created": "2026-12-19",
+    "evidence_ids": [],
+    "hypothesis_ids": [],
+    "id": "JR-VE-2026-C2F0",
+    "path": "research/journals/JR-VE-2026-C2F0--product-visual-decision-0-2-0-revision.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261219T150625320Z-6b065d19": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-19T15:16:11.958Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Journal for the 0.2.0 revision of the Product Visual Decision standard"
+        }
+      }
+    },
+    "related_mission": {},
+    "related_package": {},
+    "research_area": "color",
+    "tags": [
+      "color",
+      "standards",
+      "visual-decision",
+      "revision"
+    ],
+    "theory_ids": [],
+    "title": "Product Visual Decision standard revised to 0.2.0 (WI-0043)"
+  }
+]

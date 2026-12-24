@@ -37,7 +37,12 @@
     "polish:scenarios": "node scripts/application-polish-scenarios.mjs",
     "polish:scenarios:test": "node --test scripts/test-application-polish-scenarios.mjs",
     "polish:motion-probes": "node scripts/application-polish-motion-probes.mjs",
-    "polish:motion-probes:test": "node --test scripts/test-application-polish-motion-probes.mjs"
+    "polish:motion-probes:test": "node --test scripts/test-application-polish-motion-probes.mjs",
+    "visual:review": "node scripts/visual-review.mjs",
+    "visual:test": "node --test scripts/test-visual-review.mjs",
+    "visual:migrate": "node scripts/visual-review-migrate.mjs",
+    "certification:validate": "node scripts/layout-certification.mjs",
+    "certification:test": "node --test scripts/test-layout-certification.mjs"
   },
   "engines": {
     "node": ">=24 <25"

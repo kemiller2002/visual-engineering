@@ -188,3 +188,71 @@ contained-versus-reflow guidance stays hypothesis-grade. The machinery in
 Next action: none for this experiment until participants are available.
 When they are, capture a new work item and follow the specification's
 "Decision not to run" section.
+
+## Intake processing, color-decision standard, and research backlog — 2026-12-19
+
+Objective: continue the initiative from repository state alone. Process the
+two inputs waiting in the Praxis inbox, distribute what they require of other
+repositories, and leave a backlog a successor can start from.
+
+Completed on `claude/ve-color-001-visual-decision-standard`, one work item
+each:
+
+- WI-0024 (issue #49, VE-COLOR-001): `RQ-VE-2026-EDC1`;
+  `framework/standards/PRODUCT-VISUAL-DECISION.md` at 0.1.0, status proposed;
+  `framework/contracts/visual-decision.schema.json` and
+  `visual-review.schema.json`; `scripts/visual-review.mjs` with 12 tests;
+  `examples/visual-review/`; rollout protocol and a 40-row adoption matrix in
+  which every verdict is `UNKNOWN`. Journal `JR-VE-2026-7112`.
+- WI-0026 (Design by Construction input of 2026-10-15): `RQ-VE-2026-E604`;
+  `content/layouts/certification/` with 22 reference layouts, a 15-class
+  prevention coverage taxonomy, and `scripts/layout-certification.mjs` with 8
+  tests. Journal `JR-VE-2026-2B7E`.
+- WI-0025: `research/BACKLOG.md`, with every entry captured as a Praxis work
+  item (WI-0027 to WI-0041).
+
+- WI-0042: requirements distributed with traceability. Comments on ordo#92,
+  dokimos#41, praxis#270, signal#125, percepta#36, and a status note on #49,
+  each mapping that issue's requirements to rule identifiers in the proposed
+  standard; a Praxis inbox document for Forma as draft forma PR #232. All are
+  logged in `framework/rollouts/requirement-distribution.csv`. None has a
+  reply yet.
+
+Validation: `npm run visual:test`, `npm run certification:validate`,
+`npm run certification:test`, `npm run research:validate`,
+`npm run research:ids -- --check`, `npm run layouts:validate`,
+`./praxis registry build`, `./praxis validate`. Not run: the F# solution tests
+(`npm run tool:test`; no .NET runtime in the session) and the browser checks.
+The committed `build-reports/*` were not refreshed.
+
+Decisions and assumptions: both standards are proposed, not canonical; an
+agent does not accept policy. The example records are synthetic and say so.
+Forma facts were read and run at forma `88a533b` (design system 1.6.0).
+
+Unresolved: acceptance criterion AC-3 of VE-COLOR-001 (pilots in Summa and
+Signal) is not met. No reference layout is certified. Folio was not
+inspected. The opening sections of this file, `PROJECT-CHARTER.md`, and
+`context/CURRENT-STATE.md` still describe the September bootstrap and are
+stale (WI-0040).
+
+Next action: read `research/BACKLOG.md`. The top ready item is the Signal
+pilot (WI-0027).
+
+## Signal pilot of the Product Visual Decision standard — 2026-12-19 (WI-0027)
+
+- **Done:** stage 1 of the rollout protocol in `kemiller2002/signal`, draft pull request 151 (not merged). Provisional agent-drafted decision; 62 captures of assessment, survey, and administration through the real WASM engine; 326 computed-color pairs; review record; two negative fixtures refused by `scripts/visual-review.mjs`.
+- **Verdicts for Signal:** token validity UNKNOWN, accessibility semantics PASS, hierarchy coherence UNKNOWN; disposition provisional. Recorded in `framework/rollouts/product-visual-decision/adoption.csv`.
+- **What the pilot taught:** ten friction points, F1 to F10, in `research/journals/JR-VE-2026-8379--signal-pilot-product-visual-decision.md`, reported on issue #49. Follow-up WI-0043 (revise to 0.2.0) is ready.
+- **Checks run in Signal:** capture 62 of 62; unit tests 9 of 9; verifier 6 of 6; `./praxis validate`. Not run there: `npm test`, `npm run test:browser`, `npm run ui:conformance` (left to Signal's CI).
+- **Needs a person:** SIGNAL-VIS-001.1; a hierarchy reviewer; rulings on F1 (are brand-theme variables public roles?) and F5 (is zoom by device-pixel-ratio equivalence acceptable?).
+- **New on `main`:** a Phase II "Engineering Visual Excellence" mandate and launch prompt are in the inbox, unclaimed (WI-0044). They were not started; the prompt asks to be launched intentionally.
+- **Environment note:** Signal needs .NET SDK 10 for `npm run build:wasm`; it is not preinstalled in a cloud session (`dotnet-install.sh --channel 10.0` works).
+
+## Product Visual Decision standard 0.2.0 — 2026-12-19 (WI-0043)
+
+- **Done:** the standard, both schemas, the validator, and the tests revised together for pilot friction F1 to F8 and F10. Formats are `ve.visual-decision/0.2` and `ve.visual-review/0.2`. `npm run visual:migrate` converts a 0.1 record and lists what it cannot supply. Still **proposed**.
+- **Proven on:** Signal's real record, re-captured and rebuilt in 0.2 (signal pull request 151): tokens PASS, accessibility PASS for the measured scope, hierarchy UNKNOWN.
+- **Checks run:** `npm run visual:test` 22 of 22; `npm run research:validate`; `npm run research:ids -- --check`; `./praxis validate`. The examples validate only with `--skip-evidence` because they cite no real screenshots.
+- **Not done:** F9 (the validator is not distributed; WI-0030). Measuring icon and graphic contrast is not required by 0.2.0.
+- **Record:** `research/journals/JR-VE-2026-C2F0--product-visual-decision-0-2-0-revision.md`.
+- **Next:** WI-0028, the Summa pilot, against 0.2.0.

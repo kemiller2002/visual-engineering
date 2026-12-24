@@ -1,0 +1,121 @@
+{
+  "format": "ve.visual-decision/0.2",
+  "standardVersion": "0.2.0",
+  "decisionId": "DF-EXAMPLE-2026-0001",
+  "application": {
+    "repository": "example/ledger-app",
+    "scope": "Invoice list and invoice detail"
+  },
+  "status": "approved",
+  "approval": {
+    "kind": "human-review",
+    "by": {
+      "kind": "human",
+      "id": "example-product-owner"
+    },
+    "at": "2026-12-19T00:00:00Z",
+    "reference": "example/ledger-app#1 (synthetic fixture approval)"
+  },
+  "requirements": [
+    "VE-COLOR-001.2",
+    "EXAMPLE-VIS-001.2"
+  ],
+  "designSystem": {
+    "name": "@echelon-foundry/design-system",
+    "version": "1.6.0",
+    "colorContract": "forma.color-contract/1.0.0",
+    "brand": "default",
+    "modes": [
+      "light",
+      "dark"
+    ],
+    "themes": {
+      "light": "light",
+      "dark": "dark"
+    },
+    "userPreference": "follows-system",
+    "colorSources": [
+      {
+        "id": "forma",
+        "kind": "design-system-contract",
+        "package": "@echelon-foundry/design-system",
+        "version": "1.6.0",
+        "variablePrefix": "--forma-color-",
+        "checkedBy": "forma-color validate"
+      }
+    ]
+  },
+  "identity": {
+    "intent": "Inherit the design system default brand; the product does not claim a distinct brand color.",
+    "aestheticFit": "Restrained and document-like, because the primary task is verifying amounts."
+  },
+  "taskHierarchy": [
+    {
+      "rank": 1,
+      "element": "Overdue balance total",
+      "surface": "invoice-list",
+      "treatment": "Largest numeral on the surface, heading text role, danger status label beside it",
+      "reason": "A missed overdue balance has the highest cost of misunderstanding."
+    },
+    {
+      "rank": 2,
+      "element": "Per-invoice status",
+      "surface": "invoice-list",
+      "treatment": "Status text with glyph in the status role for its state",
+      "reason": "Determines which invoice the user acts on next."
+    },
+    {
+      "rank": 3,
+      "element": "Record payment action",
+      "surface": "invoice-list",
+      "treatment": "Single primary action (inverse surface)",
+      "reason": "The routine forward action; it must not compete with status."
+    }
+  ],
+  "semanticStates": [
+    {
+      "id": "overdue",
+      "meaning": "Payment is past its due date",
+      "role": "status-danger on surface-primary",
+      "criticality": "critical",
+      "nonColorCues": [
+        "text",
+        "icon"
+      ]
+    },
+    {
+      "id": "paid",
+      "meaning": "Payment recorded and reconciled",
+      "role": "status-success on surface-primary",
+      "criticality": "important",
+      "nonColorCues": [
+        "text",
+        "icon"
+      ]
+    },
+    {
+      "id": "pending",
+      "meaning": "State not yet confirmed by the ledger",
+      "role": "status-info on surface-primary",
+      "criticality": "important",
+      "nonColorCues": [
+        "text"
+      ]
+    },
+    {
+      "id": "row-hover",
+      "meaning": "Pointer is over a row",
+      "role": "surface-secondary",
+      "criticality": "supporting",
+      "nonColorCues": []
+    }
+  ],
+  "dataColor": {
+    "use": "none",
+    "maximumSeries": 0,
+    "nonColorEncoding": "No charts on the reviewed surfaces."
+  },
+  "exceptions": [],
+  "unknowns": [],
+  "rationale": "Synthetic fixture for the Product Visual Decision standard. Colors are the Forma 1.6.0 light and dark contract values."
+}

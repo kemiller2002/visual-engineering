@@ -4,7 +4,7 @@
   "repository": "visual-engineering",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-09-21T14:51:43.813Z",
-  "updatedAt": "2026-11-26T00:29:13Z",
+  "updatedAt": "2026-12-19T15:16:47.000Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -969,6 +969,242 @@
         }
       },
       "completedAt": "2026-11-26T00:29:13Z"
+    },
+    {
+      "id": "WI-0024",
+      "type": "research",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/journals/JR-VE-2026-7112--product-visual-decision-standard-proposal.md"
+        },
+        {
+          "type": "test-result",
+          "path": "scripts/test-visual-review.mjs"
+        }
+      ],
+      "updatedAt": "2026-12-19T13:52:31.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261219T134452184Z-671d7e9c"
+      ],
+      "latestCheckpoint": {
+        "id": "4945b8832bfc854a10a9ce6b",
+        "recordedAt": "2026-12-19T13:52:25.000Z",
+        "executionId": "EXE-20261219T134452184Z-671d7e9c",
+        "repository": "visual-engineering",
+        "branch": "claude/ve-color-001-visual-decision-standard",
+        "commit": "66bea43ce67191d97090a8219e656cb236e26f3c",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/ve-color-001-visual-decision-standard",
+        "remoteCommit": "66bea43ce67191d97090a8219e656cb236e26f3c",
+        "summary": "VE-COLOR-001 intake completed as RQ-VE-2026-EDC1; Product Visual Decision standard 0.1.0 proposed with schemas, validator, tests, examples, rollout protocol and adoption matrix",
+        "nextAction": "Owner review of the proposed standard; run the Signal and Summa pilots; notify downstream issues",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-19T13:52:31.000Z",
+      "conclusion": "Standard proposed at 0.1.0; AC-3 (pilots in Summa and Signal) is not met and remains open under GH-49"
+    },
+    {
+      "id": "WI-0026",
+      "type": "research",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/journals/JR-VE-2026-2B7E--design-by-construction-certification-seed.md"
+        },
+        {
+          "type": "test-result",
+          "path": "scripts/test-layout-certification.mjs"
+        }
+      ],
+      "updatedAt": "2026-12-19T13:56:16.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261219T135304988Z-80be2261"
+      ],
+      "latestCheckpoint": {
+        "id": "b29f4732184d06bfa5acebd7",
+        "recordedAt": "2026-12-19T13:56:15.000Z",
+        "executionId": "EXE-20261219T135304988Z-80be2261",
+        "repository": "visual-engineering",
+        "branch": "claude/ve-color-001-visual-decision-standard",
+        "commit": "3362b5497b7dc58c19530c461db9caadb5b44514",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/ve-color-001-visual-decision-standard",
+        "remoteCommit": "3362b5497b7dc58c19530c461db9caadb5b44514",
+        "summary": "Design by Construction intake completed as RQ-VE-2026-E604; 22-reference certification suite and prevention taxonomy proposed",
+        "nextAction": "Agree the taxonomy with contract owners; build one non-form reference",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-19T13:56:16.000Z",
+      "conclusion": "Matrix and methodology proposed; no reference certified"
+    },
+    {
+      "id": "WI-0025",
+      "type": "research",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/BACKLOG.md"
+        }
+      ],
+      "updatedAt": "2026-12-19T13:58:21.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261219T135653023Z-686f3223"
+      ],
+      "latestCheckpoint": {
+        "id": "7fccabf9a4679e18e7950db4",
+        "recordedAt": "2026-12-19T13:58:20.000Z",
+        "executionId": "EXE-20261219T135653023Z-686f3223",
+        "repository": "visual-engineering",
+        "branch": "claude/ve-color-001-visual-decision-standard",
+        "commit": "972458434e4e29852ae6ee8264d9ae95b9004fbf",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/ve-color-001-visual-decision-standard",
+        "remoteCommit": "972458434e4e29852ae6ee8264d9ae95b9004fbf",
+        "summary": "research/BACKLOG.md written; 15 backlog work items captured, 11 marked ready",
+        "nextAction": "Start WI-0027 (Signal pilot)",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-19T13:58:21.000Z",
+      "conclusion": "Backlog established"
+    },
+    {
+      "id": "WI-0042",
+      "type": "research",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/BACKLOG.md"
+        }
+      ],
+      "updatedAt": "2026-12-19T14:01:09.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261219T140055229Z-734af064"
+      ],
+      "latestCheckpoint": {
+        "id": "bf9169a82cb6f9340f7365bb",
+        "recordedAt": "2026-12-19T14:01:08.000Z",
+        "executionId": "EXE-20261219T140055229Z-734af064",
+        "repository": "visual-engineering",
+        "branch": "claude/ve-color-001-visual-decision-standard",
+        "commit": "a87ba823e01e55e4d0a929625ea749943412e189",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/ve-color-001-visual-decision-standard",
+        "remoteCommit": "a87ba823e01e55e4d0a929625ea749943412e189",
+        "summary": "Distribution of VE-COLOR-001 and DbC requirements logged",
+        "nextAction": "Watch for replies; start WI-0027",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-19T14:01:09.000Z",
+      "conclusion": "Seven messages sent and logged"
+    },
+    {
+      "id": "WI-0027",
+      "type": "research",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/journals/JR-VE-2026-8379--signal-pilot-product-visual-decision.md"
+        }
+      ],
+      "updatedAt": "2026-12-19T14:46:55.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261219T144501335Z-43132964"
+      ],
+      "latestCheckpoint": {
+        "id": "9fedb82fc621aac23cdf7c19",
+        "recordedAt": "2026-12-19T14:46:54.000Z",
+        "executionId": "EXE-20261219T144501335Z-43132964",
+        "repository": "visual-engineering",
+        "branch": "claude/ve-color-001-visual-decision-standard",
+        "commit": "10b605889b66b40711f56cf5794b95ab09af0ec6",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/ve-color-001-visual-decision-standard",
+        "remoteCommit": "10b605889b66b40711f56cf5794b95ab09af0ec6",
+        "summary": "Signal pilot stage 1 recorded; evidence in signal PR 151; friction in JR-VE-2026-8379",
+        "nextAction": "WI-0043: revise the standard to 0.2.0; people decide SIGNAL-VIS-001.1 and review hierarchy",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-19T14:46:55.000Z",
+      "conclusion": "Stage 1 pilot run in Signal: tokens UNKNOWN, accessibility PASS, hierarchy UNKNOWN, disposition provisional; ten friction points feed WI-0043; acceptance waits on people"
+    },
+    {
+      "id": "WI-0043",
+      "type": "research",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "research-record",
+          "path": "research/journals/JR-VE-2026-C2F0--product-visual-decision-0-2-0-revision.md"
+        }
+      ],
+      "updatedAt": "2026-12-19T15:16:47.000Z",
+      "telemetryExecutionIds": [
+        "EXE-20261219T150625320Z-6b065d19"
+      ],
+      "latestCheckpoint": {
+        "id": "4f8c9deaf48bdad235b33415",
+        "recordedAt": "2026-12-19T15:16:46.000Z",
+        "executionId": "EXE-20261219T150625320Z-6b065d19",
+        "repository": "visual-engineering",
+        "branch": "claude/ve-color-001-visual-decision-standard",
+        "commit": "713d98790838eb881de144e1a9237298792cb995",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/visual-engineering"
+        },
+        "remoteBranch": "claude/ve-color-001-visual-decision-standard",
+        "remoteCommit": "713d98790838eb881de144e1a9237298792cb995",
+        "summary": "Standard, schemas, validator, tests and examples revised to 0.2.0; Signal re-run valid under it",
+        "nextAction": "WI-0028 Summa pilot against 0.2.0; owner review of the proposed standard",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-19T15:16:47.000Z",
+      "conclusion": "PRODUCT-VISUAL-DECISION revised to 0.2.0 (still proposed) for pilot friction F1 to F8 and F10; F9 left to WI-0030"
     }
   ]
 }

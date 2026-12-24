@@ -1,0 +1,1000 @@
+{
+  "format": "ve.layout-certification/0.1",
+  "suiteVersion": "0.1.0",
+  "status": "proposed",
+  "requirement": "RQ-VE-2026-E604",
+  "sources": {
+    "forma": {
+      "repository": "kemiller2002/forma",
+      "commit": "88a533b402917785396555d6e672bd81674870db",
+      "designSystemVersion": "1.6.0",
+      "layoutCatalog": "catalog/layouts.json",
+      "designCapabilities": "contracts/design-capabilities.json"
+    }
+  },
+  "taxonomy": {
+    "layoutModels": [
+      "stack",
+      "grid",
+      "split",
+      "dock",
+      "flow",
+      "canvas",
+      "overlay",
+      "page",
+      "repeater"
+    ],
+    "behaviors": [
+      "data-binding",
+      "computed-values",
+      "validation",
+      "conditional-visibility",
+      "state-dependent-commands",
+      "async-feedback",
+      "drag-drop",
+      "reorder",
+      "resize",
+      "docking",
+      "virtualization",
+      "keyboard-navigation",
+      "specialized-content",
+      "pagination",
+      "safe-area"
+    ],
+    "requiredKinds": [
+      "dashboard",
+      "complex-form",
+      "mobile-wizard",
+      "financial-ledger",
+      "calendar",
+      "kanban-board",
+      "visual-workflow-editor",
+      "marketing-page",
+      "article",
+      "resume",
+      "menu",
+      "business-card",
+      "journal-publication"
+    ]
+  },
+  "targets": {
+    "minimumReferences": 20,
+    "representablePercent": 100,
+    "invalidFixturesRejectedPercent": 100,
+    "customOverrideMaxPercent": 10,
+    "note": "Proposed by the intake. They are targets to validate, not results."
+  },
+  "references": [
+    {
+      "id": "REF-01",
+      "name": "Analytical dashboard",
+      "kind": "dashboard",
+      "requiredByIntake": true,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "grid",
+        "stack",
+        "repeater"
+      ],
+      "behaviors": [
+        "data-binding",
+        "computed-values",
+        "async-feedback",
+        "specialized-content",
+        "keyboard-navigation"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-ANALYTICAL-DASHBOARD",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-02",
+      "name": "Complex sectioned form",
+      "kind": "complex-form",
+      "requiredByIntake": true,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "stack",
+        "grid"
+      ],
+      "behaviors": [
+        "data-binding",
+        "validation",
+        "conditional-visibility",
+        "state-dependent-commands",
+        "async-feedback",
+        "keyboard-navigation"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-FORM-SECTIONED",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "partial",
+        "basis": "Fields, stack or grid layout, native validation, and submit or reset are supported; sections, conditional visibility, computed values, and asynchronous feedback are outside contract 1.0.0."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-03",
+      "name": "Mobile wizard",
+      "kind": "mobile-wizard",
+      "requiredByIntake": true,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "stack",
+        "flow"
+      ],
+      "behaviors": [
+        "validation",
+        "conditional-visibility",
+        "state-dependent-commands",
+        "keyboard-navigation"
+      ],
+      "renderingModes": [
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-PROGRESSIVE-DISCLOSURE",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "Multi-step state and step-dependent commands are outside contract 1.0.0."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-04",
+      "name": "Financial ledger",
+      "kind": "financial-ledger",
+      "requiredByIntake": true,
+      "surface": "both",
+      "renderer": "forma+folio",
+      "layoutModels": [
+        "grid",
+        "repeater",
+        "dock"
+      ],
+      "behaviors": [
+        "data-binding",
+        "computed-values",
+        "virtualization",
+        "keyboard-navigation",
+        "pagination"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile",
+        "print"
+      ],
+      "formaFamily": {
+        "id": "LAY-DENSE-OPERATIONS",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-05",
+      "name": "Calendar",
+      "kind": "calendar",
+      "requiredByIntake": true,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "grid",
+        "overlay",
+        "repeater"
+      ],
+      "behaviors": [
+        "data-binding",
+        "drag-drop",
+        "resize",
+        "keyboard-navigation",
+        "conditional-visibility"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": null,
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-06",
+      "name": "Kanban board",
+      "kind": "kanban-board",
+      "requiredByIntake": true,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "flow",
+        "repeater",
+        "stack"
+      ],
+      "behaviors": [
+        "data-binding",
+        "drag-drop",
+        "reorder",
+        "keyboard-navigation",
+        "state-dependent-commands"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-BOARD",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-07",
+      "name": "Visual workflow editor",
+      "kind": "visual-workflow-editor",
+      "requiredByIntake": true,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "canvas",
+        "dock",
+        "overlay",
+        "split"
+      ],
+      "behaviors": [
+        "drag-drop",
+        "resize",
+        "docking",
+        "keyboard-navigation",
+        "specialized-content",
+        "state-dependent-commands"
+      ],
+      "renderingModes": [
+        "desktop"
+      ],
+      "formaFamily": {
+        "id": "LAY-SPATIAL-CANVAS",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-08",
+      "name": "Marketing page",
+      "kind": "marketing-page",
+      "requiredByIntake": true,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "page",
+        "stack",
+        "grid",
+        "flow"
+      ],
+      "behaviors": [
+        "keyboard-navigation",
+        "specialized-content"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-MARKETING-PAGE",
+        "catalogStatus": "supported",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-09",
+      "name": "Article",
+      "kind": "article",
+      "requiredByIntake": true,
+      "surface": "both",
+      "renderer": "forma+folio",
+      "layoutModels": [
+        "page",
+        "stack"
+      ],
+      "behaviors": [
+        "keyboard-navigation",
+        "specialized-content",
+        "pagination"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile",
+        "print"
+      ],
+      "formaFamily": {
+        "id": "LAY-EDITORIAL-NARRATIVE",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-10",
+      "name": "Resume",
+      "kind": "resume",
+      "requiredByIntake": true,
+      "surface": "print",
+      "renderer": "folio",
+      "layoutModels": [
+        "page",
+        "grid",
+        "stack"
+      ],
+      "behaviors": [
+        "pagination",
+        "safe-area"
+      ],
+      "renderingModes": [
+        "print"
+      ],
+      "formaFamily": null,
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "Print output is rendered by Folio; no Folio design contract was inspected."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-11",
+      "name": "Menu",
+      "kind": "menu",
+      "requiredByIntake": true,
+      "surface": "print",
+      "renderer": "folio",
+      "layoutModels": [
+        "page",
+        "grid",
+        "repeater"
+      ],
+      "behaviors": [
+        "data-binding",
+        "pagination",
+        "safe-area"
+      ],
+      "renderingModes": [
+        "print"
+      ],
+      "formaFamily": null,
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "Print output is rendered by Folio; no Folio design contract was inspected."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-12",
+      "name": "Business card",
+      "kind": "business-card",
+      "requiredByIntake": true,
+      "surface": "print",
+      "renderer": "folio",
+      "layoutModels": [
+        "page",
+        "canvas"
+      ],
+      "behaviors": [
+        "safe-area"
+      ],
+      "renderingModes": [
+        "print"
+      ],
+      "formaFamily": null,
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "Print output is rendered by Folio; no Folio design contract was inspected."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-13",
+      "name": "Journal publication",
+      "kind": "journal-publication",
+      "requiredByIntake": true,
+      "surface": "print",
+      "renderer": "folio",
+      "layoutModels": [
+        "page",
+        "flow",
+        "grid"
+      ],
+      "behaviors": [
+        "pagination",
+        "safe-area",
+        "specialized-content"
+      ],
+      "renderingModes": [
+        "print"
+      ],
+      "formaFamily": null,
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "Print output is rendered by Folio; no Folio design contract was inspected."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-14",
+      "name": "Master-detail workspace",
+      "kind": "master-detail",
+      "requiredByIntake": false,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "split",
+        "repeater",
+        "stack"
+      ],
+      "behaviors": [
+        "data-binding",
+        "resize",
+        "keyboard-navigation",
+        "state-dependent-commands"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-MASTER-DETAIL",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-15",
+      "name": "Search and results",
+      "kind": "search-results",
+      "requiredByIntake": false,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "stack",
+        "repeater",
+        "dock"
+      ],
+      "behaviors": [
+        "data-binding",
+        "async-feedback",
+        "virtualization",
+        "keyboard-navigation",
+        "conditional-visibility"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-SEARCH-RESULTS",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-16",
+      "name": "Inbox and activity feed",
+      "kind": "inbox-feed",
+      "requiredByIntake": false,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "split",
+        "repeater"
+      ],
+      "behaviors": [
+        "data-binding",
+        "virtualization",
+        "async-feedback",
+        "keyboard-navigation"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-INBOX-FEED",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-17",
+      "name": "Comparison",
+      "kind": "comparison",
+      "requiredByIntake": false,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "grid",
+        "repeater"
+      ],
+      "behaviors": [
+        "data-binding",
+        "computed-values",
+        "keyboard-navigation"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-COMPARISON",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-18",
+      "name": "Terminal character grid",
+      "kind": "terminal-character-grid",
+      "requiredByIntake": false,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "grid",
+        "dock"
+      ],
+      "behaviors": [
+        "data-binding",
+        "keyboard-navigation",
+        "state-dependent-commands"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-TERMINAL-CHARACTER-GRID",
+        "catalogStatus": "supported",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-19",
+      "name": "Focal overlay and drawer",
+      "kind": "overlay-drawer",
+      "requiredByIntake": false,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "overlay",
+        "stack"
+      ],
+      "behaviors": [
+        "conditional-visibility",
+        "keyboard-navigation",
+        "state-dependent-commands"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-FOCAL-OVERLAY",
+        "catalogStatus": "verified",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-20",
+      "name": "Map-centered explorer",
+      "kind": "map-explorer",
+      "requiredByIntake": false,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "canvas",
+        "dock",
+        "overlay"
+      ],
+      "behaviors": [
+        "specialized-content",
+        "data-binding",
+        "keyboard-navigation",
+        "resize"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": null,
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-21",
+      "name": "Invoice",
+      "kind": "invoice",
+      "requiredByIntake": false,
+      "surface": "both",
+      "renderer": "forma+folio",
+      "layoutModels": [
+        "page",
+        "grid",
+        "repeater"
+      ],
+      "behaviors": [
+        "data-binding",
+        "computed-values",
+        "pagination",
+        "safe-area"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile",
+        "print"
+      ],
+      "formaFamily": null,
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    },
+    {
+      "id": "REF-22",
+      "name": "Documentation page",
+      "kind": "documentation-page",
+      "requiredByIntake": false,
+      "surface": "screen",
+      "renderer": "forma",
+      "layoutModels": [
+        "page",
+        "dock",
+        "stack"
+      ],
+      "behaviors": [
+        "keyboard-navigation",
+        "conditional-visibility"
+      ],
+      "renderingModes": [
+        "desktop",
+        "mobile"
+      ],
+      "formaFamily": {
+        "id": "LAY-DOCUMENTATION-PAGE",
+        "catalogStatus": "supported",
+        "mapping": "candidate"
+      },
+      "designContract": {
+        "contract": "forma.design",
+        "version": "1.0.0",
+        "representable": "no",
+        "basis": "The forma.design 1.0.0 root must be a form (Forma docs/DESIGN-CONTRACT.md); this layout is not a form."
+      },
+      "certification": {
+        "representable": "unknown",
+        "accessibility": "unknown",
+        "machineOperability": "unknown",
+        "customOverride": "unknown",
+        "evidence": []
+      }
+    }
+  ],
+  "invalidFixtures": [
+    {
+      "id": "FORMA-DBC-INV-01",
+      "contract": "forma.design 1.0.0",
+      "fixture": "examples/design/invalid/invalid-parent-child.forma-design.json",
+      "diagnostic": "DBC_LAYOUT_CHILD",
+      "rejected": true,
+      "evidence": {
+        "kind": "observed",
+        "command": "node tools/design-contract/cli.mjs validate <fixture>",
+        "exitCode": 1,
+        "commit": "88a533b402917785396555d6e672bd81674870db",
+        "observedOn": "2026-12-19"
+      }
+    },
+    {
+      "id": "FORMA-DBC-INV-02",
+      "contract": "forma.design 1.0.0",
+      "fixture": "examples/design/invalid/misaligned-standard-fields.forma-design.json",
+      "diagnostic": "DBC_STANDARD_ALIGNMENT",
+      "rejected": true,
+      "evidence": {
+        "kind": "observed",
+        "command": "node tools/design-contract/cli.mjs validate <fixture>",
+        "exitCode": 1,
+        "commit": "88a533b402917785396555d6e672bd81674870db",
+        "observedOn": "2026-12-19"
+      }
+    },
+    {
+      "id": "FORMA-DBC-INV-03",
+      "contract": "forma.design 1.0.0",
+      "fixture": "examples/design/invalid/missing-action-binding.forma-design.json",
+      "diagnostic": "DBC_ACTION_BINDING",
+      "rejected": true,
+      "evidence": {
+        "kind": "observed",
+        "command": "node tools/design-contract/cli.mjs validate <fixture>",
+        "exitCode": 1,
+        "commit": "88a533b402917785396555d6e672bd81674870db",
+        "observedOn": "2026-12-19"
+      }
+    },
+    {
+      "id": "FORMA-DBC-INV-04",
+      "contract": "forma.design 1.0.0",
+      "fixture": "examples/design/invalid/unsupported-standard-override.forma-design.json",
+      "diagnostic": "DBC_STANDARD_OVERRIDE",
+      "rejected": true,
+      "evidence": {
+        "kind": "observed",
+        "command": "node tools/design-contract/cli.mjs validate <fixture>",
+        "exitCode": 1,
+        "commit": "88a533b402917785396555d6e672bd81674870db",
+        "observedOn": "2026-12-19"
+      }
+    },
+    {
+      "id": "FORMA-DBC-INV-05",
+      "contract": "forma.design 1.0.0",
+      "fixture": "examples/design/invalid/unsupported-version.forma-design.json",
+      "diagnostic": "DBC_VERSION_UNSUPPORTED",
+      "rejected": true,
+      "evidence": {
+        "kind": "observed",
+        "command": "node tools/design-contract/cli.mjs validate <fixture>",
+        "exitCode": 1,
+        "commit": "88a533b402917785396555d6e672bd81674870db",
+        "observedOn": "2026-12-19"
+      }
+    }
+  ]
+}

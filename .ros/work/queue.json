@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "visual-engineering",
-  "nextSeq": 24,
+  "nextSeq": 45,
   "items": [
     {
       "id": "ECHELON-UPGRADE-2026-09-21",
@@ -109,10 +109,10 @@
         "layouts,catalog"
       ],
       "priority": "medium",
-      "status": "captured",
+      "status": "ready",
       "attachments": [],
       "createdAt": "2026-09-27T06:43:25.925Z",
-      "updatedAt": "2026-09-27T06:43:25.925Z",
+      "updatedAt": "2026-12-19T13:57:56.000Z",
       "createdBy": "unknown",
       "source": "manual",
       "sourceReference": null
@@ -480,6 +480,483 @@
       "attachments": [],
       "createdAt": "2026-11-26T00:25:18.538Z",
       "updatedAt": "2026-11-26T00:29:13Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0024",
+      "title": "VE-COLOR-001: ingest GH-49 intake and publish the Product Visual Decision and Rendered Acceptance standard (decision record, evidence matrix, review-record schema, validator, adoption matrix)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:44:44.928Z",
+      "updatedAt": "2026-12-19T13:52:31.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0025",
+      "title": "Persistent research backlog: curate the open Visual Engineering research and engineering work into one ranked, agent-resumable backlog and refresh the handoff",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:52:36.081Z",
+      "updatedAt": "2026-12-19T13:58:21.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0026",
+      "title": "Design by Construction: ingest the 2026-10-15 intake, derive requirements, and seed the reference-layout certification matrix",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:52:36.441Z",
+      "updatedAt": "2026-12-19T13:56:16.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0027",
+      "title": "PVD pilot: Signal visual decision record and evidence matrix against PRODUCT-VISUAL-DECISION 0.1.0 (cross-repository, signal#125)",
+      "description": null,
+      "tags": [
+        "color,pilot"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:53.000Z",
+      "updatedAt": "2026-12-19T14:46:55.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "github",
+      "sourceReference": "kemiller2002/signal#125"
+    },
+    {
+      "id": "WI-0028",
+      "title": "PVD pilot: re-express Summa's GH-110 color evidence as ve.visual-decision and ve.visual-review records and close the matrix gaps (cross-repository)",
+      "description": null,
+      "tags": [
+        "color,pilot"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:53.000Z",
+      "updatedAt": "2026-12-19T13:57:52.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "github",
+      "sourceReference": "kemiller2002/summa#110"
+    },
+    {
+      "id": "WI-0029",
+      "title": "PVD: resolve the four open questions in RQ-VE-2026-EDC1 from pilot feedback and propose 1.0.0 for owner acceptance",
+      "description": null,
+      "tags": [
+        "color,standards"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:54.000Z",
+      "updatedAt": "2026-12-19T13:56:54.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "praxis",
+      "sourceReference": "RQ-VE-2026-EDC1"
+    },
+    {
+      "id": "WI-0030",
+      "title": "Distribute PRODUCT-VISUAL-DECISION through the installed UI context (agent-context, .visual-engineering) and release it",
+      "description": null,
+      "tags": [
+        "color,context"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:54.000Z",
+      "updatedAt": "2026-12-19T13:57:53.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "praxis",
+      "sourceReference": "RQ-VE-2026-EDC1"
+    },
+    {
+      "id": "WI-0031",
+      "title": "DbC: agree the nine layout models and fifteen behaviors with the Forma, Forma Studio, Folio and Ordo contract owners",
+      "description": null,
+      "tags": [
+        "design-by-construction"
+      ],
+      "priority": "high",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:55.000Z",
+      "updatedAt": "2026-12-19T13:56:55.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "praxis",
+      "sourceReference": "RQ-VE-2026-E604"
+    },
+    {
+      "id": "WI-0032",
+      "title": "DbC: build one non-form reference (REF-06 kanban board) with documented Forma APIs and record certification evidence",
+      "description": null,
+      "tags": [
+        "design-by-construction"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:55.000Z",
+      "updatedAt": "2026-12-19T13:57:53.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "praxis",
+      "sourceReference": "RQ-VE-2026-E604"
+    },
+    {
+      "id": "WI-0033",
+      "title": "DbC: inspect Folio for a paged-media contract and resolve prevention class PRV-14 and print references REF-10 to REF-13",
+      "description": null,
+      "tags": [
+        "design-by-construction"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:55.000Z",
+      "updatedAt": "2026-12-19T13:57:54.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "praxis",
+      "sourceReference": "RQ-VE-2026-E604"
+    },
+    {
+      "id": "WI-0034",
+      "title": "DbC: preregister the agent-effort and escaped-defect comparison (VE-DBC-020) and define visual regression sampling",
+      "description": null,
+      "tags": [
+        "design-by-construction"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:56.000Z",
+      "updatedAt": "2026-12-19T13:56:56.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "praxis",
+      "sourceReference": "RQ-VE-2026-E604"
+    },
+    {
+      "id": "WI-0035",
+      "title": "Corpus semantic integrity gates with deliberate mutants (GH-43, VE-QUAL-001)",
+      "description": null,
+      "tags": [
+        "quality"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:56.000Z",
+      "updatedAt": "2026-12-19T13:57:54.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "github",
+      "sourceReference": "kemiller2002/visual-engineering#43"
+    },
+    {
+      "id": "WI-0036",
+      "title": "Regenerate the research frontier (last generated 2026-07-29 over 104 artifacts) and make its ranking discriminate; the top 20 records tie at 493",
+      "description": null,
+      "tags": [
+        "frontier"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:57.000Z",
+      "updatedAt": "2026-12-19T13:57:54.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "praxis",
+      "sourceReference": "research/frontier/FRONTIER-MASTER.md"
+    },
+    {
+      "id": "WI-0037",
+      "title": "UI conformance evidence schema 1.1.0: add left and right edge relations to alignmentGroup (reported in the GH-47 update of 2026-11-30)",
+      "description": null,
+      "tags": [
+        "ui-conformance"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:57.000Z",
+      "updatedAt": "2026-12-19T13:57:55.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "github",
+      "sourceReference": "kemiller2002/visual-engineering#47"
+    },
+    {
+      "id": "WI-0038",
+      "title": "Theme catalog: perceptual near-duplicate detection and CVD separation metrics for THM specimens (computational part of GH-13 and GH-14)",
+      "description": null,
+      "tags": [
+        "color,themes"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:57.000Z",
+      "updatedAt": "2026-12-19T13:57:55.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "github",
+      "sourceReference": "kemiller2002/visual-engineering#14"
+    },
+    {
+      "id": "WI-0039",
+      "title": "Itten EX-ITTEN-008: implement unit-tested DeltaE00, CAM16-UCS and Jzazbz metrics (the one Itten next step that needs no participants or devices)",
+      "description": null,
+      "tags": [
+        "color,experiment"
+      ],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:58.000Z",
+      "updatedAt": "2026-12-19T13:57:55.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "praxis",
+      "sourceReference": "content/projects/itten-color-contrasts/machine-readable/experiment-status.json"
+    },
+    {
+      "id": "WI-0040",
+      "title": "Refresh the stale orientation documents: PROJECT-CHARTER.md (draft since 2026-09-21), context/CURRENT-STATE.md, and the opening section of HANDOFF.md; charter fields need owner input",
+      "description": null,
+      "tags": [
+        "governance"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:58.000Z",
+      "updatedAt": "2026-12-19T13:56:58.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "praxis",
+      "sourceReference": "PROJECT-CHARTER.md"
+    },
+    {
+      "id": "WI-0041",
+      "title": "Decide the fate of PR #34 (Praxis CI batching, open and conflicting since 2026-09-29) and issue #33",
+      "description": null,
+      "tags": [
+        "ci"
+      ],
+      "priority": "low",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-19T13:56:58.000Z",
+      "updatedAt": "2026-12-19T13:56:58.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "github",
+      "sourceReference": "kemiller2002/visual-engineering#34"
+    },
+    {
+      "id": "WI-0042",
+      "title": "Record the distribution of VE-COLOR-001 and Design by Construction requirements to downstream repositories",
+      "description": null,
+      "tags": [
+        "traceability"
+      ],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-19T14:00:54.000Z",
+      "updatedAt": "2026-12-19T14:01:09.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0043",
+      "title": "Revise PRODUCT-VISUAL-DECISION to 0.2.0 from Signal pilot friction F1 to F10 (JR-VE-2026-8379)",
+      "description": null,
+      "tags": [
+        "standards"
+      ],
+      "priority": "high",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-19T14:45:45.000Z",
+      "updatedAt": "2026-12-19T15:16:47.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0044",
+      "title": "Phase II Engineering Visual Excellence intake: two unclaimed inbox documents; launch is an owner decision",
+      "description": null,
+      "tags": [
+        "intake"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-19T14:45:45.000Z",
+      "updatedAt": "2026-12-19T14:45:45.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
